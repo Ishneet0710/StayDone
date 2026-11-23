@@ -1,0 +1,18 @@
+
+## [fastwam] after-hold grid, fresh 350x3, order-averaged (/2100); one attempt to 520: at stop 49.14, after hold 48.95
+  cell = after hold % (at stop %) | Δ vs one attempt after hold | attempts | steps excl. hold
+  [fixed520] blind: 48.95 (49.14) | +0.00 | 1.00 | 520  ||  robometer_succ: 51.10 (51.10) | +2.14 | 1.93 | 1002  ||  robometer_prog: 51.29 (51.29) | +2.33 | 1.92 | 996  ||  label-matched: 51.38 (51.00) | +2.43 | 2.42 | 1258  ||  verifier: 57.48 (57.67) | +8.52 | 1.96 | 1018
+  [pertaskT] blind: 49.52 (51.62) | +0.57 | 1.00 | 434  ||  robometer_succ: 51.29 (53.19) | +2.33 | 2.00 | 870  ||  robometer_prog: 51.29 (53.10) | +2.33 | 2.01 | 881  ||  label-matched: 52.52 (54.10) | +3.57 | 2.22 | 978  ||  verifier: 56.29 (58.33) | +7.33 | 1.82 | 801
+  [verifier] blind: 51.14 (53.43) | +2.19 | 1.00 | 412  ||  robometer_succ: 54.38 (56.67) | +5.43 | 2.12 | 921  ||  robometer_prog: 54.57 (56.86) | +5.62 | 1.84 | 808  ||  label-matched: 56.38 (58.48) | +7.43 | 1.88 | 855  ||  verifier: 57.71 (59.67) | +8.76 | 1.78 | 805
+  attempt-1 STOP (n=350): fixed520 at stop 49.71 -> after hold 50.29, pertaskT at stop 52.57 -> after hold 50.29, verifier at stop 54.00 -> after hold 52.00
+  oracle early exit (C=10, fallback 520): attempt 1 at stop 56.57 -> after hold 55.71; all attempts at stop 56.10 -> after hold 54.76
+  oracle any-of-3 at 520: at stop 63.71 -> after hold 63.43
+
+## [pi05] after-hold grid, fresh 350x3, order-averaged (/2100); one attempt to 520: at stop 71.14, after hold 71.05
+  cell = after hold % (at stop %) | Δ vs one attempt after hold | attempts | steps excl. hold
+  [fixed520] blind: 71.05 (71.14) | +0.00 | 1.00 | 520  ||  robometer_succ: 72.90 (73.00) | +1.86 | 1.76 | 913  ||  robometer_prog: 72.43 (72.52) | +1.38 | 1.78 | 928  ||  label-matched: 72.29 (72.43) | +1.24 | 1.53 | 797  ||  verifier: 78.19 (78.33) | +7.14 | 1.43 | 743
+  [pertaskT] blind: 75.62 (75.62) | +4.57 | 1.00 | 431  ||  robometer_succ: 78.33 (78.24) | +7.29 | 1.63 | 710  ||  robometer_prog: 78.19 (78.19) | +7.14 | 1.50 | 656  ||  label-matched: 77.67 (77.57) | +6.62 | 1.47 | 593  ||  verifier: 81.24 (81.38) | +10.19 | 1.50 | 613
+  [verifier] blind: 76.29 (76.67) | +5.24 | 1.00 | 350  ||  robometer_succ: 77.95 (78.81) | +6.90 | 2.15 | 763  ||  robometer_prog: 78.57 (79.29) | +7.52 | 1.94 | 691  ||  label-matched: 82.05 (82.57) | +11.00 | 1.36 | 521  ||  verifier: 82.00 (82.29) | +10.95 | 1.32 | 501
+  attempt-1 STOP (n=350): fixed520 at stop 72.57 -> after hold 72.57, pertaskT at stop 76.57 -> after hold 77.14, verifier at stop 76.57 -> after hold 75.43
+  oracle early exit (C=10, fallback 520): attempt 1 at stop 83.14 -> after hold 81.43; all attempts at stop 82.38 -> after hold 81.14
+  oracle any-of-3 at 520: at stop 83.71 -> after hold 83.43

@@ -1,0 +1,46 @@
+[fastwam] training-trace baselines: fixed T* = 480 (train 53.3 vs 520 52.5); gripper-open+still rule k=4 thr=-0.2076 (train smoothed Delta +1.15)
+[pi05] training-trace baselines: fixed T* = 520 (train 73.4 vs 520 73.4); gripper-open+still rule k=3 thr=-0.1222 (train smoothed Delta +1.44)
+
+## STOP — PRIMARY fresh set
+[fastwam] n=350 fixed520 49.7 | fixed T*=480 (train-selected) 50.3 | run to 700 49.1 | oracle early exit C=10 56.6 | once 59.1
+  per-task fixed T (locked, train-selected): 52.57 (+2.86 vs 520; rescued 15 spoiled 5; steps 434)
+  gripper-open+still heuristic: n=350: 50.9 vs 520 49.7 (+1.1; rescued 8 spoiled 4; steps 416; false fires 23.4% of eps; above-thr checks while not done 5.61/ep) [95% CI -0.6,+3.1]
+  head fastwam/main (k=4, thr=-3.75) [ablation own]: n=350: 53.7 vs 520 49.7 (+4.0; rescued 19 spoiled 5; steps 406; false fires 5.1% of eps; above-thr checks while not done 1.63/ep) | UNROUNDED Δ vs 520 +4.000; vs per-task T +1.14; vs gripper +2.86 [95% CI +1.4,+6.9]
+      check AUROC 0.966 (time-only 0.807); within time bins head/time-only [10,200) 0.997/0.927, [200,300) 0.959/0.673, [300,400) 0.938/0.520, [400,520) 0.918/0.502
+  head fastwam/dense (k=4, thr=5.75) [LOCKED own]: n=350: 54.0 vs 520 49.7 (+4.3; rescued 18 spoiled 3; steps 408; false fires 2.6% of eps; above-thr checks while not done 0.50/ep) | UNROUNDED Δ vs 520 +4.286; vs per-task T +1.43; vs gripper +3.14 [95% CI +1.7,+6.9]
+      check AUROC 0.990 (time-only 0.807); within time bins head/time-only [10,200) 0.998/0.927, [200,300) 0.990/0.673, [300,400) 0.977/0.520, [400,520) 0.973/0.502
+  head fastwam/prefix (k=4, thr=0.75) [ablation own]: n=350: 53.1 vs 520 49.7 (+3.4; rescued 15 spoiled 3; steps 418; false fires 4.0% of eps; above-thr checks while not done 1.27/ep) | UNROUNDED Δ vs 520 +3.429; vs per-task T +0.57; vs gripper +2.29 [95% CI +1.1,+5.7]
+      check AUROC 0.971 (time-only 0.807); within time bins head/time-only [10,200) 0.998/0.927, [200,300) 0.965/0.673, [300,400) 0.943/0.520, [400,520) 0.926/0.502
+  head fastwam/trunc (k=2, thr=-0.5) [ablation own]: n=350: 52.0 vs 520 49.7 (+2.3; rescued 14 spoiled 6; steps 420; false fires 3.7% of eps; above-thr checks while not done 0.33/ep) | UNROUNDED Δ vs 520 +2.286; vs per-task T -0.57; vs gripper +1.14 [95% CI +0.0,+4.9]
+      check AUROC 0.827 (time-only 0.807); within time bins head/time-only [10,200) 0.999/0.927, [200,300) 0.881/0.673, [300,400) 0.796/0.520, [400,520) 0.756/0.502
+  head fastwam/endpoint (k=0, thr=inf) [ablation own]: n=350: 49.7 vs 520 49.7 (+0.0; rescued 0 spoiled 0; steps 520; false fires 0.0% of eps; above-thr checks while not done 0.00/ep) | UNROUNDED Δ vs 520 +0.000; vs per-task T -2.86; vs gripper -1.14 [95% CI +0.0,+0.0]
+  head pi05/main (k=4, thr=-4.5) [ablation CROSS]: n=350: 53.1 vs 520 49.7 (+3.4; rescued 18 spoiled 6; steps 389; false fires 14.0% of eps; above-thr checks while not done 2.92/ep) | UNROUNDED Δ vs 520 +3.429; vs per-task T +0.57; vs gripper +2.29 [95% CI +0.9,+6.3]
+      check AUROC 0.936 (time-only 0.807); within time bins head/time-only [10,200) 0.988/0.927, [200,300) 0.937/0.673, [300,400) 0.894/0.520, [400,520) 0.841/0.502
+  head pi05/dense (k=4, thr=4.75) [LOCKED CROSS]: n=350: 52.9 vs 520 49.7 (+3.1; rescued 14 spoiled 3; steps 409; false fires 9.4% of eps; above-thr checks while not done 1.70/ep) | UNROUNDED Δ vs 520 +3.143; vs per-task T +0.29; vs gripper +2.00 [95% CI +1.1,+5.4]
+      check AUROC 0.959 (time-only 0.807); within time bins head/time-only [10,200) 0.992/0.927, [200,300) 0.962/0.673, [300,400) 0.924/0.520, [400,520) 0.867/0.502
+  head pi05/prefix (k=4, thr=1.5) [ablation CROSS]: n=350: 50.9 vs 520 49.7 (+1.1; rescued 8 spoiled 4; steps 434; false fires 10.6% of eps; above-thr checks while not done 1.78/ep) | UNROUNDED Δ vs 520 +1.143; vs per-task T -1.71; vs gripper +0.00 [95% CI -0.9,+3.1]
+      check AUROC 0.938 (time-only 0.807); within time bins head/time-only [10,200) 0.996/0.927, [200,300) 0.942/0.673, [300,400) 0.883/0.520, [400,520) 0.823/0.502
+  head pi05/trunc (k=2, thr=-0.25) [ablation CROSS]: n=350: 50.9 vs 520 49.7 (+1.1; rescued 12 spoiled 8; steps 423; false fires 6.6% of eps; above-thr checks while not done 0.57/ep) | UNROUNDED Δ vs 520 +1.143; vs per-task T -1.71; vs gripper +0.00 [95% CI -1.4,+3.7]
+      check AUROC 0.860 (time-only 0.807); within time bins head/time-only [10,200) 0.995/0.927, [200,300) 0.897/0.673, [300,400) 0.811/0.520, [400,520) 0.759/0.502
+  head pi05/endpoint (k=0, thr=inf) [ablation CROSS]: n=350: 49.7 vs 520 49.7 (+0.0; rescued 0 spoiled 0; steps 520; false fires 0.0% of eps; above-thr checks while not done 0.00/ep) | UNROUNDED Δ vs 520 +0.000; vs per-task T -2.86; vs gripper -1.14 [95% CI +0.0,+0.0]
+[pi05] n=350 fixed520 72.6 | fixed T*=520 (train-selected) 72.6 | run to 700 69.7 | oracle early exit C=10 83.1 | once 84.3
+  per-task fixed T (locked, train-selected): 76.57 (+4.00 vs 520; rescued 19 spoiled 5; steps 431)
+  gripper-open+still heuristic: n=350: 73.4 vs 520 72.6 (+0.9; rescued 5 spoiled 2; steps 426; false fires 3.7% of eps; above-thr checks while not done 0.85/ep) [95% CI -0.6,+2.3]
+  head fastwam/main (k=4, thr=-3.75) [ablation CROSS]: n=350: 76.3 vs 520 72.6 (+3.7; rescued 20 spoiled 7; steps 372; false fires 10.0% of eps; above-thr checks while not done 2.83/ep) | UNROUNDED Δ vs 520 +3.714; vs per-task T -0.29; vs gripper +2.86 [95% CI +0.9,+6.6]
+      check AUROC 0.910 (time-only 0.874); within time bins head/time-only [10,200) 0.989/0.925, [200,300) 0.871/0.774, [300,400) 0.803/0.510, [400,520) 0.729/0.500
+  head fastwam/dense (k=4, thr=5.75) [LOCKED CROSS]: n=350: 76.3 vs 520 72.6 (+3.7; rescued 14 spoiled 1; steps 388; false fires 5.7% of eps; above-thr checks while not done 1.39/ep) | UNROUNDED Δ vs 520 +3.714; vs per-task T -0.29; vs gripper +2.86 [95% CI +1.7,+6.0]
+      check AUROC 0.957 (time-only 0.874); within time bins head/time-only [10,200) 0.989/0.925, [200,300) 0.939/0.774, [300,400) 0.886/0.510, [400,520) 0.830/0.500
+  head fastwam/prefix (k=4, thr=0.75) [ablation CROSS]: n=350: 74.6 vs 520 72.6 (+2.0; rescued 12 spoiled 5; steps 399; false fires 8.6% of eps; above-thr checks while not done 1.91/ep) | UNROUNDED Δ vs 520 +2.000; vs per-task T -2.00; vs gripper +1.14 [95% CI -0.3,+4.3]
+      check AUROC 0.932 (time-only 0.874); within time bins head/time-only [10,200) 0.986/0.925, [200,300) 0.863/0.774, [300,400) 0.830/0.510, [400,520) 0.790/0.500
+  head fastwam/trunc (k=2, thr=-0.5) [ablation CROSS]: n=350: 78.0 vs 520 72.6 (+5.4; rescued 23 spoiled 4; steps 399; false fires 5.4% of eps; above-thr checks while not done 1.17/ep) | UNROUNDED Δ vs 520 +5.429; vs per-task T +1.43; vs gripper +4.57 [95% CI +2.6,+8.3]
+      check AUROC 0.818 (time-only 0.874); within time bins head/time-only [10,200) 0.995/0.925, [200,300) 0.836/0.774, [300,400) 0.713/0.510, [400,520) 0.593/0.500
+  head fastwam/endpoint (k=0, thr=inf) [ablation CROSS]: n=350: 72.6 vs 520 72.6 (+0.0; rescued 0 spoiled 0; steps 520; false fires 0.0% of eps; above-thr checks while not done 0.00/ep) | UNROUNDED Δ vs 520 +0.000; vs per-task T -4.00; vs gripper -0.86 [95% CI +0.0,+0.0]
+  head pi05/main (k=4, thr=-4.5) [ablation own]: n=350: 76.9 vs 520 72.6 (+4.3; rescued 19 spoiled 4; steps 328; false fires 10.0% of eps; above-thr checks while not done 2.47/ep) | UNROUNDED Δ vs 520 +4.286; vs per-task T +0.29; vs gripper +3.43 [95% CI +1.7,+7.1]
+      check AUROC 0.973 (time-only 0.874); within time bins head/time-only [10,200) 0.995/0.925, [200,300) 0.958/0.774, [300,400) 0.935/0.510, [400,520) 0.915/0.500
+  head pi05/dense (k=4, thr=4.75) [LOCKED own]: n=350: 76.6 vs 520 72.6 (+4.0; rescued 14 spoiled 0; steps 354; false fires 2.9% of eps; above-thr checks while not done 0.59/ep) | UNROUNDED Δ vs 520 +4.000; vs per-task T +0.00; vs gripper +3.14 [95% CI +2.0,+6.3]
+      check AUROC 0.990 (time-only 0.874); within time bins head/time-only [10,200) 0.997/0.925, [200,300) 0.989/0.774, [300,400) 0.976/0.510, [400,520) 0.960/0.500
+  head pi05/prefix (k=4, thr=1.5) [ablation own]: n=350: 74.6 vs 520 72.6 (+2.0; rescued 10 spoiled 3; steps 394; false fires 3.4% of eps; above-thr checks while not done 0.66/ep) | UNROUNDED Δ vs 520 +2.000; vs per-task T -2.00; vs gripper +1.14 [95% CI +0.0,+4.0]
+      check AUROC 0.975 (time-only 0.874); within time bins head/time-only [10,200) 0.993/0.925, [200,300) 0.944/0.774, [300,400) 0.940/0.510, [400,520) 0.924/0.500
+  head pi05/trunc (k=2, thr=-0.25) [ablation own]: n=350: 78.0 vs 520 72.6 (+5.4; rescued 26 spoiled 7; steps 353; false fires 5.7% of eps; above-thr checks while not done 1.12/ep) | UNROUNDED Δ vs 520 +5.429; vs per-task T +1.43; vs gripper +4.57 [95% CI +2.3,+8.6]
+      check AUROC 0.901 (time-only 0.874); within time bins head/time-only [10,200) 0.995/0.925, [200,300) 0.933/0.774, [300,400) 0.810/0.510, [400,520) 0.696/0.500
+  head pi05/endpoint (k=0, thr=inf) [ablation own]: n=350: 72.6 vs 520 72.6 (+0.0; rescued 0 spoiled 0; steps 520; false fires 0.0% of eps; above-thr checks while not done 0.00/ep) | UNROUNDED Δ vs 520 +0.000; vs per-task T -4.00; vs gripper -0.86 [95% CI +0.0,+0.0]

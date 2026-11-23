@@ -1,0 +1,12 @@
+LIT-style main table: fresh 350 instances x 3 attempts per policy; success that persists (after the 100-step hold), %, order-averaged.
+Columns per policy: Base (one attempt to the 520 cap, no flag) | Clock + Robometer (grid challenger) | StayDone | Δ(StayDone − Base) | Δ(StayDone − Clock+Robometer)
+axis                   |                    FastWAM                     |                     pi0.5                     
+Background Textures    |  27.33  24.00  32.33  +5.00  +8.33 (n=50) |  81.33  89.33  90.00  +8.67  +0.67 (n=50)
+Camera Viewpoints      |  26.00  27.67  36.67 +10.67  +9.00 (n=50) |  48.00  49.67  56.67  +8.67  +7.00 (n=50)
+Language Instructions  |  41.33  41.67  48.67  +7.33  +7.00 (n=50) |  76.67  86.33  88.33 +11.67  +2.00 (n=50)
+Light Conditions       |  80.67  87.00  88.00  +7.33  +1.00 (n=50) |  86.00  95.67  98.33 +12.33  +2.67 (n=50)
+Objects Layout         |  61.33  68.00  74.00 +12.67  +6.00 (n=50) |  74.00  84.00  83.33  +9.33  -0.67 (n=50)
+Robot Initial States   |  56.67  62.00  70.33 +13.67  +8.33 (n=50) |  60.67  67.67  72.67 +12.00  +5.00 (n=50)
+Sensor Noise           |  49.33  48.67  54.00  +4.67  +5.33 (n=50) |  70.67  75.67  84.67 +14.00  +9.00 (n=50)
+Overall                |  48.95  51.29  57.71  +8.76  +6.43 (n=350) |  71.05  78.33  82.00 +10.95  +3.67 (n=350)
+StayDone improves over Clock + Robometer in 13 of 14 axis-policy comparisons; largest decrease -0.67 (Objects Layout, pi05)

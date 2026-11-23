@@ -1,0 +1,28 @@
+
+## [fastwam] heldout, 347 instances x 3 attempts, horizon 520: order-averaged first attempt at 520 52.1, oracle any-of-3 64.6
+  fixed520  + blind          : 52.07 (+0.00 vs first@520) at 1.00 attempts, 520 total steps, rescued 0.0 spoiled 0.0 (train-fit thr -inf) [app. CI +0.0,+0.0]
+  fixed520  + robometer_succ : 55.09 (+3.03 vs first@520) at 1.89 attempts, 985 total steps, rescued 16.8 spoiled 6.3 (train-fit thr 0.3878) [app. CI +1.6,+4.6]
+  fixed520  + robometer_prog : 54.95 (+2.88 vs first@520) at 1.90 attempts, 990 total steps, rescued 16.8 spoiled 6.8 (train-fit thr 0.7947) [app. CI +1.4,+4.6]
+  fixed520  + verifier       : 59.80 (+7.73 vs first@520) at 1.86 attempts, 966 total steps, rescued 30.3 spoiled 3.5 (train-fit thr 0.6255) [app. CI +5.7,+9.8]
+  pertaskT  + blind          : 53.79 (+1.73 vs first@520) at 1.00 attempts, 434 total steps, rescued 12.7 spoiled 6.7 (train-fit thr -inf) [app. CI +0.1,+3.5]
+  pertaskT  + robometer_succ : MISSING scores (93/347 instances)
+  pertaskT  + robometer_prog : MISSING scores (93/347 instances)
+  pertaskT  + verifier       : 59.61 (+7.54 vs first@520) at 1.79 attempts, 781 total steps, rescued 34.0 spoiled 7.8 (train-fit thr -3.422) [app. CI +5.1,+9.8]
+  verifier  + blind          : 56.68 (+4.61 vs first@520) at 1.00 attempts, 407 total steps, rescued 17.0 spoiled 1.0 (train-fit thr -inf) [app. CI +3.0,+6.2]
+  verifier  + robometer_succ : MISSING scores (137/347 instances)
+  verifier  + robometer_prog : MISSING scores (137/347 instances)
+  verifier  + verifier       : 61.96 (+9.89 vs first@520) at 1.73 attempts, 779 total steps, rescued 36.7 spoiled 2.3 (train-fit thr -5.117) [app. CI +7.4,+12.2]
+
+## [pi05] heldout, 347 instances x 3 attempts, horizon 520: order-averaged first attempt at 520 72.2, oracle any-of-3 83.9
+  fixed520  + blind          : 72.24 (+0.00 vs first@520) at 1.00 attempts, 520 total steps, rescued 0.0 spoiled 0.0 (train-fit thr -inf) [app. CI +0.0,+0.0]
+  fixed520  + robometer_succ : 74.35 (+2.11 vs first@520) at 1.72 attempts, 892 total steps, rescued 14.0 spoiled 6.7 (train-fit thr 0.3594) [app. CI +0.7,+3.6]
+  fixed520  + robometer_prog : 74.59 (+2.35 vs first@520) at 1.74 attempts, 906 total steps, rescued 15.3 spoiled 7.2 (train-fit thr 0.7958) [app. CI +1.0,+3.8]
+  fixed520  + verifier       : 78.48 (+6.24 vs first@520) at 1.46 attempts, 761 total steps, rescued 25.8 spoiled 4.2 (train-fit thr -1.511) [app. CI +4.5,+8.1]
+  pertaskT  + blind          : 77.33 (+5.09 vs first@520) at 1.00 attempts, 439 total steps, rescued 21.0 spoiled 3.3 (train-fit thr -inf) [app. CI +3.2,+7.1]
+  pertaskT  + robometer_succ : MISSING scores (198/347 instances)
+  pertaskT  + robometer_prog : MISSING scores (198/347 instances)
+  pertaskT  + verifier       : 83.09 (+10.85 vs first@520) at 1.50 attempts, 635 total steps, rescued 43.3 spoiled 5.7 (train-fit thr 5.615) [app. CI +8.2,+13.6]
+  verifier  + blind          : 76.27 (+4.03 vs first@520) at 1.00 attempts, 357 total steps, rescued 14.3 spoiled 0.3 (train-fit thr -inf) [app. CI +2.6,+5.5]
+  verifier  + robometer_succ : MISSING scores (54/347 instances)
+  verifier  + robometer_prog : MISSING scores (54/347 instances)
+  verifier  + verifier       : 80.93 (+8.69 vs first@520) at 1.33 attempts, 519 total steps, rescued 31.8 spoiled 1.7 (train-fit thr -6.085) [app. CI +6.6,+10.9]

@@ -1,0 +1,22 @@
+
+## [fastwam] fresh 350x3, order-averaged; success after the 100-step hold (at the stop check)
+  StayDone (task-ID readout, own policy)               clock + accept: 56.29 (58.33), att 1.82 | stop + accept: 57.71 (59.67), att 1.78 | attempt-1 STOP after hold vs 520: +1.71
+  LOPO: trained on pi05 only (its rule + thresholds)   clock + accept: 54.81 (57.29), att 2.15 | stop + accept: 55.71 (56.95), att 1.64 | attempt-1 STOP after hold vs 520: +1.43
+  instruction-text readout                             clock + accept: 56.10 (58.33), att 1.83 | stop + accept: holds pending
+  pooled over both policies                            clock + accept: 56.62 (59.14), att 1.93 | stop + accept: 57.81 (60.33), att 1.73 | attempt-1 STOP after hold vs 520: +2.29
+  budget 17 instances (51 rollouts)                    clock + accept: 50.52 (52.52), att 2.10
+  budget 34 instances (102 rollouts)                   clock + accept: 52.38 (54.33), att 1.37
+  budget 90 instances (270 rollouts)                   clock + accept: 54.76 (56.48), att 1.83
+  budget 179 instances (537 rollouts)                  clock + accept: 55.52 (57.95), att 1.94
+  hold replays needed: 46 -> verifier/jl_stops_fastwam.json
+
+## [pi05] fresh 350x3, order-averaged; success after the 100-step hold (at the stop check)
+  StayDone (task-ID readout, own policy)               clock + accept: 81.24 (81.38), att 1.50 | stop + accept: 82.00 (82.29), att 1.32 | attempt-1 STOP after hold vs 520: +2.86
+  LOPO: trained on fastwam only (its rule + thresholds) clock + accept: 79.90 (80.05), att 1.41 | stop + accept: 79.29 (79.76), att 1.33 | attempt-1 STOP after hold vs 520: +2.86
+  instruction-text readout                             clock + accept: 81.38 (81.71), att 1.46 | stop + accept: holds pending
+  pooled over both policies                            clock + accept: 81.24 (81.86), att 1.52 | stop + accept: 82.14 (82.67), att 1.68 | attempt-1 STOP after hold vs 520: +4.29
+  budget 17 instances (51 rollouts)                    clock + accept: 77.24 (77.38), att 1.25
+  budget 34 instances (102 rollouts)                   clock + accept: 77.57 (77.05), att 1.21
+  budget 90 instances (270 rollouts)                   clock + accept: 79.33 (79.57), att 1.88
+  budget 179 instances (537 rollouts)                  clock + accept: 80.48 (81.19), att 1.58
+  hold replays needed: 57 -> verifier/jl_stops_pi05.json

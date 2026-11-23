@@ -1,0 +1,303 @@
+{
+ "fastwam": {
+  "candidate": "dense",
+  "rule": {
+   "k": 4,
+   "thr": 5.75,
+   "sm_delta": 0.036638338055,
+   "raw_delta": 0.036827195467422386
+  },
+  "retry_thr": 5.75,
+  "nested_delta": 0.028328611898016998,
+  "nested_delta_att1": 0.036827195467422094,
+  "oof_retry": {
+   "n": 353,
+   "succ": 0.6118980169971672,
+   "att": 2.002832861189802,
+   "first": 0.5297450424929179,
+   "oracle": 0.6657223796033994
+  },
+  "all": {
+   "main": {
+    "rule": {
+     "k": 4,
+     "thr": -3.75,
+     "sm_delta": 0.032861189802,
+     "raw_delta": 0.033050047214353416
+    },
+    "retry_thr": -2.5,
+    "nested_delta": 0.030217186024551465,
+    "nested_delta_att1": 0.036827195467422094,
+    "oof_retry": {
+     "n": 353,
+     "succ": 0.5920679886685553,
+     "att": 1.8838526912181304,
+     "first": 0.5297450424929179,
+     "oracle": 0.6657223796033994
+    }
+   },
+   "dense": {
+    "rule": {
+     "k": 4,
+     "thr": 5.75,
+     "sm_delta": 0.036638338055,
+     "raw_delta": 0.036827195467422386
+    },
+    "retry_thr": 5.75,
+    "nested_delta": 0.028328611898016998,
+    "nested_delta_att1": 0.036827195467422094,
+    "oof_retry": {
+     "n": 353,
+     "succ": 0.6118980169971672,
+     "att": 2.002832861189802,
+     "first": 0.5297450424929179,
+     "oracle": 0.6657223796033994
+    }
+   },
+   "prefix": {
+    "rule": {
+     "k": 4,
+     "thr": 0.75,
+     "sm_delta": 0.02776203966,
+     "raw_delta": 0.03021718602455169
+    },
+    "retry_thr": -0.5,
+    "nested_delta": 0.021718602455146365,
+    "nested_delta_att1": 0.031161473087818695,
+    "oof_retry": {
+     "n": 353,
+     "succ": 0.5807365439093485,
+     "att": 1.8045325779036827,
+     "first": 0.5297450424929179,
+     "oracle": 0.6657223796033994
+    }
+   },
+   "trunc": {
+    "rule": {
+     "k": 2,
+     "thr": -0.5,
+     "sm_delta": 0.020207743154,
+     "raw_delta": 0.020774315391879277
+    },
+    "retry_thr": -1.25,
+    "nested_delta": 0.013220018885741265,
+    "nested_delta_att1": 0.0226628895184136,
+    "oof_retry": {
+     "n": 353,
+     "succ": 0.5694050991501416,
+     "att": 2.7478753541076486,
+     "first": 0.5297450424929179,
+     "oracle": 0.6657223796033994
+    }
+   },
+   "endpoint": {
+    "rule": {
+     "k": 0,
+     "thr": Infinity,
+     "sm_delta": 0.0,
+     "raw_delta": 0.0
+    },
+    "retry_thr": 3.75,
+    "nested_delta": 0.0,
+    "nested_delta_att1": 0.0,
+    "oof_retry": {
+     "n": 353,
+     "succ": 0.5835694050991501,
+     "att": 2.274787535410765,
+     "first": 0.5297450424929179,
+     "oracle": 0.6657223796033994
+    }
+   }
+  }
+ },
+ "pi05": {
+  "candidate": "dense",
+  "rule": {
+   "k": 4,
+   "thr": 4.75,
+   "sm_delta": 0.043626062323,
+   "raw_delta": 0.04438149197356032
+  },
+  "retry_thr": 2.75,
+  "nested_delta": 0.04060434372049103,
+  "nested_delta_att1": 0.039660056657223795,
+  "oof_retry": {
+   "n": 353,
+   "succ": 0.7648725212464589,
+   "att": 1.546742209631728,
+   "first": 0.6968838526912181,
+   "oracle": 0.830028328611898
+  },
+  "all": {
+   "main": {
+    "rule": {
+     "k": 4,
+     "thr": -4.5,
+     "sm_delta": 0.038904627007,
+     "raw_delta": 0.03871576959395687
+    },
+    "retry_thr": -2.75,
+    "nested_delta": 0.03493862134088763,
+    "nested_delta_att1": 0.025495750708215296,
+    "oof_retry": {
+     "n": 353,
+     "succ": 0.7563739376770539,
+     "att": 1.4702549575070822,
+     "first": 0.6968838526912181,
+     "oracle": 0.830028328611898
+    }
+   },
+   "dense": {
+    "rule": {
+     "k": 4,
+     "thr": 4.75,
+     "sm_delta": 0.043626062323,
+     "raw_delta": 0.04438149197356032
+    },
+    "retry_thr": 2.75,
+    "nested_delta": 0.04060434372049103,
+    "nested_delta_att1": 0.039660056657223795,
+    "oof_retry": {
+     "n": 353,
+     "succ": 0.7648725212464589,
+     "att": 1.546742209631728,
+     "first": 0.6968838526912181,
+     "oracle": 0.830028328611898
+    }
+   },
+   "prefix": {
+    "rule": {
+     "k": 4,
+     "thr": 1.5,
+     "sm_delta": 0.009065155807,
+     "raw_delta": 0.011331444759206883
+    },
+    "retry_thr": -0.5,
+    "nested_delta": 0.0028328611898017,
+    "nested_delta_att1": -0.0056657223796034,
+    "oof_retry": {
+     "n": 353,
+     "succ": 0.7365439093484419,
+     "att": 1.4674220963172804,
+     "first": 0.6968838526912181,
+     "oracle": 0.830028328611898
+    }
+   },
+   "trunc": {
+    "rule": {
+     "k": 2,
+     "thr": -0.25,
+     "sm_delta": 0.046647780925,
+     "raw_delta": 0.04910292728989651
+    },
+    "retry_thr": -3.25,
+    "nested_delta": 0.04627006610009443,
+    "nested_delta_att1": 0.0339943342776204,
+    "oof_retry": {
+     "n": 353,
+     "succ": 0.7337110481586402,
+     "att": 2.2322946175637393,
+     "first": 0.6968838526912181,
+     "oracle": 0.830028328611898
+    }
+   },
+   "endpoint": {
+    "rule": {
+     "k": 0,
+     "thr": Infinity,
+     "sm_delta": 0.0,
+     "raw_delta": 0.0
+    },
+    "retry_thr": 4.0,
+    "nested_delta": 0.0,
+    "nested_delta_att1": 0.0,
+    "oof_retry": {
+     "n": 353,
+     "succ": 0.7450424929178471,
+     "att": 1.9886685552407932,
+     "first": 0.6968838526912181,
+     "oracle": 0.830028328611898
+    }
+   }
+  }
+ },
+ "addendum": {
+  "addendum_time_utc": "2026-11-22T16:05:56",
+  "supersedes_hash_of_locked_json": "32ca6de5404d890def7d8ea34313bbf633e9a4cfc85395527e563f22c65ad831",
+  "horizon": "T0 = 520 for every decision number (STOP fallback, RETRY/COMBINED per-attempt cap, baselines)",
+  "combined_rule": "per attempt: run the locked STOP rule (C=10, own policy's locked k/thr, deployed = mean logit of 5 fold heads); if it fires at check t -> accept, outcome = flag after step t; if no fire by 520 -> reset to a new attempt if attempts remain (max 3), else accept with outcome = flag after step 520. Report success, mean attempts, mean total steps; baseline = first attempt at 520.",
+  "retry_rule": "per attempt run to the cap (RETRY uses the final frame score; on fresh attempts the cap/score frame is 520 for decision numbers)",
+  "pertask_fixed_T": {
+   "fastwam": {
+    "0": 520,
+    "1": 290,
+    "2": 430,
+    "3": 520,
+    "4": 320,
+    "5": 260,
+    "6": 500,
+    "7": 520,
+    "8": 470,
+    "9": 510
+   },
+   "pi05": {
+    "0": 520,
+    "1": 520,
+    "2": 420,
+    "3": 520,
+    "4": 370,
+    "5": 190,
+    "6": 320,
+    "7": 520,
+    "8": 520,
+    "9": 520
+   }
+  },
+  "pertask_fixed_T_rule": "one T per base task in {50,...,520} step 10 maximising instance-weighted success-at-T on the 353 training instances (replayed traces, all 3 attempts); ties -> larger T",
+  "gripper_rule": {
+   "fastwam": {
+    "k": 4,
+    "thr": -0.2076
+   },
+   "pi05": {
+    "k": 3,
+    "thr": -0.1222
+   },
+   "def": "check every 10 steps before 520; score = -mean ||a[:3]|| over the last 10 actions if the gripper command was open (<0) for all of them else -inf; stop at first run of k scores > thr; selected on training traces with the same smoothed-Delta procedure (values as printed by apply2.py on 22 Nov 15:40)"
+  },
+  "reporting_rule": "PRIMARY = unrounded Delta (pts) of the locked own-policy STOP rule vs fixed 520 on the fresh set (350 instances, attempt 1); PASS iff Delta >= 3.0 on BOTH policies. Also report Delta vs per-task fixed T and vs the gripper heuristic, rescued/spoiled, mean steps; cross-policy rows as secondary. A fresh result of +1 to +2.9 is reported as-is; no new k/threshold search after unblinding."
+ },
+ "addendum_v3": {
+  "time_utc": "2026-11-22T17:11:01",
+  "supersedes_hash_of_locked_v2": "ad7c915aab008794a29d1f01013b6e488544cb5f7071f9f0aa79f8498fc8e8ed",
+  "status": "locked before any fresh attempt-2/3 number is computed (fresh trials 1,2 still rolling; no features or scores extracted for them)",
+  "horizon": "520 for every RETRY / COMBINED / grid number (outcome = flag after the stop step; per-attempt cap 520). Held-out matched RETRY table redone at 520.",
+  "grid": {
+   "stoppers": {
+    "fixed520": "every attempt ends at step 520",
+    "pertaskT": "attempt ends at the locked per-task T (addendum pertask_fixed_T of the policy being run)",
+    "verifier": "locked STOP rule (dense head, 5-fold mean logit, C=10, own k/thr); no fire -> 520"
+   },
+   "acceptors": {
+    "blind": "accept the first attempt (expected value of any blind accept/reset rule with exchangeable attempts)",
+    "robometer_succ": "Robometer-4B succ_last on the video PREFIX frames[0..tau] (same 16-frame sampling as the panel)",
+    "robometer_prog": "Robometer-4B prog_last on the same prefix",
+    "topreward_yn": "TOPReward-32B yes/no margin on the same prefix (FastWAM only; included only if every needed training+fresh prefix is scored)",
+    "verifier": "locked dense head (5-fold mean logit) at frame tau (cached check score)"
+   },
+   "rule": "attempts in each of the 6 orders; stop at tau by the stopper; accept if acceptor score(prefix to tau) > thr or it is the 3rd attempt, else reset; outcome = flag after step tau; cost = sum of tau",
+   "thresholds": "per (policy, stopper, acceptor): thr maximising order-averaged success on the 353 TRAINING triples (replayed traces; verifier scores and verifier stop times = out-of-fold), ties -> fewer attempts; candidate thr = 401 quantiles of the training scores + never-accept",
+   "best_reward": "for the kill rule, 'best reward acceptor' per (policy, stopper) = the reward acceptor with the higher TRAINING-side success",
+   "report": "success, mean attempts, mean total env steps, rescued/spoiled vs order-averaged first attempt at 520; fresh attempts 1-3 order-averaged; unblinded once",
+   "kill_rule": "if (pertaskT + best reward acceptor) is within 3.0 pts of (verifier stopper + verifier acceptor) on BOTH policies, the verifier is a row, not the headline",
+   "also": "the v2 COMBINED rule (fire = accept; no fire by 520 -> reset) reported as its own row"
+  },
+  "separators": {
+   "label": "post-verdict diagnostics (held-out 2-3 inspected; fresh attempt 1 unblinded)",
+   "a": "locked per-task T on held-out attempts 2-3 (n=694) and pooled with fresh attempt 1",
+   "b": "cross-policy clock: FastWAM's per-task T table applied to pi05 and vice versa",
+   "c": "matched-steps clock: per-task T refit on training traces maximising success subject to mean steps <= the verifier's OOF training mean steps; success at equal steps + success-vs-steps curves",
+   "d": "within-task shuffle: success at own locked verifier stop time vs at another same-task (same policy/split/attempt index) instance's stop time, averaged over all assignments; no-fire = 520"
+  }
+ }
+}

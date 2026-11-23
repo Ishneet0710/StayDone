@@ -1,0 +1,2828 @@
+{
+ "seed": 20261124,
+ "rule": "50 instances per perturbation axis (7 axes, same axis proportions as the 700-instance subset: uniform per axis), sampled uniformly from LIBERO-Plus libero_10 task_classification.json EXCLUDING the 700 used instances; clean-prompt handling as before (QPLAN_CLEAN_PROMPT=1); 1 attempt per policy, fixed horizon 700, init state 0, per-step success traces. Written BEFORE any rollout. Primary STOP test set for the locked cross-fitted rule.",
+ "n": 350,
+ "per_axis": {
+  "Background_Textures": 50,
+  "Camera_Viewpoints": 50,
+  "Language_Instructions": 50,
+  "Light_Conditions": 50,
+  "Objects_Layout": 50,
+  "Robot_Initial_States": 50,
+  "Sensor_Noise": 50
+ },
+ "per_base": {
+  "0": 30,
+  "1": 23,
+  "2": 36,
+  "3": 43,
+  "4": 49,
+  "5": 33,
+  "6": 46,
+  "7": 23,
+  "8": 36,
+  "9": 31
+ },
+ "fresh_test": [
+  {
+   "suite": "libero_10",
+   "task_id": 1,
+   "axis": "Background_Textures",
+   "difficulty": 3,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_table_10",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 14,
+   "axis": "Background_Textures",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_table_24",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 17,
+   "axis": "Background_Textures",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_table_4",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 23,
+   "axis": "Background_Textures",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_tb_18",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 26,
+   "axis": "Background_Textures",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_tb_21",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 31,
+   "axis": "Background_Textures",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_tb_8",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 32,
+   "axis": "Background_Textures",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_tb_9",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 55,
+   "axis": "Background_Textures",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_table_6",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 56,
+   "axis": "Background_Textures",
+   "difficulty": 3,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_table_9",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 58,
+   "axis": "Background_Textures",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_tb_11",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 63,
+   "axis": "Background_Textures",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_tb_16",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 73,
+   "axis": "Background_Textures",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_tb_5",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 93,
+   "axis": "Background_Textures",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_table_5",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 101,
+   "axis": "Background_Textures",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_tb_18",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 102,
+   "axis": "Background_Textures",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_tb_20",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 104,
+   "axis": "Background_Textures",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_tb_7",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 105,
+   "axis": "Background_Textures",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_tb_9",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 106,
+   "axis": "Background_Textures",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_table_1",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 108,
+   "axis": "Background_Textures",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_table_12",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 116,
+   "axis": "Background_Textures",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_table_22",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 120,
+   "axis": "Background_Textures",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_table_28",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 129,
+   "axis": "Background_Textures",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_tb_17",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 135,
+   "axis": "Background_Textures",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_tb_3",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 140,
+   "axis": "Background_Textures",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_table_24",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 143,
+   "axis": "Background_Textures",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_table_4",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 167,
+   "axis": "Background_Textures",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_table_27",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 172,
+   "axis": "Background_Textures",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_table_8",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 175,
+   "axis": "Background_Textures",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_tb_10",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 181,
+   "axis": "Background_Textures",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_tb_16",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 195,
+   "axis": "Background_Textures",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_table_12",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 202,
+   "axis": "Background_Textures",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_table_19",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 211,
+   "axis": "Background_Textures",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_table_3",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 216,
+   "axis": "Background_Textures",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_table_9",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 219,
+   "axis": "Background_Textures",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_tb_11",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 224,
+   "axis": "Background_Textures",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_tb_16",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 226,
+   "axis": "Background_Textures",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_tb_18",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 231,
+   "axis": "Background_Textures",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_tb_3",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 232,
+   "axis": "Background_Textures",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_tb_4",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 237,
+   "axis": "Background_Textures",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_table_1",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 248,
+   "axis": "Background_Textures",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_table_23",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 251,
+   "axis": "Background_Textures",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_table_26",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 255,
+   "axis": "Background_Textures",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_table_8",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 263,
+   "axis": "Background_Textures",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_tb_18",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 267,
+   "axis": "Background_Textures",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_tb_21",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 276,
+   "axis": "Background_Textures",
+   "difficulty": 2,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_table_1",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 277,
+   "axis": "Background_Textures",
+   "difficulty": 2,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_table_14",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 281,
+   "axis": "Background_Textures",
+   "difficulty": 2,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_table_27",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 285,
+   "axis": "Background_Textures",
+   "difficulty": 2,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_tb_1",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 286,
+   "axis": "Background_Textures",
+   "difficulty": 1,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_tb_12",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 287,
+   "axis": "Background_Textures",
+   "difficulty": 5,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_tb_17",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 687,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_2_354_initstate_0",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 707,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_0_0_100_4_352_initstate_0",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 711,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_17_15_100_0_0_initstate_0",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 738,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_125_0_0_initstate_0",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 746,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 3,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_6_6_initstate_0",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 752,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 2,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_6_356_initstate_0",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 758,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_33_15_100_0_0_initstate_0",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 769,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_39_0_100_0_0_initstate_0",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 781,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_131_0_0_initstate_0",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 783,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_133_0_0_initstate_0",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 797,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_100_8_354_initstate_0",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 808,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_50_0_100_0_0_initstate_0",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 814,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_53_15_100_0_0_initstate_0",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 818,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_55_15_100_0_0_initstate_0",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 824,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_58_15_100_0_0_initstate_0",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 830,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_142_0_0_initstate_0",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 847,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_10_358_initstate_0",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 863,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_69_15_100_0_0_initstate_0",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 871,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_73_15_100_0_0_initstate_0",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 876,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_151_0_0_initstate_0",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 900,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_287_15_100_0_0_initstate_0",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 904,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_289_15_100_0_0_initstate_0",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 906,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_290_15_100_0_0_initstate_0",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 923,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_162_0_0_initstate_0",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 929,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_168_0_0_initstate_0",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 945,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_303_15_100_0_0_initstate_0",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 947,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_304_15_100_0_0_initstate_0",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 951,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_306_15_100_0_0_initstate_0",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 953,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_307_15_100_0_0_initstate_0",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 954,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_308_0_100_0_0_initstate_0",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 965,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_313_15_100_0_0_initstate_0",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 969,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_172_0_0_initstate_0",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 974,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_177_0_0_initstate_0",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 976,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_179_0_0_initstate_0",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 995,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_318_15_100_0_0_initstate_0",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 999,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_320_15_100_0_0_initstate_0",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1006,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_324_0_100_0_0_initstate_0",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1009,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_325_15_100_0_0_initstate_0",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1012,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_327_0_100_0_0_initstate_0",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1017,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_329_15_100_0_0_initstate_0",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1021,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_0_0_184_0_0_initstate_0",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1024,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_0_0_188_0_0_initstate_0",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1034,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_330_0_100_0_0_initstate_0",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1035,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_330_15_100_0_0_initstate_0",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1055,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_341_15_100_0_0_initstate_0",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1061,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_0_0_191_0_0_initstate_0",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1071,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 2,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_0_0_100_358_2_initstate_0",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1078,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_0_0_100_358_354_initstate_0",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1085,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 3,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_348_0_100_0_0_initstate_0",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1093,
+   "axis": "Camera_Viewpoints",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_352_15_100_0_0_initstate_0",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1104,
+   "axis": "Language_Instructions",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_language_4_view_0_0_100_0_0_initstate_0",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1110,
+   "axis": "Language_Instructions",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_language_10_view_0_0_100_0_0_initstate_0",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1111,
+   "axis": "Language_Instructions",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_language_11_view_0_0_100_0_0_initstate_0",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1113,
+   "axis": "Language_Instructions",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_language_13_view_0_0_100_0_0_initstate_0",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1124,
+   "axis": "Language_Instructions",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_language_26_view_0_0_100_0_0_initstate_0",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1130,
+   "axis": "Language_Instructions",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_language_33_view_0_0_100_0_0_initstate_0",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1131,
+   "axis": "Language_Instructions",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_language_34_view_0_0_100_0_0_initstate_0",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1141,
+   "axis": "Language_Instructions",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_language_46_view_0_0_100_0_0_initstate_0",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1152,
+   "axis": "Language_Instructions",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_language_14_view_0_0_100_0_0_initstate_0",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1162,
+   "axis": "Language_Instructions",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_language_41_view_0_0_100_0_0_initstate_0",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1197,
+   "axis": "Language_Instructions",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_language_38_view_0_0_100_0_0_initstate_0",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1199,
+   "axis": "Language_Instructions",
+   "difficulty": 3,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_language_40_view_0_0_100_0_0_initstate_0",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1201,
+   "axis": "Language_Instructions",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_language_42_view_0_0_100_0_0_initstate_0",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1207,
+   "axis": "Language_Instructions",
+   "difficulty": 3,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_language_50_view_0_0_100_0_0_initstate_0",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1232,
+   "axis": "Language_Instructions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_language_26_view_0_0_100_0_0_initstate_0",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1236,
+   "axis": "Language_Instructions",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_language_30_view_0_0_100_0_0_initstate_0",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1238,
+   "axis": "Language_Instructions",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_language_32_view_0_0_100_0_0_initstate_0",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1240,
+   "axis": "Language_Instructions",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_language_34_view_0_0_100_0_0_initstate_0",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1241,
+   "axis": "Language_Instructions",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_language_35_view_0_0_100_0_0_initstate_0",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1246,
+   "axis": "Language_Instructions",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_language_42_view_0_0_100_0_0_initstate_0",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1248,
+   "axis": "Language_Instructions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_language_44_view_0_0_100_0_0_initstate_0",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1249,
+   "axis": "Language_Instructions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_language_45_view_0_0_100_0_0_initstate_0",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1251,
+   "axis": "Language_Instructions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_language_47_view_0_0_100_0_0_initstate_0",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1261,
+   "axis": "Language_Instructions",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_language_8_view_0_0_100_0_0_initstate_0",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1284,
+   "axis": "Language_Instructions",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_language_36_view_0_0_100_0_0_initstate_0",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1285,
+   "axis": "Language_Instructions",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_language_37_view_0_0_100_0_0_initstate_0",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1288,
+   "axis": "Language_Instructions",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_language_40_view_0_0_100_0_0_initstate_0",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1290,
+   "axis": "Language_Instructions",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_language_43_view_0_0_100_0_0_initstate_0",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1301,
+   "axis": "Language_Instructions",
+   "difficulty": 1,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_language_9_view_0_0_100_0_0_initstate_0",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1305,
+   "axis": "Language_Instructions",
+   "difficulty": 1,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_language_15_view_0_0_100_0_0_initstate_0",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1316,
+   "axis": "Language_Instructions",
+   "difficulty": 3,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_language_31_view_0_0_100_0_0_initstate_0",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1325,
+   "axis": "Language_Instructions",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_language_1_view_0_0_100_0_0_initstate_0",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1340,
+   "axis": "Language_Instructions",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_language_18_view_0_0_100_0_0_initstate_0",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1341,
+   "axis": "Language_Instructions",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_language_19_view_0_0_100_0_0_initstate_0",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1342,
+   "axis": "Language_Instructions",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_language_20_view_0_0_100_0_0_initstate_0",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1345,
+   "axis": "Language_Instructions",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_language_23_view_0_0_100_0_0_initstate_0",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1353,
+   "axis": "Language_Instructions",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_language_31_view_0_0_100_0_0_initstate_0",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1366,
+   "axis": "Language_Instructions",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_language_45_view_0_0_100_0_0_initstate_0",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1367,
+   "axis": "Language_Instructions",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_language_46_view_0_0_100_0_0_initstate_0",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1378,
+   "axis": "Language_Instructions",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_language_10_view_0_0_100_0_0_initstate_0",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1399,
+   "axis": "Language_Instructions",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_language_35_view_0_0_100_0_0_initstate_0",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1401,
+   "axis": "Language_Instructions",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_language_37_view_0_0_100_0_0_initstate_0",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1404,
+   "axis": "Language_Instructions",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_language_42_view_0_0_100_0_0_initstate_0",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1415,
+   "axis": "Language_Instructions",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_language_6_view_0_0_100_0_0_initstate_0",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1425,
+   "axis": "Language_Instructions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_language_20_view_0_0_100_0_0_initstate_0",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1430,
+   "axis": "Language_Instructions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_language_31_view_0_0_100_0_0_initstate_0",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1439,
+   "axis": "Language_Instructions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_language_47_view_0_0_100_0_0_initstate_0",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1447,
+   "axis": "Language_Instructions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_language_6_view_0_0_100_0_0_initstate_0",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1459,
+   "axis": "Language_Instructions",
+   "difficulty": 3,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_language_19_view_0_0_100_0_0_initstate_0",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1468,
+   "axis": "Language_Instructions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_language_30_view_0_0_100_0_0_initstate_0",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2246,
+   "axis": "Light_Conditions",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_light_10",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2251,
+   "axis": "Light_Conditions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_light_15",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2254,
+   "axis": "Light_Conditions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_light_18",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2258,
+   "axis": "Light_Conditions",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_light_21",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2263,
+   "axis": "Light_Conditions",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_light_28",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2272,
+   "axis": "Light_Conditions",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_light_38",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2290,
+   "axis": "Light_Conditions",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_light_12",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2291,
+   "axis": "Light_Conditions",
+   "difficulty": 3,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_light_13",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2292,
+   "axis": "Light_Conditions",
+   "difficulty": 3,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_light_14",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2304,
+   "axis": "Light_Conditions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_light_26",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2311,
+   "axis": "Light_Conditions",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_light_32",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2318,
+   "axis": "Light_Conditions",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_light_39",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2320,
+   "axis": "Light_Conditions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_light_40",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2331,
+   "axis": "Light_Conditions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_light_50",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2334,
+   "axis": "Light_Conditions",
+   "difficulty": 3,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_light_8",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2335,
+   "axis": "Light_Conditions",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_light_9",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2349,
+   "axis": "Light_Conditions",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_light_23",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2360,
+   "axis": "Light_Conditions",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_light_39",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2364,
+   "axis": "Light_Conditions",
+   "difficulty": 2,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_light_42",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2365,
+   "axis": "Light_Conditions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_light_43",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2366,
+   "axis": "Light_Conditions",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_light_44",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2370,
+   "axis": "Light_Conditions",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_light_5",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2372,
+   "axis": "Light_Conditions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_light_6",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2373,
+   "axis": "Light_Conditions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_light_9",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2374,
+   "axis": "Light_Conditions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_light_11",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2375,
+   "axis": "Light_Conditions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_light_13",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2379,
+   "axis": "Light_Conditions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_light_2",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2389,
+   "axis": "Light_Conditions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_light_35",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2395,
+   "axis": "Light_Conditions",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_light_42",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2409,
+   "axis": "Light_Conditions",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_light_40",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2412,
+   "axis": "Light_Conditions",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_light_50",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2414,
+   "axis": "Light_Conditions",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_light_8",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2423,
+   "axis": "Light_Conditions",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_light_26",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2424,
+   "axis": "Light_Conditions",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_light_30",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2432,
+   "axis": "Light_Conditions",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_light_8",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2434,
+   "axis": "Light_Conditions",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_light_11",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2436,
+   "axis": "Light_Conditions",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_light_13",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2447,
+   "axis": "Light_Conditions",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_light_25",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2450,
+   "axis": "Light_Conditions",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_light_28",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2452,
+   "axis": "Light_Conditions",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_light_31",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2458,
+   "axis": "Light_Conditions",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_light_43",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2460,
+   "axis": "Light_Conditions",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_light_46",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2464,
+   "axis": "Light_Conditions",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_light_6",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2467,
+   "axis": "Light_Conditions",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_light_11",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2479,
+   "axis": "Light_Conditions",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_light_30",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2493,
+   "axis": "Light_Conditions",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_light_48",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2495,
+   "axis": "Light_Conditions",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_light_5",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2505,
+   "axis": "Light_Conditions",
+   "difficulty": 3,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_light_22",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2513,
+   "axis": "Light_Conditions",
+   "difficulty": 3,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_light_32",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2514,
+   "axis": "Light_Conditions",
+   "difficulty": 2,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_light_38",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1934,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_add_16",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1935,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_add_18",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1948,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_level2_sample3",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1961,
+   "axis": "Objects_Layout",
+   "difficulty": 2,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_add_15",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1968,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_add_26",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1998,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_add_5",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2003,
+   "axis": "Objects_Layout",
+   "difficulty": 2,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_level1_sample1",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2005,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_level1_sample3",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2029,
+   "axis": "Objects_Layout",
+   "difficulty": 2,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_add_25",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2030,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_add_26",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2036,
+   "axis": "Objects_Layout",
+   "difficulty": 2,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_level3_sample1",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2038,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_level3_sample3",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2043,
+   "axis": "Objects_Layout",
+   "difficulty": 2,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_level5_sample1",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2049,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_add_30",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2060,
+   "axis": "Objects_Layout",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_add_10",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2068,
+   "axis": "Objects_Layout",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_add_20",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2070,
+   "axis": "Objects_Layout",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_add_23",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2071,
+   "axis": "Objects_Layout",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_add_24",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2079,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_level1_sample4",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2080,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_level2_sample3",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2082,
+   "axis": "Objects_Layout",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_level3_sample1",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2091,
+   "axis": "Objects_Layout",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_level5_sample3",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2094,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_add_11",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2099,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_add_18",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2100,
+   "axis": "Objects_Layout",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_add_20",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2107,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_add_28",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2110,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_add_30",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2114,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_level1_sample3",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2120,
+   "axis": "Objects_Layout",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_level3_sample3",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2123,
+   "axis": "Objects_Layout",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_level4_sample2",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2131,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_add_15",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2137,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_add_22",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2140,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_add_25",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2146,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_add_30",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2148,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_add_7",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2150,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_level3_sample1",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2159,
+   "axis": "Objects_Layout",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_level5_sample2",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2160,
+   "axis": "Objects_Layout",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_level5_sample3",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2163,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_add_13",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2169,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_add_20",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2182,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_level1_sample4",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2183,
+   "axis": "Objects_Layout",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_level2_sample2",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2187,
+   "axis": "Objects_Layout",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_level3_sample2",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2195,
+   "axis": "Objects_Layout",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_level5_sample2",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2208,
+   "axis": "Objects_Layout",
+   "difficulty": 3,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_add_2",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2220,
+   "axis": "Objects_Layout",
+   "difficulty": 1,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_add_4",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2228,
+   "axis": "Objects_Layout",
+   "difficulty": 3,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_level1_sample3",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2230,
+   "axis": "Objects_Layout",
+   "difficulty": 2,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_level2_sample1",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2236,
+   "axis": "Objects_Layout",
+   "difficulty": 3,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_level3_sample4",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 2239,
+   "axis": "Objects_Layout",
+   "difficulty": 3,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_level4_sample3",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 311,
+   "axis": "Robot_Initial_States",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_301",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 314,
+   "axis": "Robot_Initial_States",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_331",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 325,
+   "axis": "Robot_Initial_States",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_451",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 331,
+   "axis": "Robot_Initial_States",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_0_0_100_0_0_initstate_42",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 360,
+   "axis": "Robot_Initial_States",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_0_0_100_0_0_initstate_452",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 368,
+   "axis": "Robot_Initial_States",
+   "difficulty": 2,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_0_0_initstate_43",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 379,
+   "axis": "Robot_Initial_States",
+   "difficulty": 1,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_0_0_initstate_183",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 392,
+   "axis": "Robot_Initial_States",
+   "difficulty": 2,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_0_0_initstate_313",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 397,
+   "axis": "Robot_Initial_States",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_0_0_initstate_363",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 398,
+   "axis": "Robot_Initial_States",
+   "difficulty": 3,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_0_0_initstate_373",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 412,
+   "axis": "Robot_Initial_States",
+   "difficulty": 3,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_100_0_0_initstate_44",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 426,
+   "axis": "Robot_Initial_States",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_100_0_0_initstate_224",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 436,
+   "axis": "Robot_Initial_States",
+   "difficulty": 3,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_100_0_0_initstate_324",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 438,
+   "axis": "Robot_Initial_States",
+   "difficulty": 3,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_100_0_0_initstate_344",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 439,
+   "axis": "Robot_Initial_States",
+   "difficulty": 3,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_100_0_0_initstate_354",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 458,
+   "axis": "Robot_Initial_States",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_125",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 459,
+   "axis": "Robot_Initial_States",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_135",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 469,
+   "axis": "Robot_Initial_States",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_245",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 480,
+   "axis": "Robot_Initial_States",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_375",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 481,
+   "axis": "Robot_Initial_States",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_385",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 483,
+   "axis": "Robot_Initial_States",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_405",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 484,
+   "axis": "Robot_Initial_States",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_415",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 485,
+   "axis": "Robot_Initial_States",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_445",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 492,
+   "axis": "Robot_Initial_States",
+   "difficulty": 2,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_100_0_0_initstate_116",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 497,
+   "axis": "Robot_Initial_States",
+   "difficulty": 2,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_100_0_0_initstate_196",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 507,
+   "axis": "Robot_Initial_States",
+   "difficulty": 4,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_100_0_0_initstate_306",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 513,
+   "axis": "Robot_Initial_States",
+   "difficulty": 3,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_100_0_0_initstate_366",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 520,
+   "axis": "Robot_Initial_States",
+   "difficulty": 2,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_100_0_0_initstate_446",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 528,
+   "axis": "Robot_Initial_States",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_47",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 529,
+   "axis": "Robot_Initial_States",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_57",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 535,
+   "axis": "Robot_Initial_States",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_127",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 537,
+   "axis": "Robot_Initial_States",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_147",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 538,
+   "axis": "Robot_Initial_States",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_167",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 553,
+   "axis": "Robot_Initial_States",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_367",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 554,
+   "axis": "Robot_Initial_States",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_377",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 555,
+   "axis": "Robot_Initial_States",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_387",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 558,
+   "axis": "Robot_Initial_States",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_417",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 573,
+   "axis": "Robot_Initial_States",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_100_0_0_initstate_148",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 576,
+   "axis": "Robot_Initial_States",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_100_0_0_initstate_188",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 583,
+   "axis": "Robot_Initial_States",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_100_0_0_initstate_258",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 586,
+   "axis": "Robot_Initial_States",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_100_0_0_initstate_298",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 607,
+   "axis": "Robot_Initial_States",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_0_0_100_0_0_initstate_139",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 612,
+   "axis": "Robot_Initial_States",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_0_0_100_0_0_initstate_219",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 615,
+   "axis": "Robot_Initial_States",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_0_0_100_0_0_initstate_249",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 621,
+   "axis": "Robot_Initial_States",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_0_0_100_0_0_initstate_309",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 622,
+   "axis": "Robot_Initial_States",
+   "difficulty": 3,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_0_0_100_0_0_initstate_319",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 623,
+   "axis": "Robot_Initial_States",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_0_0_100_0_0_initstate_329",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 636,
+   "axis": "Robot_Initial_States",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_0_0_100_0_0_initstate_469",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 667,
+   "axis": "Robot_Initial_States",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_0_0_100_0_0_initstate_360",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 676,
+   "axis": "Robot_Initial_States",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_0_0_100_0_0_initstate_450",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1486,
+   "axis": "Sensor_Noise",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_0_noise_3",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1488,
+   "axis": "Sensor_Noise",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_0_noise_5",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1493,
+   "axis": "Sensor_Noise",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_0_noise_11",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1505,
+   "axis": "Sensor_Noise",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_0_noise_25",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1508,
+   "axis": "Sensor_Noise",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_0_noise_28",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1524,
+   "axis": "Sensor_Noise",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_0_noise_44",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1525,
+   "axis": "Sensor_Noise",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_0_noise_45",
+   "base": 0
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1532,
+   "axis": "Sensor_Noise",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_0_0_100_0_0_initstate_0_noise_5",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1542,
+   "axis": "Sensor_Noise",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_0_0_100_0_0_initstate_0_noise_17",
+   "base": 1
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1570,
+   "axis": "Sensor_Noise",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_0_0_initstate_0_noise_6",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1575,
+   "axis": "Sensor_Noise",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_0_0_initstate_0_noise_13",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1577,
+   "axis": "Sensor_Noise",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_0_0_initstate_0_noise_15",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1588,
+   "axis": "Sensor_Noise",
+   "difficulty": 2,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_0_0_initstate_0_noise_26",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1589,
+   "axis": "Sensor_Noise",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_0_0_initstate_0_noise_27",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1600,
+   "axis": "Sensor_Noise",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_0_0_initstate_0_noise_38",
+   "base": 2
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1625,
+   "axis": "Sensor_Noise",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_100_0_0_initstate_0_noise_13",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1627,
+   "axis": "Sensor_Noise",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_100_0_0_initstate_0_noise_15",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1632,
+   "axis": "Sensor_Noise",
+   "difficulty": 3,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_100_0_0_initstate_0_noise_21",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1643,
+   "axis": "Sensor_Noise",
+   "difficulty": 3,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_100_0_0_initstate_0_noise_32",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1659,
+   "axis": "Sensor_Noise",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_100_0_0_initstate_0_noise_49",
+   "base": 3
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1665,
+   "axis": "Sensor_Noise",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_0_noise_5",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1674,
+   "axis": "Sensor_Noise",
+   "difficulty": 5,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_0_noise_15",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1680,
+   "axis": "Sensor_Noise",
+   "difficulty": 1,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_0_noise_22",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1682,
+   "axis": "Sensor_Noise",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_0_noise_24",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1696,
+   "axis": "Sensor_Noise",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_0_noise_38",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1697,
+   "axis": "Sensor_Noise",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_0_noise_39",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1707,
+   "axis": "Sensor_Noise",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_0_noise_49",
+   "base": 4
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1709,
+   "axis": "Sensor_Noise",
+   "difficulty": 2,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_100_0_0_initstate_0_noise_1",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1714,
+   "axis": "Sensor_Noise",
+   "difficulty": 4,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_100_0_0_initstate_0_noise_6",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1731,
+   "axis": "Sensor_Noise",
+   "difficulty": 2,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_100_0_0_initstate_0_noise_25",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1745,
+   "axis": "Sensor_Noise",
+   "difficulty": 5,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_100_0_0_initstate_0_noise_40",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1749,
+   "axis": "Sensor_Noise",
+   "difficulty": 4,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_100_0_0_initstate_0_noise_44",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1753,
+   "axis": "Sensor_Noise",
+   "difficulty": 4,
+   "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_100_0_0_initstate_0_noise_49",
+   "base": 5
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1758,
+   "axis": "Sensor_Noise",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_0_noise_4",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1760,
+   "axis": "Sensor_Noise",
+   "difficulty": 3,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_0_noise_6",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1762,
+   "axis": "Sensor_Noise",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_0_noise_8",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1777,
+   "axis": "Sensor_Noise",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_0_noise_28",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1781,
+   "axis": "Sensor_Noise",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_0_noise_32",
+   "base": 6
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1801,
+   "axis": "Sensor_Noise",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_100_0_0_initstate_0_noise_5",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1821,
+   "axis": "Sensor_Noise",
+   "difficulty": 4,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_100_0_0_initstate_0_noise_29",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1824,
+   "axis": "Sensor_Noise",
+   "difficulty": 2,
+   "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_100_0_0_initstate_0_noise_36",
+   "base": 7
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1852,
+   "axis": "Sensor_Noise",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_0_0_100_0_0_initstate_0_noise_16",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1854,
+   "axis": "Sensor_Noise",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_0_0_100_0_0_initstate_0_noise_18",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1859,
+   "axis": "Sensor_Noise",
+   "difficulty": 3,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_0_0_100_0_0_initstate_0_noise_25",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1878,
+   "axis": "Sensor_Noise",
+   "difficulty": 5,
+   "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_0_0_100_0_0_initstate_0_noise_44",
+   "base": 8
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1904,
+   "axis": "Sensor_Noise",
+   "difficulty": 1,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_0_0_100_0_0_initstate_0_noise_21",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1912,
+   "axis": "Sensor_Noise",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_0_0_100_0_0_initstate_0_noise_29",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1915,
+   "axis": "Sensor_Noise",
+   "difficulty": 2,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_0_0_100_0_0_initstate_0_noise_32",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1921,
+   "axis": "Sensor_Noise",
+   "difficulty": 3,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_0_0_100_0_0_initstate_0_noise_38",
+   "base": 9
+  },
+  {
+   "suite": "libero_10",
+   "task_id": 1924,
+   "axis": "Sensor_Noise",
+   "difficulty": 4,
+   "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_0_0_100_0_0_initstate_0_noise_41",
+   "base": 9
+  }
+ ]
+}

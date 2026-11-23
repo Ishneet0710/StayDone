@@ -1,0 +1,36 @@
+
+## [fastwam] fresh 350x3 (order-averaged); attempt-1 STOP vs fixed 520; late AUROC on checks t in [400,520)
+  StayDone (DINOv2)  rule k=4 thr=5.75 | late AUROC 0.969 (time-only 0.502)
+      attempt-1 STOP: 54.00 vs 520 49.71 (+4.29) | after hold 52.00 vs 50.29 (+1.71)
+      clock + own accept (thr -3.42): stop 58.33 | hold 56.29 | att 1.82 | steps 801 | Δ vs clock+StayDone stop +0.00 [+0.0,+0.0], hold +0.00 [+0.0,+0.0]
+      own stop + own accept (thr -5.12): stop 59.67 | hold 57.71 | att 1.78 | steps 805 | Δ vs StayDone stop+accept stop +0.00 [+0.0,+0.0], hold +0.00 [+0.0,+0.0]
+  siglip             rule k=4 thr=5.75 | late AUROC 0.970 (time-only 0.502)
+      attempt-1 STOP: 55.14 vs 520 49.71 (+5.43) | after hold 52.86 vs 50.29 (+2.57)
+      clock + own accept (thr -7.18): stop 57.33 | hold 54.95 | att 1.77 | steps 779 | Δ vs clock+StayDone stop -1.00 [-2.2,+0.2], hold -1.33 [-2.5,-0.1]
+      own stop + own accept (thr 2.45): stop 60.10 | hold 57.29 | att 1.86 | steps 847 | Δ vs StayDone stop+accept stop +0.43 [-0.8,+1.6], hold -0.43 [-1.9,+1.0]
+  proprio            rule k=4 thr=1.0 | late AUROC 0.906 (time-only 0.502)
+      attempt-1 STOP: 52.86 vs 520 49.71 (+3.14) | after hold 52.00 vs 50.29 (+1.71)
+      clock + own accept (thr 1.43): stop 55.95 | hold 53.76 | att 2.25 | steps 974 | Δ vs clock+StayDone stop -2.38 [-4.1,-0.6], hold -2.52 [-4.3,-0.7]
+      own stop + own accept (thr 1.26): stop 56.43 | hold 55.10 | att 1.98 | steps 902 | Δ vs StayDone stop+accept stop -3.24 [-5.1,-1.6], hold -2.62 [-4.4,-0.9]
+  proprio_delta      rule k=4 thr=0.5 | late AUROC 0.919 (time-only 0.502)
+      attempt-1 STOP: 54.86 vs 520 49.71 (+5.14) | after hold 51.43 vs 50.29 (+1.14)
+      clock + own accept (thr 1.62): stop 55.62 | hold 54.00 | att 2.22 | steps 964 | Δ vs clock+StayDone stop -2.71 [-4.5,-1.0], hold -2.29 [-4.1,-0.5]
+      own stop + own accept (thr 1.48): stop 58.00 | hold 54.90 | att 2.10 | steps 919 | Δ vs StayDone stop+accept stop -1.67 [-3.6,+0.2], hold -2.81 [-4.9,-0.7]
+
+## [pi05] fresh 350x3 (order-averaged); attempt-1 STOP vs fixed 520; late AUROC on checks t in [400,520)
+  StayDone (DINOv2)  rule k=4 thr=4.75 | late AUROC 0.957 (time-only 0.501)
+      attempt-1 STOP: 76.57 vs 520 72.57 (+4.00) | after hold 75.43 vs 72.57 (+2.86)
+      clock + own accept (thr 5.62): stop 81.38 | hold 81.24 | att 1.50 | steps 613 | Δ vs clock+StayDone stop +0.00 [+0.0,+0.0], hold +0.00 [+0.0,+0.0]
+      own stop + own accept (thr -6.08): stop 82.29 | hold 82.00 | att 1.32 | steps 501 | Δ vs StayDone stop+accept stop +0.00 [+0.0,+0.0], hold +0.00 [+0.0,+0.0]
+  siglip             rule k=2 thr=6.0 | late AUROC 0.962 (time-only 0.501)
+      attempt-1 STOP: 77.71 vs 520 72.57 (+5.14) | after hold 76.29 vs 72.57 (+3.71)
+      clock + own accept (thr 2.11): stop 81.43 | hold 80.14 | att 1.43 | steps 594 | Δ vs clock+StayDone stop +0.05 [-1.6,+1.6], hold -1.10 [-2.5,+0.3]
+      own stop + own accept (thr -0.468): stop 81.81 | hold 80.86 | att 1.33 | steps 496 | Δ vs StayDone stop+accept stop -0.48 [-2.3,+1.3], hold -1.14 [-2.9,+0.6]
+  proprio            rule k=4 thr=1.75 | late AUROC 0.909 (time-only 0.501)
+      attempt-1 STOP: 73.71 vs 520 72.57 (+1.14) | after hold 73.43 vs 72.57 (+0.86)
+      clock + own accept (thr -0.631): stop 78.57 | hold 78.90 | att 1.28 | steps 535 | Δ vs clock+StayDone stop -2.81 [-4.5,-1.1], hold -2.33 [-3.9,-0.8]
+      own stop + own accept (thr 2.32): stop 76.38 | hold 76.10 | att 1.93 | steps 766 | Δ vs StayDone stop+accept stop -5.90 [-8.4,-3.5], hold -5.90 [-8.5,-3.4]
+  proprio_delta      rule k=4 thr=1.5 | late AUROC 0.902 (time-only 0.501)
+      attempt-1 STOP: 74.00 vs 520 72.57 (+1.43) | after hold 73.71 vs 72.57 (+1.14)
+      clock + own accept (thr -0.59): stop 79.19 | hold 78.57 | att 1.24 | steps 526 | Δ vs clock+StayDone stop -2.19 [-3.9,-0.6], hold -2.67 [-4.3,-1.1]
+      own stop + own accept (thr 2.3): stop 77.00 | hold 77.05 | att 1.73 | steps 668 | Δ vs StayDone stop+accept stop -5.29 [-7.4,-3.1], hold -4.95 [-7.2,-2.8]

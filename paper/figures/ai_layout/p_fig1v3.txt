@@ -1,0 +1,13 @@
+Design a Figure 1 teaser LAYOUT for a robotics paper, matching the visual style of the two reference figures (GAM Figure 1 and BiCAT Figure 1 from the same lab): white background, a wide three-part strip, each part with a short bold sans-serif header where one or two key words are coloured, real photos as the dominant element, small rounded label chips on photos, thin arrows, a thin signal strip under photos, no chart, no numbers, no big title text. Aspect about 3:1, use the full width.
+
+Header sentence across the three parts (bold, black, with coloured key words):
+Part 1 header: "Oracle termination scores the first success" — colour "Oracle termination" in green (#2E7D32).
+Part 2 header: "but the policy keeps acting" — colour "keeps acting" in vermilion (#E4572E).
+Part 3 header: "StayDone checks the state it leaves" — colour "StayDone" in navy blue (#1F4E9E).
+
+Part 1 (left, ~28% width): one tall photo slot. On it: a green chip "✓ flag fires" near the top-left, and at the bottom a small dark monospace chip "if done: break  → episode ends".
+Part 2 (middle, ~38% width): one large photo slot with a circular zoom-in callout slot overlapping its lower-right corner (thin white ring, leader line to the photo). Chip on photo: vermilion "✗ pot knocked off the stove". Under the photo a tiny legend: a blue dot "goal holds", a vermilion dot "after the undo".
+Under Parts 1 and 2 together: one thin horizontal timeline strip spanning both, with three small labelled ticks below it: "flag", "StayDone stop", "undo".
+Part 3 (right, ~34% width): a photo slot on the left half with a navy chip "✓ stops: still on the stove"; on the right half a small vertical schematic in GAM style: a rounded light-blue box "current frame", arrow down to a rounded navy box "StayDone verifier" with a small snowflake icon and a row of small blue square tokens, arrow down to two rounded chips side by side "① stop when done" and "② keep or retry".
+
+Use the provided photos exactly where described (photo 1 = flag fires, photo 2 = translucent ghost robot overlay of the continued rollout, photo 3 = robot stopped with pot still on stove, photo 4 = zoom crop of the pot knocked off). Opaque pure white background everywhere. Crisp, publication quality.

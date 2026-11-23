@@ -1,0 +1,19 @@
+
+## [fastwam] label budget, held-out common instances 347: first 50.2, oracle 62.8
+   25% (90 inst = 270 labelled rollouts) verifier dense (locked head type) tuned: 53.5 (1.74 att, +3.3, 26% headroom) | cost1.6: 52.9 (1.48 att, +2.6, 21% headroom)
+   25% (90 inst = 270 labelled rollouts) TOPReward-32B yn     tuned: 54.1 (1.73 att, +3.8, 31% headroom) | cost1.6: 53.3 (1.55 att, +3.1, 24% headroom)
+   25% (90 inst = 270 labelled rollouts) Robometer-4B succ    tuned: 52.7 (2.65 att, +2.4, 19% headroom) | cost1.6: 53.2 (1.54 att, +2.9, 23% headroom)
+   50% (179 inst = 537 labelled rollouts) verifier dense (locked head type) tuned: 54.4 (1.73 att, +4.1, 33% headroom) | cost1.6: 53.4 (1.53 att, +3.1, 25% headroom)
+   50% (179 inst = 537 labelled rollouts) TOPReward-32B yn     tuned: 53.8 (1.69 att, +3.6, 29% headroom) | cost1.6: 53.2 (1.56 att, +2.9, 23% headroom)
+   50% (179 inst = 537 labelled rollouts) Robometer-4B succ    tuned: 52.4 (1.93 att, +2.2, 17% headroom) | cost1.6: 52.9 (1.61 att, +2.6, 21% headroom)
+  100% (353 inst = 1059 labelled rollouts) verifier dense (locked head type) tuned: 57.0 (1.78 att, +6.8, 54% headroom) | cost1.6: 55.3 (1.63 att, +5.1, 40% headroom)
+  100% (353 inst = 1059 labelled rollouts) TOPReward-32B yn     tuned: 54.0 (1.81 att, +3.7, 30% headroom) | cost1.6: 53.7 (1.62 att, +3.4, 27% headroom)
+  100% (353 inst = 1059 labelled rollouts) Robometer-4B succ    tuned: 53.2 (1.72 att, +3.0, 24% headroom) | cost1.6: 52.8 (1.65 att, +2.6, 21% headroom)
+
+## [pi05] label budget, held-out common instances 347: first 69.8, oracle 85.6
+   25% (90 inst = 270 labelled rollouts) verifier dense (locked head type) tuned: 74.8 (1.49 att, +4.9, 31% headroom) | cost1.6: 75.8 (1.69 att, +6.0, 38% headroom)
+   25% (90 inst = 270 labelled rollouts) Robometer-4B succ    tuned: 71.0 (1.80 att, +1.2, 8% headroom) | cost1.6: 71.3 (1.61 att, +1.5, 9% headroom)
+   50% (179 inst = 537 labelled rollouts) verifier dense (locked head type) tuned: 76.8 (1.55 att, +7.0, 45% headroom) | cost1.6: 76.8 (1.59 att, +7.0, 45% headroom)
+   50% (179 inst = 537 labelled rollouts) Robometer-4B succ    tuned: 71.3 (1.76 att, +1.4, 9% headroom) | cost1.6: 71.6 (1.58 att, +1.7, 11% headroom)
+  100% (353 inst = 1059 labelled rollouts) verifier dense (locked head type) tuned: 76.3 (1.49 att, +6.4, 41% headroom) | cost1.6: 75.9 (1.64 att, +6.1, 38% headroom)
+  100% (353 inst = 1059 labelled rollouts) Robometer-4B succ    tuned: 71.5 (2.21 att, +1.6, 10% headroom) | cost1.6: 71.4 (1.55 att, +1.6, 10% headroom)

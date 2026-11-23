@@ -1,0 +1,1 @@
+export UV_CACHE_DIR=/mnt/nas/ishneet/uv-cache HF_HOME=/mnt/nas/ishneet/home-caches/hf HF_HUB_DISABLE_IMPLICIT_TOKEN=1 OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 WANDB_MODE=disabled TOKENIZERS_PARALLELISM=false

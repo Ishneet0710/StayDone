@@ -1,0 +1,90 @@
+[fastwam] training-trace baselines: fixed T* = 480 (train 53.3 vs 520 52.5); gripper-open+still rule k=4 thr=-0.2076 (train smoothed Delta +1.15)
+[pi05] training-trace baselines: fixed T* = 520 (train 73.4 vs 520 73.4); gripper-open+still rule k=3 thr=-0.1222 (train smoothed Delta +1.44)
+
+## STOP — secondary: held-out attempts 2-3
+[fastwam] n=694 fixed520 51.7 | fixed T*=480 (train-selected) 52.7 | run to 700 50.4 | oracle early exit C=10 57.6 | once 58.6
+  gripper-open+still heuristic: n=694: 52.9 vs 520 51.7 (+1.2; rescued 10 spoiled 2; steps 425; false fires 20.3% of eps; above-thr checks while not done 4.94/ep) [95% CI +0.3,+2.2]
+  head fastwam/main (k=4, thr=-3.75) [ablation own]: n=694: 54.3 vs 520 51.7 (+2.6; rescued 30 spoiled 12; steps 401; false fires 7.8% of eps; above-thr checks while not done 1.94/ep) [95% CI +0.9,+4.5]
+      check AUROC 0.970 (time-only 0.819); within time bins [10,200) 0.996, [200,300) 0.962, [300,400) 0.947, [400,520) 0.927
+  head fastwam/dense (k=4, thr=5.75) [LOCKED own]: n=694: 55.8 vs 520 51.7 (+4.0; rescued 30 spoiled 2; steps 408; false fires 2.6% of eps; above-thr checks while not done 0.63/ep) [95% CI +2.3,+5.8]
+      check AUROC 0.989 (time-only 0.819); within time bins [10,200) 0.999, [200,300) 0.989, [300,400) 0.980, [400,520) 0.965
+  head fastwam/prefix (k=4, thr=0.75) [ablation own]: n=694: 55.3 vs 520 51.7 (+3.6; rescued 31 spoiled 6; steps 415; false fires 3.6% of eps; above-thr checks while not done 1.18/ep) [95% CI +1.9,+5.5]
+      check AUROC 0.974 (time-only 0.819); within time bins [10,200) 0.999, [200,300) 0.975, [300,400) 0.948, [400,520) 0.930
+  head fastwam/trunc (k=2, thr=-0.5) [ablation own]: n=694: 53.3 vs 520 51.7 (+1.6; rescued 23 spoiled 12; steps 420; false fires 4.2% of eps; above-thr checks while not done 0.41/ep) [95% CI -0.3,+3.5]
+      check AUROC 0.794 (time-only 0.819); within time bins [10,200) 0.998, [200,300) 0.885, [300,400) 0.752, [400,520) 0.689
+  head fastwam/endpoint (k=0, thr=inf) [ablation own]: n=694: 51.7 vs 520 51.7 (+0.0; rescued 0 spoiled 0; steps 520; false fires 0.0% of eps; above-thr checks while not done 0.00/ep) [95% CI +0.0,+0.0]
+  head pi05/main (k=4, thr=-4.5) [ablation CROSS]: n=694: 54.9 vs 520 51.7 (+3.2; rescued 32 spoiled 10; steps 392; false fires 11.0% of eps; above-thr checks while not done 2.47/ep) [95% CI +1.3,+5.0]
+      check AUROC 0.934 (time-only 0.819); within time bins [10,200) 0.992, [200,300) 0.954, [300,400) 0.891, [400,520) 0.842
+  head pi05/dense (k=4, thr=4.75) [LOCKED CROSS]: n=694: 54.6 vs 520 51.7 (+2.9; rescued 25 spoiled 5; steps 414; false fires 5.8% of eps; above-thr checks while not done 1.18/ep) [95% CI +1.3,+4.5]
+      check AUROC 0.972 (time-only 0.819); within time bins [10,200) 0.986, [200,300) 0.974, [300,400) 0.947, [400,520) 0.912
+  head pi05/prefix (k=4, thr=1.5) [ablation CROSS]: n=694: 53.0 vs 520 51.7 (+1.3; rescued 15 spoiled 6; steps 446; false fires 6.9% of eps; above-thr checks while not done 1.47/ep) [95% CI +0.0,+2.6]
+      check AUROC 0.944 (time-only 0.819); within time bins [10,200) 0.994, [200,300) 0.948, [300,400) 0.892, [400,520) 0.836
+  head pi05/trunc (k=2, thr=-0.25) [ablation CROSS]: n=694: 52.2 vs 520 51.7 (+0.4; rescued 21 spoiled 18; steps 430; false fires 7.2% of eps; above-thr checks while not done 0.50/ep) [95% CI -1.6,+2.3]
+      check AUROC 0.832 (time-only 0.819); within time bins [10,200) 0.997, [200,300) 0.906, [300,400) 0.769, [400,520) 0.710
+  head pi05/endpoint (k=0, thr=inf) [ablation CROSS]: n=694: 51.7 vs 520 51.7 (+0.0; rescued 0 spoiled 0; steps 520; false fires 0.0% of eps; above-thr checks while not done 0.00/ep) [95% CI +0.0,+0.0]
+[pi05] n=694 fixed520 71.9 | fixed T*=520 (train-selected) 71.9 | run to 700 69.3 | oracle early exit C=10 82.0 | once 83.9
+  gripper-open+still heuristic: n=694: 73.6 vs 520 71.9 (+1.7; rescued 17 spoiled 5; steps 421; false fires 4.6% of eps; above-thr checks while not done 0.83/ep) [95% CI +0.4,+3.2]
+  head fastwam/main (k=4, thr=-3.75) [ablation CROSS]: n=694: 76.1 vs 520 71.9 (+4.2; rescued 36 spoiled 7; steps 372; false fires 8.6% of eps; above-thr checks while not done 2.43/ep) [95% CI +2.0,+6.3]
+      check AUROC 0.922 (time-only 0.872); within time bins [10,200) 0.995, [200,300) 0.886, [300,400) 0.843, [400,520) 0.768
+  head fastwam/dense (k=4, thr=5.75) [LOCKED CROSS]: n=694: 76.2 vs 520 71.9 (+4.3; rescued 32 spoiled 2; steps 383; false fires 4.9% of eps; above-thr checks while not done 1.20/ep) [95% CI +2.3,+6.2]
+      check AUROC 0.957 (time-only 0.872); within time bins [10,200) 0.998, [200,300) 0.940, [300,400) 0.888, [400,520) 0.843
+  head fastwam/prefix (k=4, thr=0.75) [ablation CROSS]: n=694: 74.5 vs 520 71.9 (+2.6; rescued 27 spoiled 9; steps 391; false fires 9.1% of eps; above-thr checks while not done 2.07/ep) [95% CI +0.6,+4.5]
+      check AUROC 0.932 (time-only 0.872); within time bins [10,200) 0.991, [200,300) 0.858, [300,400) 0.832, [400,520) 0.797
+  head fastwam/trunc (k=2, thr=-0.5) [ablation CROSS]: n=694: 76.2 vs 520 71.9 (+4.3; rescued 43 spoiled 13; steps 399; false fires 5.8% of eps; above-thr checks while not done 0.79/ep) [95% CI +2.2,+6.5]
+      check AUROC 0.839 (time-only 0.872); within time bins [10,200) 0.996, [200,300) 0.856, [300,400) 0.762, [400,520) 0.661
+  head fastwam/endpoint (k=0, thr=inf) [ablation CROSS]: n=694: 71.9 vs 520 71.9 (+0.0; rescued 0 spoiled 0; steps 520; false fires 0.0% of eps; above-thr checks while not done 0.00/ep) [95% CI +0.0,+0.0]
+  head pi05/main (k=4, thr=-4.5) [ablation own]: n=694: 76.9 vs 520 71.9 (+5.0; rescued 39 spoiled 4; steps 333; false fires 9.2% of eps; above-thr checks while not done 1.96/ep) [95% CI +3.0,+7.2]
+      check AUROC 0.978 (time-only 0.872); within time bins [10,200) 0.998, [200,300) 0.965, [300,400) 0.951, [400,520) 0.932
+  head pi05/dense (k=4, thr=4.75) [LOCKED own]: n=694: 76.2 vs 520 71.9 (+4.3; rescued 31 spoiled 1; steps 356; false fires 2.3% of eps; above-thr checks while not done 0.46/ep) [95% CI +2.6,+6.1]
+      check AUROC 0.993 (time-only 0.872); within time bins [10,200) 0.998, [200,300) 0.991, [300,400) 0.982, [400,520) 0.974
+  head pi05/prefix (k=4, thr=1.5) [ablation own]: n=694: 74.8 vs 520 71.9 (+2.9; rescued 24 spoiled 4; steps 395; false fires 3.0% of eps; above-thr checks while not done 0.66/ep) [95% CI +1.3,+4.6]
+      check AUROC 0.976 (time-only 0.872); within time bins [10,200) 0.986, [200,300) 0.945, [300,400) 0.943, [400,520) 0.930
+  head pi05/trunc (k=2, thr=-0.25) [ablation own]: n=694: 78.0 vs 520 71.9 (+6.1; rescued 49 spoiled 7; steps 357; false fires 4.8% of eps; above-thr checks while not done 0.83/ep) [95% CI +3.7,+8.5]
+      check AUROC 0.916 (time-only 0.872); within time bins [10,200) 0.998, [200,300) 0.947, [300,400) 0.856, [400,520) 0.734
+  head pi05/endpoint (k=0, thr=inf) [ablation own]: n=694: 71.9 vs 520 71.9 (+0.0; rescued 0 spoiled 0; steps 520; false fires 0.0% of eps; above-thr checks while not done 0.00/ep) [95% CI +0.0,+0.0]
+
+## STOP — follow-up: held-out attempt 1 (original failed primary; inspected)
+[fastwam] n=347 fixed520 52.7 | fixed T*=480 (train-selected) 51.6 | run to 700 49.9 | oracle early exit C=10 59.7 | once 60.5
+  gripper-open+still heuristic: n=347: 54.5 vs 520 52.7 (+1.7; rescued 9 spoiled 3; steps 421; false fires 19.6% of eps; above-thr checks while not done 4.61/ep) [95% CI -0.0,+3.7]
+  head fastwam/main (k=4, thr=-3.75) [ablation own]: n=347: 57.1 vs 520 52.7 (+4.3; rescued 21 spoiled 6; steps 399; false fires 5.8% of eps; above-thr checks while not done 1.77/ep) [95% CI +1.4,+7.2]
+      check AUROC 0.969 (time-only 0.815); within time bins [10,200) 0.998, [200,300) 0.967, [300,400) 0.945, [400,520) 0.915
+  head fastwam/dense (k=4, thr=5.75) [LOCKED own]: n=347: 58.5 vs 520 52.7 (+5.8; rescued 21 spoiled 1; steps 404; false fires 2.3% of eps; above-thr checks while not done 0.84/ep) [95% CI +3.2,+8.4]
+      check AUROC 0.987 (time-only 0.815); within time bins [10,200) 0.998, [200,300) 0.988, [300,400) 0.975, [400,520) 0.959
+  head fastwam/prefix (k=4, thr=0.75) [ablation own]: n=347: 56.8 vs 520 52.7 (+4.0; rescued 16 spoiled 2; steps 413; false fires 2.9% of eps; above-thr checks while not done 1.07/ep) [95% CI +1.7,+6.3]
+      check AUROC 0.974 (time-only 0.815); within time bins [10,200) 0.998, [200,300) 0.972, [300,400) 0.950, [400,520) 0.934
+  head fastwam/trunc (k=2, thr=-0.5) [ablation own]: n=347: 55.9 vs 520 52.7 (+3.2; rescued 20 spoiled 9; steps 417; false fires 4.0% of eps; above-thr checks while not done 0.39/ep) [95% CI +0.0,+6.1]
+      check AUROC 0.811 (time-only 0.815); within time bins [10,200) 0.999, [200,300) 0.884, [300,400) 0.762, [400,520) 0.720
+  head fastwam/endpoint (k=0, thr=inf) [ablation own]: n=347: 52.7 vs 520 52.7 (+0.0; rescued 0 spoiled 0; steps 520; false fires 0.0% of eps; above-thr checks while not done 0.00/ep) [95% CI +0.0,+0.0]
+  head pi05/main (k=4, thr=-4.5) [ablation CROSS]: n=347: 57.1 vs 520 52.7 (+4.3; rescued 20 spoiled 5; steps 390; false fires 9.2% of eps; above-thr checks while not done 2.29/ep) [95% CI +1.7,+7.2]
+      check AUROC 0.943 (time-only 0.815); within time bins [10,200) 0.991, [200,300) 0.960, [300,400) 0.907, [400,520) 0.859
+  head pi05/dense (k=4, thr=4.75) [LOCKED CROSS]: n=347: 56.8 vs 520 52.7 (+4.0; rescued 17 spoiled 3; steps 408; false fires 4.0% of eps; above-thr checks while not done 0.99/ep) [95% CI +1.7,+6.6]
+      check AUROC 0.979 (time-only 0.815); within time bins [10,200) 0.980, [200,300) 0.978, [300,400) 0.963, [400,520) 0.934
+  head pi05/prefix (k=4, thr=1.5) [ablation CROSS]: n=347: 54.2 vs 520 52.7 (+1.4; rescued 9 spoiled 4; steps 437; false fires 8.9% of eps; above-thr checks while not done 1.76/ep) [95% CI -0.6,+3.5]
+      check AUROC 0.942 (time-only 0.815); within time bins [10,200) 0.993, [200,300) 0.944, [300,400) 0.889, [400,520) 0.834
+  head pi05/trunc (k=2, thr=-0.25) [ablation CROSS]: n=347: 54.2 vs 520 52.7 (+1.4; rescued 14 spoiled 9; steps 418; false fires 5.2% of eps; above-thr checks while not done 0.34/ep) [95% CI -1.4,+4.0]
+      check AUROC 0.851 (time-only 0.815); within time bins [10,200) 0.996, [200,300) 0.912, [300,400) 0.791, [400,520) 0.741
+  head pi05/endpoint (k=0, thr=inf) [ablation CROSS]: n=347: 52.7 vs 520 52.7 (+0.0; rescued 0 spoiled 0; steps 520; false fires 0.0% of eps; above-thr checks while not done 0.00/ep) [95% CI +0.0,+0.0]
+[pi05] n=347 fixed520 72.9 | fixed T*=520 (train-selected) 72.9 | run to 700 70.9 | oracle early exit C=10 83.3 | once 84.7
+  gripper-open+still heuristic: n=347: 74.4 vs 520 72.9 (+1.4; rescued 8 spoiled 3; steps 418; false fires 4.3% of eps; above-thr checks while not done 0.62/ep) [95% CI -0.3,+3.5]
+  head fastwam/main (k=4, thr=-3.75) [ablation CROSS]: n=347: 76.4 vs 520 72.9 (+3.5; rescued 17 spoiled 5; steps 371; false fires 9.5% of eps; above-thr checks while not done 2.62/ep) [95% CI +0.9,+6.1]
+      check AUROC 0.916 (time-only 0.871); within time bins [10,200) 0.993, [200,300) 0.878, [300,400) 0.817, [400,520) 0.764
+  head fastwam/dense (k=4, thr=5.75) [LOCKED CROSS]: n=347: 76.7 vs 520 72.9 (+3.7; rescued 13 spoiled 0; steps 385; false fires 5.8% of eps; above-thr checks while not done 1.36/ep) [95% CI +2.0,+5.8]
+      check AUROC 0.955 (time-only 0.871); within time bins [10,200) 0.998, [200,300) 0.930, [300,400) 0.880, [400,520) 0.839
+  head fastwam/prefix (k=4, thr=0.75) [ablation CROSS]: n=347: 75.2 vs 520 72.9 (+2.3; rescued 13 spoiled 5; steps 392; false fires 8.1% of eps; above-thr checks while not done 2.20/ep) [95% CI +0.0,+4.9]
+      check AUROC 0.930 (time-only 0.871); within time bins [10,200) 0.992, [200,300) 0.849, [300,400) 0.832, [400,520) 0.789
+  head fastwam/trunc (k=2, thr=-0.5) [ablation CROSS]: n=347: 77.5 vs 520 72.9 (+4.6; rescued 21 spoiled 5; steps 398; false fires 5.2% of eps; above-thr checks while not done 0.88/ep) [95% CI +2.0,+7.5]
+      check AUROC 0.840 (time-only 0.871); within time bins [10,200) 0.992, [200,300) 0.845, [300,400) 0.767, [400,520) 0.663
+  head fastwam/endpoint (k=0, thr=inf) [ablation CROSS]: n=347: 72.9 vs 520 72.9 (+0.0; rescued 0 spoiled 0; steps 520; false fires 0.0% of eps; above-thr checks while not done 0.00/ep) [95% CI +0.0,+0.0]
+  head pi05/main (k=4, thr=-4.5) [ablation own]: n=347: 76.4 vs 520 72.9 (+3.5; rescued 16 spoiled 4; steps 335; false fires 9.8% of eps; above-thr checks while not done 2.19/ep) [95% CI +1.2,+6.1]
+      check AUROC 0.975 (time-only 0.871); within time bins [10,200) 0.998, [200,300) 0.958, [300,400) 0.937, [400,520) 0.924
+  head pi05/dense (k=4, thr=4.75) [LOCKED own]: n=347: 76.4 vs 520 72.9 (+3.5; rescued 12 spoiled 0; steps 360; false fires 2.3% of eps; above-thr checks while not done 0.61/ep) [95% CI +1.7,+5.5]
+      check AUROC 0.991 (time-only 0.871); within time bins [10,200) 0.999, [200,300) 0.985, [300,400) 0.977, [400,520) 0.968
+  head pi05/prefix (k=4, thr=1.5) [ablation own]: n=347: 74.9 vs 520 72.9 (+2.0; rescued 10 spoiled 3; steps 396; false fires 2.9% of eps; above-thr checks while not done 0.71/ep) [95% CI +0.0,+4.0]
+      check AUROC 0.976 (time-only 0.871); within time bins [10,200) 0.988, [200,300) 0.932, [300,400) 0.944, [400,520) 0.934
+  head pi05/trunc (k=2, thr=-0.25) [ablation own]: n=347: 79.3 vs 520 72.9 (+6.3; rescued 26 spoiled 4; steps 352; false fires 4.0% of eps; above-thr checks while not done 0.86/ep) [95% CI +3.5,+9.5]
+      check AUROC 0.915 (time-only 0.871); within time bins [10,200) 0.999, [200,300) 0.938, [300,400) 0.842, [400,520) 0.750
+  head pi05/endpoint (k=0, thr=inf) [ablation own]: n=347: 72.9 vs 520 72.9 (+0.0; rescued 0 spoiled 0; steps 520; false fires 0.0% of eps; above-thr checks while not done 0.00/ep) [95% CI +0.0,+0.0]
+
+## Combined STOP+RETRY on held-out triples (stop when the locked STOP rule fires = accept; no fire by 520 -> reset; attempt 3 forced at 520)
+[fastwam] 347 inst, order-averaged (6 orders): first attempt at 520 52.1 -> combined 60.7 (+8.6); mean attempts 1.88, mean total steps 853
+[pi05] 347 inst, order-averaged (6 orders): first attempt at 520 72.2 -> combined 82.2 (+10.0); mean attempts 1.43, mean total steps 566

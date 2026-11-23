@@ -1,0 +1,5 @@
+Reproduce the reference image's layout and style EXACTLY, with these changes only:
+1. Remove the arrow that points from the "verifier head / image encoder" modules to the dashed "recording cut at success" box. Instead, put a small grey italic label "vs. standard practice" at the top-left of that dashed box, so the dashed box reads as a contrast, not a pipeline step.
+2. Make the "done" label tokens and the "done" legend square navy blue (#1F4E9E) and the "undone" ones vermilion (#E4572E); "not yet" stays light grey.
+3. Replace EVERY photo (the 4 filmstrip frames, the 2 frames in the dashed box, the "current frame" photo, and the "state it leaves behind" photo) with a perfectly flat, solid pure magenta rectangle (#FF00FF, no texture, sharp edges) of exactly the same position and size. Keep the film sprocket borders, the red cross, and the "✓ done" chip drawn on top.
+Opaque pure white background. Everything else identical.

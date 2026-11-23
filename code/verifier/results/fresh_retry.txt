@@ -1,0 +1,22 @@
+
+[fastwam] fresh, 350 instances x 3 attempts, horizon 520 (PRIMARY per addendum): order-averaged first attempt 49.1, oracle any-of-3 63.7
+  per-task fixed T single attempt (locked): 51.6 (+2.5)
+  RETRY head fastwam/dense (locked thr 5.75): 57.0 at 2.11 att (+7.9, 54% of headroom) [CI +6.0,+10.0]
+  COMBINED head fastwam/dense (locked STOP k=4 thr=5.75): 59.1 (+10.0) at 1.96 attempts, 895 total steps
+  RETRY head pi05/dense (locked thr 2.75) [CROSS]: 54.6 at 2.01 att (+5.4, 37% of headroom) [CI +3.6,+7.4]
+  COMBINED head pi05/dense (locked STOP k=4 thr=4.75) [CROSS]: 57.8 (+8.6) at 1.88 attempts, 847 total steps
+
+[fastwam] fresh, 350 instances x 3 attempts, horizon 700 (secondary): order-averaged first attempt 46.3, oracle any-of-3 62.6
+  RETRY head fastwam/dense (locked thr 5.75): 54.9 at 2.15 att (+8.6, 53% of headroom) [CI +6.5,+10.7]
+  RETRY head pi05/dense (locked thr 2.75) [CROSS]: 52.1 at 2.08 att (+5.9, 36% of headroom) [CI +3.9,+8.0]
+
+[pi05] fresh, 350 instances x 3 attempts, horizon 520 (PRIMARY per addendum): order-averaged first attempt 71.1, oracle any-of-3 83.7
+  per-task fixed T single attempt (locked): 75.6 (+4.5)
+  RETRY head fastwam/dense (locked thr 5.75) [CROSS]: 74.0 at 1.89 att (+2.9, 23% of headroom) [CI +1.4,+4.6]
+  COMBINED head fastwam/dense (locked STOP k=4 thr=5.75) [CROSS]: 79.7 (+8.5) at 1.61 attempts, 676 total steps
+  RETRY head pi05/dense (locked thr 2.75): 78.3 at 1.49 att (+7.2, 57% of headroom) [CI +5.3,+9.1]
+  COMBINED head pi05/dense (locked STOP k=4 thr=4.75): 83.0 (+11.9) at 1.39 attempts, 536 total steps
+
+[pi05] fresh, 350 instances x 3 attempts, horizon 700 (secondary): order-averaged first attempt 69.0, oracle any-of-3 84.0
+  RETRY head fastwam/dense (locked thr 5.75) [CROSS]: 71.0 at 2.03 att (+2.0, 14% of headroom) [CI +0.3,+3.9]
+  RETRY head pi05/dense (locked thr 2.75): 76.3 at 1.53 att (+7.4, 49% of headroom) [CI +5.5,+9.2]

@@ -1,0 +1,19 @@
+## Sec IV, FastWAM held-out all attempts: n=1041, Robometer prefix-scored 1041
+  Robometer-4B: cut vs once 0.920 | full vs once 0.753 | cut vs end 0.825 | full vs end 0.725
+  length only (cut recordings): vs once 0.997 | vs end 0.874
+  Robometer length-matched cut recordings (failures truncated to same-task success-cut lengths, 50 draws): vs once 0.889 (range 0.882-0.897); length-only on these 0.500  [no rescoring needed: 50-step prefix scores cached]
+  TOPReward s_top (full-episode only; n=1041): vs once 0.891 | vs end 0.814
+  TOPReward yn (full-episode only; n=1041): vs once 0.920 | vs end 0.858
+  TOPReward s_top+yn (within-task z-sum; n=1041): vs once 0.906 | vs end 0.836
+  [fastwam] head dense: cut vs once 0.951 | full vs once 0.942 | cut vs end 0.860 | full vs end 0.959
+  [fastwam] head main : cut vs once 0.947 | full vs once 0.920 | cut vs end 0.851 | full vs end 0.921
+  [fastwam] head trunc: cut vs once 0.977 | full vs once 0.745 | cut vs end 0.894 | full vs end 0.706
+  [pi05] head dense: cut vs once 0.872 | full vs once 0.878 | cut vs end 0.748 | full vs end 0.903
+  [pi05] head main : cut vs once 0.841 | full vs once 0.842 | cut vs end 0.726 | full vs end 0.861
+  [pi05] head trunc: cut vs once 0.972 | full vs once 0.783 | cut vs end 0.820 | full vs end 0.736
+
+## Per-task undo breakdown (counts; undo@H = success reached by H but not at H)
+  [fastwam heldout] base: n / once@520 / undo@520 / undo@700 -> 0: 78/52/1/1; 1: 99/91/16/19; 2: 111/58/13/15; 3: 132/76/0/0; 4: 123/36/3/3; 5: 90/69/18/23; 6: 123/56/1/2; 7: 69/37/1/1; 8: 105/56/6/14; 9: 111/76/6/16
+  [fastwam fresh] base: n / once@520 / undo@520 / undo@700 -> 0: 90/66/7/12; 1: 69/62/10/11; 2: 108/57/19/28; 3: 129/68/1/0; 4: 147/64/3/5; 5: 99/88/21/38; 6: 138/57/0/2; 7: 69/36/1/1; 8: 108/47/9/12; 9: 93/46/4/15
+  [pi05 heldout] base: n / once@520 / undo@520 / undo@700 -> 0: 78/68/0/1; 1: 99/92/0/2; 2: 111/96/8/16; 3: 132/114/0/0; 4: 123/109/1/2; 5: 90/72/61/58; 6: 123/101/33/52; 7: 69/67/0/1; 8: 105/59/2/6; 9: 111/82/3/11
+  [pi05 fresh] base: n / once@520 / undo@520 / undo@700 -> 0: 90/84/0/0; 1: 69/60/0/2; 2: 108/97/12/19; 3: 129/117/0/0; 4: 147/128/1/5; 5: 99/82/66/68; 6: 138/111/34/48; 7: 69/65/0/1; 8: 108/51/2/2; 9: 93/72/5/11

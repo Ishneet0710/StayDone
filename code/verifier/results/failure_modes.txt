@@ -1,0 +1,18 @@
+Failure modes (Force2Act Table 4 style). order-averaged expected counts out of 350, mutually exclusive, assigned
+in this priority: policy failure (no attempt reaches success by 520) > early stop (returned attempt stopped before its own first
+success) > wrong accept (attempt accepted by the acceptor, failed after the hold) > missed (returned a failed attempt although some
+attempt reached success).
+
+[fastwam] fresh 350 instances x 3 attempts, order-averaged expected counts out of 350 (success after the 100-step hold)
+  controller                    success  policy failure  early stop  wrong accept   missed
+  Base (one attempt, 520 cap)     171.3           121.7         0.0           0.0     57.0
+  Clock + Robometer               179.5           122.0         4.7          30.2     13.7
+  StayDone                        202.0           121.0         2.0          20.3      4.7
+  (Base has no stop or accept decision: every failed Base run in which some attempt reached success is 'missed'. 'policy failure' varies by <=1 across controllers because a few attempts first succeed during the hold.)
+
+[pi05] fresh 350 instances x 3 attempts, order-averaged expected counts out of 350 (success after the 100-step hold)
+  controller                    success  policy failure  early stop  wrong accept   missed
+  Base (one attempt, 520 cap)     248.7            37.0         0.0           0.0     64.3
+  Clock + Robometer               274.2            37.0         4.7          28.2      6.0
+  StayDone                        287.0            36.0         0.0          19.7      7.3
+  (Base has no stop or accept decision: every failed Base run in which some attempt reached success is 'missed'. 'policy failure' varies by <=1 across controllers because a few attempts first succeed during the hold.)

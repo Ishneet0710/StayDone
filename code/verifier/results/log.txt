@@ -1,0 +1,116 @@
+
+[fastwam] training episodes 1059, with valid traces 1059
+  [main] fold 0: 7824 train samples (pos rate 0.12), 210 OOF episodes
+  [main] fold 1: 7776 train samples (pos rate 0.12), 213 OOF episodes
+  [main] fold 2: 7786 train samples (pos rate 0.12), 213 OOF episodes
+  [main] fold 3: 7784 train samples (pos rate 0.12), 213 OOF episodes
+  [main] fold 4: 7854 train samples (pos rate 0.13), 210 OOF episodes
+  [main] OOF Delta (all attempts, instance-weighted, n=1059): chosen k=4 thr=-3.75 smoothed +3.29 raw +3.31 pts | per k (thr, smoothed, raw max): k=1: 6.25, +1.81, +1.89; k=2: 3.75, +3.06, +3.21; k=3: 0.50, +2.57, +2.64; k=4: -3.75, +3.29, +3.40
+  [main] OOF replay of chosen rule: attempt 1 0.569 vs 520 0.530 (+4.0; 20/6; n=353) | all attempts 0.558 vs 0.525 (+3.3; 46/11; n=1059; steps 405)
+  [main] per-fold Delta of chosen rule: +4.3, -0.9, +5.6, +4.2, +3.3
+  [main] nested-CV forecast Delta: all attempts +3.02 pts, attempt 1 +3.68 pts; inner rules k=4/thr=-4.0, k=4/thr=-3.5, k=4/thr=-3.5, k=4/thr=-3.0, k=4/thr=-4.0
+  [main] RETRY thr=-2.5 OOF: 0.592 at 1.88 att (first 0.530, oracle 0.666, 353 inst)
+  [main] run lengths (checks) at chosen thr: {"undone_true_runs": {"1": 16, "2": 16, "3": 4, "4": 5, "5": 74}, "false_high_runs_on_520_successes": {"1": 187, "2": 17, "3": 12, "4": 3, "5": 13}}
+  [dense] fold 0: 60279 train samples (pos rate 0.34), 210 OOF episodes
+  [dense] fold 1: 60066 train samples (pos rate 0.32), 213 OOF episodes
+  [dense] fold 2: 60066 train samples (pos rate 0.33), 213 OOF episodes
+  [dense] fold 3: 60066 train samples (pos rate 0.34), 213 OOF episodes
+  [dense] fold 4: 60279 train samples (pos rate 0.34), 210 OOF episodes
+  [dense] OOF Delta (all attempts, instance-weighted, n=1059): chosen k=4 thr=5.75 smoothed +3.66 raw +3.68 pts | per k (thr, smoothed, raw max): k=1: 12.00, +2.42, +2.55; k=2: 7.50, +3.15, +3.21; k=3: 9.00, +3.00, +3.12; k=4: 5.50, +3.66, +3.78
+  [dense] OOF replay of chosen rule: attempt 1 0.572 vs 520 0.530 (+4.2; 17/2; n=353) | all attempts 0.562 vs 0.525 (+3.7; 43/4; n=1059; steps 404)
+  [dense] per-fold Delta of chosen rule: +4.3, +0.9, +4.7, +4.7, +3.8
+  [dense] nested-CV forecast Delta: all attempts +2.83 pts, attempt 1 +3.68 pts; inner rules k=4/thr=5.75, k=3/thr=3.75, k=4/thr=5.75, k=4/thr=5.75, k=4/thr=5.75
+  [dense] RETRY thr=5.75 OOF: 0.612 at 2.00 att (first 0.530, oracle 0.666, 353 inst)
+  [dense] run lengths (checks) at chosen thr: {"undone_true_runs": {"1": 16, "2": 16, "3": 4, "4": 5, "5": 74}, "false_high_runs_on_520_successes": {"1": 56, "2": 8, "3": 9, "4": 1, "5": 4}}
+  [prefix] fold 0: 7824 train samples (pos rate 0.12), 210 OOF episodes
+  [prefix] fold 1: 7776 train samples (pos rate 0.12), 213 OOF episodes
+  [prefix] fold 2: 7786 train samples (pos rate 0.12), 213 OOF episodes
+  [prefix] fold 3: 7784 train samples (pos rate 0.12), 213 OOF episodes
+  [prefix] fold 4: 7854 train samples (pos rate 0.13), 210 OOF episodes
+  [prefix] OOF Delta (all attempts, instance-weighted, n=1059): chosen k=4 thr=0.75 smoothed +2.78 raw +3.02 pts | per k (thr, smoothed, raw max): k=1: 3.25, +1.30, +1.51; k=2: 2.50, +2.06, +2.46; k=3: 1.00, +2.47, +2.74; k=4: 0.50, +2.78, +3.02
+  [prefix] OOF replay of chosen rule: attempt 1 0.564 vs 520 0.530 (+3.4; 18/6; n=353) | all attempts 0.555 vs 0.525 (+3.0; 44/12; n=1059; steps 406)
+  [prefix] per-fold Delta of chosen rule: +3.8, +0.9, +4.2, +5.2, +1.0
+  [prefix] nested-CV forecast Delta: all attempts +2.17 pts, attempt 1 +3.12 pts; inner rules k=4/thr=0.75, k=4/thr=0.75, k=4/thr=1.5, k=4/thr=0.75, k=4/thr=0.5
+  [prefix] RETRY thr=-0.5 OOF: 0.581 at 1.80 att (first 0.530, oracle 0.666, 353 inst)
+  [prefix] run lengths (checks) at chosen thr: {"undone_true_runs": {"1": 16, "2": 16, "3": 4, "4": 5, "5": 74}, "false_high_runs_on_520_successes": {"1": 77, "2": 26, "3": 12, "4": 4, "5": 15}}
+  [trunc] fold 0: 7308 train samples (pos rate 0.07), 210 OOF episodes
+  [trunc] fold 1: 7272 train samples (pos rate 0.07), 213 OOF episodes
+  [trunc] fold 2: 7277 train samples (pos rate 0.07), 213 OOF episodes
+  [trunc] fold 3: 7276 train samples (pos rate 0.07), 213 OOF episodes
+  [trunc] fold 4: 7323 train samples (pos rate 0.07), 210 OOF episodes
+  [trunc] OOF Delta (all attempts, instance-weighted, n=1059): chosen k=2 thr=-0.5 smoothed +2.02 raw +2.08 pts | per k (thr, smoothed, raw max): k=1: 5.75, +1.25, +1.42; k=2: -0.50, +2.02, +2.17; k=3: 0.25, +1.62, +1.70; k=4: -5.25, +1.66, +1.70
+  [trunc] OOF replay of chosen rule: attempt 1 0.564 vs 520 0.530 (+3.4; 19/7; n=353) | all attempts 0.546 vs 0.525 (+2.1; 43/21; n=1059; steps 408)
+  [trunc] per-fold Delta of chosen rule: +4.3, -1.4, +3.3, +1.4, +2.9
+  [trunc] nested-CV forecast Delta: all attempts +1.32 pts, attempt 1 +2.27 pts; inner rules k=2/thr=-0.5, k=2/thr=-1.0, k=2/thr=-0.25, k=2/thr=-0.25, k=3/thr=1.0
+  [trunc] RETRY thr=-1.25 OOF: 0.569 at 2.75 att (first 0.530, oracle 0.666, 353 inst)
+  [trunc] run lengths (checks) at chosen thr: {"undone_true_runs": {"1": 16, "2": 16, "3": 4, "4": 5, "5": 74}, "false_high_runs_on_520_successes": {"1": 115, "2": 11, "3": 7, "4": 1, "5": 1}}
+  [endpoint] fold 0: 849 train samples (pos rate 0.52), 210 OOF episodes
+  [endpoint] fold 1: 846 train samples (pos rate 0.50), 213 OOF episodes
+  [endpoint] fold 2: 846 train samples (pos rate 0.52), 213 OOF episodes
+  [endpoint] fold 3: 846 train samples (pos rate 0.51), 213 OOF episodes
+  [endpoint] fold 4: 849 train samples (pos rate 0.53), 210 OOF episodes
+  [endpoint] OOF Delta (all attempts, instance-weighted, n=1059): chosen k=0 thr=inf smoothed +0.00 raw +0.00 pts | per k (thr, smoothed, raw max): k=1: 10.00, +0.00, +0.00; k=2: 9.25, +0.00, +0.00; k=3: 8.50, +0.00, +0.00; k=4: 8.50, +0.00, +0.00
+  [endpoint] OOF replay of chosen rule: attempt 1 0.530 vs 520 0.530 (+0.0; 0/0; n=353) | all attempts 0.525 vs 0.525 (+0.0; 0/0; n=1059; steps 520)
+  [endpoint] per-fold Delta of chosen rule: +0.0, +0.0, +0.0, +0.0, +0.0
+  [endpoint] nested-CV forecast Delta: all attempts +0.00 pts, attempt 1 +0.00 pts; inner rules k=0/thr=inf, k=0/thr=inf, k=0/thr=inf, k=0/thr=inf, k=0/thr=inf
+  [endpoint] RETRY thr=3.75 OOF: 0.584 at 2.27 att (first 0.530, oracle 0.666, 353 inst)
+  [endpoint] run lengths (checks) at chosen thr: {"undone_true_runs": {"1": 16, "2": 16, "3": 4, "4": 5, "5": 74}, "false_high_runs_on_520_successes": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}}
+[fastwam] LOCKED: candidate=dense, STOP k=4 thr(logit)=5.75, RETRY thr(logit)=5.75
+
+[pi05] training episodes 1059, with valid traces 1059
+  [main] fold 0: 8240 train samples (pos rate 0.16), 210 OOF episodes
+  [main] fold 1: 8164 train samples (pos rate 0.16), 213 OOF episodes
+  [main] fold 2: 8198 train samples (pos rate 0.16), 213 OOF episodes
+  [main] fold 3: 8186 train samples (pos rate 0.16), 213 OOF episodes
+  [main] fold 4: 8220 train samples (pos rate 0.16), 210 OOF episodes
+  [main] OOF Delta (all attempts, instance-weighted, n=1059): chosen k=4 thr=-4.5 smoothed +3.89 raw +3.87 pts | per k (thr, smoothed, raw max): k=1: 5.75, +0.98, +1.13; k=2: 0.75, +3.49, +3.68; k=3: -4.50, +3.23, +3.31; k=4: -4.50, +3.89, +4.06
+  [main] OOF replay of chosen rule: attempt 1 0.762 vs 520 0.728 (+3.4; 22/10; n=353) | all attempts 0.772 vs 0.734 (+3.9; 66/25; n=1059; steps 338)
+  [main] per-fold Delta of chosen rule: +1.4, +6.6, +2.3, +3.3, +5.7
+  [main] nested-CV forecast Delta: all attempts +3.49 pts, attempt 1 +2.55 pts; inner rules k=4/thr=-4.25, k=4/thr=-4.5, k=4/thr=-4.5, k=4/thr=-4.75, k=4/thr=-0.5
+  [main] RETRY thr=-2.75 OOF: 0.756 at 1.47 att (first 0.697, oracle 0.830, 353 inst)
+  [main] run lengths (checks) at chosen thr: {"undone_true_runs": {"1": 31, "2": 33, "3": 15, "4": 9, "5": 100}, "false_high_runs_on_520_successes": {"1": 324, "2": 52, "3": 15, "4": 13, "5": 22}}
+  [dense] fold 0: 60279 train samples (pos rate 0.47), 210 OOF episodes
+  [dense] fold 1: 60066 train samples (pos rate 0.45), 213 OOF episodes
+  [dense] fold 2: 60066 train samples (pos rate 0.46), 213 OOF episodes
+  [dense] fold 3: 60066 train samples (pos rate 0.47), 213 OOF episodes
+  [dense] fold 4: 60279 train samples (pos rate 0.46), 210 OOF episodes
+  [dense] OOF Delta (all attempts, instance-weighted, n=1059): chosen k=4 thr=4.75 smoothed +4.36 raw +4.44 pts | per k (thr, smoothed, raw max): k=1: 8.75, +3.31, +3.40; k=2: 1.75, +4.25, +4.44; k=3: 5.50, +4.25, +4.34; k=4: 4.50, +4.36, +4.44
+  [dense] OOF replay of chosen rule: attempt 1 0.765 vs 520 0.728 (+3.7; 16/3; n=353) | all attempts 0.778 vs 0.734 (+4.4; 56/9; n=1059; steps 355)
+  [dense] per-fold Delta of chosen rule: +1.0, +6.6, +4.2, +5.6, +4.8
+  [dense] nested-CV forecast Delta: all attempts +4.06 pts, attempt 1 +3.97 pts; inner rules k=4/thr=4.5, k=2/thr=2.25, k=4/thr=4.75, k=4/thr=4.75, k=4/thr=4.75
+  [dense] RETRY thr=2.75 OOF: 0.765 at 1.55 att (first 0.697, oracle 0.830, 353 inst)
+  [dense] run lengths (checks) at chosen thr: {"undone_true_runs": {"1": 31, "2": 33, "3": 15, "4": 9, "5": 100}, "false_high_runs_on_520_successes": {"1": 81, "2": 15, "3": 7, "4": 2, "5": 12}}
+  [prefix] fold 0: 8240 train samples (pos rate 0.16), 210 OOF episodes
+  [prefix] fold 1: 8164 train samples (pos rate 0.16), 213 OOF episodes
+  [prefix] fold 2: 8198 train samples (pos rate 0.16), 213 OOF episodes
+  [prefix] fold 3: 8186 train samples (pos rate 0.16), 213 OOF episodes
+  [prefix] fold 4: 8220 train samples (pos rate 0.16), 210 OOF episodes
+  [prefix] OOF Delta (all attempts, instance-weighted, n=1059): chosen k=4 thr=1.5 smoothed +0.91 raw +1.13 pts | per k (thr, smoothed, raw max): k=1: 6.50, +0.00, +0.00; k=2: 6.50, +0.00, +0.00; k=3: 1.50, +0.32, +0.76; k=4: 1.50, +0.91, +1.23
+  [prefix] OOF replay of chosen rule: attempt 1 0.734 vs 520 0.728 (+0.6; 10/8; n=353) | all attempts 0.745 vs 0.734 (+1.1; 31/19; n=1059; steps 394)
+  [prefix] per-fold Delta of chosen rule: +0.5, +2.8, +0.5, +1.4, +0.5
+  [prefix] nested-CV forecast Delta: all attempts +0.28 pts, attempt 1 -0.57 pts; inner rules k=4/thr=1.25, k=4/thr=1.75, k=4/thr=-0.25, k=4/thr=1.5, k=4/thr=1.5
+  [prefix] RETRY thr=-0.5 OOF: 0.737 at 1.47 att (first 0.697, oracle 0.830, 353 inst)
+  [prefix] run lengths (checks) at chosen thr: {"undone_true_runs": {"1": 31, "2": 33, "3": 15, "4": 9, "5": 100}, "false_high_runs_on_520_successes": {"1": 66, "2": 19, "3": 13, "4": 6, "5": 17}}
+  [trunc] fold 0: 7516 train samples (pos rate 0.10), 210 OOF episodes
+  [trunc] fold 1: 7466 train samples (pos rate 0.09), 213 OOF episodes
+  [trunc] fold 2: 7483 train samples (pos rate 0.10), 213 OOF episodes
+  [trunc] fold 3: 7477 train samples (pos rate 0.09), 213 OOF episodes
+  [trunc] fold 4: 7506 train samples (pos rate 0.10), 210 OOF episodes
+  [trunc] OOF Delta (all attempts, instance-weighted, n=1059): chosen k=2 thr=-0.25 smoothed +4.66 raw +4.91 pts | per k (thr, smoothed, raw max): k=1: 3.50, +0.74, +1.13; k=2: -0.25, +4.66, +4.91; k=3: -4.00, +3.80, +3.97; k=4: -4.75, +3.38, +3.40
+  [trunc] OOF replay of chosen rule: attempt 1 0.768 vs 520 0.728 (+4.0; 24/10; n=353) | all attempts 0.783 vs 0.734 (+4.9; 78/26; n=1059; steps 354)
+  [trunc] per-fold Delta of chosen rule: +2.9, +5.6, +3.8, +5.6, +6.7
+  [trunc] nested-CV forecast Delta: all attempts +4.63 pts, attempt 1 +3.40 pts; inner rules k=2/thr=-0.25, k=2/thr=0.0, k=2/thr=-0.25, k=2/thr=0.0, k=2/thr=-0.5
+  [trunc] RETRY thr=-3.25 OOF: 0.734 at 2.23 att (first 0.697, oracle 0.830, 353 inst)
+  [trunc] run lengths (checks) at chosen thr: {"undone_true_runs": {"1": 31, "2": 33, "3": 15, "4": 9, "5": 100}, "false_high_runs_on_520_successes": {"1": 171, "2": 16, "3": 8, "4": 3, "5": 8}}
+  [endpoint] fold 0: 849 train samples (pos rate 0.71), 210 OOF episodes
+  [endpoint] fold 1: 846 train samples (pos rate 0.69), 213 OOF episodes
+  [endpoint] fold 2: 846 train samples (pos rate 0.69), 213 OOF episodes
+  [endpoint] fold 3: 846 train samples (pos rate 0.70), 213 OOF episodes
+  [endpoint] fold 4: 849 train samples (pos rate 0.70), 210 OOF episodes
+  [endpoint] OOF Delta (all attempts, instance-weighted, n=1059): chosen k=0 thr=inf smoothed +0.00 raw +0.00 pts | per k (thr, smoothed, raw max): k=1: 9.25, +0.00, +0.00; k=2: 9.25, +0.00, +0.00; k=3: 9.25, +0.00, +0.00; k=4: 9.00, +0.00, +0.00
+  [endpoint] OOF replay of chosen rule: attempt 1 0.728 vs 520 0.728 (+0.0; 0/0; n=353) | all attempts 0.734 vs 0.734 (+0.0; 0/0; n=1059; steps 520)
+  [endpoint] per-fold Delta of chosen rule: +0.0, +0.0, +0.0, +0.0, +0.0
+  [endpoint] nested-CV forecast Delta: all attempts +0.00 pts, attempt 1 +0.00 pts; inner rules k=0/thr=inf, k=0/thr=inf, k=0/thr=inf, k=0/thr=inf, k=0/thr=inf
+  [endpoint] RETRY thr=4.0 OOF: 0.745 at 1.99 att (first 0.697, oracle 0.830, 353 inst)
+  [endpoint] run lengths (checks) at chosen thr: {"undone_true_runs": {"1": 31, "2": 33, "3": 15, "4": 9, "5": 100}, "false_high_runs_on_520_successes": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0}}
+[pi05] LOCKED: candidate=dense, STOP k=4 thr(logit)=4.75, RETRY thr(logit)=2.75

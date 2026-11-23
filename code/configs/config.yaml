@@ -1,0 +1,5 @@
+assets: /mnt/nas/ishneet/qplan/LIBERO/libero/libero/assets
+bddl_files: /mnt/nas/ishneet/qplan/LIBERO/libero/libero/bddl_files
+benchmark_root: /mnt/nas/ishneet/qplan/LIBERO/libero/libero
+datasets: /mnt/nas/ishneet/qplan/LIBERO/libero/libero/../datasets
+init_states: /mnt/nas/ishneet/qplan/LIBERO/libero/libero/init_files

@@ -1,0 +1,30 @@
+
+## [fastwam] fresh, 350 instances x 3 attempts, horizon 520: order-averaged first attempt at 520 49.1, oracle any-of-3 63.7
+  fixed520  + blind          : 49.14 (+0.00 vs first@520) at 1.00 attempts, 520 total steps, rescued 0.0 spoiled 0.0 (train-fit thr -inf) [app. CI +0.0,+0.0]
+  fixed520  + robometer_succ : 51.10 (+1.95 vs first@520) at 1.93 attempts, 1002 total steps, rescued 17.5 spoiled 10.7 (train-fit thr 0.3878) [app. CI +0.4,+3.5]
+  fixed520  + robometer_prog : 51.29 (+2.14 vs first@520) at 1.92 attempts, 996 total steps, rescued 18.2 spoiled 10.7 (train-fit thr 0.7947) [app. CI +0.5,+3.8]
+  fixed520  + verifier       : 57.67 (+8.52 vs first@520) at 1.96 attempts, 1018 total steps, rescued 36.2 spoiled 6.3 (train-fit thr 0.6255) [app. CI +6.4,+10.7]
+  pertaskT  + blind          : 51.62 (+2.48 vs first@520) at 1.00 attempts, 434 total steps, rescued 13.7 spoiled 5.0 (train-fit thr -inf) [app. CI +0.7,+4.4]
+  pertaskT  + robometer_succ : 53.19 (+4.05 vs first@520) at 2.00 attempts, 870 total steps, rescued 27.8 spoiled 13.7 (train-fit thr 0.4688) [app. CI +1.9,+6.1]
+  pertaskT  + robometer_prog : 53.10 (+3.95 vs first@520) at 2.01 attempts, 881 total steps, rescued 28.0 spoiled 14.2 (train-fit thr 0.809) [app. CI +1.8,+6.0]
+  pertaskT  + verifier       : 58.33 (+9.19 vs first@520) at 1.82 attempts, 801 total steps, rescued 39.5 spoiled 7.3 (train-fit thr -3.422) [app. CI +6.6,+11.9]
+  verifier  + blind          : 53.43 (+4.29 vs first@520) at 1.00 attempts, 412 total steps, rescued 17.0 spoiled 2.0 (train-fit thr -inf) [app. CI +2.7,+6.1]
+  verifier  + robometer_succ : 56.67 (+7.52 vs first@520) at 2.12 attempts, 921 total steps, rescued 36.5 spoiled 10.2 (train-fit thr 0.6445) [app. CI +5.3,+9.9]
+  verifier  + robometer_prog : 56.86 (+7.71 vs first@520) at 1.84 attempts, 808 total steps, rescued 33.2 spoiled 6.2 (train-fit thr 0.807) [app. CI +5.6,+10.0]
+  verifier  + verifier       : 59.67 (+10.52 vs first@520) at 1.78 attempts, 805 total steps, rescued 41.7 spoiled 4.8 (train-fit thr -5.117) [app. CI +8.0,+13.1]
+  KILL-RULE input: verifier+verifier − (pertaskT + robometer_prog [best reward on training]) = +6.57 pts
+
+## [pi05] fresh, 350 instances x 3 attempts, horizon 520: order-averaged first attempt at 520 71.1, oracle any-of-3 83.7
+  fixed520  + blind          : 71.14 (+0.00 vs first@520) at 1.00 attempts, 520 total steps, rescued 0.0 spoiled 0.0 (train-fit thr -inf) [app. CI +0.0,+0.0]
+  fixed520  + robometer_succ : 73.00 (+1.86 vs first@520) at 1.76 attempts, 913 total steps, rescued 12.5 spoiled 6.0 (train-fit thr 0.3594) [app. CI +0.5,+3.3]
+  fixed520  + robometer_prog : 72.52 (+1.38 vs first@520) at 1.78 attempts, 928 total steps, rescued 13.3 spoiled 8.5 (train-fit thr 0.7958) [app. CI -0.2,+2.9]
+  fixed520  + verifier       : 78.33 (+7.19 vs first@520) at 1.43 attempts, 743 total steps, rescued 28.2 spoiled 3.0 (train-fit thr -1.511) [app. CI +5.4,+9.2]
+  pertaskT  + blind          : 75.62 (+4.48 vs first@520) at 1.00 attempts, 431 total steps, rescued 19.0 spoiled 3.3 (train-fit thr -inf) [app. CI +2.7,+6.3]
+  pertaskT  + robometer_succ : 78.24 (+7.10 vs first@520) at 1.63 attempts, 710 total steps, rescued 30.3 spoiled 5.5 (train-fit thr 0.3594) [app. CI +5.0,+9.3]
+  pertaskT  + robometer_prog : 78.19 (+7.05 vs first@520) at 1.50 attempts, 656 total steps, rescued 30.0 spoiled 5.3 (train-fit thr 0.7579) [app. CI +5.0,+9.2]
+  pertaskT  + verifier       : 81.38 (+10.24 vs first@520) at 1.50 attempts, 613 total steps, rescued 40.5 spoiled 4.7 (train-fit thr 5.615) [app. CI +7.8,+12.7]
+  verifier  + blind          : 76.67 (+5.52 vs first@520) at 1.00 attempts, 350 total steps, rescued 19.3 spoiled 0.0 (train-fit thr -inf) [app. CI +3.9,+7.2]
+  verifier  + robometer_succ : 78.81 (+7.67 vs first@520) at 2.15 attempts, 763 total steps, rescued 35.0 spoiled 8.2 (train-fit thr 0.805) [app. CI +5.7,+9.9]
+  verifier  + robometer_prog : 79.29 (+8.14 vs first@520) at 1.94 attempts, 691 total steps, rescued 33.7 spoiled 5.2 (train-fit thr 0.8599) [app. CI +6.2,+10.2]
+  verifier  + verifier       : 82.29 (+11.14 vs first@520) at 1.32 attempts, 501 total steps, rescued 40.2 spoiled 1.2 (train-fit thr -6.085) [app. CI +8.6,+13.6]
+  KILL-RULE input: verifier+verifier − (pertaskT + robometer_succ [best reward on training]) = +4.05 pts

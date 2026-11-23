@@ -1,0 +1,18 @@
+
+## [fastwam] clock attempts by history at the timer stop: (a) never reached 472 | (b) reached, lost by the stop 23 | (c) holds at the stop, lost in the hold 35 | (d) holds after the hold 520
+  (a) continued-rollout labels [StayDone]      success after hold 56.29 | accept rate a/b/c/d 0.09 / 0.61 / 0.94 / 0.94 | good (d) attempts wrongly rejected 29/520 | wrong accepts a/b/c 42/14/33
+  (b) success-terminated recordings            success after hold 52.76 | accept rate a/b/c/d 0.08 / 0.52 / 0.91 / 0.44 | good (d) attempts wrongly rejected 292/520 | wrong accepts a/b/c 38/12/32
+  cross-policy: StayDone trained on pi05       success after hold 54.81 | accept rate a/b/c/d 0.08 / 0.17 / 0.37 / 0.63 | good (d) attempts wrongly rejected 192/520 | wrong accepts a/b/c 40/4/13
+  decisions, StayDone vs (b) success-terminated recordings: a: StayDone right 19 / other right 23 | b: StayDone right 2 / other right 4 | c: StayDone right 1 / other right 2 | d: StayDone right 273 / other right 10
+  changed returned outcomes (expected instances of 350; StayDone better / worse), by the first diverging attempt's history: a: +1.7 / -2.3 | b: +0.8 / -1.5 | c: +0.0 / -0.3 | d: +15.8 / -1.8 | net +12.3 instances = +3.52 pts
+  decisions, StayDone vs cross-policy: StayDone trained on pi05: a: StayDone right 25 / other right 27 | b: StayDone right 2 / other right 12 | c: StayDone right 0 / other right 20 | d: StayDone right 174 / other right 11
+  changed returned outcomes (expected instances of 350; StayDone better / worse), by the first diverging attempt's history: a: +3.3 / -1.2 | b: +0.7 / -3.0 | c: +0.0 / -1.3 | d: +9.0 / -2.3 | net +5.2 instances = +1.48 pts
+
+## [pi05] clock attempts by history at the timer stop: (a) never reached 198 | (b) reached, lost by the stop 46 | (c) holds at the stop, lost in the hold 12 | (d) holds after the hold 794
+  (a) continued-rollout labels [StayDone]      success after hold 81.24 | accept rate a/b/c/d 0.14 / 0.13 / 0.33 / 0.88 | good (d) attempts wrongly rejected 92/794 | wrong accepts a/b/c 28/6/4
+  (b) success-terminated recordings            success after hold 78.62 | accept rate a/b/c/d 0.17 / 0.67 / 0.92 / 0.65 | good (d) attempts wrongly rejected 281/794 | wrong accepts a/b/c 34/31/11
+  cross-policy: StayDone trained on fastwam    success after hold 79.90 | accept rate a/b/c/d 0.20 / 0.65 / 0.92 / 0.88 | good (d) attempts wrongly rejected 93/794 | wrong accepts a/b/c 39/30/11
+  decisions, StayDone vs (b) success-terminated recordings: a: StayDone right 23 / other right 17 | b: StayDone right 29 / other right 4 | c: StayDone right 8 / other right 1 | d: StayDone right 253 / other right 64
+  changed returned outcomes (expected instances of 350; StayDone better / worse), by the first diverging attempt's history: a: +4.8 / -1.7 | b: +4.3 / -1.3 | c: +1.7 / -0.3 | d: +7.2 / -5.5 | net +9.2 instances = +2.62 pts
+  decisions, StayDone vs cross-policy: StayDone trained on fastwam: a: StayDone right 21 / other right 10 | b: StayDone right 24 / other right 0 | c: StayDone right 7 / other right 0 | d: StayDone right 73 / other right 72
+  changed returned outcomes (expected instances of 350; StayDone better / worse), by the first diverging attempt's history: a: +4.7 / -1.3 | b: +4.3 / -0.0 | c: +1.7 / -0.0 | d: +2.5 / -7.2 | net +4.7 instances = +1.33 pts

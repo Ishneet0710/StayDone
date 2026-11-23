@@ -1,0 +1,16 @@
+
+## [fastwam] clock attempts (1050) by category: (a) never reached 472, (b) reached but undone at the stop 23, (c) successful at stop, lost in hold 35, (d) successful after hold 520
+  StayDone (dense continued labels)    clock+accept after hold 56.29 | accept rate a/b/c/d 0.09/0.61/0.94/0.94
+  success-terminated labels            clock+accept after hold 52.76 | accept rate a/b/c/d 0.08/0.52/0.91/0.44 | StayDone decision wins/losses vs this: a: +19/-23, b: +2/-4, c: +1/-2, d: +273/-10
+  endpoint labels                      clock+accept after hold 54.05 | accept rate a/b/c/d 0.14/0.57/0.83/0.78 | StayDone decision wins/losses vs this: a: +45/-21, b: +1/-2, c: +0/-4, d: +97/-10
+  sparse continued labels              clock+accept after hold 54.71 | accept rate a/b/c/d 0.11/0.74/0.91/0.82 | StayDone decision wins/losses vs this: a: +22/-11, b: +5/-2, c: +2/-3, d: +78/-12
+  zero-shot Robometer                  clock+accept after hold 51.29 | accept rate a/b/c/d 0.21/0.61/0.66/0.65 | StayDone decision wins/losses vs this: a: +87/-29, b: +3/-3, c: +1/-11, d: +166/-13
+  label-matched Robometer              clock+accept after hold 52.52 | accept rate a/b/c/d 0.10/0.57/0.66/0.56 | StayDone decision wins/losses vs this: a: +38/-32, b: +2/-3, c: +1/-11, d: +210/-11
+
+## [pi05] clock attempts (1050) by category: (a) never reached 198, (b) reached but undone at the stop 46, (c) successful at stop, lost in hold 12, (d) successful after hold 794
+  StayDone (dense continued labels)    clock+accept after hold 81.24 | accept rate a/b/c/d 0.14/0.13/0.33/0.88
+  success-terminated labels            clock+accept after hold 78.62 | accept rate a/b/c/d 0.17/0.67/0.92/0.65 | StayDone decision wins/losses vs this: a: +23/-17, b: +29/-4, c: +8/-1, d: +253/-64
+  endpoint labels                      clock+accept after hold 78.05 | accept rate a/b/c/d 0.09/0.02/0.00/0.59 | StayDone decision wins/losses vs this: a: +8/-19, b: +0/-5, c: +0/-4, d: +250/-20
+  sparse continued labels              clock+accept after hold 79.76 | accept rate a/b/c/d 0.13/0.57/0.42/0.72 | StayDone decision wins/losses vs this: a: +9/-12, b: +24/-4, c: +2/-1, d: +161/-34
+  zero-shot Robometer                  clock+accept after hold 78.33 | accept rate a/b/c/d 0.33/0.72/0.83/0.70 | StayDone decision wins/losses vs this: a: +44/-7, b: +27/-0, c: +7/-1, d: +212/-65
+  label-matched Robometer              clock+accept after hold 77.67 | accept rate a/b/c/d 0.34/0.37/0.42/0.86 | StayDone decision wins/losses vs this: a: +42/-3, b: +11/-0, c: +2/-1, d: +72/-53

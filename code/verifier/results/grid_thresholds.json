@@ -1,0 +1,152 @@
+{
+ "fastwam|fixed520|blind": {
+  "thr": -Infinity,
+  "n": 353
+ },
+ "fastwam|fixed520|robometer_succ": {
+  "thr": 0.3877929687499999,
+  "n": 353,
+  "train_succ": 0.552880075542965,
+  "train_att": 1.8564683663833805,
+  "train_steps": 965.3635505193579
+ },
+ "fastwam|fixed520|robometer_prog": {
+  "thr": 0.794698157608509,
+  "n": 353,
+  "train_succ": 0.5514636449480642,
+  "train_att": 1.8555240793201133,
+  "train_steps": 964.872521246459
+ },
+ "fastwam|fixed520|verifier": {
+  "thr": 0.6255028671026055,
+  "n": 353,
+  "train_succ": 0.6000944287063267,
+  "train_att": 1.89423984891407,
+  "train_steps": 985.0047214353164
+ },
+ "fastwam|pertaskT|blind": {
+  "thr": -Infinity,
+  "n": 353
+ },
+ "fastwam|pertaskT|robometer_succ": {
+  "thr": 0.46875,
+  "n": 353,
+  "train_succ": 0.5807365439093485,
+  "train_att": 1.9263456090651558,
+  "train_steps": 839.1029272898961
+ },
+ "fastwam|pertaskT|robometer_prog": {
+  "thr": 0.808971186876297,
+  "n": 353,
+  "train_succ": 0.5835694050991501,
+  "train_att": 1.9603399433427762,
+  "train_steps": 857.610953729934
+ },
+ "fastwam|pertaskT|verifier": {
+  "thr": -3.4216465055942527,
+  "n": 353,
+  "train_succ": 0.6147308781869688,
+  "train_att": 1.817752596789424,
+  "train_steps": 801.7091595845137
+ },
+ "fastwam|verifier|blind": {
+  "thr": -Infinity,
+  "n": 353
+ },
+ "fastwam|verifier|robometer_succ": {
+  "thr": 0.64453125,
+  "n": 353,
+  "train_succ": 0.5944287063267233,
+  "train_att": 2.0670443814919737,
+  "train_steps": 884.5892351274788
+ },
+ "fastwam|verifier|robometer_prog": {
+  "thr": 0.8070134329795837,
+  "n": 353,
+  "train_succ": 0.5934844192634561,
+  "train_att": 1.8149197355996223,
+  "train_steps": 783.5552407932012
+ },
+ "fastwam|verifier|verifier": {
+  "thr": -5.116943573951721,
+  "n": 353,
+  "train_succ": 0.6237016052880076,
+  "train_att": 1.7582625118035884,
+  "train_steps": 790.2030217186025
+ },
+ "pi05|fixed520|blind": {
+  "thr": -Infinity,
+  "n": 353
+ },
+ "pi05|fixed520|robometer_succ": {
+  "thr": 0.359375,
+  "n": 353,
+  "train_succ": 0.7658168083097262,
+  "train_att": 1.7847025495750708,
+  "train_steps": 928.0453257790368
+ },
+ "pi05|fixed520|robometer_prog": {
+  "thr": 0.7958070415258408,
+  "n": 353,
+  "train_succ": 0.7686496694995278,
+  "train_att": 1.7828139754485364,
+  "train_steps": 927.0632672332389
+ },
+ "pi05|fixed520|verifier": {
+  "thr": -1.5109867608547205,
+  "n": 353,
+  "train_succ": 0.8040604343720491,
+  "train_att": 1.4542020774315392,
+  "train_steps": 756.1850802644004
+ },
+ "pi05|pertaskT|blind": {
+  "thr": -Infinity,
+  "n": 353
+ },
+ "pi05|pertaskT|robometer_succ": {
+  "thr": 0.359375,
+  "n": 353,
+  "train_succ": 0.8215297450424929,
+  "train_att": 1.6496694995278565,
+  "train_steps": 731.1614730878186
+ },
+ "pi05|pertaskT|robometer_prog": {
+  "thr": 0.7579437732696533,
+  "n": 353,
+  "train_succ": 0.8210576015108593,
+  "train_att": 1.513692162417375,
+  "train_steps": 671.4919735599623
+ },
+ "pi05|pertaskT|verifier": {
+  "thr": 5.615435600280762,
+  "n": 353,
+  "train_succ": 0.846081208687441,
+  "train_att": 1.4806421152030218,
+  "train_steps": 626.8083097261567
+ },
+ "pi05|verifier|blind": {
+  "thr": -Infinity,
+  "n": 353
+ },
+ "pi05|verifier|robometer_succ": {
+  "thr": 0.8050390625000001,
+  "n": 353,
+  "train_succ": 0.8135033050047215,
+  "train_att": 2.1152030217186026,
+  "train_steps": 769.1501416430594
+ },
+ "pi05|verifier|robometer_prog": {
+  "thr": 0.8599235486984252,
+  "n": 353,
+  "train_succ": 0.8106704438149197,
+  "train_att": 1.9414542020774315,
+  "train_steps": 712.3654390934844
+ },
+ "pi05|verifier|verifier": {
+  "thr": -6.084903180599213,
+  "n": 353,
+  "train_succ": 0.8366383380547686,
+  "train_att": 1.311614730878187,
+  "train_steps": 503.46553352219075
+ }
+}
