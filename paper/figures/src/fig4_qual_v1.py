@@ -13,7 +13,7 @@ M = json.load(open(D + "manifest.json"))
 GREEN_OK = BRAND; BAD = ACCENT; NOTYET = "#d9dce1"
 ROWS = [  # instance, label, crop (x0,y0), zoom per column: (src_x, src_y) in full-res px, inset centre as crop fraction
     ("pi05_fresh_task746", ("Moka pot", "$\\pi_{0.5}$"), (0, 100), (0.80, 0.62)),
-    ("fastwam_fresh_task2005", ("Microwave", "FastWAM"), (0, 220), (0.80, 0.70)),
+    ("fastwam_fresh_task2005", ("Microwave", "Fast-WAM"), (0, 220), (0.80, 0.70)),
     ("pi05_fresh_task535", ("Mug + pudding", "$\\pi_{0.5}$"), (50, 440), (0.84, 0.30)),
     ("pi05_fresh_task492", ("Book in caddy", "$\\pi_{0.5}$"), (104, 130), (0.18, 0.70)),
 ]

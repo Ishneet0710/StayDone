@@ -6,7 +6,7 @@ setup(7.0)
 d = json.load(open("/mnt/nas/ishneet/qplan/paper/latex/figures/data/q1_test.json"))
 fig, axs = plt.subplots(1, 2, figsize=(COL, 1.55), sharey=False)
 fig.subplots_adjust(left=0.1, right=0.98, bottom=0.2, top=0.86, wspace=0.28)
-for ax, (pol, name, yl) in zip(axs, (("fastwam", "FastWAM", (0, 70)), ("pi05", "π$_{\\mathbf{0.5}}$", (0, 95)))):
+for ax, (pol, name, yl) in zip(axs, (("fastwam", "Fast-WAM", (0, 70)), ("pi05", "π$_{\\mathbf{0.5}}$", (0, 95)))):
     t = np.arange(1, 701); by = np.array(d[pol]["by"]); at = np.array(d[pol]["at"])
     ax.fill_between(t, at, by, color=ACCENT_L, lw=0)
     ax.plot(t, by, color=G3, lw=1.3); ax.plot(t, at, color=BRAND, lw=1.4)

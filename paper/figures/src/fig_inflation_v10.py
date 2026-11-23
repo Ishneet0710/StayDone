@@ -6,8 +6,8 @@ import numpy as np
 from style3 import *
 setup(7.0)
 R = [("Video length only", 0.997, 0.500, G3), ("Robometer-4B", 0.920, 0.753, G3), ("TOPReward-32B", None, 0.906, G3),
-     ("Cut-label head, FastWAM", 0.977, 0.745, G3), ("Cut-label head, π$_{0.5}$", 0.972, 0.783, G3),
-     ("StayDone head, FastWAM", 0.951, 0.942, BRAND), ("StayDone head, π$_{0.5}$", 0.872, 0.878, BRAND)]
+     ("Cut-label verifier, Fast-WAM", 0.977, 0.745, G3), ("Cut-label verifier, π$_{0.5}$", 0.972, 0.783, G3),
+     ("StayDone, Fast-WAM", 0.951, 0.942, BRAND), ("StayDone, π$_{0.5}$", 0.872, 0.878, BRAND)]
 fig = plt.figure(figsize=(COL, 2.25)); ax = fig.add_axes([0.37, 0.12, 0.6, 0.78])
 y = np.arange(len(R))[::-1] * 1.0; h = 0.36
 for yi, (name, cut, full, c) in zip(y, R):

@@ -28,7 +28,7 @@
   \vspace{-2mm}
   \setcounter{figure}{0}\refstepcounter{figure}\label{fig:teaser}
   {\footnotesize Fig.~\thefigure.\enspace
-  \textbf{Success is a state, not an event.} A LIBERO-style harness scores \pif{} a success when the flag first fires, but without that stop the policy keeps acting and knocks the moka pot off the stove. \ours{} stops while the pot is on the stove and checks the state it leaves behind, keeping the attempt or retrying.\par}
+  \textbf{Success is a state, not an event.} A LIBERO-style harness scores \pif{} a success when the flag first fires, but without that stop the policy keeps acting and knocks the moka pot off the stove. \ours{} stops while the pot is on the stove and scores the stop frame to accept the attempt or retry.\par}
   \vspace{3mm}}
 \makeatother
 
@@ -44,30 +44,28 @@
 \maketitle
 
 \begin{abstract}
-Standard LIBERO-style evaluation loops end each episode the instant the simulator's success predicate first becomes true. Prior work calls this practice \emph{oracle termination}, and most VLA evaluations use it silently. These loops test whether a policy reaches the goal, not whether it leaves the task complete. When execution continues on LIBERO-Plus, FastWAM and \pif{} reach the goal in 56.3\% and 82.6\% of test attempts. The goal still holds after the robot stops in only 49.0\% and 71.0\%. We present \ours{}, a completion verifier built on two complementary mechanisms. A current-state verifier is trained on rollouts that continue past success, with a label every ten steps for whether the goal holds now. It therefore sees both settled successes and undone ones, which a recording cut at first success never shows. A stop-and-accept controller uses the verifier to stop the policy and then to keep the attempt or reset and retry, so that the robot returns an attempt whose goal still holds. We measure persistent success: the goal must still hold at the end of a 100-step hold after the robot stops. On 350 test instances, \ours{} reaches 57.7\% and 82.0\%, compared with 51.3\% and 78.3\% for a per-task timer with a reward-model judge under the same retry budget, while taking fewer policy steps. With the stop time fixed, the same verifier trained on recordings cut at first success keeps 3.5 and 2.6 points fewer tasks complete.
+A deployed robot must know when a task is done, and leave it done. Standard LIBERO-style evaluation loops end each episode the instant the simulator's success predicate first becomes true, a practice known as oracle termination. These loops test whether a policy reaches the goal, not whether it leaves the task complete. Without that stop, the world--action model Fast-WAM and the vision-language-action model \pif{} reach the goal on LIBERO-Plus and then undo it. We present \ours{}, a completion verifier trained on rollouts that continue past first success, labelling each check by whether the goal holds then. Without any success flag, a controller uses the verifier to stop the policy and then to accept the attempt or reset and retry. Measured as persistent success after the robot stops and holds still, \ours{} improves over a per-task timer with a zero-shot Robometer judge under the same retry budget, from 51.3\% to 57.7\% on Fast-WAM and from 78.3\% to 82.0\% on \pif{}, in fewer policy steps. At the same stop time, training the same verifier on recordings cut at first success reduces persistent success for both policies. These results suggest that success detectors should be trained and tested beyond first success.
 \end{abstract}
 
 \section{Introduction}
 
-When we put a cup on a shelf, we know when we are done: we let go, step back, and the cup is still there. Knowing that a task is finished, and that it stays finished once we stop, is so natural that we rarely notice it. A deployed robot must make the same judgement for itself, because only a task that still holds after the robot stops is of use to the next skill or to the person who asked for it.
+A deployed robot must know when a task is done, and leave it done. A policy can place a moka pot on a stove and knock it off with its next movement (Fig.~\ref{fig:teaser}). The next skill depends on where the pot is when the robot stops, not on whether it reached the stove earlier.
 
-Vision-language-action (VLA) models~\cite{pi05} and world--action models~\cite{fastwam} have greatly advanced general manipulation. Benchmarks such as LIBERO~\cite{libero} and LIBERO-Plus~\cite{liberoplus} measure this progress at scale. However, standard LIBERO-style evaluation loops end each episode the instant a predicate on the simulator state first becomes true. The loops of OpenVLA, OpenVLA-OFT and openpi all break on the success flag~\cite{liberocode,openvlacode,oftcode,openpicode}. Prior work calls this \emph{oracle termination}~\cite{cap,reinforcegen}, and most VLA evaluations use it silently. Code as Policies already observed that CLIPort does not know when to stop. Without the oracle stop, its success falls from 88\% to 44\% on pick-and-place and from 98\% to 4\% on block stacking~\cite{cap}. These loops test whether a policy reaches the goal, not whether it leaves the task complete. When execution continues, both FastWAM and \pif{} sometimes undo a goal they have reached (Fig.~\ref{fig:teaser}).
+LIBERO~\cite{libero} and LIBERO-Plus~\cite{liberoplus} are widely used to evaluate vision-language-action (VLA) models~\cite{pi05} and world--action models (WAMs), which learn to predict future observations together with actions~\cite{fastwam}. Their standard evaluation loops end each episode the instant the simulator's success predicate first becomes true. The LIBERO scripts of OpenVLA, OpenVLA-OFT and openpi all break on the success flag~\cite{liberocode,openvlacode,oftcode,openpicode}, a practice prior work calls \emph{oracle termination}~\cite{cap,reinforcegen}. These loops test whether a policy reaches the goal, not whether it leaves the task complete. Without the flag, Fast-WAM and \pif{} reach the goal and then undo it, losing 7.3 and 11.6 points of success on LIBERO-Plus (Sec.~\ref{sec:results}).
 
-The obvious replacement for the flag is a timer. A per-task timer fitted on the policy's own rollouts decides when to look. It cannot tell which attempt worked, since it stops a finished attempt and a failed one at the same deadline. A reward model can judge the attempt instead. TOPReward reads this judgement from a pretrained video-language model without any reward-model training~\cite{topreward}. Other reward and progress models~\cite{gvl,robometer,vlac,sarm} and learned success classifiers~\cite{hilserl,autoeval,siefm} are trained or evaluated on demonstrations and recordings that end at success. A recording cut at first success contains no examples from the same attempt after the goal is lost. This paper therefore asks: \emph{can a robot verify, without the simulator's flag, that the state it leaves behind is done?}
+The obvious replacement for the flag is a per-task timer fitted on the policy's own rollouts. A per-task timer already provides a competitive stopping time, but it stops a finished attempt and a failed one at the same deadline, so it cannot tell which attempt worked. Keeping that timer fixed and replacing a zero-shot Robometer judge~\cite{robometer} with our verifier raises persistent success by 5.0 and 2.9 points; replacing the timer as well adds only 1.4 and 0.8. A benchmark checker that requires persistence~\cite{phantom} scores the policy more faithfully, but it still gives the robot no way to judge its own attempt. Retraining each policy to stop and hold after success would require new demonstrations for every policy, so we keep the policies fixed. Reward and progress models~\cite{gvl,robometer,vlac,sarm} and learned success classifiers~\cite{hilserl,autoeval,siefm} can supply the missing judgement, but they are trained or evaluated on demonstrations and recordings that end at success. A recording cut at first success contains no examples from the same attempt after the goal is lost. This paper therefore asks: \emph{what must a verifier see during training to tell, with no flag at deployment, whether the state a robot leaves behind still satisfies the task?}
 
-Consider \pif{} turning on a stove and placing a moka pot on it (Fig.~\ref{fig:teaser}). The flag fires as the pot lands on the stove, and the benchmark ends the episode and counts a success. Without the flag, the policy keeps moving, its gripper catches the pot, and the pot is knocked off the stove. The robot instead needs to know whether the pot is on the stove \emph{now}, so that it stops while it is, and whether it is still there when the attempt ends, so that it can try again if not.
+Our key insight is that first-success recordings omit the states that distinguish a goal that remains satisfied from one that is later lost. \ours{} (Fig.~\ref{fig:method}) therefore continues every training rollout past first success and labels each check with whether the goal holds at that step. At deployment, a controller uses the resulting verifier for two decisions: it stops the policy, and it scores the stop frame to accept the attempt or reset and retry. We evaluate \ours{} with Fast-WAM~\cite{fastwam} and \pif{}~\cite{pi05} on LIBERO-Plus and measure persistent success, the goal holding at the end of a 100-step hold after the robot stops. Under the same retry budget, \ours{} raises persistent success over a per-task timer with zero-shot Robometer from 51.3\% to 57.7\% on Fast-WAM and from 78.3\% to 82.0\% on \pif{}, in fewer policy steps. At the same stop, training the same verifier on recordings cut at first success lowers persistent success by 3.5 and 2.6 points. A verifier trained on only 270 continued rollouts still beats the cut-label verifier trained on all 1,059, so the gain is not just more frames. These results suggest two changes. Benchmark designers should report both first success and success after stopping. Above all, builders of success verifiers should continue their rollouts and label whether the goal holds at each check.
 
-Our key insight is that a recording cut at success shows a judge neither a finished, settled scene nor an undone one. Continuing the rollout past first success supplies both, labelled with whether the goal holds now. To use it, we propose \ours{} (Fig.~\ref{fig:method}), built on two mechanisms. A \textbf{current-state verifier}, a light head on a frozen image encoder, is trained on these continued rollouts. A \textbf{stop-and-accept controller} stops the policy once the verifier is confident on several consecutive checks. It then keeps the attempt or resets the scene and tries again. We evaluate \ours{} with FastWAM~\cite{fastwam} and \pif{}~\cite{pi05} on LIBERO-Plus. The metric is persistent success, the goal holding at the end of a 100-step hold after the robot stops. On the test set, \ours{} reaches 57.7\% and 82.0\%, compared with 51.3\% and 78.3\% for a per-task timer with a reward-model judge. Most of its gain comes from deciding whether to keep an attempt rather than when to stop. With the stop time fixed, the same verifier trained on recordings cut at first success keeps 3.5 and 2.6 points fewer tasks complete.
-
-Our contributions are threefold. First, we measure what oracle termination hides for today's VLAs and world--action models: without it, FastWAM and \pif{} lose 7.3 and 11.6 points of success on LIBERO-Plus. Second, we propose \ours{}, a recipe that labels continued rollouts with whether the goal holds now and trains a current-state verifier on them. Third, we show that \ours{} outperforms timers and zero-shot reward and vision-language judges. It improves 13 of 14 policy--perturbation comparisons against a per-task timer with a Robometer judge. With the stop time fixed, its gain comes from the continued-rollout labels, which let the judge keep settled successes and reject undone ones.
+Our contributions are threefold. First, we diagnose oracle termination: without the flag, Fast-WAM and \pif{} reach the goal and then undo it, losing 7.3 and 11.6 points on LIBERO-Plus. Second, we present \ours{}, a completion verifier trained on rollouts that continue past first success, with a controller that uses it to stop and to accept or retry without any success flag. Third, we show that the continued-rollout labels produce the gain: at a fixed stop, they help Fast-WAM's verifier accept settled successes, and \pif{}'s verifier also reject attempts that have already lost the goal.
 
 \section{Related Work}
 
 \textbf{Benchmark success checks.} A first group of works questions whether first success is the right measure. SPECOLA checks temporal specifications and finds that OpenVLA-OFT holds the goal for one second in only 16 of 47 successful two-mug rollouts~\cite{specola}. Concurrent with our work, Phantom Success audits hand-written checkers on RoboTwin and RoboCasa with continued execution and repairs them by requiring persistence~\cite{phantom}. vla-eval notes that stopping on SimplerEnv's flag inflates scores~\cite{vlaeval}. ManiSkill3 and ManiSkill-HAB log success once and at the end~\cite{maniskill3,mshab}, and OpenRUA keeps success once recorded on LIBERO-PRO~\cite{openrua}. Recent evaluations also find that benchmark scores overestimate real-world readiness and that VLM-based success estimators judge rollouts unreliably~\cite{commonsense,robocolosseum}. These works test whether a benchmark's success flag persists. They audit or repair the checker, however, so the robot is still left without a way to judge its own attempt. Teaching VLAs to Stop Safely halts prohibited tasks rather than completed ones~\cite{stopsafely}.
 
-\textbf{Learned termination.} Code as Policies reports CLIPort with and without oracle termination~\cite{cap}. ReinforceGen learns a termination predictor for each skill stage and treats oracle termination as an upper bound~\cite{reinforcegen}. RMBench replaces its learned subtask-end classifier with ground-truth termination, which raises success from 28.5\% to 45.3\%, and names robust termination detection its most consequential direction~\cite{rmbench}. SeqVLA adds a subtask-completion head to $\pi_0$~\cite{seqvla}. These methods stop a skill or subtask, or treat the oracle as an upper bound. They do not train the judge on states after success or test whether the stopped state still holds.
+\textbf{Learned termination.} Code as Policies reports that CLIPort does not know when to stop: without oracle termination its success falls from 88\% to 44\% on pick-and-place and from 98\% to 4\% on block stacking~\cite{cap}. ReinforceGen learns a termination predictor for each skill stage and treats oracle termination as an upper bound~\cite{reinforcegen}. RMBench replaces its learned subtask-end classifier with ground-truth termination, which raises success from 28.5\% to 45.3\%, and names robust termination detection its most consequential direction~\cite{rmbench}. SeqVLA adds a subtask-completion head to $\pi_0$~\cite{seqvla}. These methods stop a skill or subtask, or treat the oracle as an upper bound. They do not train the verifier on states after success or test whether the stopped state still holds.
 
-\textbf{Success detection and rewards.} A first group trains success classifiers that serve as rewards, judges and terminators~\cite{hilserl,du2023,autoeval,siefm}, while RT-1 emits a terminate action from the policy itself~\cite{rt1}. AHA fine-tunes a VLM to detect and explain failures generated by perturbing successful demonstrations~\cite{aha}. Manipulate-Anything verifies each sub-task with a VLM and retries on failure~\cite{manipanything}. Both judge whether a step succeeded, not whether a goal reached earlier still holds when the robot stops. ReViP studies false completions, where a VLA proceeds despite visible failures, on a LIBERO-based benchmark~\cite{revip}. It changes the policy rather than verifying the state the robot leaves behind. A second group learns progress and reward models~\cite{gvl,robometer,roboreward,sarm,sarm2,vlac,rewind,grana}. TOPReward reads a pretrained video-language model's token probabilities as a zero-shot reward and supports success detection~\cite{topreward}. These models are evaluated by progress error or episode labels rather than at the decisions a robot must take after the goal. A third group monitors execution at runtime~\cite{sentinel,faildetect}, including SAFE's multitask failure detector for VLAs~\cite{safe}, but it predicts failure rather than whether the task is done now. RoboMonkey verifies sampled actions~\cite{robomonkey}, whereas we verify whole attempts. \ours{} trains a current-state success classifier on rollouts that continue past success and uses it to stop and to keep or retry.
+\textbf{Success detection and rewards.} A first group trains success classifiers that serve as rewards, judges and terminators~\cite{hilserl,du2023,autoeval,siefm}, while RT-1 emits a terminate action from the policy itself~\cite{rt1}. AHA fine-tunes a VLM to detect and explain failures generated by perturbing successful demonstrations~\cite{aha}. Manipulate-Anything verifies each sub-task with a VLM and retries on failure~\cite{manipanything}. Both judge whether a step succeeded, not whether a goal reached earlier still holds when the robot stops. ReViP studies false completions, where a VLA proceeds despite visible failures, on a LIBERO-based benchmark~\cite{revip}. It changes the policy rather than verifying the state the robot leaves behind. A second group learns progress and reward models~\cite{gvl,robometer,roboreward,sarm,sarm2,vlac,rewind,grana}. TOPReward reads a pretrained video-language model's token probabilities as a zero-shot reward and supports success detection~\cite{topreward}. These models are evaluated by progress error or episode labels rather than at the decisions a robot must take after the goal. A third group monitors execution at runtime~\cite{sentinel,faildetect}, including SAFE's multitask failure detector for VLAs~\cite{safe}, but it predicts failure rather than whether the task is done now. RoboMonkey verifies sampled actions~\cite{robomonkey}, whereas we verify whole attempts. \ours{} trains a current-state success classifier on rollouts that continue past success and uses it to stop and to accept or retry.
 
 \section{\ours{}}
 \label{sec:method}
@@ -75,38 +73,39 @@ Our contributions are threefold. First, we measure what oracle termination hides
 \begin{figure*}[t]
 \centering
 \includegraphics[width=\textwidth]{figures/ai_layout/fig2_v2.png}
-\caption{\textbf{Overview of \ours{}.} Training rollouts continue past first success, and every check is labelled with whether the task is done now, so the verifier sees the settled and undone scenes that a recording cut at success never shows. At deployment no success flag is used: a frozen image encoder and a trained head score the current frame every 10 steps, and the controller stops after $k$ confident checks in a row, then keeps the attempt or resets and retries.}
+\caption{\textbf{Overview of \ours{}.} Training rollouts continue past first success, and every check is labelled with whether the goal holds at that step. ``Not yet reached'' and ``lost after success'' are the same negative label, so the verifier sees the settled and undone scenes that a recording cut at success never shows. At deployment no success flag is used: the verifier scores the current frame every 10 steps, the controller stops after $k$ confident checks in a row, and the score on the stop frame decides whether to accept the attempt or reset and retry.}
 \label{fig:method}
 \end{figure*}
 
-\ours{} separates completion verification into judging the current state and acting on that judgement (Fig.~\ref{fig:method}). A current-state verifier predicts whether the goal holds in the current frame, and a stop-and-accept controller uses this prediction to end an attempt and to decide whether to keep it.
+\ours{} trains one verifier and uses it for two decisions (Fig.~\ref{fig:method}). The verifier predicts whether the goal holds in the current frame, and the controller uses this prediction to stop an attempt and to decide whether to accept it.
 
 \subsection{Current-State Verifier}
 
 The verifier estimates $P(\text{done now}\mid\text{frame})$. A frozen DINOv2-B/14 encoder~\cite{dinov2} embeds the current agent-view and wrist images, each as its class token and $4{\times}4$ pooled patch tokens. An attention-pooling layer whose query is indexed by the task, followed by an MLP, produces the logit. The verifier sees only the current frame, since the decision concerns the state now.
 
-\textbf{Training on continued rollouts.} Every training rollout runs for 700 steps whatever happens. Every check, taken every $C{=}10$ steps, is labelled with whether the success predicate holds at that step. The verifier therefore sees states before success, at success, after success and after an undo. It learns that a task is done only while it still holds. A recording cut at first success would instead always end on its success frame. A model trained on it learns that the last frame of a successful episode is a success and never sees a task that was undone. We use 1,059 training rollouts per policy and train with binary cross-entropy.
+\textbf{Training on continued rollouts.} Every training rollout runs for 700 steps regardless of outcome. Every check, taken every $C{=}10$ steps, is labelled with whether the success predicate holds at that step. The verifier therefore sees states before success, at success, after success and after an undo, and learns that a task is done only while it still holds. A recording cut at first success would instead always end on its success frame, so a verifier trained on it never sees a task that was undone. We use 1,059 training rollouts per policy and train with binary cross-entropy.
 
 \subsection{Stop-and-Accept Controller}
 
 \textbf{Stop.} The controller stops the policy when the verifier's logit exceeds a threshold on $k$ consecutive checks, and otherwise at the benchmark's 520-step limit. Since false confident checks mostly occur alone, requiring $k{=}4$ consecutive checks removes them at a small cost in reaction time.
 
-\textbf{Keep or retry.} After the stop, the controller keeps the attempt if the verifier's score on the stop frame exceeds a second threshold. Otherwise it resets the scene and runs a new attempt, up to three, and returns the third attempt as is. Because the score judges the state the attempt ends in, an attempt that reached the goal and then undid it is rejected like any other failure.
+\textbf{Accept or retry.} After the stop, the controller accepts the attempt if the verifier's score on the stop frame exceeds a second threshold. Otherwise it resets the scene and runs a new attempt, up to three, and returns the third attempt as is. Because the score judges the state the attempt stops in, an attempt that reached the goal and then undid it is rejected like any other failure.
 
 \section{Experiments}
 
-We evaluate \ours{} in simulation to answer three questions:
+We evaluate \ours{} in simulation to answer four questions:
 \begin{itemize}
 \item \textbf{Q1:} Do policies keep the goal after they reach it?
 \item \textbf{Q2:} How does \ours{} compare with flag-free controllers?
 \item \textbf{Q3:} Where does the gain of \ours{} come from?
+\item \textbf{Q4:} Does the verifier transfer across policies, and how many labels does it need?
 \end{itemize}
 
 \subsection{Experiment Setting}
 
-\textbf{Tasks and evaluation metric.} Table~\ref{tab:diag} measures oracle termination on the four standard LIBERO suites with official prompts. All other experiments use the ten LIBERO-10 tasks~\cite{libero} under the seven perturbation axes of LIBERO-Plus~\cite{liberoplus}. We train on 1,059 rollouts per policy from 353 instances. A validation set of 347 instances serves the label ablations and the hold check. The test set has 350 instances (50 per axis), disjoint from both. On six axes LIBERO-Plus appends the perturbation's file name to the instruction. We remove it, since with it FastWAM's validation success falls from 60.5\% to 39.8\%. Every rollout runs for 700 steps with the success predicate logged at every step, so all controllers are evaluated on the same rollouts. Each instance gets up to three attempts with free resets, and we average over the order in which the three attempts are taken. The metric is \emph{persistent success}. An attempt counts as a success if the goal predicate holds at the end of a 100-step hold after the robot stops, with zero motion and the gripper at its last command.
+\textbf{Tasks and evaluation metric.} Table~\ref{tab:diag} measures oracle termination on the four standard LIBERO suites with official prompts. All other experiments use the ten LIBERO-10 tasks~\cite{libero} under the seven perturbation axes of LIBERO-Plus~\cite{liberoplus}. We train on 1,059 rollouts per policy from 353 instances. A validation set of 347 instances serves the label ablations and the hold check. The test set has 350 instances (50 per axis), disjoint from both. On six axes LIBERO-Plus appends the perturbation's file name to the instruction. We remove it, since with it Fast-WAM's validation success falls from 60.5\% to 39.8\%. Every rollout runs for 700 steps with the success predicate logged at every step, so all controllers are evaluated on the same rollouts. Each instance gets up to three attempts with free resets, and we average over the order in which the three attempts are taken. The metric is \emph{persistent success}. An attempt counts as a success if the goal predicate holds at the end of a 100-step hold after the robot stops, with zero motion and the gripper at its last command.
 
-\textbf{Policies and baselines.} We evaluate FastWAM~\cite{fastwam} and \pif{}~\cite{pi05}, a world--action model and a VLA. Baselines come from three families. \emph{Timers and heuristics}: the benchmark's 520-step limit, a global horizon, a gripper-open-and-still rule, and a per-task timer that stops each task at a time fitted on the policy's own training rollouts. \emph{Zero-shot judges}: TOPReward-32B~\cite{topreward}, which reads a pretrained video-language model's probability that the instructed task is complete, Robometer-4B~\cite{robometer}, RoboReward-4B~\cite{roboreward}, a last-image Qwen3-VL-32B judge and GVL~\cite{gvl} on Qwen3-VL-8B. A \emph{label-matched} judge: a logistic model on Robometer's scores, time and task, trained on the same rollouts and labels as \ours{}. All thresholds are fitted on training rollouts only and fixed before evaluation on the test set.
+\textbf{Policies and baselines.} We evaluate Fast-WAM~\cite{fastwam} and \pif{}~\cite{pi05}, a world--action model and a VLA. Baselines come from three families. \emph{Timers and heuristics}: the benchmark's 520-step limit, a global horizon, a gripper-open-and-still rule, and a per-task timer that stops each task at a time fitted on the policy's own training rollouts. \emph{Zero-shot judges}: TOPReward-32B~\cite{topreward}, which reads a pretrained video-language model's probability that the instructed task is complete, Robometer-4B~\cite{robometer}, RoboReward-4B~\cite{roboreward}, a last-image Qwen3-VL-32B judge and GVL~\cite{gvl} on Qwen3-VL-8B. A \emph{label-matched} judge: a logistic model on Robometer's scores, time and task, trained on the same rollouts and labels as \ours{}. All thresholds are fitted on training rollouts only and fixed before evaluation on the test set.
 
 \begin{table*}[t]
 \centering
@@ -120,7 +119,7 @@ We evaluate \ours{} in simulation to answer three questions:
 \cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-13}\cmidrule(l){14-16}
  & Flag & No flag & $\Delta$ & Flag & No flag & $\Delta$ & Flag & No flag & $\Delta$ & Flag & No flag & $\Delta$ & Flag & No flag & $\Delta$ \\
 \midrule
-FastWAM~\cite{fastwam} & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] \\
+Fast-WAM~\cite{fastwam} & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] \\
 \pif{}~\cite{pi05} & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] \\
 {[policy 3]} & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] \\
 {[policy 4]} & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] \\
@@ -129,6 +128,7 @@ FastWAM~\cite{fastwam} & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] &
 \end{table*}
 
 \subsection{Results}
+\label{sec:results}
 
 \begin{figure}[t]
 \centering
@@ -139,13 +139,13 @@ FastWAM~\cite{fastwam} & [--] & [--] & [--] & [--] & [--] & [--] & [--] & [--] &
 
 \begin{table}[t]
 \centering
-\caption{Reaching and keeping the goal on the LIBERO-Plus test set (1,050 attempts per policy, \%). Bottom: validation attempts stopped by \ours{} while successful that continued policy motion would later undo, replayed to the stop.}
+\caption{Reaching and keeping the goal on the LIBERO-Plus test set (1,050 attempts per policy, \%). Bottom: validation attempts that \ours{} stopped while the goal held, but that the policy would have undone if it had continued. Each is replayed to the stop and then either held still or continued.}
 \label{tab:q1}
 \footnotesize
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}lcc@{}}
 \toprule
- & FastWAM & \pif{} \\
+ & Fast-WAM & \pif{} \\
 \midrule
 Reached the goal by step 520 (flag) & 56.3 & 82.6 \\
 Persistent success, no flag & 49.0 & 71.0 \\
@@ -154,13 +154,13 @@ Held the goal for 50 steps by step 700 & 57.0 & 79.7 \\
 Successes never held for 10 steps & 0.5 & 0.1 \\
 Held for 25 steps, then lost by step 700 & 11.4 & 11.9 \\
 \midrule
-Held still 100 steps: goal still holds & 28/30 & 30/31 \\
+Held still for 100 steps: goal holds & 28/30 & 30/31 \\
 Policy continued: median object displacement & 4.0\,cm & 9.9\,cm \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\textbf{Undo after first success (Q1).} Fig.~\ref{fig:q1} compares how often each policy has reached the goal by step $t$ with how often the goal holds at step $t$. At the 520-step limit, FastWAM has reached the goal in 56.3\% of test attempts but keeps it in only 49.0\% after the robot stops. For \pif{}, the two rates are 82.6\% and 71.0\% (Table~\ref{tab:q1}). This loss is not noise in the success predicate. In about 11\% of attempts for both policies, the goal holds for at least 25 steps before it is lost. The LIBERO demonstrations both policies were trained on end about ten control steps after the task first succeeds. The no-noop training sets also remove every no-op action, so the policies never see what to do once a task is done. For \pif{} the undo is concentrated in two tasks, placing the book in the caddy and placing the mug and the pudding. They account for 100 of its 120 undone test attempts, while FastWAM's undo is spread across tasks (Fig.~\ref{fig:qual} and Supplement). Stopping keeps the goal. We replay validation attempts that \ours{} stopped while successful and that the policy would later have undone, and hold the arm still. The goal still holds in 28 of 30 such FastWAM attempts and 30 of 31 \pif{} attempts.
+\textbf{Undo after first success (Q1).} Fig.~\ref{fig:q1} compares how often each policy has reached the goal by step $t$ with how often the goal holds at step $t$. By the 520-step limit, Fast-WAM has reached the goal in 56.3\% of test attempts, but the goal holds after the robot stops in only 49.0\%. For \pif{}, the two rates are 82.6\% and 71.0\% (Table~\ref{tab:q1}). In about 11\% of attempts for each policy, the goal holds for at least 25 steps before it is lost. The LIBERO demonstrations both policies were trained on end about ten control steps after the task first succeeds, and the no-noop training sets contain no no-op actions. For \pif{} the undo is concentrated in two tasks, placing the book in the caddy and placing the mug and the pudding. They account for 100 of its 120 undone test attempts, while Fast-WAM's undo is spread across tasks (Fig.~\ref{fig:qual} and Table~\ref{tab:undo}). Stopping keeps the goal in place. We replay validation attempts that \ours{} stopped while the goal held and that the policy would later have undone, and hold the arm still. The goal still holds in 28 of 30 such Fast-WAM attempts and 30 of 31 \pif{} attempts.
 
 \begin{table*}[t]
 \centering
@@ -170,7 +170,7 @@ Policy continued: median object displacement & 4.0\,cm & 9.9\,cm \\
 \setlength{\tabcolsep}{6pt}
 \begin{tabular}{@{}lcccc@{\hspace{14pt}}cccc@{}}
 \toprule
-\multirow{2}{*}{Perturbation} & \multicolumn{4}{c}{FastWAM (WAM)} & \multicolumn{4}{c}{\pif{} (VLA)} \\
+\multirow{2}{*}{Perturbation} & \multicolumn{4}{c}{Fast-WAM (WAM)} & \multicolumn{4}{c}{\pif{} (VLA)} \\
 \cmidrule(lr){2-5}\cmidrule(l){6-9}
  & Base & Timer + Robometer & \ours{} & $\Delta$ & Base & Timer + Robometer & \ours{} & $\Delta$ \\
 \midrule
@@ -196,13 +196,13 @@ Language Instructions & 41.3 & 41.7 & \textbf{48.7} & \up{7.0} & 76.7 & 86.3 & \
 
 \begin{table}[t]
 \centering
-\caption{Same timer, different judge. The per-task timer stops every attempt, and only the judge that keeps the attempt or retries changes. Persistent success (\%) on the 350 test instances. All verifier rows share the architecture, folds and threshold rule. TOPReward on the test set: [TOPREWARD-FRESH].}
+\caption{Persistent success (\%) at a fixed per-task stop on the test set. Only the acceptance judge changes. All verifier rows share the architecture, folds and threshold rule. TOPReward on the test set: [TOPREWARD-FRESH].}
 \label{tab:judge}
 \footnotesize
 \setlength{\tabcolsep}{6pt}
 \begin{tabular}{@{}lcc@{}}
 \toprule
-Judge at the timer's stop & FastWAM & \pif{} \\
+Judge at the timer's stop & Fast-WAM & \pif{} \\
 \midrule
 \textbf{\ours{}: continued rollouts, DINOv2} & \textbf{56.3} & \textbf{81.2} \\
 \midrule
@@ -210,11 +210,11 @@ Judge at the timer's stop & FastWAM & \pif{} \\
 Recordings cut at first success & 52.8 & 78.6 \\
 Final frame of each continued rollout & 54.0 & 78.0 \\
 \multicolumn{3}{@{}l}{\emph{Input}} \\
-Time only (keep every attempt) & 49.5 & 75.6 \\
+No judge (accept first attempt) & 49.5 & 75.6 \\
 Robot state & 53.8 & 78.9 \\
 Image, SigLIP-2 & 55.0 & 80.1 \\
 \multicolumn{3}{@{}l}{\emph{Training policy}} \\
-Head trained on the other policy & 54.8 & 79.9 \\
+Verifier trained on the other policy & 54.8 & 79.9 \\
 \midrule
 \multicolumn{3}{@{}l}{\emph{Alternative judges}} \\
 Robometer-4B, zero-shot & 51.3 & 78.3 \\
@@ -226,16 +226,16 @@ Robometer + time + task, our labels & 52.5 & 77.7 \\
 
 \begin{table}[t]
 \centering
-\caption{What the judge keeps, by the history of the attempt at the timer's stop (test set, 1,050 timer attempts per policy). Keep rate (\%) for judges trained on continued rollouts (\ours{}) and on recordings cut at first success. Only attempts whose goal holds after the hold should be kept. Counts of attempts per history in parentheses.}
+\caption{What the verifier accepts, by the history of the attempt at the timer's stop (test set, 1,050 timer attempts per policy). Accept rate (\%) for verifiers trained on continued rollouts (\ours{}) and on recordings cut at first success. Only attempts whose goal holds after the hold should be accepted. Counts of attempts per history in parentheses.}
 \label{tab:hist}
 \footnotesize
 \setlength{\tabcolsep}{3pt}
 \begin{tabular}{@{}lcccc@{}}
 \toprule
  & Never & Lost by & Lost in & Goal \\
-Judge & reached & the stop & the hold & holds \\
+Verifier & reached & the stop & the hold & holds \\
 \midrule
-\multicolumn{5}{@{}l}{\emph{FastWAM} (472 / 23 / 35 / 520)} \\
+\multicolumn{5}{@{}l}{\emph{Fast-WAM} (472 / 23 / 35 / 520)} \\
 Cut at first success & 8 & 52 & 91 & 44 \\
 \ours{} (continued) & 9 & 61 & 94 & \textbf{94} \\
 \midrule
@@ -246,11 +246,11 @@ Cut at first success & 17 & 67 & 92 & 65 \\
 \end{tabular}
 \end{table}
 
-\textbf{Overall performance (Q2).} On the test set, \ours{} raises persistent success from 49.0\% to 57.7\% for FastWAM and from 71.0\% to 82.0\% for \pif{} (Table~\ref{tab:main}). The per-task timer with a Robometer judge, which has the same three attempts, reaches 51.3\% and 78.3\%. \ours{} also takes fewer policy steps than that baseline: 805 instead of 881 per instance on FastWAM and 501 instead of 710 on \pif{} (Fig.~\ref{fig:arrows}). It stops earlier and retries less often.
+\textbf{Overall performance (Q2).} On the test set, \ours{} raises persistent success from 49.0\% to 57.7\% for Fast-WAM and from 71.0\% to 82.0\% for \pif{} (Table~\ref{tab:main}). The per-task timer with a Robometer judge, which has the same three attempts, reaches 51.3\% and 78.3\%. \ours{} also takes fewer policy steps than that baseline: 805 instead of 881 per instance on Fast-WAM and 501 instead of 710 on \pif{} (Fig.~\ref{fig:arrows}). It stops earlier and retries less often.
 
-\textbf{Per-axis performance (Q2).} \ours{} improves 13 of the 14 policy--perturbation comparisons against the timer with a Robometer judge, with no decrease exceeding 0.7 points. The gains are largest under Camera Viewpoints for FastWAM (+9.0) and Sensor Noise for \pif{} (+9.0). Across tasks, the largest FastWAM gains come from putting the bowl in the drawer and closing it (+17.8) and putting the mug in the microwave and closing it (+15.6). The only loss larger than one point is $-$2.9 on a \pif{} basket task. The gain does not depend on the two tasks that dominate \pif{}'s undo: without them it is +6.6 and +3.1 points.
+\textbf{Per-axis performance (Q2).} \ours{} has higher persistent success than the timer with a Robometer judge in 13 of the 14 policy--perturbation comparisons, with no decrease exceeding 0.7 points. The gains are largest under Camera Viewpoints for Fast-WAM (+9.0) and Sensor Noise for \pif{} (+9.0). Across tasks, the largest Fast-WAM gains come from putting the bowl in the drawer and closing it (+17.8) and putting the mug in the microwave and closing it (+15.6). The only loss larger than one point is $-$2.9 on a \pif{} basket task. The gain does not depend on the two tasks that dominate \pif{}'s undo: without them it is +6.6 and +3.1 points.
 
-\textbf{Comparison with zero-shot judges (Q2).} The zero-shot judges add little to the timer. TOPReward-32B is the strongest of them. On the validation set, where it has been scored, it keeps 54.0\% and 72.0\% of tasks complete. That is 3.0 and 4.4 points below the \ours{} verifier, which is trained on continued rollouts of the same policy (Supplement). A last-image Qwen3-VL-32B judge and GVL gain less than two points.
+\textbf{Comparison with zero-shot judges (Q2).} The zero-shot judges add little to the timer. On the validation set, where it has been scored, TOPReward-32B is the strongest of them and reaches 54.0\% and 72.0\% persistent success. That is 3.0 and 4.4 points below the \ours{} verifier, which is trained on continued rollouts of the same policy (Table~\ref{tab:heldout}). A last-image Qwen3-VL-32B judge and GVL gain less than two points.
 
 
 
@@ -263,45 +263,45 @@ Cut at first success & 17 & 67 & 92 & 65 \\
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}llcc@{}}
 \toprule
-Component & Replaced by & FastWAM & \pif{} \\
+Component & Replaced by & Fast-WAM & \pif{} \\
 \midrule
 \multicolumn{2}{@{}l}{\ours{}} & \textbf{57.7} & \textbf{82.0} \\
 DINOv2 encoder & SigLIP-2 & 57.3 & 80.9 \\
 Image & robot state only & 55.1 & 76.1 \\
-\ours{} judge & Robometer-4B & 54.6 & 78.0 \\
-\ours{} stopper & per-task timer & 56.3 & 81.2 \\
-Judge & none (keep the first attempt) & 51.1 & 76.3 \\
+\ours{} accept & Robometer-4B & 54.6 & 78.0 \\
+\ours{} stop & per-task timer & 56.3 & 81.2 \\
+Accept decision & none (accept first attempt) & 51.1 & 76.3 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\textbf{Same timer, different judge (Q3).} To separate judging from stopping, Table~\ref{tab:judge} fixes the stop time at the per-task timer and changes only the judge. The decisive row is the training labels. The same verifier trained on recordings cut at first success keeps 52.8\% and 78.6\% of tasks complete. Trained on continued rollouts, it keeps 56.3\% and 81.2\%. A judge on Robometer's scores, time and task trained on our labels also stays below \ours{}. A head on robot state falls short, because the robot's state does not show whether the objects are still in place, and the encoder matters little. When the \ours{} stopper is used instead of the timer, the label-matched judge ties the full system on \pif{} and trails it by 1.3 points on FastWAM. Its time feature can reveal when \ours{} fired. Refit without time, it falls 1.7 and 3.0 points behind (Supplement).
+\textbf{Same timer, different verifier (Q3).} To separate accepting from stopping, Table~\ref{tab:judge} fixes the stop time at the per-task timer and changes only what decides acceptance. At the same timer stop, changing only the training recordings raises persistent success from 52.8\% to 56.3\% for Fast-WAM and from 78.6\% to 81.2\% for \pif{}. With only 270 continued rollouts, the verifier already reaches 54.8\% and 79.3\%, above the cut-label verifier trained on all 1,059 (Table~\ref{tab:budget}). A Robometer judge with time and task, trained on our labels, also stays below \ours{}. A verifier on robot state falls short, because the robot's state does not show whether the objects are still in place, and the encoder matters little. When the \ours{} stop rule replaces the timer, the label-matched judge ties the full system on \pif{} and trails it by 1.3 points on Fast-WAM. Its time feature can reveal when \ours{} fired, and refit without time it falls 1.7 and 3.0 points behind (Supplement~A).
 
 \begin{figure*}[t]
 \centering
 \includegraphics[width=\textwidth]{figures/fig4_qual.pdf}
-\caption{\textbf{Qualitative rollouts on four test instances.} Left: the \ours{} attempt at approach, when the goal is first reached and at the \ours{} stop. Below, the success predicate of the same attempt if the policy had continued, with the goal holding (blue) and then undone (vermilion). Right: the attempt returned by each controller, after the 100-step hold, with the key object enlarged. Attempt numbers and stop times are given under each frame, so in the book row \ours{} returns its second attempt. One attempt to the step limit and the timer with a Robometer judge return attempts in which the pot was knocked off, the microwave door left open, the pudding pushed from its place and the book pulled out of the caddy. \ours{} returns one whose goal holds.}
+\caption{\textbf{Qualitative rollouts on four test instances.} Left: each rollout at approach, first success and the \ours{} stop. The bar shows whether the goal would hold under continued policy motion. Right: the attempt returned by each controller, after the stationary hold. On the book task, \ours{} rejects its first attempt and returns its second.}
 \label{fig:qual}
 \end{figure*}
 
-\textbf{What continued rollouts teach the judge (Q3).} A recording cut at success shows the judge neither a finished, settled scene nor an undone one. Table~\ref{tab:hist} shows both halves. On FastWAM, the judge trained on cut recordings rejects 292 of the 520 attempts whose goal holds, against 29 for \ours{}. It has never seen a still, finished scene, and almost all of the gain comes from keeping these attempts. On \pif{}, the cut-trained judge keeps 67\% of attempts already lost by the stop and 92\% of those lost during the hold. \ours{} keeps 13\% and 33\%, so a large part of its gain comes from rejecting undone successes. FastWAM's own head rarely rejects its undos, since its training rollouts contain fewer of them.
+\textbf{What continued rollouts teach the verifier (Q3).} First-success recordings omit both settled successes and undone ones. Table~\ref{tab:hist} shows the two halves. On Fast-WAM, the verifier trained on cut recordings rejects 292 of the 520 attempts whose goal holds, against 29 for \ours{}. It has never seen a still, finished scene, and almost all of the gain comes from accepting these attempts. On \pif{}, the cut-label verifier accepts 67\% of attempts already lost by the stop and 92\% of those lost during the hold. \ours{} accepts 13\% and 33\%, so a large part of its gain comes from rejecting undone successes. On Fast-WAM, \ours{} rarely rejects undone attempts, since the policy's training rollouts contain fewer of them.
 
-\textbf{Stopping (Q3).} A per-task timer stops about as well as \ours{}. Used only to stop, \ours{} keeps 51.1\% and 76.3\% of tasks complete, against 49.5\% and 75.6\% for the timer. On the first attempt alone, the timer is ahead on \pif{}. The \ours{} stopper waits for four confident checks, which can miss successes that \pif{} loses within a few checks. Most of the gain of \ours{} therefore comes from the decision a timer cannot make: whether the stopped attempt is complete.
-
-
-\textbf{Failure modes (Q3).} Broken down by failure type (Supplement), the timer with a Robometer judge keeps 30 and 28 failed attempts per 350 instances, against 20 for \ours{}. Most remaining failures are policy failures that no stopper or judge can fix.
+\textbf{Stopping (Q3).} A per-task timer stops about as well as \ours{}. Used only to stop, \ours{} reaches 51.1\% and 76.3\% persistent success, against 49.5\% and 75.6\% for the timer. On the first attempt alone, the timer is ahead on \pif{}. The \ours{} stop rule waits for four confident checks, which can miss successes that \pif{} loses within a few checks. Most of the gain of \ours{} therefore comes from the decision a timer cannot make: whether to accept the stopped attempt.
 
 
-\textbf{Ablations (Q3).} Table~\ref{tab:ablate} removes one component of the full controller at a time. Swapping DINOv2 for SigLIP-2 changes little, so the verifier is not tied to one encoder. Robot state alone cannot see whether the objects are still in place. Replacing the \ours{} judge with Robometer, or removing the judge, costs more than replacing the stopper with the timer, in line with the stopping result above. A verifier trained on final-frame labels only keeps most of the judging gain at the timer (Table~\ref{tab:judge}). It never sees the middle of an episode, however, so its stop rule never fires.
-
-\textbf{Generality and label budget (Q3).} A head trained on the other policy still beats the timer with a Robometer judge at the same stop. It reaches 54.8\% and 79.9\%, against 51.3\% and 78.3\%. It loses 1.5 and 1.3 points against the policy's own head. With fewer labelled rollouts, the head passes zero-shot Robometer at about 10 rollouts per task on FastWAM and about 27 on \pif{} (Supplement).
+\textbf{Failure modes (Q3).} Broken down by failure type (Table~\ref{tab:fail}), the timer with a Robometer judge accepts 30 and 28 failed attempts per 350 instances, against 20 for \ours{}. Most remaining failures are policy failures that no stop rule or verifier can fix.
 
 
-\textbf{Grading on success-terminated recordings.} The same cut flatters detectors. On validation, Robometer-4B separates successful from unsuccessful FastWAM episodes with 0.920 AUROC on recordings that end at first success. On the full rollouts, it reaches only 0.753 (Supplement).
+\textbf{Ablations (Q3).} Table~\ref{tab:ablate} removes one component of the full controller at a time. Swapping DINOv2 for SigLIP-2 changes little, so the verifier is not tied to one encoder. Robot state alone cannot see whether the objects are still in place. Replacing the \ours{} verifier at the accept decision with Robometer, or accepting every first attempt, costs more than replacing the \ours{} stop rule with the timer. A verifier trained on final-frame labels only retains most of the accept gain at the timer (Table~\ref{tab:judge}). It never sees the middle of an episode, however, so its stop rule never fires.
+
+\textbf{Transfer and label budget (Q4).} A verifier trained on the other policy still beats the timer with a Robometer judge at the same stop. It reaches 54.8\% and 79.9\%, against 51.3\% and 78.3\%. It loses 1.5 and 1.3 points against the policy's own verifier. With fewer labelled rollouts, the verifier passes zero-shot Robometer at about 10 rollouts per task on Fast-WAM and about 27 on \pif{} (Table~\ref{tab:budget}).
+
+
+\textbf{Grading on success-terminated recordings.} The same cut flatters detectors. On validation, Robometer-4B separates successful from unsuccessful Fast-WAM episodes with 0.920 AUROC on recordings that end at first success. On the full rollouts, it reaches only 0.753 (Fig.~\ref{fig:inflate}).
 
 \section{Conclusion}
 
-We present \ours{}, which trains a current-state verifier on rollouts that continue past first success. The robot uses it to stop the policy and to keep or retry an attempt without the simulator's flag. Without oracle termination, FastWAM and \pif{} reach the goal and then undo it. \ours{} raises persistent success on LIBERO-Plus to 57.7\% and 82.0\%, against 51.3\% and 78.3\% for a per-task timer with a reward-model judge. Labels from continued rollouts carry most of the gain, because they show the judge both settled successes and undone ones. One limitation of this work is that all results are in simulation on ten known tasks. The verifier is trained per policy from about 1,000 simulator-labelled rollouts and is given the task identity. Furthermore, our evaluation uses free resets, so it does not measure the cost of retrying a task on a physical robot. The label budget suggests that a few tens of labelled rollouts per task suffice.
+We present \ours{}, which trains a completion verifier on rollouts that continue past first success. A controller uses it to stop the policy and to accept or retry an attempt without the simulator's flag. Without oracle termination, Fast-WAM and \pif{} reach the goal and then undo it. \ours{} raises persistent success on LIBERO-Plus to 57.7\% and 82.0\%, against 51.3\% and 78.3\% for a per-task timer with a zero-shot Robometer judge. Labels from continued rollouts carry most of the gain, because they show the verifier both settled successes and undone ones. The labels are cheap: 27 continued rollouts per task already beat the zero-shot judge on both policies. One limitation of this work is that all results are in simulation on ten known tasks, with a verifier trained per policy and given the task identity. Furthermore, our evaluation uses free resets, so it does not measure the cost of retrying a task on a physical robot.
 
 \bibliographystyle{IEEEtran}
 \bibliography{refs}
@@ -312,15 +312,15 @@ We present \ours{}, which trains a current-state verifier on rollouts that conti
 
 \subsection*{A. Implementation Details}
 
-\textbf{Data.} We drew 700 LIBERO-Plus instances in advance (100 per perturbation axis, fixed seed) from its 2,519 LIBERO-10-based instances and split them within each base task into 353 training and 347 validation instances. The 350 test instances (50 per axis) are disjoint from both. Each instance has three attempts per policy (1,059 training, 1,041 validation and 1,050 test rollouts). Every rollout runs for 700 steps without termination, and the success predicate is logged at every step on validation and test rollouts. Training traces come from open-loop replay of the logged actions, which reproduces the logged first-success step and final outcome in all 1,059 rollouts per policy. On six of seven axes LIBERO-Plus appends the perturbation's file name to the instruction, and we strip that suffix. Under the official prompts validation attempt-1 success is 39.8\% for FastWAM (60.5\% with clean prompts) and 83.0\% for \pif{} (84.7\%).
+\textbf{Data.} We drew 700 LIBERO-Plus instances in advance (100 per perturbation axis, fixed seed) from its 2,519 LIBERO-10-based instances and split them within each base task into 353 training and 347 validation instances. The 350 test instances (50 per axis) are disjoint from both. Each instance has three attempts per policy (1,059 training, 1,041 validation and 1,050 test rollouts). Every rollout runs for 700 steps without termination, and the success predicate is logged at every step on validation and test rollouts. Training traces come from open-loop replay of the logged actions, which reproduces the logged first-success step and final outcome in all 1,059 rollouts per policy. On six of seven axes LIBERO-Plus appends the perturbation's file name to the instruction, and we strip that suffix. Under the official prompts validation attempt-1 success is 39.8\% for Fast-WAM (60.5\% with clean prompts) and 83.0\% for \pif{} (84.7\%).
 
-\textbf{Verifier.} A frozen DINOv2-B/14~\cite{dinov2} embeds the agent-view and wrist images (class token plus $4{\times}4$ pooled patches per camera). Attention pooling with a base-task query (no language) and an MLP give the logit for done now. Checks are taken every $C{=}10$ steps. We train with binary cross-entropy (AdamW, 30 epochs) on five instance folds and deploy the mean logit of the five fold heads. Rules were selected on single-fold out-of-fold logits. On test data the fold mean has nearly the same scale as a single head (logit s.d.\ 11.7 against 11.6 to 12.1 on FastWAM). The stop rule with single heads gains +4.29 to +5.14 points on FastWAM and +4.29 to +4.57 on \pif{} over the cap at the stop step. With the mean it gains +4.29 and +4.00.
+\textbf{Verifier.} A frozen DINOv2-B/14~\cite{dinov2} embeds the agent-view and wrist images (class token plus $4{\times}4$ pooled patches per camera). Attention pooling with a base-task query (no language) and an MLP give the logit for done now. Checks are taken every $C{=}10$ steps. We train with binary cross-entropy (AdamW, 30 epochs) on five instance folds and deploy the mean logit of the five fold heads. Rules were selected on single-fold out-of-fold logits. On test data the fold mean has nearly the same scale as a single head (logit s.d.\ 11.7 against 11.6 to 12.1 on Fast-WAM). The stop rule with single heads gains +4.29 to +5.14 points on Fast-WAM and +4.29 to +4.57 on \pif{} over the cap at the stop step. With the mean it gains +4.29 and +4.00.
 
-\textbf{Stop and accept rules.} The stop rule is chosen over $k\in\{1,\dots,4\}$ and a never-stop option, with its threshold, on out-of-fold training rollouts. The objective is the number of episodes that the stop turns from a failure at step 520 into a success at the stop, minus the number it turns the other way. The selected rule is $k{=}4$ for both policies (logit $>5.75$ for FastWAM, $>4.75$ for \pif{}). Every judge, including each baseline, has its own threshold fitted on training rollouts for the stopper it is used with. Results with up to three attempts are averaged over the six orders of the three attempts, so a judge that ignores the outcome gains nothing.
+\textbf{Stop and accept rules.} The stop rule is chosen over $k\in\{1,\dots,4\}$ and a never-stop option, with its threshold, on out-of-fold training rollouts. The objective is the number of episodes that the stop turns from a failure at step 520 into a success at the stop, minus the number it turns the other way. The selected rule is $k{=}4$ for both policies (logit $>5.75$ for Fast-WAM, $>4.75$ for \pif{}). Every judge, including each baseline, has its own threshold fitted on training rollouts for the stop rule it is used with. Results with up to three attempts are averaged over the six orders of the three attempts, so a judge that ignores the outcome gains nothing.
 
-\textbf{Hold.} After the stop, the arm receives zero motion with the gripper at its last command for 100 steps in a replay of the logged actions up to the stop. Of the \ours{}-stopped test attempts that are successful after the hold, 97.6\% (FastWAM) and 99.1\% (\pif{}) are successful at every step of the hold.
+\textbf{Hold.} After the stop, the arm receives zero motion with the gripper at its last command for 100 steps in a replay of the logged actions up to the stop. Of the \ours{}-stopped test attempts that are successful after the hold, 97.6\% (Fast-WAM) and 99.1\% (\pif{}) are successful at every step of the hold.
 
-\textbf{Baselines.} The global horizon is the single stop step selected on training rollouts (480 for FastWAM, 520 for \pif{}). The gripper rule stops when the gripper is open and the arm still. The per-task timer stops each base task at the step selected on the policy's own training rollouts. Robometer-4B~\cite{robometer} is read out as its success probability (succ) or progress (prog), and the readout used with each stopper is selected on training rollouts. TOPReward-32B~\cite{topreward} reads the token probability of a pretrained video-language model, Qwen3-VL-32B, that the instructed task is complete. We use its yes/no probability and its end-minus-start progress $s_\text{top}$. The last-image judge asks Qwen3-VL-32B whether the task is complete in the current agent-view image. GVL~\cite{gvl} uses the shuffled-frame prompt on Qwen3-VL-8B with 20 frames. The label-matched judge is a logistic model on Robometer succ and prog, time and a task one-hot, trained on the same rollouts and continued-rollout labels as \ours{} and cross-fitted on the same folds. At the timer's stop it raises Robometer's accept precision from 0.74 to 0.81 (FastWAM) and from 0.84 to 0.89 (\pif{}), against 0.89 and 0.95 for \ours{}. With the \ours{} stopper it reaches 56.4\% and 82.0\%, tying \ours{} on \pif{}. Its time feature can reveal when \ours{} fired, and refit without time it reaches 56.0\% and 79.0\%, while with the timer it stays 3.8 and 3.6 points below \ours{} (3.8 and 3.7 without time).
+\textbf{Baselines.} The global horizon is the single stop step selected on training rollouts (480 for Fast-WAM, 520 for \pif{}). The gripper rule stops when the gripper is open and the arm still. The per-task timer stops each base task at the step selected on the policy's own training rollouts. Robometer-4B~\cite{robometer} is read out as its success probability (succ) or progress (prog), and the readout used with each stop rule is selected on training rollouts. TOPReward-32B~\cite{topreward} reads the token probability of a pretrained video-language model, Qwen3-VL-32B, that the instructed task is complete. We use its yes/no probability and its end-minus-start progress $s_\text{top}$. The last-image judge asks Qwen3-VL-32B whether the task is complete in the current agent-view image. GVL~\cite{gvl} uses the shuffled-frame prompt on Qwen3-VL-8B with 20 frames. The label-matched judge is a logistic model on Robometer succ and prog, time and a task one-hot, trained on the same rollouts and continued-rollout labels as \ours{} and cross-fitted on the same folds. At the timer's stop it raises Robometer's accept precision from 0.74 to 0.81 (Fast-WAM) and from 0.84 to 0.89 (\pif{}), against 0.89 and 0.95 for \ours{}. With the \ours{} stop rule it reaches 56.4\% and 82.0\%, tying \ours{} on \pif{}. Its time feature can reveal when \ours{} fired, and refit without time it reaches 56.0\% and 79.0\%, while with the timer it stays 3.8 and 3.6 points below \ours{} (3.8 and 3.7 without time).
 
 \subsection*{B. Additional Results}
 
@@ -333,7 +333,7 @@ We present \ours{}, which trains a current-state verifier on rollouts that conti
 \resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}lcc@{}}
 \toprule
- & FastWAM & \pif{} \\
+ & Fast-WAM & \pif{} \\
 \midrule
 Reached the goal by step 520 (terminating harness) & 58.3 & 82.6 \\
 Successful at step 520 (no flag) & 52.1 & 72.2 \\
@@ -342,7 +342,7 @@ Reached the goal by step 700 & 59.3 & 84.1 \\
 Successes that never hold 10 steps & 0.2 & 0.5 \\
 Episodes that hold success 25 steps, then lose it & 8.7 & 11.5 \\
 \midrule
-Held still 100 steps: goal still holds & 28/30 & 30/31 \\
+Held still for 100 steps: goal holds & 28/30 & 30/31 \\
 Policy continued: median object displacement & 4.0\,cm & 9.9\,cm \\
 \bottomrule
 \end{tabular}}
@@ -350,13 +350,13 @@ Policy continued: median object displacement & 4.0\,cm & 9.9\,cm \\
 
 \begin{table}[h]
 \centering
-\caption{Judges on validation instances (347 instances, up to three attempts, judged on the frame at step 700, the same training-side calibration for every judge). Success (\%). TOPReward: the better of its two readouts per policy (yes/no for FastWAM, $s_\text{top}$ for \pif{}). Robometer: the readout selected on training rollouts, as on the test set (prog for FastWAM, succ for \pif{}).}
+\caption{Judges on validation instances (347 instances, up to three attempts, judged on the frame at step 700, the same training-side calibration for every judge). Success (\%). TOPReward: the better of its two readouts per policy (yes/no for Fast-WAM, $s_\text{top}$ for \pif{}). Robometer: the readout selected on training rollouts, as on the test set (prog for Fast-WAM, succ for \pif{}).}
 \label{tab:heldout}
 \footnotesize
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}lcc@{}}
 \toprule
-Judge & FastWAM & \pif{} \\
+Judge & Fast-WAM & \pif{} \\
 \midrule
 One attempt & 50.2 & 69.8 \\
 TOPReward-32B~\cite{topreward} & 54.0 & 72.0 \\
@@ -372,14 +372,14 @@ Any of three attempts (oracle) & 62.8 & 85.6 \\
 
 \begin{table}[h]
 \centering
-\caption{All stopper--judge pairs (test, 350 instances, up to three attempts): persistent success, \% (mean attempts and mean total steps, excluding the hold). The main text uses the bottom-right cell and, as Timer + Robometer, the per-task timer with Robometer's training-selected readout (prog for FastWAM, succ for \pif{}).}
+\caption{All stopper--judge pairs (test, 350 instances, up to three attempts): persistent success, \% (mean attempts and mean total steps, excluding the hold). The main text uses the bottom-right cell and, as Timer + Robometer, the per-task timer with Robometer's training-selected readout (prog for Fast-WAM, succ for \pif{}).}
 \label{tab:grid}
 \resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}lccccc@{}}
 \toprule
 Stopper / judge & None & Robometer succ & Robometer prog & Label-matched & \ours{} \\
 \midrule
-\multicolumn{6}{@{}l}{\emph{FastWAM}} \\
+\multicolumn{6}{@{}l}{\emph{Fast-WAM}} \\
 520-step limit & 49.0 (1.00 / 520) & 51.1 (1.93 / 1002) & 51.3 (1.92 / 996) & 51.4 (2.42 / 1258) & 57.5 (1.96 / 1018) \\
 Per-task timer & 49.5 (1.00 / 434) & 51.3 (2.00 / 870) & 51.3 (2.01 / 881) & 52.5 (2.22 / 978) & 56.3 (1.82 / 801) \\
 \ours{} stop & 51.1 (1.00 / 412) & 54.4 (2.12 / 921) & 54.6 (1.84 / 808) & 56.4 (1.88 / 855) & 57.7 (1.78 / 805) \\
@@ -401,7 +401,7 @@ Per-task timer & 75.6 (1.00 / 431) & 78.3 (1.63 / 710) & 78.2 (1.50 / 656) & 77.
 \resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}lcccc@{\hspace{6pt}}cccc@{}}
 \toprule
- & \multicolumn{4}{c}{FastWAM} & \multicolumn{4}{c}{\pif{}} \\
+ & \multicolumn{4}{c}{Fast-WAM} & \multicolumn{4}{c}{\pif{}} \\
 \cmidrule(lr){2-5}\cmidrule(l){6-9}
 Stopper & Stop & Hold & F$\to$S/S$\to$F & Steps & Stop & Hold & F$\to$S/S$\to$F & Steps \\
 \midrule
@@ -416,18 +416,18 @@ Oracle & 56.6 & 55.7 & -- & -- & 83.1 & 81.4 & -- & -- \\
 \end{tabular}}
 \end{table}
 
-\textbf{Stopping.} Table~\ref{tab:stop} compares stoppers on the first attempt. The last-image Qwen3-VL-32B judge never fires as a stopper. A per-task timer taken from the other policy loses 1.1 and 0.3 points at the stop step. A \ours{} head trained on the other policy still gains 3.1 and 3.7. Giving each episode the \ours{} stop time of another instance of the same task loses 2.7 and 3.4 points: the verifier responds to the episode, not to the time. On test checks, the verifier separates done from not done with 0.990 AUROC on both policies. Within steps 400 to 520 it reaches 0.973 and 0.960, while time alone is at chance there.
+\textbf{Stopping.} Table~\ref{tab:stop} compares stop rules on the first attempt. The last-image Qwen3-VL-32B judge never fires as a stop rule. A per-task timer taken from the other policy loses 1.1 and 0.3 points at the stop step. A \ours{} verifier trained on the other policy still gains 3.1 and 3.7. Giving each episode the \ours{} stop time of another instance of the same task loses 2.7 and 3.4 points: the verifier responds to the episode, not to the time. On test checks, the verifier separates done from not done with 0.990 AUROC on both policies. Within steps 400 to 520 it reaches 0.973 and 0.960, while time alone is at chance there.
 
-\textbf{Labels and inputs.} Table~\ref{tab:labels} gives the label and input variants. Sparse labels, which keep positives at first and final success and negatives before success, in never-successful episodes and at undone final frames, are close to dense labels. A window of past frames does not improve on the current frame. With fewer labelled rollouts (Table~\ref{tab:budget}), the judge at the timer's stop passes zero-shot Robometer at about 10 rollouts per task on FastWAM and about 27 on \pif{}.
+\textbf{Labels and inputs.} Table~\ref{tab:labels} gives the label and input variants. Sparse labels, which keep positives at first and final success and negatives before success, in never-successful episodes and at undone final frames, are close to dense labels. A window of past frames does not improve on the current frame. With fewer labelled rollouts (Table~\ref{tab:budget}), the judge at the timer's stop passes zero-shot Robometer at about 10 rollouts per task on Fast-WAM and about 27 on \pif{}.
 
 \begin{table}[h]
 \centering
-\caption{Label budget. Persistent success (\%) of the per-task timer with a \ours{} judge trained on nested, task-stratified subsets of the training instances (test set). The head, folds and threshold use only the subset.}
+\caption{Label budget. Persistent success (\%) of the per-task timer with a \ours{} verifier trained on nested, task-stratified subsets of the training instances (test set). The verifier, folds and threshold use only the subset.}
 \label{tab:budget}
 \footnotesize
 \begin{tabular}{@{}lcc@{}}
 \toprule
-Labelled training rollouts & FastWAM & \pif{} \\
+Labelled training rollouts & Fast-WAM & \pif{} \\
 \midrule
 51 (about 5 per task) & 50.5 & 77.2 \\
 102 (about 10 per task) & 52.4 & 77.6 \\
@@ -442,7 +442,7 @@ Timer + zero-shot Robometer & 51.3 & 78.3 \\
 
 \begin{table}[h]
 \centering
-\caption{Label and input variants of the \ours{} verifier. Accept: gain over one attempt on validation instances (points, FastWAM and \pif{}), as in Table~\ref{tab:heldout}. AUROC: validation final frames against ever successful. A separately trained re-run of the input variants gives +6.8 and +6.4 for the current frame. $^\ddagger$Its stop rule never fires on test instances.}
+\caption{Label and input variants of the \ours{} verifier. Accept: gain over one attempt on validation instances (points, Fast-WAM and \pif{}), as in Table~\ref{tab:heldout}. AUROC: validation final frames against ever successful. A separately trained re-run of the input variants gives +6.8 and +6.4 for the current frame. $^\ddagger$Its stop rule never fires on test instances.}
 \label{tab:labels}
 \footnotesize
 \setlength{\tabcolsep}{4pt}
@@ -463,18 +463,18 @@ Prefix mean only & +6.4 / +4.4 & -- \\
 \end{tabular}
 \end{table}
 
-\textbf{Success-terminated recordings.} We score the same 1,041 validation FastWAM episodes in two ways (Fig.~\ref{fig:inflate}): as a success-terminating harness records them, cut at the first check at or after first success, and as full 700-step rollouts. Episodes that never succeed are full-length in both. Robometer-4B separates ever-successful from never-successful episodes with 0.920 AUROC on cut recordings and 0.753 on full rollouts (0.825 and 0.725 against success at the end). Length alone separates cut recordings (0.997), but when failures are cut to matched lengths it falls to 0.500, while Robometer still reaches 0.889, so length alone does not account for the gap. A cut recording also ends on a frame selected because success just occurred. A head trained on success-terminated labels falls from 0.977 on cut recordings to 0.745 on full ones for FastWAM, and from 0.972 to 0.783 for \pif{}, while the \ours{} head scores 0.951 and 0.942 for FastWAM and 0.872 and 0.878 for \pif{}. On full rollouts, TOPReward-32B is the strongest zero-shot judge, with 0.906 on FastWAM and 0.719 on \pif{}. Robometer reaches 0.662 on \pif{}, and GVL on Qwen3-VL-8B is at chance (0.49--0.51) on these 700-step videos.
+\textbf{Success-terminated recordings.} We score the same 1,041 validation Fast-WAM episodes in two ways (Fig.~\ref{fig:inflate}): as a success-terminating harness records them, cut at the first check at or after first success, and as full 700-step rollouts. Episodes that never succeed are full-length in both. Robometer-4B separates ever-successful from never-successful episodes with 0.920 AUROC on cut recordings and 0.753 on full rollouts (0.825 and 0.725 against success at the end). Length alone separates cut recordings (0.997), but when failures are cut to matched lengths it falls to 0.500, while Robometer still reaches 0.889, so length alone does not account for the gap. A cut recording also ends on a frame selected because success just occurred. A verifier trained on success-terminated labels falls from 0.977 on cut recordings to 0.745 on full ones for Fast-WAM, and from 0.972 to 0.783 for \pif{}, while the \ours{} verifier scores 0.951 and 0.942 for Fast-WAM and 0.872 and 0.878 for \pif{}. On full rollouts, TOPReward-32B is the strongest zero-shot judge, with 0.906 on Fast-WAM and 0.719 on \pif{}. Robometer reaches 0.662 on \pif{}, and GVL on Qwen3-VL-8B is at chance (0.49--0.51) on these 700-step videos.
 
 \begin{figure}[h]
 \centering
 \includegraphics[width=\columnwidth]{figures/fig3_inflation.pdf}
-\caption{\textbf{Same episodes, two recordings} (validation, all attempts, $n{=}1{,}041$, target: ever successful). Robometer and the success-terminated heads lose 0.17--0.23 AUROC on full rollouts, and the \ours{} heads do not. Length alone separates cut recordings and is at chance on full rollouts.}
+\caption{\textbf{Same episodes, two recordings} (validation, all attempts, $n{=}1{,}041$, target: ever successful). Robometer and the success-terminated heads lose 0.17--0.23 AUROC on full rollouts, and the \ours{} verifiers do not. Length alone separates cut recordings and is at chance on full rollouts.}
 \label{fig:inflate}
 \end{figure}
 
 \begin{table}[h]
 \centering
-\caption{Failure modes on the test set. Instances out of 350, averaged over attempt orders and rounded so that each row sums to 350. A failure is counted, in this order, as policy failure (no attempt reaches the goal by step 520), early stop (the returned attempt stopped before reaching the goal), wrong keep (kept, then failed after the hold) or missed (a failed attempt returned although another attempt reached the goal).}
+\caption{Failure modes on the test set. Instances out of 350, averaged over attempt orders and rounded so that each row sums to 350. A failure is counted, in this order, as policy failure (no attempt reaches the goal by step 520), early stop (the returned attempt stopped before reaching the goal), wrong accept (accepted, then failed after the hold) or missed (a failed attempt returned although another attempt reached the goal).}
 \label{tab:fail}
 \footnotesize
 \setlength{\tabcolsep}{3pt}
@@ -482,9 +482,9 @@ Prefix mean only & +6.4 / +4.4 & -- \\
 \toprule
  & & \multicolumn{4}{c}{Failed instances} \\
 \cmidrule(l){3-6}
-Controller & Success & Policy & Early stop & Wrong keep & Missed \\
+Controller & Success & Policy & Early stop & Wrong acc. & Missed \\
 \midrule
-\multicolumn{6}{@{}l}{\emph{FastWAM}} \\
+\multicolumn{6}{@{}l}{\emph{Fast-WAM}} \\
 One attempt & 171 & 122 & -- & -- & 57 \\
 Timer + Robometer & 179 & 122 & 5 & 30 & 14 \\
 \ours{} & \textbf{202} & 121 & \textbf{2} & \textbf{20} & \textbf{5} \\
@@ -501,22 +501,22 @@ Timer + Robometer & 274 & 37 & 5 & 28 & \textbf{6} \\
 
 \begin{table}[h]
 \centering
-\caption{Per-task undo: episodes / reached success by 520 / undone at 520 / undone at 700. LIBERO-10 tasks: 0 soup + sauce in basket, 1 cream cheese + butter in basket, 2 stove on + moka pot, 3 bowl in drawer, close, 4 two mugs on plates, 5 book in caddy, 6 mug on plate + pudding, 7 soup + cream cheese in basket, 8 both moka pots on stove, 9 mug in microwave, close. FastWAM's validation undo is spread more widely than \pif{}'s (47 of 65 in tasks 1, 2 and 5).}
+\caption{Per-task undo: episodes / reached success by 520 / undone at 520 / undone at 700. LIBERO-10 tasks: 0 soup + sauce in basket, 1 cream cheese + butter in basket, 2 stove on + moka pot, 3 bowl in drawer, close, 4 two mugs on plates, 5 book in caddy, 6 mug on plate + pudding, 7 soup + cream cheese in basket, 8 both moka pots on stove, 9 mug in microwave, close. Fast-WAM's validation undo is spread more widely than \pif{}'s (47 of 65 in tasks 1, 2 and 5).}
 \label{tab:undo}
 \resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}lccccc@{}}
 \toprule
 Task & 0 & 1 & 2 & 3 & 4 \\
 \midrule
-FastWAM validation & 78/52/1/1 & 99/91/16/19 & 111/58/13/15 & 132/76/0/0 & 123/36/3/3 \\
-FastWAM test & 90/66/7/12 & 69/62/10/11 & 108/57/19/28 & 129/68/1/0 & 147/64/3/5 \\
+Fast-WAM validation & 78/52/1/1 & 99/91/16/19 & 111/58/13/15 & 132/76/0/0 & 123/36/3/3 \\
+Fast-WAM test & 90/66/7/12 & 69/62/10/11 & 108/57/19/28 & 129/68/1/0 & 147/64/3/5 \\
 \pif{} validation & 78/68/0/1 & 99/92/0/2 & 111/96/8/16 & 132/114/0/0 & 123/109/1/2 \\
 \pif{} test & 90/84/0/0 & 69/60/0/2 & 108/97/12/19 & 129/117/0/0 & 147/128/1/5 \\
 \midrule
 Task & 5 & 6 & 7 & 8 & 9 \\
 \midrule
-FastWAM validation & 90/69/18/23 & 123/56/1/2 & 69/37/1/1 & 105/56/6/14 & 111/76/6/16 \\
-FastWAM test & 99/88/21/38 & 138/57/0/2 & 69/36/1/1 & 108/47/9/12 & 93/46/4/15 \\
+Fast-WAM validation & 90/69/18/23 & 123/56/1/2 & 69/37/1/1 & 105/56/6/14 & 111/76/6/16 \\
+Fast-WAM test & 99/88/21/38 & 138/57/0/2 & 69/36/1/1 & 108/47/9/12 & 93/46/4/15 \\
 \pif{} validation & 90/72/61/58 & 123/101/33/52 & 69/67/0/1 & 105/59/2/6 & 111/82/3/11 \\
 \pif{} test & 99/82/66/68 & 138/111/34/48 & 69/65/0/1 & 108/51/2/2 & 93/72/5/11 \\
 \bottomrule

@@ -4,7 +4,7 @@ Values: verifier/crossfit2/after_hold_grid.txt — FastWAM 51.286/881.46 -> 57.7
 from matplotlib.patches import FancyArrowPatch
 from style3 import *
 setup(7.0)
-P = [("FastWAM", "o", (881.46, 51.286), (805.45, 57.714), (858, 66.5)), ("π$_{\\mathbf{0.5}}$", "s", (710.10, 78.333), (501.0, 82.000), (640, 75.8))]
+P = [("Fast-WAM", "o", (881.46, 51.286), (805.45, 57.714), (858, 66.5)), ("π$_{\\mathbf{0.5}}$", "s", (710.10, 78.333), (501.0, 82.000), (640, 75.8))]
 fig = plt.figure(figsize=(COL, 2.05)); ax = fig.add_axes([0.13, 0.18, 0.84, 0.78])
 for name, m, cr, sd, bx in P:
     ax.add_patch(FancyArrowPatch(cr, sd, arrowstyle="-|>", mutation_scale=11, lw=1.6, color=ACCENT if False else BRAND, shrinkA=7, shrinkB=8, zorder=4))
