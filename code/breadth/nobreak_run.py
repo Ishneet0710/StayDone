@@ -152,6 +152,8 @@ def main():
     ap.add_argument("--shard", type=int, default=0)
     ap.add_argument("--num_shards", type=int, default=1)
     ap.add_argument("--label", default="")
+    ap.add_argument("--offset_frac", type=float, default=0.0, help="rotate this shard job list to start at this fraction (parallel launcher starting mid-list)")
+    ap.add_argument("--reverse", action="store_true", help="process this shard in reverse order (second launcher working from the end)")
     ap.add_argument("--replan", type=int, default=0, help="openpi only: override replan steps (default official 5)")
     args = ap.parse_args()
     os.environ.setdefault("TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD", "1")
@@ -159,6 +161,10 @@ def main():
     cls, label = POLICIES[args.policy]
     tasks = [int(x) for x in args.tasks.split(",")]
     jobs = [(s, k, j) for s in args.suites.split(",") for k in tasks for j in range(args.trials)][args.shard::args.num_shards]
+    if args.offset_frac:
+        o = int(len(jobs) * args.offset_frac); jobs = jobs[o:] + jobs[:o]
+    if args.reverse:
+        jobs = jobs[::-1]
     out = Path(args.out) / (args.label or args.policy)
     todo = [(s, k, j) for s, k, j in jobs if not (out / s / f"task{k}_trial{j}.json").exists()]
     print(f"{args.policy}: {len(jobs)} jobs in shard, {len(todo)} to do", flush=True)
@@ -167,6 +173,8 @@ def main():
     pol = cls(args.port, label, args.replan) if cls is OpenPI and args.replan else cls(args.port, label)
     suites, cur, env = {}, None, None
     for s, k, j in todo:
+        if (out / s / f"task{k}_trial{j}.json").exists():
+            continue   # finished meanwhile by another launcher
         try:
             if s not in suites:
                 suites[s] = benchmark.get_benchmark_dict()[s]()
@@ -191,8 +199,10 @@ def main():
             tmp.write_text(json.dumps(rec)); tmp.rename(out / s / f"task{k}_trial{j}.json")
             print(f"{s} task{k} trial{j} reached<=cap={any(trace[:cap])} at_cap={bool(trace[cap-1])} at_end={bool(trace[-1])} first={fs} "
                   f"wall={rec['wall_s']:.0f}s inf={rec['infer_mean_s']*1e3:.0f}ms", flush=True)
-        except Exception:
+        except Exception as e:
             traceback.print_exc(); cur = None
+            if 'out of memory' in str(e).lower():
+                print('OOM: exiting so the launcher can be restarted', flush=True); sys.exit(3)
             try: env.close()
             except Exception: pass
             env = None

@@ -43,6 +43,8 @@ def main():
     ap.add_argument("--trials", type=int, default=50); ap.add_argument("--out", default=str(B / "results"))
     ap.add_argument("--label", default=""); ap.add_argument("--frac", default="0.3", help="XLA mem fraction (openpi servers)")
     ap.add_argument("--base_port", type=int, default=8100)
+    ap.add_argument("--reverse", action="store_true")
+    ap.add_argument("--offset_frac", type=float, default=0.0)
     a = ap.parse_args()
     label = a.label or a.policy
     gpus = [int(g) for g in a.gpus.split(",")]; suites = a.suites.split(",")
@@ -75,7 +77,7 @@ def main():
         port = a.base_port + g; nc = a.clients
         for c in range(nc):
             cmd = (f"source {CODE}/env_sim.sh; CUDA_VISIBLE_DEVICES={g} python {CODE}/nobreak_run.py --policy {a.policy} --port {port} --suites {','.join(ss)} "
-                   f"--tasks {a.tasks} --trials {a.trials} --out {a.out} --label {label} --shard {gi * nc + c} --num_shards {gn * nc}")
+                   f"--tasks {a.tasks} --trials {a.trials} --out {a.out} --label {label} --shard {gi * nc + c} --num_shards {gn * nc}{' --reverse' if a.reverse else ''} --offset_frac {a.offset_frac}")
             clients.append(bg(cmd, LOGS / f"{label}_client_gpu{g}_c{c}.log"))
     print(f"launched {len(servers)} servers, {len(clients)} clients", flush=True)
     for p in clients: p.wait()
