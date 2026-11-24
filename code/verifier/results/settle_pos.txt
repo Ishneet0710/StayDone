@@ -1,0 +1,24 @@
+
+## [fastwam] settled-hold replays used: 642 successful training rollouts, 6420 positive hold frames (235 hold frames where the flag had flipped; label mode pos)
+  class balance continued (dense)         : 23.75 positives / rollout (39.17 per successful rollout), positive fraction 0.334, 71.0 samples / rollout
+  class balance cut (success-terminated)  : 0.61 positives / rollout (1.00 per successful rollout), positive fraction 0.070, 8.6 samples / rollout
+  class balance cut + settled hold        : 6.67 positives / rollout (11.00 per successful rollout), positive fraction 0.455, 14.7 samples / rollout
+  [timer        ] cut + settled hold (new)      : after hold 53.76 | att 1.94 | steps 837 | accept rate never/lost-by-stop/lost-in-hold/holds 0.23 / 0.74 / 0.94 / 0.65 | good rejected 184/520
+  [timer        ] continued labels (StayDone)   : after hold 56.29 | att 1.82 | steps 801 | accept rate never/lost-by-stop/lost-in-hold/holds 0.09 / 0.61 / 0.94 / 0.94 | good rejected 29/520
+  [timer        ] cut labels                    : after hold 52.76 | att 2.32 | steps 1008 | accept rate never/lost-by-stop/lost-in-hold/holds 0.08 / 0.52 / 0.91 / 0.44 | good rejected 292/520
+  [timer] history counts never/lost-by-stop/lost-in-hold/holds: 472 / 23 / 35 / 520
+  [StayDone stop] cut + settled hold (new)      : after hold 56.38 | att 1.87 | steps 813 | accept rate never/lost-by-stop/lost-in-hold/holds 0.20 / 0.73 / 1.00 / 0.77 | good rejected 125/537
+  [StayDone stop] continued labels (StayDone)   : after hold 57.71 | att 1.78 | steps 805 | accept rate never/lost-by-stop/lost-in-hold/holds 0.11 / 0.50 / 0.93 / 0.95 | good rejected 25/537
+  [StayDone stop] history counts never/lost-by-stop/lost-in-hold/holds: 464 / 22 / 27 / 537
+
+## [pi05] settled-hold replays used: 890 successful training rollouts, 8900 positive hold frames (495 hold frames where the flag had flipped; label mode pos)
+  class balance continued (dense)         : 32.73 positives / rollout (38.94 per successful rollout), positive fraction 0.461, 71.0 samples / rollout
+  class balance cut (success-terminated)  : 0.84 positives / rollout (1.00 per successful rollout), positive fraction 0.095, 8.8 samples / rollout
+  class balance cut + settled hold        : 9.24 positives / rollout (11.00 per successful rollout), positive fraction 0.536, 17.2 samples / rollout
+  [timer        ] cut + settled hold (new)      : after hold 79.10 | att 1.57 | steps 671 | accept rate never/lost-by-stop/lost-in-hold/holds 0.20 / 0.78 / 0.92 / 0.76 | good rejected 194/794
+  [timer        ] continued labels (StayDone)   : after hold 81.24 | att 1.50 | steps 613 | accept rate never/lost-by-stop/lost-in-hold/holds 0.14 / 0.13 / 0.33 / 0.88 | good rejected 92/794
+  [timer        ] cut labels                    : after hold 78.62 | att 1.76 | steps 758 | accept rate never/lost-by-stop/lost-in-hold/holds 0.17 / 0.67 / 0.92 / 0.65 | good rejected 281/794
+  [timer] history counts never/lost-by-stop/lost-in-hold/holds: 198 / 46 / 12 / 794
+  [StayDone stop] cut + settled hold (new)      : after hold 81.52 | att 1.65 | steps 615 | accept rate never/lost-by-stop/lost-in-hold/holds 0.07 / 0.19 / 0.80 / 0.77 | good rejected 186/801
+  [StayDone stop] continued labels (StayDone)   : after hold 82.00 | att 1.32 | steps 501 | accept rate never/lost-by-stop/lost-in-hold/holds 0.24 / 0.20 / 0.70 / 0.99 | good rejected 10/801
+  [StayDone stop] history counts never/lost-by-stop/lost-in-hold/holds: 180 / 59 / 10 / 801

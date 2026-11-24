@@ -1,0 +1,4 @@
+fastwam  StayDone stop + accept                   at stop  59.67 | after hold  57.71 | after release-retract  53.29 | kept of after-hold successes  91.8% | attempts replayed 931, replay mismatches 0, median lift 5.4 cm
+fastwam  timer + TOPReward yn (thr -1.5)          at stop  54.43 | after hold  52.43 | after release-retract  47.10 | kept of after-hold successes  88.1% | attempts replayed 962, replay mismatches 0, median lift 5.4 cm
+pi05     StayDone stop + accept                   at stop  82.29 | after hold  82.00 | after release-retract  76.29 | kept of after-hold successes  93.0% | attempts replayed 964, replay mismatches 0, median lift 5.4 cm
+pi05     timer + Robometer succ                   at stop  78.24 | after hold  78.33 | after release-retract  73.43 | kept of after-hold successes  92.5% | attempts replayed 894, replay mismatches 0, median lift 5.4 cm
