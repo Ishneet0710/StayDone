@@ -82,7 +82,7 @@ for r, (inst, lab, (x0, y0), zc) in enumerate(ROWS):
     # strip under cols 0-2
     tr = np.array(I["staydone_trace"]["success_logged_steps_1_to_700"], bool); fs = I["staydone_trace"]["first_success_step"]
     stop = I["staydone_trace"]["stop_step"]; T = 700
-    sx0 = xs[0]; sw = xs[2] + fw - xs[0]; sy = yb - 0.085 - strip_h
+    sx0 = xs[0]; sw = xs[2] + fw - xs[0]; sy = yb - 0.035 - strip_h
     seen = False
     for i in range(T):
         if tr[i]: seen = True
@@ -93,11 +93,13 @@ for r, (inst, lab, (x0, y0), zc) in enumerate(ROWS):
         x = sx0 + sw * ts[k] / T
         bg.plot([x, x], [sy - 0.012, sy + strip_h + 0.012], color=NAVY if k == "staydone_stop" else INK, lw=1.3 if k == "staydone_stop" else 0.7, zorder=4)
         if k == "staydone_stop":
-            bg.text(x, sy + strip_h + 0.018, f"stop {ts[k] / 20:.1f} s", ha="center", va="bottom", fontsize=5.4, color=NAVY, fontweight="bold")
+            bg.text(x + 0.02, sy - 0.02, f"stop {ts[k] / 20:.1f} s", ha="left", va="top", fontsize=5.4, color=NAVY, fontweight="bold")
+        elif k == "success_reached":
+            bg.text(x - 0.02, sy - 0.02, f"{ts[k] / 20:.1f} s", ha="right", va="top", fontsize=5.4, color=INK2)
         else:
             bg.text(x, sy - 0.02, f"{ts[k] / 20:.1f} s", ha="center", va="top", fontsize=5.4, color=INK2)
     att = I["attempts"]
-    bg.text(xs[2] + fw, sy + strip_h + 0.018, "same attempt if continued", ha="right", va="bottom", fontsize=5.4, color=INK2, style="italic")
+    bg.text(xs[2] + fw, sy - 0.02, "same attempt if continued", ha="right", va="top", fontsize=5.4, color=INK2, style="italic")
     for c, key, ak in ((3, "staydone_stop", "staydone"), (4, "fixedcap_at520", "fixed_cap"), (5, "clock_robometer_stop", "clock_robometer")):
         bg.text(xs[c] + fw / 2, yb - 0.04, f"attempt {att[ak] + 1}, stop at {ts[key] / 20:.1f} s", ha="center", va="top", fontsize=5.6, color=INK2)
 ly = 0.06; x = W / 2 - 2.6
