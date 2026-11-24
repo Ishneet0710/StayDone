@@ -1,0 +1,13 @@
+Per-axis table: test set 350 instances x 3 attempts, success after the 100-step hold (%), order-averaged.
+Columns per policy: Base (one attempt, 520 cap) | Timer + stronger zero-shot judge (Fast-WAM: TOPReward yn; pi0.5: Robometer succ) | StayDone | Δ (StayDone − timer+judge)
+axis                   | Fast-WAM: Base  Judge  StayDone  Δ       | pi0.5: Base  Judge  StayDone  Δ
+Background Textures    |  27.33  23.00  32.33  +9.33 (n=50) |  81.33  89.33  90.00  +0.67 (n=50)
+Camera Viewpoints      |  26.00  31.33  36.67  +5.33 (n=50) |  48.00  49.67  56.67  +7.00 (n=50)
+Language Instructions  |  41.33  43.67  48.67  +5.00 (n=50) |  76.67  86.33  88.33  +2.00 (n=50)
+Light Conditions       |  80.67  87.33  88.00  +0.67 (n=50) |  86.00  95.67  98.33  +2.67 (n=50)
+Objects Layout         |  61.33  67.33  74.00  +6.67 (n=50) |  74.00  84.00  83.33  -0.67 (n=50)
+Robot Initial States   |  56.67  64.33  70.33  +6.00 (n=50) |  60.67  67.67  72.67  +5.00 (n=50)
+Sensor Noise           |  49.33  50.00  54.00  +4.00 (n=50) |  70.67  75.67  84.67  +9.00 (n=50)
+Overall                |  48.95  52.43  57.71  +5.29 (n=350) |  71.05  78.33  82.00  +3.67 (n=350)
+Overall excl. base 5,6 |  48.71  54.06  59.72  +5.66 (n=271) |  80.32  83.52  86.65  +3.14 (n=271)
+StayDone improves over timer + stronger judge in 13 of 14 policy-axis comparisons; largest decrease -0.67 (Objects Layout, pi05)

@@ -1,0 +1,16 @@
+Per-task table: test set 350 instances x 3 attempts, success after the 100-step hold (%), order-averaged.
+Columns per policy: Base (one attempt, 520 cap) | Timer + stronger zero-shot judge (Fast-WAM: TOPReward yn; pi0.5: Robometer succ) | StayDone | Δ (StayDone − timer+judge)
+task                   | Fast-WAM: Base  Judge  StayDone  Δ       | pi0.5: Base  Judge  StayDone  Δ
+Task 0                 |  68.89  72.22  75.00  +2.78 (n=30) |  93.33  95.56  98.33  +2.78 (n=30)
+Task 1                 |  79.71  85.51  88.41  +2.90 (n=23) |  86.96  91.30  88.41  -2.90 (n=23)
+Task 2                 |  35.19  50.93  54.17  +3.24 (n=36) |  79.63  81.02  90.74  +9.72 (n=36)
+Task 3                 |  52.71  54.26  71.32 +17.05 (n=43) |  90.70  91.09  95.35  +4.26 (n=43)
+Task 4                 |  41.50  40.14  42.52  +2.38 (n=49) |  85.71  86.39  88.44  +2.04 (n=49)
+Task 5                 |  60.61  47.47  53.03  +5.56 (n=33) |  15.15  43.43  48.99  +5.56 (n=33)
+Task 6                 |  42.03  46.38  49.28  +2.90 (n=46) |  56.52  72.83  78.26  +5.43 (n=46)
+Task 7                 |  50.72  60.14  55.07  -5.07 (n=23) |  97.10 100.00 100.00  +0.00 (n=23)
+Task 8                 |  34.26  41.67  46.30  +4.63 (n=36) |  45.37  54.63  55.09  +0.46 (n=36)
+Task 9                 |  43.01  48.39  60.22 +11.83 (n=31) |  68.82  75.27  81.18  +5.91 (n=31)
+Overall                |  48.95  52.43  57.71  +5.29 (n=350) |  71.05  78.33  82.00  +3.67 (n=350)
+Overall excl. base 5,6 |  48.71  54.06  59.72  +5.66 (n=271) |  80.32  83.52  86.65  +3.14 (n=271)
+StayDone improves over timer + stronger judge in 17 of 20 policy-task comparisons; largest decrease -5.07 (Task 7, fastwam)
