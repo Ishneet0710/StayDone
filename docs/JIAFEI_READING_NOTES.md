@@ -193,3 +193,20 @@ Papers in scope, with his role:
 - **Headline-finding form (VLALagBench):** "even the challenge winner, which reaches the goal in 99% of episodes, holds it in only 72%". Pair each number with its mechanism ("because its training episodes end at success").
 - **Takeaway style:** CommonSense and RoboColosseum both end each result block with a Takeaway, but they are evaluation papers. Our method-paper template (Force2Act, LIT, BiCAT, GAM) uses bold finding heads instead. Keep bold heads; don't add Takeaway boxes.
 - **Statistics:** none, as before. The papers that use statistics are his group's evaluation papers, where statistics are the product.
+
+## Closest in vein, full reads 25 Nov 2026: AHA (first author, 2024) and FailSafe (co-author, 2025)
+- **AHA:** a VLM that detects and explains manipulation failures. It is trained on FailGen data, i.e. procedurally perturbed successful simulation demos.
+  - **Intro:** human hook ("Learning from failure is a fundamental aspect of human intelligence"), then the question "How can we enable these models to autonomously detect and reason about their own failures …?". Three numbered contributions in bold, each followed by its evidence.
+  - **Results:** bold one-line finding heads ("AHA generalizes across embodiments, unseen environments, and novel tasks.", "AHA's performance scales with data size."). Gains are written "outperforms GPT-4o-ICL by an average of 13.4% difference".
+  - **Downstream use:** 10 trials per task (TAMP) and 25 episodes per task (Manipulate-Anything sub-task verification, "+5% on average").
+  - **Ending:** Limitations, then Conclusion.
+- **FailSafe:** generates failures by perturbing motion-planner demos in ManiSkill and fine-tunes LLaVA-OV-7B to detect failures and output recovery Δ-actions.
+  - **Deployment:** runs beside frozen VLAs (π0-FAST, OpenVLA, OpenVLA-OFT), taking over every 10 steps. This is the closest system shape to StayDone: an external checker, frozen policies, a 10-step cadence.
+  - **Main table:** ✗/✓/Δ rows per VLA, 25 trials per task, three tasks. Gains are +4.0, +22.6 and +8.0 points on average, with +0.0 shown plainly where the base is already strong.
+  - **Generalisation:** tables for novel objects and a novel embodiment, plus a VLM comparison table (binary success, failure-type accuracy, cosine similarity).
+  - **Overhead:** inference overhead reported in seconds.
+  - **Limitations:** two sentences ("motion-level recovery … not object-level errors").
+- **Implications for StayDone:**
+  - Our rigour (350 instances × 3 attempts, 2 policies, label ablations, a second benchmark) is well above both papers.
+  - Our lineage is his own: AHA (detect failure), Manipulate-Anything (verify and retry), FailSafe (an external checker for frozen VLAs), then StayDone (verify that success still holds, stop, keep or retry). FailSafe is now cited in Related Work.
+  - Table style matches: Base/Ours/Δ with plain +0.0 rows is exactly how he reports.
