@@ -1,0 +1,24 @@
+## [fastwam] matched rows at the per-task timer; test 350x3, success after hold; history counts never/lost-by-stop/lost-in-hold/holds 472 / 23 / 35 / 520
+  per-task counts (pos, neg, post-undo negatives in N4): b0 66/648/19; b1 91/792/101; b2 64/888/70; b3 73/1080/1; b4 50/1008/12; b5 80/720/199; b6 60/1008/16; b7 40/552/0; b8 56/864/27; b9 62/912/32
+  1 cut at first success (matched)        : after hold  53.38 | keep lost-by-stop 0.65 | keep holds 0.64 | keep never 0.20 | keep lost-in-hold 0.94 | att 1.99 | pos/neg 642/8472
+  2 continued, truncated at first loss    : after hold  53.43 | keep lost-by-stop 0.43 | keep holds 0.56 | keep never 0.02 | keep lost-in-hold 0.71 | att 2.27 | pos/neg 642/8472
+  3 continued, undo negs -> pre-success   : after hold  54.43 | keep lost-by-stop 0.61 | keep holds 0.80 | keep never 0.07 | keep lost-in-hold 0.89 | att 1.98 | pos/neg 642/8472
+  4 full continued (matched)              : after hold  54.71 | keep lost-by-stop 0.65 | keep holds 0.86 | keep never 0.14 | keep lost-in-hold 0.89 | att 1.84 | pos/neg 642/8472
+  original cut (unmatched)                : after hold  52.76 | keep lost-by-stop 0.52 | keep holds 0.44 | keep never 0.08 | keep lost-in-hold 0.91 | att 2.32 | pos/neg -
+  original full continued (unmatched)     : after hold  56.29 | keep lost-by-stop 0.61 | keep holds 0.94 | keep never 0.09 | keep lost-in-hold 0.94 | att 1.82 | pos/neg -
+  recovery of the cut->continued gap (+3.52): row 1 +0.18, row 2 +0.19, row 3 +0.47, row 4 +0.55
+## [pi05] matched rows at the per-task timer; test 350x3, success after hold; history counts never/lost-by-stop/lost-in-hold/holds 198 / 46 / 12 / 794
+  per-task counts (pos, neg, post-undo negatives in N4): b0 75/648/0; b1 92/792/4; b2 102/888/114; b3 126/1080/11; b4 105/1008/30; b5 63/720/289; b6 109/1008/283; b7 67/552/10; b8 67/864/18; b9 84/912/21
+  1 cut at first success (matched)        : after hold  78.90 | keep lost-by-stop 0.74 | keep holds 0.71 | keep never 0.25 | keep lost-in-hold 0.67 | att 1.64 | pos/neg 890/8472
+  2 continued, truncated at first loss    : after hold  78.90 | keep lost-by-stop 0.50 | keep holds 0.81 | keep never 0.14 | keep lost-in-hold 0.58 | att 1.54 | pos/neg 890/8472
+  3 continued, undo negs -> pre-success   : after hold  78.62 | keep lost-by-stop 0.57 | keep holds 0.77 | keep never 0.11 | keep lost-in-hold 0.58 | att 1.60 | pos/neg 890/8472
+  4 full continued (matched)              : after hold  80.29 | keep lost-by-stop 0.13 | keep holds 0.81 | keep never 0.12 | keep lost-in-hold 0.50 | att 1.58 | pos/neg 890/8472
+  original cut (unmatched)                : after hold  78.62 | keep lost-by-stop 0.67 | keep holds 0.65 | keep never 0.17 | keep lost-in-hold 0.92 | att 1.76 | pos/neg -
+  original full continued (unmatched)     : after hold  81.24 | keep lost-by-stop 0.13 | keep holds 0.88 | keep never 0.14 | keep lost-in-hold 0.33 | att 1.50 | pos/neg -
+  recovery of the cut->continued gap (+2.62): row 1 +0.11, row 2 +0.11, row 3 +0.00, row 4 +0.64
+[fastwam] Table XI training frames: continued, 270 rollouts (90 instances): 19170 checks (5708 positive / 13462 negative); cut, 1059 rollouts: 9114 checks (642 positive / 8472 negative)
+[pi05] Table XI training frames: continued, 270 rollouts (90 instances): 19170 checks (8889 positive / 10281 negative); cut, 1059 rollouts: 9362 checks (890 positive / 8472 negative)
+[fastwam] single order (1,2,3), 350 test instances, after hold: StayDone stop + accept 58.86 vs timer + TOPReward yn 53.43; StayDone stop + accept succeeds where timer + TOPReward yn fails on 29, reverse 10 (net +19)
+[fastwam] single order (1,2,3), 350 test instances, after hold: timer + continued-label verifier 57.14 vs timer + cut-label verifier 53.71; timer + continued-label verifier succeeds where timer + cut-label verifier fails on 17, reverse 5 (net +12)
+[pi05] single order (1,2,3), 350 test instances, after hold: StayDone stop + accept 82.00 vs timer + Robometer succ 78.29; StayDone stop + accept succeeds where timer + Robometer succ fails on 20, reverse 7 (net +13)
+[pi05] single order (1,2,3), 350 test instances, after hold: timer + continued-label verifier 82.00 vs timer + cut-label verifier 78.57; timer + continued-label verifier succeeds where timer + cut-label verifier fails on 21, reverse 9 (net +12)

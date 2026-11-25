@@ -1,0 +1,9 @@
+## [pi05] matched rows at the per-task timer; test 350x3, success after hold; history counts never/lost-by-stop/lost-in-hold/holds 198 / 46 / 12 / 794
+  per-task counts (pos, neg, post-undo negatives in N4): b0 75/648/0; b1 92/792/4; b2 102/888/114; b3 126/1080/11; b4 105/1008/30; b5 63/720/289; b6 109/1008/283; b7 67/552/10; b8 67/864/18; b9 84/912/21
+  1 cut at first success (matched)        : after hold  78.90 | keep lost-by-stop 0.74 | keep holds 0.71 | keep never 0.25 | keep lost-in-hold 0.67 | att 1.64 | pos/neg 890/8472
+  2 continued, truncated at first loss    : after hold  78.90 | keep lost-by-stop 0.50 | keep holds 0.81 | keep never 0.14 | keep lost-in-hold 0.58 | att 1.54 | pos/neg 890/8472
+  3 continued, undo negs -> pre-success   : after hold  78.62 | keep lost-by-stop 0.57 | keep holds 0.77 | keep never 0.11 | keep lost-in-hold 0.58 | att 1.60 | pos/neg 890/8472
+  4 full continued (matched)              : after hold  80.29 | keep lost-by-stop 0.13 | keep holds 0.81 | keep never 0.12 | keep lost-in-hold 0.50 | att 1.58 | pos/neg 890/8472
+  original cut (unmatched)                : after hold  78.62 | keep lost-by-stop 0.67 | keep holds 0.65 | keep never 0.17 | keep lost-in-hold 0.92 | att 1.76 | pos/neg -
+  original full continued (unmatched)     : after hold  81.24 | keep lost-by-stop 0.13 | keep holds 0.88 | keep never 0.14 | keep lost-in-hold 0.33 | att 1.50 | pos/neg -
+  recovery of the cut->continued gap (+2.62): row 1 +0.11, row 2 +0.11, row 3 +0.00, row 4 +0.64
