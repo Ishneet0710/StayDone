@@ -1,0 +1,24 @@
+
+Denominator A: attempts that ever lost the goal (flicker or debounced loss)
+task                            n  denom         displaced    grasp_reengage  in_place_contact           flicker  (B also: never_reached)
+lift_pot                      150     16         11 ( 69%)          0 (  0%)          1 (  6%)          4 ( 25%)
+lift_tray                     150    102        101 ( 99%)          0 (  0%)          0 (  0%)          1 (  1%)
+pack_box                      150      0          0 (  0%)          0 (  0%)          0 (  0%)          0 (  0%)
+pick_single_book_from_table   150     35         33 ( 94%)          0 (  0%)          0 (  0%)          2 (  6%)
+rotate_valve                  150     11         10 ( 91%)          0 (  0%)          0 (  0%)          1 (  9%)
+stack_single_book_shelf       150     42         19 ( 45%)          3 (  7%)         17 ( 40%)          3 (  7%)
+stack_two_blocks              150     80         10 ( 12%)          7 (  9%)         33 ( 41%)         30 ( 38%)
+cube_handover                 150     31         27 ( 87%)          0 (  0%)          0 (  0%)          4 ( 13%)
+ALL                          1200    317        211 ( 67%)         10 (  3%)         51 ( 16%)         45 ( 14%)
+
+Denominator B: attempts not holding at step 250
+task                            n  denom         displaced    grasp_reengage  in_place_contact           flicker  (B also: never_reached)
+lift_pot                      150     45          4 (  9%)          0 (  0%)          1 (  2%)          4 (  9%)                       35
+lift_tray                     150     28         27 ( 96%)          0 (  0%)          0 (  0%)          1 (  4%)                        0
+pack_box                      150     68          0 (  0%)          0 (  0%)          0 (  0%)          0 (  0%)                       61
+pick_single_book_from_table   150     40         21 ( 52%)          0 (  0%)          0 (  0%)          2 (  5%)                       16
+rotate_valve                  150     58          8 ( 14%)          0 (  0%)          0 (  0%)          1 (  2%)                       44
+stack_single_book_shelf       150     44          5 ( 11%)          0 (  0%)          3 (  7%)          3 (  7%)                       31
+stack_two_blocks              150    117          9 (  8%)          3 (  3%)         17 ( 15%)         30 ( 26%)                       58
+cube_handover                 150     47         14 ( 30%)          0 (  0%)          0 (  0%)          4 (  9%)                       29
+ALL                          1200    447         88 ( 20%)          3 (  1%)         21 (  5%)         45 ( 10%)                      274

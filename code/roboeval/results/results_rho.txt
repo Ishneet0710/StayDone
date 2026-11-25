@@ -1,0 +1,23 @@
+## [rho] RoboEval test 400 instances x 3 attempts, 6 orders; stops by N; persistent = predicate at end of 100-step freeze (replay)
+  timers {'lift_pot': 220, 'lift_tray': 140, 'pack_box': 250, 'pick_single_book_from_table': 120, 'rotate_valve': 240, 'stack_single_book_shelf': 250, 'stack_two_blocks': 110, 'cube_handover': 130} | StayDone rule {'k': 4, 'thr': -4.75, 'sm_delta': 0.0662, 'raw_delta': 0.066} | thresholds {'timer|cont': -1.9965, 'timer|cut': -6.5674, 'staydone|cont': 1.4335, 'timer|topreward': 5.0, 'timer|robometer': 0.8092}
+  row                                             persist  at stop all-hold   att  steps |   lift_pot  lift_tray   pack_box pick_singl rotate_val stack_sing stack_two_ cube_hando
+  1 official first success by N (reference)         75.08                    1.00        |       76.0      100.0       54.7       88.7       65.3       75.3       60.0       80.7
+  2 Base (run to N, freeze)                         62.25    62.75    61.67  1.00    250 |       70.0       77.3       56.7       73.3       60.0       70.7       21.3       68.7
+  3 timer alone                                     66.50    67.17    65.00  1.00    182 |       68.7       92.7       56.7       78.0       62.0       70.7       36.0       67.3
+  4 timer + TOPReward-32B                           70.29    71.17    68.96  2.23    401 |       74.0       92.7       62.0       82.7       62.0       81.7       39.3       68.0
+  5 timer + Robometer-4B                            69.25    69.54    67.75  2.03    369 |       72.0       93.3       58.0       82.7       64.0       77.0       39.7       67.3
+  6 timer + cut verifier                            69.67    70.58    68.50  1.97    357 |       79.3       90.3       64.0       83.7       67.7       74.0       35.0       63.3
+  7 timer + continued verifier                      75.62    76.29    74.21  1.57    287 |       80.7       93.3       62.7       88.0       68.7       86.0       45.0       80.7
+  8 StayDone stop, 1 attempt                        67.58    68.83    65.33  1.00    165 |       71.3       86.0       56.7       86.7       60.7       72.0       33.3       74.0
+  9 full StayDone (stop + accept, 3 attempts)       76.29    77.92    74.17  1.55    290 |       82.3       88.0       62.7       95.3       66.3       85.3       43.0       87.3
+  10a oracle stop, 1 attempt                        69.58    71.58    65.67  1.00    150 |       68.7       90.0       56.7       87.3       64.0       72.7       39.3       78.0
+  10b oracle stop, 3 attempts                       78.17    80.62    74.21  1.50    265 |       79.0       90.7       62.7       96.0       70.0       86.7       48.3       92.0
+  keep rates at the timer (never / lost by stop / lost in freeze / holds), n = 328 / 59 / 15 / 798; ended by fail/unhealthy before the stop 0
+    topreward : 0.05 / 0.46 / 0.33 / 0.46 | good rejected 428/798
+    robometer : 0.23 / 0.64 / 0.40 / 0.50 | good rejected 397/798
+    cut       : 0.16 / 0.34 / 0.53 / 0.59 | good rejected 329/798
+    cont      : 0.05 / 0.15 / 0.60 / 0.97 | good rejected 25/798
+  keep rates at the StayDone stop (never / lost by stop / lost in freeze / holds), n = 301 / 62 / 25 / 811; ended by fail/unhealthy before the stop 1
+    cont      : 0.04 / 0.05 / 0.92 / 0.96 | good rejected 34/811
+  replays used 3753, prefix mismatches 0
+  attempt-1 (r0) official first success by N per task: lift_pot 72, lift_tray 100, pack_box 56, pick_single_book_from_table 90, rotate_valve 66, stack_single_book_shelf 74, stack_two_blocks 64, cube_handover 84 | overall 75.8

@@ -1,0 +1,105 @@
+{
+ "locked_utc": "2026-11-25T02:20Z",
+ "policies": {
+  "pi05": {
+   "commit": "c8b7959",
+   "N": {
+    "LiftPot": 200,
+    "LiftTray": 200,
+    "StackTwoBlocks": 400,
+    "StackSingleBookShelf": 800,
+    "CubeHandover": 400,
+    "PackBox": 400,
+    "PickSingleBookFromTable": 300,
+    "RotateValve": 400
+   },
+   "horizon_frac": 1.5,
+   "time_clamp_at_N": true,
+   "train_seed_start": 3000000,
+   "val_seed_start": 3010000,
+   "test_seed_start": 3020000,
+   "freeze": "zero ee delta, grippers at last command, 100 steps",
+   "data": "/mnt/nas/ishneet/qplan/roboeval/runs/coll",
+   "feats": "/mnt/nas/ishneet/qplan/roboeval/feats"
+  },
+  "rho": {
+   "commit": "7199e5c",
+   "N_all": 250,
+   "horizon_frac": 1.5,
+   "time_clamp_at_N": null,
+   "train_seed_start": 5000000,
+   "val_seed_start": 5010000,
+   "test_seed_start": 5020000,
+   "freeze": "last absolute ee targets + gripper cmds repeated, 100 steps",
+   "data": "/mnt/nas/ishneet/qplan/roboeval/rho/runs/coll",
+   "feats": "/mnt/nas/ishneet/qplan/roboeval/rho/feats"
+  }
+ },
+ "seed_rule": "start + task_index*100000 + i",
+ "training_pool": "train+val, 125 rollouts/task, 1 attempt each",
+ "test": "50 instances/task x 3 attempts (r0,r1,r2), 6 attempt orders",
+ "check_steps": "t = 10,20,...,N (obs after t steps; label = predicate after step t)",
+ "persistent_success": {
+  "primary": "predicate at end of 100-step freeze after replay to stop S",
+  "also": [
+   "pred_at_stop",
+   "all_hold"
+  ],
+  "replay_mismatches": "reported, outcome from replay"
+ },
+ "fail_rule": "env.fail/unhealthy at L <= stop -> failure, kept (no retry), charged the controller's stop budget; stop rules see checks <= L only",
+ "rows": [
+  "official_first_success_by_N",
+  "base_run_to_N_freeze",
+  "timer_alone",
+  "timer_topreward32b",
+  "timer_robometer4b",
+  "timer_cut_verifier",
+  "timer_continued_verifier",
+  "staydone_stop_1attempt",
+  "staydone_full_3attempts",
+  "oracle_stop_1attempt",
+  "oracle_stop_3attempts"
+ ],
+ "oracle_stop": "first step with predicate held 10 consecutive steps, if <= N; else N",
+ "verifier": {
+  "encoder": "facebook/dinov2-base",
+  "tokens": "CLS + 4x4 avg-pooled patches per cam",
+  "cams": [
+   "head",
+   "left_wrist",
+   "right_wrist"
+  ],
+  "ntok": 51,
+  "ntask": 8,
+  "head": "verifier/train_head.Head (d=256, 4-head attention, task query + task bias)",
+  "optim": "AdamW 3e-4 wd 0.05 OneCycle batch 256 30 epochs seed 0",
+  "folds": "5 instance folds per policy: per task sort by seed, fold = rank mod 5",
+  "deploy": "mean of 5 fold-head logits",
+  "oof": "own-fold-excluded head",
+  "continued_labels": "every stored check frame up to end of rollout (<=1.5N), predicate after step t",
+  "cut_labels": "LIBERO truncated: <=8 pre-success negatives (2 latest + 6 random) + exact first-success frame (rendered by replay); never-success: last + 7 random checks"
+ },
+ "fitting": {
+  "timer": "T in {10..N} step 10 maximising mean training persistent success (pred at T and at freeze end; fail<=T -> 0); ties larger T; exact via pred-at-T upper bound",
+  "stop_rule": "crossfit2: k in 1..4 consecutive OOF logits > thr, checks 10..N-10, fallback N; thr grid -6..12 step 0.25 + never; Delta = mean[pred(stop)-pred(N)]; 5-pt moving average; ties larger k then higher thr; best<=0 -> never",
+  "accept": "global per judge/stopper/policy; 401 quantiles + never; closed-form exchangeable 3-attempt retry success per task a+(1-p)a+(1-p)^2 y, tasks equal weight; Y = predicate at stop (trace) with fail rule; ties fewer expected attempts; OOF scores and OOF stop times",
+  "readout": "TOPReward s_top|yn, Robometer succ_last|prog_last: higher training objective per judge/policy/stopper; tie -> yn / succ_last"
+ },
+ "judges": {
+  "topreward": "Qwen/Qwen3-VL-32B-Instruct, reward_panel TopReward prompts, head cam frames t=10..cut every 10 steps, 2 fps",
+  "robometer": "robometer/Robometer-4B, 16 uniform frames of the same set",
+  "instruction": "RoboEval task description table (identical for both policies)",
+  "cuts": "per-task timer T on training pool and test"
+ },
+ "retry": "simulator reset to identical initial state, new policy noise; 3rd attempt forced",
+ "steps": "policy steps summed over attempts used; freeze steps and resets separate",
+ "report": [
+  "table per policy rows 1-10 (persistent, pred_at_stop, all_hold, attempts, steps)",
+  "per-task",
+  "keep rates by history at timer and StayDone stop",
+  "replay mismatches",
+  "attempt-1 first success by N vs published"
+ ],
+ "statistics": "none"
+}

@@ -1,0 +1,70 @@
+{
+ "CubeHandover": {
+  "n": 150,
+  "A1B1": 56,
+  "elig": 148,
+  "B_all100": 146,
+  "A0B1": 91,
+  "excl_no_stop": 2,
+  "A0B0": 1
+ },
+ "LiftPot": {
+  "n": 150,
+  "A1B1": 147,
+  "elig": 150,
+  "B_all100": 149,
+  "A0B1": 2,
+  "A1B0": 1
+ },
+ "LiftTray": {
+  "n": 150,
+  "A1B1": 144,
+  "elig": 150,
+  "B_all100": 139,
+  "A1B0": 4,
+  "A0B1": 2
+ },
+ "PackBox": {
+  "n": 150,
+  "A1B1": 150,
+  "elig": 150,
+  "B_all100": 150
+ },
+ "PickSingleBookFromTable": {
+  "n": 150,
+  "A0B1": 74,
+  "elig": 143,
+  "B_all100": 136,
+  "excl_no_stop": 7,
+  "A1B1": 63,
+  "A1B0": 2,
+  "A_lost_by_fail_end": 7,
+  "A0B0": 4
+ },
+ "RotateValve": {
+  "n": 150,
+  "A1B1": 145,
+  "elig": 149,
+  "B_all100": 148,
+  "A0B1": 4,
+  "excl_no_stop": 1
+ },
+ "StackSingleBookShelf": {
+  "n": 150,
+  "A1B1": 145,
+  "elig": 150,
+  "B_all100": 144,
+  "A0B1": 5
+ },
+ "StackTwoBlocks": {
+  "n": 150,
+  "excl_no_stop": 23,
+  "A1B1": 74,
+  "elig": 123,
+  "B_all100": 118,
+  "A0B1": 46,
+  "excl_horizon_short": 4,
+  "A0B0": 3,
+  "A_lost_by_fail_end": 1
+ }
+}

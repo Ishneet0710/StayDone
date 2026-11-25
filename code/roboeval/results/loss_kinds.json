@@ -1,0 +1,92 @@
+{
+ "CubeHandover": {
+  "n": 150,
+  "not_hold_N": 102,
+  "ever_lost": 150,
+  "reengage": 73,
+  "regained_lt10": 81,
+  "nh_reengage": 54,
+  "displaced": 77,
+  "nh_displaced": 48
+ },
+ "LiftPot": {
+  "n": 150,
+  "not_hold_N": 4,
+  "no_loss": 112,
+  "ever_lost": 38,
+  "displaced": 34,
+  "regained_lt10": 13,
+  "nh_displaced": 3,
+  "contact_flicker": 4,
+  "nh_contact_flicker": 1
+ },
+ "LiftTray": {
+  "n": 150,
+  "not_hold_N": 1,
+  "no_loss": 77,
+  "ever_lost": 73,
+  "displaced": 61,
+  "regained_lt10": 52,
+  "contact_flicker": 11,
+  "nh_displaced": 1,
+  "reengage": 1
+ },
+ "PackBox": {
+  "n": 150,
+  "not_hold_N": 0,
+  "no_loss": 147,
+  "ever_lost": 3,
+  "displaced": 3
+ },
+ "PickSingleBookFromTable": {
+  "n": 150,
+  "not_hold_N": 92,
+  "no_loss": 22,
+  "ever_lost": 123,
+  "displaced": 121,
+  "nh_displaced": 85,
+  "regained_lt10": 34,
+  "reengage": 2,
+  "nh_reengage": 2,
+  "never_reached": 5,
+  "nh_never_reached": 5
+ },
+ "RotateValve": {
+  "n": 150,
+  "not_hold_N": 13,
+  "no_loss": 119,
+  "ever_lost": 30,
+  "displaced": 30,
+  "nh_displaced": 12,
+  "regained_lt10": 4,
+  "never_reached": 1,
+  "nh_never_reached": 1
+ },
+ "StackSingleBookShelf": {
+  "n": 150,
+  "not_hold_N": 5,
+  "ever_lost": 92,
+  "contact_flicker": 54,
+  "regained_lt10": 88,
+  "no_loss": 58,
+  "displaced": 36,
+  "nh_displaced": 4,
+  "reengage": 2,
+  "nh_contact_flicker": 1
+ },
+ "StackTwoBlocks": {
+  "n": 150,
+  "not_hold_N": 122,
+  "ever_lost": 147,
+  "reengage": 37,
+  "regained_lt10": 64,
+  "nh_reengage": 31,
+  "contact_flicker": 77,
+  "displaced": 33,
+  "nh_contact_flicker": 63,
+  "nh_displaced": 26,
+  "never_reached": 2,
+  "nh_never_reached": 2,
+  "no_loss": 1
+ }
+}
