@@ -143,3 +143,53 @@ Papers in scope, with his role:
 - **Fig 1 caption title as a slogan** (BiCAT): "A task is done when it stays done." or "Reaching the goal is not finishing the task."
 - **Findings as bold one-line paragraph heads** plus "Takeaway." (RoboColosseum, GAM).
 - **No intervals** (method-paper convention), per Ishneet's decision.
+
+## Full reads, 25 Nov 2026: MolmoSpaces-CommonSense, VLALagBench, RoboColosseum
+
+### MolmoSpaces-CommonSense (Ai2/UW; Jiafei is a middle author; evaluation paper, 6-page IEEE)
+- **Abstract:** "Real-world X requires A, B, C in addition to low-level execution. However, existing benchmarks primarily test the latter …". Then "We address this by introducing …", followed by three findings with rounded numbers ("drop by over 50%", "30% of the time", "about 50% of the time"). Then "Further, VLM-based success estimation struggles …". It ends "Our results suggest that existing benchmarks may substantially overestimate zero-shot real-world readiness."
+- **Intro:** opens on an aphorism ("Manipulation in the real world is a reasoning problem before it is a control problem."), then the gap. Then "In this work, we introduce", with scope stated modestly: "Our goal is not to claim completeness but to provide a concrete framework …". Results are "strikingly consistent across architectures". It closes on "More broadly, this study is about what we choose to measure."
+- **Results:** section heads are questions:
+  - "A. How Does Policy Performance Change with Clutter?"
+  - "B. Are Policies Steerable by Language?"
+  - "D. Can VLMs Judge Policy Rollouts …?"
+  - "E. Do Policies Fail at Reasoning or at Execution?"
+  - "F. Is Architecture or Data the Bottleneck …?"
+
+  Each section ends with a boxed "Takeaway N:" of one or two sentences.
+- **Kills the boring explanation explicitly:** "We address the possible explanation that these policies are simply poor at grasping in general by reporting …". It removes one clause of the success condition and shows that success doubles.
+- **Statistics:** it uses credible intervals and a χ² test, because it is an evaluation paper.
+- **Ending:** a short "Limitations and Future Work" paragraph, then a three-sentence Conclusion.
+
+### VLALagBench (NUS; Jiafei is a middle author; MLSys-style)
+- **Title:** "Understanding When and Why X Matters".
+- **Abstract:** promise, then "the relationship between X and task success remains poorly understood", then "we introduce X, a comprehensive benchmark for studying …". The headline finding is "even a modest X of 100 ms can nearly halve task success …", followed by a mechanism sentence ("These differences reflect …"), then "Building on these findings, we develop …", ending "We believe … provide a solid foundation".
+- **Fig. 1:** a schematic mapping sections to the questions Q1–Q4, with ticks.
+- **Intro:**
+  - gap from two perspectives (systems, benchmarking);
+  - "In this paper, we present …", listing the factors studied as (1)–(5);
+  - "Our evaluation yields four key findings, each addressing a research question". Each Q is in bold with a two-to-three-sentence answer and its numbers (e.g. "from 71.5% to 40.5%");
+  - three contributions as bullets.
+- **"Research gap." paragraph:** closes the background section.
+- **Design principles paragraph:** "To ensure that performance drops reflect latency sensitivity rather than baseline policy failures or simulator artifacts …". It picks LIBERO because public checkpoints are near-perfect in static scenes, and rules out benchmarks where π0.5 scores only 17–28%.
+- **Results:** each Q is restated, then a boxed "Finding N." with sub-findings (2.1) and (2.2), each explained by a mechanism. Numbers are written "from A% to B% (57% of its zero-latency success rate)".
+- **Rigour:** 200 rollouts per condition, no intervals in the main results.
+- **Second simulator:** placed in the appendix (Isaac Sim DOM) as "cross-simulator verification", alongside real robots.
+- **Conclusion:** "represents a foundational step toward understanding …".
+
+### RoboColosseum (Jiafei last and corresponding author; megaproject): re-read
+- **Abstract:** a findings list, each finding one sentence with a number (5,699 comparisons, W = 0.24). It ends "These results show how …".
+- **Intro:** epigraph, field shift, the two requirements to reconcile, "We introduce …", and a findings paragraph with numbers. It ends "These findings demonstrate the importance of …".
+- **Research questions:** RQ1–RQ5 as bullets, each with a bold name.
+- **Results:** each RQ subsection has bold one-line finding heads such as "Frontier agents achieve competitive manipulation performance, but performance varies across agents and embodiments." Counts are written "agents achieve greater progress in 394 comparisons, VLAs in 265, and the remaining 242 are tied". Each RQ ends with a "Takeaway." paragraph of two to four sentences.
+- **Hedging:** observational trends are hedged: "Although these trends are observational and may partly reflect …".
+- **Statistics:** heavy (it is an evaluation paper).
+- **Limitations:** "represents an initial snapshot … rather than an exhaustive evaluation"; "Future evaluations can naturally extend …".
+
+### What this means for StayDone + RoboEval
+- **Main text, not appendix.** RoboEval goes in the main text because Jiafei asked for beyond-LIBERO. VLALagBench's appendix placement fits its secondary simulator, which is not our case.
+- **Design-principle sentence (VLALagBench):** "We use the RoboEval challenge winner because it is near-perfect under the official first-success protocol, so any loss without the flag is attributable to what happens after success, not to policy failure."
+- **Kill the boring explanation (CommonSense):** the RoboEval undo split (object displaced vs grasp re-engaged) plays the same role as CommonSense removing the part-specific clause. One sentence in the text, with the table in the appendix.
+- **Headline-finding form (VLALagBench):** "even the challenge winner, which reaches the goal in 99% of episodes, holds it in only 72%". Pair each number with its mechanism ("because its training episodes end at success").
+- **Takeaway style:** CommonSense and RoboColosseum both end each result block with a Takeaway, but they are evaluation papers. Our method-paper template (Force2Act, LIT, BiCAT, GAM) uses bold finding heads instead. Keep bold heads; don't add Takeaway boxes.
+- **Statistics:** none, as before. The papers that use statistics are his group's evaluation papers, where statistics are the product.
