@@ -33,7 +33,7 @@
   \end{center}
   \setcounter{figure}{0}\refstepcounter{figure}\label{fig:teaser}
   {\footnotesize Fig.~\thefigure.\enspace
-  \textbf{Success is a state, not an event.} Left: first success. Center: continued action knocks the pot off the stove. Right: \ours{} stops the same rollout before the undo, then keeps the attempt or retries.\par}
+  \textbf{First success can be undone.} Left: first success. Center: continued action knocks the pot off the stove. Right: \ours{} stops the same rollout before the undo, then keeps the attempt or retries.\par}
   \medskip}
 \makeatother
 
@@ -57,21 +57,21 @@ A robot can reach a goal and undo it with its next action. On RoboEval, the CoRL
 
 \section{Introduction}
 
-A policy can place a moka pot on a stove and knock it off with its next movement (Fig.~\ref{fig:teaser}). A downstream skill needs the pot on the stove when it takes over. The benchmark may already have counted the attempt as a success.
+A robot can place a moka pot on a stove and knock it off with its next movement (Fig.~\ref{fig:teaser}). First-success scoring counts the placement. A planner that hands off after the undo starts the next skill with the pot off the stove.
 
 LIBERO~\cite{libero}, LIBERO-Plus~\cite{liberoplus} and RoboEval~\cite{roboeval} evaluate vision-language-action and world--action models~\cite{pi05,fastwam}. Their evaluation scripts stop when the simulator first reports success~\cite{liberocode,openvlacode,oftcode,openpicode,roboeval}, a practice called \emph{oracle termination}~\cite{cap,reinforcegen}. When we let three released LIBERO policies run to the usual step limit, the goal holds in about 91\% of rollouts (Table~\ref{tab:diag}). On RoboEval, the challenge winner~\cite{larchenko} reaches the goal in 99.3\% of attempts, and 70.8\% are still successful after running to the limit and holding still (Table~\ref{tab:q1}). An evaluator that ends the rollout at first success misses this gap.
 
-The cutoff also removes training data. A recording that ends at first success shows how the robot reached the goal and omits what happens next, including stable completions and states where the policy undoes its own work. Off-the-shelf reward models can judge a stopped attempt, but a per-task timer with TOPReward~\cite{topreward} or Robometer~\cite{robometer} improves persistent success by less than four points on any policy in our trials. We ask which examples a completion verifier needs to make this decision.
+The cutoff also removes training data. A recording that ends at first success omits the states that follow, including stable completions and states where the policy undoes its own work. Off-the-shelf reward models can judge a stopped attempt, but a per-task timer with TOPReward~\cite{topreward} or Robometer~\cite{robometer} improves persistent success by less than four points on any policy in our trials. We test whether seeing the policy's own undos helps a verifier reject these attempts at the stop.
 
-We use continued rollouts in two ways. For evaluation, we record first success and check whether the goal holds after a 100-step stationary hold at the stop. For training, \ours{} labels each check by whether the goal holds in that frame (Fig.~\ref{fig:method}). We first fix the policy, per-task timer and test attempts while varying the verifier's training frames. We then let the same verifier choose when to stop and which attempts to retry. Finally, we test transfer across policies on shared tasks and evaluate separately on tasks held out of verifier training.
+We use continued rollouts to evaluate policies and train a verifier. We record first success and check whether the goal holds after a 100-step stationary hold at the stop. To isolate the training data, we hold the policy, per-task stop and test attempts fixed and vary which frames the verifier sees (Fig.~\ref{fig:method}). The resulting controller reads camera images to stop the frozen policy and decide whether to retry. We test transfer across policies on shared tasks and on tasks held out of verifier training.
 
 \section{Related Work}
 
-\textbf{Benchmark success checks.} SPECOLA checks temporal specifications and finds that OpenVLA-OFT holds the goal for one second in only 16 of 47 successful two-mug rollouts~\cite{specola}. Concurrent with our work, Phantom Success audits hand-written checkers on RoboTwin and RoboCasa with continued execution and repairs them by requiring persistence~\cite{phantom}. Recent evaluations find that benchmark scores overestimate real-world readiness and that VLM-based success estimators judge rollouts unreliably~\cite{commonsense,robocolosseum}. These works audit or repair the checker rather than let the robot judge its own attempt.
+\textbf{Benchmark success checks.} SPECOLA checks temporal specifications and finds that OpenVLA-OFT holds the goal for one second in only 16 of 47 successful two-mug rollouts~\cite{specola}. Phantom Success audits and revises predicates on RoboTwin and RoboCasa with continued execution~\cite{phantom}. RoboColosseum measures partial progress in matched physical evaluations~\cite{robocolosseum}. PROVE compares terminal outcomes with human judgments on RoboCasa365~\cite{prove}. We hold the simulator predicate fixed and ask how often continued execution undoes a goal it previously marked complete.
 
-\textbf{Learned termination.} Code as Policies reports that without oracle termination CLIPort's success falls from 88\% to 44\% on pick-and-place and from 98\% to 4\% on block stacking~\cite{cap}. ReinforceGen learns a termination predictor for each skill stage and treats oracle termination as an upper bound~\cite{reinforcegen}. RMBench replaces its learned subtask-end classifier with ground-truth termination, which raises success from 28.5\% to 45.3\%~\cite{rmbench}. RT-1 emits a terminate action from the policy itself~\cite{rt1}. These methods stop a skill or change the policy rather than train a verifier on states after success.
+\textbf{Learned termination.} Code as Policies reports that without oracle termination CLIPort's success falls from 88\% to 44\% on pick-and-place and from 98\% to 4\% on block stacking~\cite{cap}. ReinforceGen learns a termination predictor for each skill stage and treats oracle termination as an upper bound~\cite{reinforcegen}. RMBench replaces its learned subtask-end classifier with ground-truth termination, which raises success from 28.5\% to 45.3\%~\cite{rmbench}. RT-1 emits a terminate action from the policy itself~\cite{rt1}. We use a given policy and study which post-success states help a verifier judge its attempts.
 
-\textbf{Success and failure detection.} AHA fine-tunes a VLM to detect and explain failures generated by perturbing successful demonstrations~\cite{aha}. Manipulate-Anything verifies each sub-task with a VLM and retries on failure~\cite{manipanything}, and FailSafe detects failures of frozen VLAs and outputs recovery actions~\cite{failsafe}. TOPReward reads a pretrained video-language model's token probabilities as a zero-shot reward~\cite{topreward}, and Robometer learns general-purpose progress and success rewards~\cite{robometer}. These judge whether a step succeeded or how far a task has progressed, not whether a goal reached earlier still holds when the robot stops.
+\textbf{Success and failure detection.} AHA learns to detect and explain failures by perturbing successful demonstrations~\cite{aha}. FailSafe pairs generated failures with executable recovery actions for frozen policies~\cite{failsafe}. Manipulate-Anything uses a VLM to verify subtasks and retry failures~\cite{manipanything}. We train on undo states produced by the policy's own continued execution and compare the resulting verifier with TOPReward and Robometer at the same stop~\cite{topreward,robometer}.
 
 \section{\ours{}}
 \label{sec:method}
@@ -264,7 +264,7 @@ Timer + continued verifier & 93.0 & 250 & 75.6 & 287 \\
 
 \section{Limitations and Conclusion}
 
-First-success scores miss goals that the policy later undoes. An evaluation can expose these failures by recording past first success and reporting both whether the goal was reached and whether it holds after a specified stop and hold. The same rollouts provide training examples of completions that hold and completions that are undone. At a fixed stopping time, those examples improve which attempts the verifier keeps.
+Benchmark authors can audit an existing policy by recording past first success and reporting both first reach and goal satisfaction after a declared stop and hold. The same rollouts give policy developers labels for a visual stop and retry controller around a frozen policy. On LIBERO-Plus with \pif{}, including undo frames reduces false acceptance of undone attempts at a fixed stop.
 
 The main verifier learns from simulator predicates on known tasks, and retries use free simulator resets. Extending it to new tasks and estimating retry costs on physical robots remain open. The transfer pilot motivates testing whether predicting success after the hold, using labels from several task suites, improves both persistent success and stopping time on a held-out benchmark.
 
