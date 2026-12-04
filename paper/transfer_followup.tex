@@ -1,0 +1,13 @@
+\subsection*{G. What Transfers to New Tasks?}
+\label{sec:frozen-transfer}
+
+We first ask whether the labels that help on known tasks also help on new ones. We freeze Robometer-4B~\cite{robometer} and fit an instruction-conditioned linear readout of its video features. The cut and continued readouts use matched label budgets. All thresholds are selected on source tasks. This experiment uses a different verifier from the policy-specific verifier in the main paper.
+
+\textbf{More continued labels improve ranking on held-out LIBERO-10 tasks.}
+Across 200 rollouts on ten unseen tasks, increasing from 20 to 380 continued frames per class raises task-macro AUROC at step 520 from 0.56 to 0.79 (paired task-bootstrap 95\% interval for the gain: $[0.09,0.39]$). The macro average uses the eight tasks with both labels. Balanced accuracy at the source threshold is 0.52 at the larger budget. On 48 rollouts from four RoboEval task families, the LIBERO-only continued head scores 0.48 pooled AUROC at step 80, compared with 0.67 for frozen Robometer.
+
+\textbf{Adding a second source improves deadline ranking on ManiSkill.}
+We replace one quarter of the 96 matched source pairs in each draw with RoboEval pairs, then evaluate without ManiSkill head training or calibration. Of 60 rollouts across five tasks, 45 yield a verified pair in which a goal remains satisfied in one branch and a controlled object displacement undoes it in the other. At step 160, task-macro AUROC is 0.51 for the LIBERO-only continued head, 0.70 for the mixed cut head, 0.72 for the mixed continued head, and 0.69 for frozen Robometer. The mixed continued gain over LIBERO-only continued is 0.21 (paired task-bootstrap 95\% interval $[0.11,0.31]$). The paired intervals against the mixed cut head and frozen Robometer each include zero. The mixed continued head orders 38 of 45 verified pairs correctly. At the source threshold it accepts 14 of the displaced goals, rejects 13 of the paired preserved goals, and rejects all 19 natural positives at step 60. Robometer's published pretraining data includes other ManiSkill trajectories via FAILSafe.
+
+\textbf{The ranking gain does not yet yield earlier stopping.}
+On the saved LIBERO-10 rollouts, the source-calibrated mixed continued head gives 79.0\% success after a 100-step hold at a mean stop of 512.9 steps. Waiting until 520 gives 79.0\%. In a retrospective comparison that allocates the same number of stops at each checkpoint to every method (442 mean steps), the mixed continued head gives 78.5\%, the mixed cut head 80.5\%, and frozen Robometer 76.5\%. These results motivate testing a readout trained to predict whether stopping now will leave the goal satisfied after the hold.
