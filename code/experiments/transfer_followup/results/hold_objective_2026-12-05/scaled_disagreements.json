@@ -1,0 +1,254 @@
+{
+ "all_stops": {
+  "done_to_failed": {
+   "clips": 98,
+   "rollouts": 85,
+   "tasks": 14
+  },
+  "failed_to_done": {
+   "clips": 111,
+   "rollouts": 108,
+   "tasks": 20
+  },
+  "clips": 5142,
+  "rollouts": 800,
+  "tasks": 20,
+  "clips_per_rollout": 6.43
+ },
+ "fixed_stops_only": {
+  "done_to_failed": {
+   "clips": 3,
+   "rollouts": 3,
+   "tasks": 2
+  },
+  "failed_to_done": {
+   "clips": 31,
+   "rollouts": 30,
+   "tasks": 10
+  },
+  "clips": 2400,
+  "rollouts": 800,
+  "tasks": 20,
+  "clips_per_rollout": 3.0
+ },
+ "event_stops_only": {
+  "done_to_failed": {
+   "clips": 95,
+   "rollouts": 83,
+   "tasks": 14
+  },
+  "failed_to_done": {
+   "clips": 80,
+   "rollouts": 80,
+   "tasks": 18
+  },
+  "clips": 2742,
+  "rollouts": 793,
+  "tasks": 20,
+  "clips_per_rollout": 3.46
+ },
+ "by_kind": {
+  "after_first_success_10": {
+   "done_to_failed": {
+    "clips": 1,
+    "rollouts": 1,
+    "tasks": 1
+   },
+   "failed_to_done": {
+    "clips": 27,
+    "rollouts": 27,
+    "tasks": 11
+   },
+   "clips": 793,
+   "rollouts": 793,
+   "tasks": 20,
+   "clips_per_rollout": 1.0
+  },
+  "before_first_success_10": {
+   "done_to_failed": {
+    "clips": 0,
+    "rollouts": 0,
+    "tasks": 0
+   },
+   "failed_to_done": {
+    "clips": 53,
+    "rollouts": 53,
+    "tasks": 11
+   },
+   "clips": 793,
+   "rollouts": 793,
+   "tasks": 20,
+   "clips_per_rollout": 1.0
+  },
+  "before_first_undo": {
+   "done_to_failed": {
+    "clips": 30,
+    "rollouts": 30,
+    "tasks": 11
+   },
+   "failed_to_done": {
+    "clips": 0,
+    "rollouts": 0,
+    "tasks": 0
+   },
+   "clips": 404,
+   "rollouts": 404,
+   "tasks": 17,
+   "clips_per_rollout": 1.0
+  },
+  "first_success": {
+   "done_to_failed": {
+    "clips": 72,
+    "rollouts": 72,
+    "tasks": 12
+   },
+   "failed_to_done": {
+    "clips": 0,
+    "rollouts": 0,
+    "tasks": 0
+   },
+   "clips": 793,
+   "rollouts": 793,
+   "tasks": 20,
+   "clips_per_rollout": 1.0
+  },
+  "fixed": {
+   "done_to_failed": {
+    "clips": 3,
+    "rollouts": 3,
+    "tasks": 2
+   },
+   "failed_to_done": {
+    "clips": 31,
+    "rollouts": 30,
+    "tasks": 10
+   },
+   "clips": 2400,
+   "rollouts": 800,
+   "tasks": 20,
+   "clips_per_rollout": 3.0
+  }
+ },
+ "by_task": {
+  "libero_object/00": {
+   "done_to_failed": 1,
+   "failed_to_done": 7,
+   "clips": 247,
+   "rollouts": 40
+  },
+  "libero_object/01": {
+   "done_to_failed": 0,
+   "failed_to_done": 7,
+   "clips": 240,
+   "rollouts": 40
+  },
+  "libero_object/02": {
+   "done_to_failed": 3,
+   "failed_to_done": 1,
+   "clips": 242,
+   "rollouts": 40
+  },
+  "libero_object/03": {
+   "done_to_failed": 0,
+   "failed_to_done": 3,
+   "clips": 237,
+   "rollouts": 40
+  },
+  "libero_object/04": {
+   "done_to_failed": 1,
+   "failed_to_done": 7,
+   "clips": 242,
+   "rollouts": 40
+  },
+  "libero_object/05": {
+   "done_to_failed": 0,
+   "failed_to_done": 6,
+   "clips": 246,
+   "rollouts": 40
+  },
+  "libero_object/06": {
+   "done_to_failed": 0,
+   "failed_to_done": 6,
+   "clips": 241,
+   "rollouts": 40
+  },
+  "libero_object/07": {
+   "done_to_failed": 0,
+   "failed_to_done": 5,
+   "clips": 248,
+   "rollouts": 40
+  },
+  "libero_object/08": {
+   "done_to_failed": 0,
+   "failed_to_done": 13,
+   "clips": 240,
+   "rollouts": 40
+  },
+  "libero_object/09": {
+   "done_to_failed": 3,
+   "failed_to_done": 3,
+   "clips": 247,
+   "rollouts": 40
+  },
+  "libero_spatial/00": {
+   "done_to_failed": 3,
+   "failed_to_done": 1,
+   "clips": 272,
+   "rollouts": 40
+  },
+  "libero_spatial/01": {
+   "done_to_failed": 3,
+   "failed_to_done": 5,
+   "clips": 278,
+   "rollouts": 40
+  },
+  "libero_spatial/02": {
+   "done_to_failed": 16,
+   "failed_to_done": 9,
+   "clips": 273,
+   "rollouts": 40
+  },
+  "libero_spatial/03": {
+   "done_to_failed": 15,
+   "failed_to_done": 6,
+   "clips": 278,
+   "rollouts": 40
+  },
+  "libero_spatial/04": {
+   "done_to_failed": 4,
+   "failed_to_done": 6,
+   "clips": 267,
+   "rollouts": 40
+  },
+  "libero_spatial/05": {
+   "done_to_failed": 7,
+   "failed_to_done": 3,
+   "clips": 253,
+   "rollouts": 40
+  },
+  "libero_spatial/06": {
+   "done_to_failed": 15,
+   "failed_to_done": 7,
+   "clips": 279,
+   "rollouts": 40
+  },
+  "libero_spatial/07": {
+   "done_to_failed": 5,
+   "failed_to_done": 8,
+   "clips": 272,
+   "rollouts": 40
+  },
+  "libero_spatial/08": {
+   "done_to_failed": 2,
+   "failed_to_done": 5,
+   "clips": 274,
+   "rollouts": 40
+  },
+  "libero_spatial/09": {
+   "done_to_failed": 20,
+   "failed_to_done": 3,
+   "clips": 266,
+   "rollouts": 40
+  }
+ }
+}

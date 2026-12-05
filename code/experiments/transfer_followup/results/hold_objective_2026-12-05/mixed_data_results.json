@@ -1,0 +1,359 @@
+{
+ "design": "Frozen-feature logistic heads; equal training clip counts (LIBERO-only 3610 clips from replay_scaled vs mixed 3608 = ~1805 LIBERO + 1803 RoboEval event-stop clips from the 6 RoboEval training families; whole rollouts, task round-robin, seed 1234). Calibration families (LiftTray, StackSingleBookShelf) never used for training. Target 0.85.",
+ "results": {
+  "libero10_fixed_260_390_520": {
+   "libero": {
+    "counts": {
+     "train_clips": 3610,
+     "train_disagreements": 150,
+     "train_rollouts": 561,
+     "calibration_rollouts": 80,
+     "test_rollouts": 200,
+     "calibration_tasks": 4,
+     "test_tasks": 10,
+     "test_checkpoints_per_rollout": 3.0
+    },
+    "test": {
+     "deadline_timer": {
+      "mean_steps": 520.0,
+      "mean_stop_fraction": 1.0,
+      "hold_success": 0.795,
+      "early_stops": 0,
+      "early_false_accepts": 0,
+      "false_rejects": 165
+     },
+     "goal_now": {
+      "mean_steps": 472.55,
+      "mean_stop_fraction": 0.90875,
+      "hold_success": 0.795,
+      "early_stops": 58,
+      "early_false_accepts": 9,
+      "false_rejects": 114,
+      "calibration_stop_fraction": 0.85,
+      "checkpoint_auroc_hold": 0.6940590736182591
+     },
+     "goal_after_hold": {
+      "mean_steps": 458.25,
+      "mean_stop_fraction": 0.88125,
+      "hold_success": 0.8,
+      "early_stops": 75,
+      "early_false_accepts": 11,
+      "false_rejects": 99,
+      "calibration_stop_fraction": 0.846875,
+      "checkpoint_auroc_hold": 0.6791088610427388
+     }
+    },
+    "paired_after_hold_minus_goal_now": {
+     "hold_success": {
+      "mean": 0.005,
+      "interval_95": [
+       0.0,
+       0.015000000000000003
+      ]
+     },
+     "mean_steps": {
+      "mean": -14.3,
+      "interval_95": [
+       -35.1,
+       1.95
+      ]
+     }
+    }
+   },
+   "mixed": {
+    "counts": {
+     "train_clips": 3608,
+     "train_disagreements": 141,
+     "train_rollouts": 581,
+     "calibration_rollouts": 80,
+     "test_rollouts": 200,
+     "calibration_tasks": 4,
+     "test_tasks": 10,
+     "test_checkpoints_per_rollout": 3.0
+    },
+    "test": {
+     "deadline_timer": {
+      "mean_steps": 520.0,
+      "mean_stop_fraction": 1.0,
+      "hold_success": 0.795,
+      "early_stops": 0,
+      "early_false_accepts": 0,
+      "false_rejects": 165
+     },
+     "goal_now": {
+      "mean_steps": 446.55,
+      "mean_stop_fraction": 0.85875,
+      "hold_success": 0.785,
+      "early_stops": 85,
+      "early_false_accepts": 10,
+      "false_rejects": 87,
+      "calibration_stop_fraction": 0.85,
+      "checkpoint_auroc_hold": 0.725483889013202
+     },
+     "goal_after_hold": {
+      "mean_steps": 440.05,
+      "mean_stop_fraction": 0.84625,
+      "hold_success": 0.765,
+      "early_stops": 89,
+      "early_false_accepts": 16,
+      "false_rejects": 85,
+      "calibration_stop_fraction": 0.85,
+      "checkpoint_auroc_hold": 0.7045759677780264
+     }
+    },
+    "paired_after_hold_minus_goal_now": {
+     "hold_success": {
+      "mean": -0.02,
+      "interval_95": [
+       -0.045,
+       0.0
+      ]
+     },
+     "mean_steps": {
+      "mean": -6.5,
+      "interval_95": [
+       -18.85,
+       4.55
+      ]
+     }
+    }
+   }
+  },
+  "libero10_dense_20_stops": {
+   "libero": {
+    "counts": {
+     "train_clips": 3610,
+     "train_disagreements": 150,
+     "train_rollouts": 561,
+     "calibration_rollouts": 200,
+     "test_rollouts": 500,
+     "calibration_tasks": 4,
+     "test_tasks": 10,
+     "test_checkpoints_per_rollout": 20.0
+    },
+    "test": {
+     "deadline_timer": {
+      "mean_steps": 520.0,
+      "mean_stop_fraction": 1.0,
+      "hold_success": 0.806,
+      "early_stops": 0,
+      "early_false_accepts": 0,
+      "false_rejects": 458
+     },
+     "goal_now": {
+      "mean_steps": 464.048,
+      "mean_stop_fraction": 0.8924000000000001,
+      "hold_success": 0.802,
+      "early_stops": 165,
+      "early_false_accepts": 20,
+      "false_rejects": 297,
+      "calibration_stop_fraction": 0.8505000000000001,
+      "checkpoint_auroc_hold": 0.8375917503806949
+     },
+     "goal_after_hold": {
+      "mean_steps": 459.784,
+      "mean_stop_fraction": 0.8842,
+      "hold_success": 0.804,
+      "early_stops": 187,
+      "early_false_accepts": 25,
+      "false_rejects": 275,
+      "calibration_stop_fraction": 0.8495,
+      "checkpoint_auroc_hold": 0.8580824259457808
+     }
+    },
+    "paired_after_hold_minus_goal_now": {
+     "hold_success": {
+      "mean": 0.002,
+      "interval_95": [
+       -0.006,
+       0.01
+      ]
+     },
+     "mean_steps": {
+      "mean": -4.263999999999999,
+      "interval_95": [
+       -19.344,
+       10.868
+      ]
+     }
+    }
+   },
+   "mixed": {
+    "counts": {
+     "train_clips": 3608,
+     "train_disagreements": 141,
+     "train_rollouts": 581,
+     "calibration_rollouts": 200,
+     "test_rollouts": 500,
+     "calibration_tasks": 4,
+     "test_tasks": 10,
+     "test_checkpoints_per_rollout": 20.0
+    },
+    "test": {
+     "deadline_timer": {
+      "mean_steps": 520.0,
+      "mean_stop_fraction": 1.0,
+      "hold_success": 0.806,
+      "early_stops": 0,
+      "early_false_accepts": 0,
+      "false_rejects": 458
+     },
+     "goal_now": {
+      "mean_steps": 446.368,
+      "mean_stop_fraction": 0.8583999999999999,
+      "hold_success": 0.802,
+      "early_stops": 218,
+      "early_false_accepts": 20,
+      "false_rejects": 244,
+      "calibration_stop_fraction": 0.8507499999999999,
+      "checkpoint_auroc_hold": 0.8827497792228645
+     },
+     "goal_after_hold": {
+      "mean_steps": 447.356,
+      "mean_stop_fraction": 0.8603,
+      "hold_success": 0.802,
+      "early_stops": 203,
+      "early_false_accepts": 17,
+      "false_rejects": 257,
+      "calibration_stop_fraction": 0.8515,
+      "checkpoint_auroc_hold": 0.8698241196107073
+     }
+    },
+    "paired_after_hold_minus_goal_now": {
+     "hold_success": {
+      "mean": 0.0,
+      "interval_95": [
+       0.0,
+       0.0
+      ]
+     },
+     "mean_steps": {
+      "mean": 0.9879999999999981,
+      "interval_95": [
+       -19.448,
+       17.107999999999997
+      ]
+     }
+    }
+   }
+  },
+  "robocasa_target": {
+   "libero": {
+    "counts": {
+     "train_clips": 3610,
+     "train_disagreements": 150,
+     "train_rollouts": 561,
+     "calibration_rollouts": 80,
+     "test_rollouts": 300,
+     "calibration_tasks": 4,
+     "test_tasks": 12,
+     "test_checkpoints_per_rollout": 20.0
+    },
+    "test": {
+     "deadline_timer": {
+      "mean_steps": 433.3333333333333,
+      "mean_stop_fraction": 1.0,
+      "hold_success": 0.21666666666666667,
+      "early_stops": 0,
+      "early_false_accepts": 0,
+      "false_rejects": 63
+     },
+     "goal_now": {
+      "mean_steps": 364.15,
+      "mean_stop_fraction": 0.8393333333333333,
+      "hold_success": 0.19333333333333333,
+      "early_stops": 102,
+      "early_false_accepts": 90,
+      "false_rejects": 44,
+      "calibration_stop_fraction": 0.85,
+      "checkpoint_auroc_hold": 0.5973584454448211
+     },
+     "goal_after_hold": {
+      "mean_steps": 382.45,
+      "mean_stop_fraction": 0.8768333333333334,
+      "hold_success": 0.19666666666666666,
+      "early_stops": 65,
+      "early_false_accepts": 56,
+      "false_rejects": 48,
+      "calibration_stop_fraction": 0.846875,
+      "checkpoint_auroc_hold": 0.6327709176929862
+     }
+    },
+    "paired_after_hold_minus_goal_now": {
+     "hold_success": {
+      "mean": 0.0033333333333333344,
+      "interval_95": [
+       -0.016666666666666666,
+       0.02
+      ]
+     },
+     "mean_steps": {
+      "mean": 18.299999999999994,
+      "interval_95": [
+       -10.983333333333334,
+       47.449999999999996
+      ]
+     }
+    }
+   },
+   "mixed": {
+    "counts": {
+     "train_clips": 3608,
+     "train_disagreements": 141,
+     "train_rollouts": 581,
+     "calibration_rollouts": 80,
+     "test_rollouts": 300,
+     "calibration_tasks": 4,
+     "test_tasks": 12,
+     "test_checkpoints_per_rollout": 20.0
+    },
+    "test": {
+     "deadline_timer": {
+      "mean_steps": 433.3333333333333,
+      "mean_stop_fraction": 1.0,
+      "hold_success": 0.21666666666666667,
+      "early_stops": 0,
+      "early_false_accepts": 0,
+      "false_rejects": 63
+     },
+     "goal_now": {
+      "mean_steps": 351.8833333333333,
+      "mean_stop_fraction": 0.8063333333333332,
+      "hold_success": 0.17333333333333334,
+      "early_stops": 117,
+      "early_false_accepts": 101,
+      "false_rejects": 33,
+      "calibration_stop_fraction": 0.85,
+      "checkpoint_auroc_hold": 0.6645556779993615
+     },
+     "goal_after_hold": {
+      "mean_steps": 310.28333333333336,
+      "mean_stop_fraction": 0.7093333333333334,
+      "hold_success": 0.15,
+      "early_stops": 153,
+      "early_false_accepts": 139,
+      "false_rejects": 28,
+      "calibration_stop_fraction": 0.85,
+      "checkpoint_auroc_hold": 0.6241039788491791
+     }
+    },
+    "paired_after_hold_minus_goal_now": {
+     "hold_success": {
+      "mean": -0.02333333333333333,
+      "interval_95": [
+       -0.053333333333333344,
+       0.0
+      ]
+     },
+     "mean_steps": {
+      "mean": -41.6,
+      "interval_95": [
+       -64.25041666666668,
+       -19.583333333333332
+      ]
+     }
+    }
+   }
+  }
+ }
+}

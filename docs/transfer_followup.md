@@ -1,5 +1,7 @@
 # StayDone transfer experiments
 
+The December 5 follow-up is complete. See the [results and replay instructions](../code/experiments/transfer_followup/results/hold_objective_2026-12-05/README.md) for the dense stopping sweep, LoRA, and RoboCasa experiments. The original experiment plan appears below.
+
 Start with the **current-state versus 100-step hold objective**. Use the same checkpoints and inputs for both heads, and compare how many goals survive at the same stopping budget. The existing data shows why this is the next experiment. The mixed continued head ranked ManiSkill deadline states better than the LIBERO-only head, but it barely stopped before the LIBERO deadline.
 
 ## What the completed runs show
@@ -35,7 +37,7 @@ python followup/analyze_mixed_stopping.py replay/mixed_stopping.json > replay/mi
 
 The three replay commands for RoboEval, ManiSkill and mixed stopping have been checked against the published JSON byte for byte. The label scaling script writes `StayDone_Label_Count_Scaling.json` one directory above `followup/`. The transfer script writes `followup/StayDone_Transfer_Followup.json`. Reference JSONs in `results/` are separate. The archived GPU collectors and scoring scripts preserve the software revisions and simulator settings. Their `/workspace` paths and policy/checkpoint setup are from the original jobs.
 
-## Run next
+## Original experiment plan
 
 ### 1. Train on the hold outcome
 

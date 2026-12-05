@@ -1,0 +1,254 @@
+{
+ "replay_scaled": {
+  "clips": 5142,
+  "flicker": {
+   "agree": {
+    "clips": 4933,
+    "any_change_during_hold": 453,
+    "more_than_one_change": 396,
+    "last20_not_constant": 17,
+    "final_differs_from_last20_majority": 4
+   },
+   "failed_to_done": {
+    "clips": 111,
+    "any_change_during_hold": 80,
+    "more_than_one_change": 18,
+    "last20_not_constant": 1,
+    "final_differs_from_last20_majority": 1
+   },
+   "done_to_failed": {
+    "clips": 98,
+    "any_change_during_hold": 86,
+    "more_than_one_change": 45,
+    "last20_not_constant": 2,
+    "final_differs_from_last20_majority": 1
+   }
+  },
+  "hold_length": {
+   "1": {
+    "done_to_failed": 118,
+    "failed_to_done": 44,
+    "differs_from_100_step_label": 241
+   },
+   "5": {
+    "done_to_failed": 157,
+    "failed_to_done": 64,
+    "differs_from_100_step_label": 194
+   },
+   "10": {
+    "done_to_failed": 160,
+    "failed_to_done": 99,
+    "differs_from_100_step_label": 126
+   },
+   "25": {
+    "done_to_failed": 130,
+    "failed_to_done": 103,
+    "differs_from_100_step_label": 66
+   },
+   "50": {
+    "done_to_failed": 104,
+    "failed_to_done": 111,
+    "differs_from_100_step_label": 30
+   },
+   "75": {
+    "done_to_failed": 99,
+    "failed_to_done": 112,
+    "differs_from_100_step_label": 10
+   },
+   "100": {
+    "done_to_failed": 98,
+    "failed_to_done": 111,
+    "differs_from_100_step_label": 0
+   }
+  }
+ },
+ "hold_dense_raw": {
+  "clips": 34000,
+  "flicker": {
+   "agree": {
+    "clips": 33354,
+    "any_change_during_hold": 618,
+    "more_than_one_change": 568,
+    "last20_not_constant": 24,
+    "final_differs_from_last20_majority": 8
+   },
+   "failed_to_done": {
+    "clips": 532,
+    "any_change_during_hold": 413,
+    "more_than_one_change": 129,
+    "last20_not_constant": 11,
+    "final_differs_from_last20_majority": 2
+   },
+   "done_to_failed": {
+    "clips": 114,
+    "any_change_during_hold": 101,
+    "more_than_one_change": 28,
+    "last20_not_constant": 2,
+    "final_differs_from_last20_majority": 2
+   }
+  },
+  "hold_length": {
+   "1": {
+    "done_to_failed": 95,
+    "failed_to_done": 214,
+    "differs_from_100_step_label": 519
+   },
+   "5": {
+    "done_to_failed": 187,
+    "failed_to_done": 397,
+    "differs_from_100_step_label": 366
+   },
+   "10": {
+    "done_to_failed": 148,
+    "failed_to_done": 460,
+    "differs_from_100_step_label": 222
+   },
+   "25": {
+    "done_to_failed": 128,
+    "failed_to_done": 492,
+    "differs_from_100_step_label": 124
+   },
+   "50": {
+    "done_to_failed": 127,
+    "failed_to_done": 519,
+    "differs_from_100_step_label": 60
+   },
+   "75": {
+    "done_to_failed": 119,
+    "failed_to_done": 529,
+    "differs_from_100_step_label": 24
+   },
+   "100": {
+    "done_to_failed": 114,
+    "failed_to_done": 532,
+    "differs_from_100_step_label": 0
+   }
+  }
+ },
+ "roboeval_dense_raw": {
+  "clips": 8000,
+  "flicker": {
+   "agree": {
+    "clips": 7732,
+    "any_change_during_hold": 109,
+    "more_than_one_change": 106,
+    "last20_not_constant": 70,
+    "final_differs_from_last20_majority": 13
+   },
+   "done_to_failed": {
+    "clips": 141,
+    "any_change_during_hold": 130,
+    "more_than_one_change": 67,
+    "last20_not_constant": 61,
+    "final_differs_from_last20_majority": 19
+   },
+   "failed_to_done": {
+    "clips": 127,
+    "any_change_during_hold": 110,
+    "more_than_one_change": 23,
+    "last20_not_constant": 22,
+    "final_differs_from_last20_majority": 8
+   }
+  },
+  "hold_length": {
+   "1": {
+    "done_to_failed": 32,
+    "failed_to_done": 30,
+    "differs_from_100_step_label": 240
+   },
+   "5": {
+    "done_to_failed": 60,
+    "failed_to_done": 64,
+    "differs_from_100_step_label": 196
+   },
+   "10": {
+    "done_to_failed": 92,
+    "failed_to_done": 87,
+    "differs_from_100_step_label": 153
+   },
+   "25": {
+    "done_to_failed": 105,
+    "failed_to_done": 93,
+    "differs_from_100_step_label": 140
+   },
+   "50": {
+    "done_to_failed": 117,
+    "failed_to_done": 97,
+    "differs_from_100_step_label": 102
+   },
+   "75": {
+    "done_to_failed": 136,
+    "failed_to_done": 122,
+    "differs_from_100_step_label": 80
+   },
+   "100": {
+    "done_to_failed": 141,
+    "failed_to_done": 127,
+    "differs_from_100_step_label": 0
+   }
+  }
+ },
+ "robocasa_raw": {
+  "clips": 6000,
+  "flicker": {
+   "agree": {
+    "clips": 5972,
+    "any_change_during_hold": 1,
+    "more_than_one_change": 1,
+    "last20_not_constant": 0,
+    "final_differs_from_last20_majority": 0
+   },
+   "done_to_failed": {
+    "clips": 7,
+    "any_change_during_hold": 7,
+    "more_than_one_change": 0,
+    "last20_not_constant": 0,
+    "final_differs_from_last20_majority": 0
+   },
+   "failed_to_done": {
+    "clips": 21,
+    "any_change_during_hold": 15,
+    "more_than_one_change": 0,
+    "last20_not_constant": 1,
+    "final_differs_from_last20_majority": 1
+   }
+  },
+  "hold_length": {
+   "1": {
+    "done_to_failed": 0,
+    "failed_to_done": 6,
+    "differs_from_100_step_label": 22
+   },
+   "5": {
+    "done_to_failed": 2,
+    "failed_to_done": 13,
+    "differs_from_100_step_label": 13
+   },
+   "10": {
+    "done_to_failed": 6,
+    "failed_to_done": 16,
+    "differs_from_100_step_label": 6
+   },
+   "25": {
+    "done_to_failed": 6,
+    "failed_to_done": 20,
+    "differs_from_100_step_label": 4
+   },
+   "50": {
+    "done_to_failed": 7,
+    "failed_to_done": 20,
+    "differs_from_100_step_label": 1
+   },
+   "75": {
+    "done_to_failed": 7,
+    "failed_to_done": 20,
+    "differs_from_100_step_label": 1
+   },
+   "100": {
+    "done_to_failed": 7,
+    "failed_to_done": 21,
+    "differs_from_100_step_label": 0
+   }
+  }
+ }
+}
