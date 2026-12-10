@@ -1,3 +1,6 @@
-% Named (non-anonymous) variant: compile with  latexmk -pdf main_named.tex
-\def\NAMED{1}
+% Compile with latexmk -pdf main_named.tex.
+% Apply the existing author line when typesetting the shared manuscript title.
+\AddToHook{cmd/maketitle/before}{%
+  \author{Ishneet Singh, [co-authors], Jiafei Duan \quad [affiliation]}%
+}
 \input{main.tex}
