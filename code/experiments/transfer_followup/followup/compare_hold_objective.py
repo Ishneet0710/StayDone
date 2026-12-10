@@ -53,7 +53,7 @@ def stop(scores, rows, episodes, threshold):
         accepts = np.flatnonzero(scores[ids] >= threshold)
         picked.append(ids[accepts[0]] if accepts.size else ids[-1])
     steps = np.array([rows[i]["step"] for i in picked])
-    success = np.array([rows[i]["hold_success"][str(rows[i]["step"])] for i in picked])
+    success = np.array([rows[i]["hold_success"][str(rows[i]["step"])] for i in picked], dtype=int)
     return steps, success, picked
 
 

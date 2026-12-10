@@ -96,13 +96,22 @@ def score_rollouts(args):
         ready = sorted(args.input.glob("*.npz"))
 
 
+def recorded_hold_stops(data, meta, rollout_path):
+    labels_by_step = meta["hold_success"]
+    expected = sorted(int(step) for step in labels_by_step)
+    steps = np.asarray(data["hold_steps"]).tolist() if "hold_steps" in data else expected
+    if not steps or steps != expected or any(step < 1 or str(step) not in labels_by_step for step in steps):
+        raise RuntimeError(f"{rollout_path} has inconsistent replayed hold checkpoints")
+    return steps
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--input", type=Path, required=True)
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--checkpoint", default="robometer/Robometer-4B")
     p.add_argument("--hold-checkpoints", action="store_true",
-                   help="Score only the three hold checkpoints in every split; use a new output directory")
+                   help="Score the recorded hold checkpoints in every split; use a new output directory")
     p.add_argument("--limit", type=int)
     p.add_argument("--until-count", type=int)
     args = p.parse_args()
@@ -120,10 +129,7 @@ def main():
             trace, steps = data["trace"], data["frame_steps"]
             rows, features, cache = [], [], {}
             if args.hold_checkpoints:
-                checkpoints = ("260", "390", "520")
-                if set(meta["hold_success"]) != set(checkpoints):
-                    raise RuntimeError(f"{path} does not have all three replayed hold labels")
-                candidates = [(int(step), "hold") for step in checkpoints]
+                candidates = [(step, "hold") for step in recorded_hold_stops(data, meta, path)]
             else:
                 candidates = candidate_frames(trace, steps, meta["split"] == "train")
             for step, variant in candidates:
