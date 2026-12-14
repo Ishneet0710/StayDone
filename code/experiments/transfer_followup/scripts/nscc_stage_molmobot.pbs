@@ -1,0 +1,28 @@
+#!/bin/bash
+#PBS -N staydone_stage_molmobot
+#PBS -q mpn
+#PBS -l select=1:ncpus=1
+#PBS -l walltime=02:00:00
+#PBS -j oe
+
+set -euo pipefail
+checkpoint_dir="$PBS_O_WORKDIR/inputs/MolmoBot-DROID"
+mkdir -p "$checkpoint_dir"
+cd "$checkpoint_dir"
+
+model_revision=${MOLMOBOT_MODEL_REVISION:?Submit with the pinned model revision}
+model_url="https://huggingface.co/allenai/MolmoBot-DROID/resolve/$model_revision"
+curl --fail --location --retry 3 --connect-timeout 15 --silent --show-error \
+    "$model_url/config.yaml" -o config.yaml.part
+mv config.yaml.part config.yaml
+
+expected_size=19992166548
+if [[ ! -f model.pt ]]; then
+    curl --fail --location --retry 3 --connect-timeout 15 --silent --show-error \
+        --continue-at - "$model_url/model.pt" -o model.pt.part
+    test "$(stat --format=%s model.pt.part)" = "$expected_size"
+    mv model.pt.part model.pt
+fi
+test "$(stat --format=%s model.pt)" = "$expected_size"
+printf '%s\n' "$model_revision" > model_revision.txt
+printf 'Staged MolmoBot-DROID checkpoint %s (%s bytes)\n' "$model_revision" "$expected_size"

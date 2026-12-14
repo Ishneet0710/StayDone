@@ -1,0 +1,18 @@
+#!/bin/bash
+#PBS -N staydone_yam_analysis
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:05:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+robometer=${STAYDONE_YAM_RBM:?Submit with the verified Robometer score directory}
+topreward=${STAYDONE_YAM_TOP:?Submit with the verified TOPReward score directory}
+output=${STAYDONE_YAM_REPORT:?Submit with the comparison output filename}
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+inputs/yam-env/bin/python jobs/analyze_yam_stopping.py \
+    --robometer "$robometer" --topreward "$topreward" \
+    --heads inputs/yam-analysis/locked_source_heads.npz \
+    --source-results inputs/yam-analysis/source_stopping_results.json --output "$output"

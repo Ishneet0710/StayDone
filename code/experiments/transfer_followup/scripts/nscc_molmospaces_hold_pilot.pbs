@@ -1,0 +1,43 @@
+#!/bin/bash
+#PBS -N staydone_molmo_hold
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:45:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+episodes=${STAYDONE_EPISODES:-1}
+asset_count=${STAYDONE_ASSET_COUNT:-$episodes}
+episode_offset=$((${PBS_ARRAY_INDEX:-0} * episodes))
+test -f inputs/molmobot-env/.complete
+test -f inputs/MolmoBot-DROID/model_revision.txt
+benchmark=$(cat "inputs/molmospaces-assets-$asset_count.ready")
+
+export MLSPACES_ASSETS_DIR="$PWD/inputs/molmospaces-assets"
+export MLSPACES_CACHE_DIR="$PWD/inputs/molmospaces-cache"
+export MUJOCO_GL=egl
+export PYOPENGL_PLATFORM=egl
+export MUJOCO_EGL_DEVICE_ID=0
+export __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+export LIBGL_ALWAYS_SOFTWARE=1
+export JAX_PLATFORMS=cpu
+export OMP_NUM_THREADS=4
+export MKL_NUM_THREADS=4
+export PYTHONUNBUFFERED=1
+
+python_exec="$PWD/inputs/molmobot-env/bin/python"
+output="$PWD/runs/molmo-hold-$PBS_JOBID"
+mkdir -p "$output"
+exec > "$output/driver.log" 2>&1
+render_args=()
+if [[ ${STAYDONE_POLICY_CAMERAS_ONLY:-0} == 1 ]]; then
+    render_args+=(--policy-cameras-only)
+fi
+"$python_exec" -c 'import torch; assert torch.cuda.is_available(); print(torch.cuda.get_device_name(0))'
+"$python_exec" jobs/molmospaces_hold_pilot.py \
+    --benchmark "$benchmark" --checkpoint "$PWD/inputs/MolmoBot-DROID" \
+    --output "$output" --episodes "$episodes" --episode-offset "$episode_offset" \
+    --horizon "${STAYDONE_MOLMO_HORIZON:-600}" \
+    "${render_args[@]}"

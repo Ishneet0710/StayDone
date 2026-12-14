@@ -1,0 +1,91 @@
+#!/bin/bash
+#PBS -N staydone_stage_roboeval
+#PBS -q mpn
+#PBS -l select=1:ncpus=4
+#PBS -l walltime=01:30:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+root=$PWD
+work="$root/inputs/roboeval-winner"
+stage=${STAYDONE_ROBOEVAL_STAGE:?Choose source, weights, or tokenizer}
+mkdir -p "$work"
+export GIT_TERMINAL_PROMPT=0 HF_HUB_DISABLE_XET=1 HF_HOME="$work/hf"
+export UV_CACHE_DIR="$work/uv-cache" UV_PYTHON_INSTALL_DIR="$work/python" UV_LINK_MODE=copy
+
+case "$stage" in
+    source)
+        source_revision=05b530d8c6e9686002136f94241d428d90ef78ca
+        repo="$work/RoboEvalSolution"
+        test ! -f "$work/source.complete" || exit 0
+        if [[ ! -d "$repo/.git" ]]; then
+            git init "$repo"
+            git -C "$repo" remote add origin https://github.com/IliaLarchenko/RoboEvalSolution.git
+        fi
+        git -C "$repo" fetch --depth 1 origin "$source_revision"
+        git -C "$repo" checkout --detach "$source_revision"
+        export PATH="$root/inputs/robometer-uv/bin:$PATH"
+        export PYTHONPATH="$root/inputs/robometer-uv${PYTHONPATH:+:$PYTHONPATH}"
+        export GIT_CONFIG_COUNT=2
+        export GIT_CONFIG_KEY_0=url.https://github.com/.insteadOf GIT_CONFIG_VALUE_0=git@github.com:
+        export GIT_CONFIG_KEY_1=url.https://gitlab.com/.insteadOf GIT_CONFIG_VALUE_1=git@gitlab.com:
+        cd "$repo"
+        bash setup.sh --cuda12
+        test "$(git -C RoboEval rev-parse --short=7 HEAD)" = c8b7959
+        printf '%s\n' "$source_revision" > "$work/source.complete"
+        ;;
+    weights)
+        weights_revision=2bc39d46f595713c9e2f97007b4267473c01ca14
+        export STAYDONE_ROBOEVAL_WEIGHTS_DIR="$work/checkpoint"
+        export STAYDONE_ROBOEVAL_WEIGHTS_REVISION="$weights_revision"
+        test ! -f "$work/weights.complete" || exit 0
+        "$root/inputs/yam-env/bin/python" - <<'PY'
+import os
+from pathlib import Path
+
+from huggingface_hub import snapshot_download
+
+path = Path(snapshot_download(
+    "IliaLarchenko/RoboEvalSolution",
+    revision=os.environ["STAYDONE_ROBOEVAL_WEIGHTS_REVISION"],
+    local_dir=os.environ["STAYDONE_ROBOEVAL_WEIGHTS_DIR"],
+    allow_patterns=["params/*", "assets/*", "score_weights.json"],
+    max_workers=4,
+))
+assert (path / "params/manifest.ocdbt").is_file()
+assert (path / "assets/roboeval/norm_stats.json").is_file()
+assert (path / "score_weights.json").is_file()
+print(path)
+PY
+        printf '%s\n' "$weights_revision" > "$work/weights.complete"
+        ;;
+    tokenizer)
+        tokenizer="$work/openpi-cache/big_vision/paligemma_tokenizer.model"
+        mkdir -p "$(dirname "$tokenizer")"
+        if [[ ! -f "$tokenizer" ]]; then
+            curl --fail --location --retry 3 --connect-timeout 15 --silent --show-error \
+                https://storage.googleapis.com/big_vision/paligemma_tokenizer.model -o "$tokenizer.part"
+            "$work/RoboEvalSolution/.venv/bin/python" - "$tokenizer.part" <<'PY'
+import sys
+
+from sentencepiece import SentencePieceProcessor
+
+model = SentencePieceProcessor(model_file=sys.argv[1])
+assert model.vocab_size() > 250_000
+print(f"Validated PaliGemma tokenizer with {model.vocab_size()} entries")
+PY
+            mv "$tokenizer.part" "$tokenizer"
+        fi
+        # The in-flight smoke job uses OpenPI's default cache setting.
+        default_cache="$HOME/.cache/openpi/big_vision"
+        mkdir -p "$default_cache"
+        if [[ ! -e "$default_cache/paligemma_tokenizer.model" ]]; then
+            ln -s "$tokenizer" "$default_cache/paligemma_tokenizer.model"
+        fi
+        ;;
+    *)
+        printf '%s\n' "Unknown RoboEval staging phase $stage" >&2
+        exit 2
+        ;;
+esac

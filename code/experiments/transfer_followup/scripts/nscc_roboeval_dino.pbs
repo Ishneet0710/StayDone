@@ -1,0 +1,24 @@
+#!/bin/bash
+#PBS -N staydone_roboeval_dino
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:20:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+rollout=${STAYDONE_ROBOEVAL_ROLLOUT:?Set to the completed rollout directory}
+read -r _ revision < inputs/reward-manifests/dinov2-base.txt
+checkpoint="inputs/reward-models/dinov2-base/$revision"
+test -f "$checkpoint/.complete"
+export HF_HUB_OFFLINE=1 PYTHONUNBUFFERED=1 OMP_NUM_THREADS=2
+if [[ -d "$rollout/train" ]]; then
+    sets=("$rollout/train" "$rollout/calibration" "$rollout/test")
+else
+    sets=("$rollout")
+fi
+for set in "${sets[@]}"; do
+    inputs/roboeval-winner/RoboEvalSolution/.venv/bin/python jobs/roboeval_winner/encode_roboeval_dino.py \
+        --frames "$set/frames" --checkpoint "$checkpoint" --output "$set/dino"
+done

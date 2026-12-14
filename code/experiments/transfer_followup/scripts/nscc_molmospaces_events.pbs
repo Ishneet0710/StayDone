@@ -1,0 +1,22 @@
+#!/bin/bash
+#PBS -N staydone_molmo_events
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:45:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+array_id=${STAYDONE_MOLMO_ARRAY_ID:?Submit with the completed rollout array ID without its PBS suffix}
+output="$PWD/runs/molmo-events-$PBS_JOBID"
+mkdir -p "$output"
+exec > "$output/driver.log" 2>&1
+
+export MLSPACES_ASSETS_DIR="$PWD/inputs/molmospaces-assets"
+export MLSPACES_CACHE_DIR="$PWD/inputs/molmospaces-cache"
+export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl MUJOCO_EGL_DEVICE_ID=0
+export __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+export LIBGL_ALWAYS_SOFTWARE=1 JAX_PLATFORMS=cpu OMP_NUM_THREADS=4 PYTHONUNBUFFERED=1
+inputs/molmobot-env/bin/python jobs/replay_molmospaces_events.py \
+    --runs runs --array-id "$array_id" --checkpoint "$PWD/inputs/MolmoBot-DROID" --output "$output"

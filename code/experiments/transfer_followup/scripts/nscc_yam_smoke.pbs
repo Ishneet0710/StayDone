@@ -1,0 +1,121 @@
+#!/bin/bash
+#PBS -N staydone_yam_smoke
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:30:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+root=$PWD
+revision=8dcbed66f2380e4393189c303ea72488eb9e63c2
+checkpoint="$root/inputs/MolmoAct2-BimanualYAM/$revision"
+source_dir="$root/inputs/upstream/molmoact2-yam"
+run_kind=yam-smoke
+if [[ -n ${STAYDONE_YAM_PILOT_EPISODES:-} ]]; then
+    run_kind=yam-hold
+fi
+output_dir="$root/runs/$run_kind-$PBS_JOBID"
+cluster_python=/data/apps/python/uv/cpython-3.11-linux-x86_64-gnu/bin/python3.11
+test -f "$checkpoint/.complete"
+test -f "$source_dir/sim_eval/assets/.yam-complete"
+test -f inputs/yam-wheels/.complete
+test -f inputs/maniskill/.complete
+test -d inputs/maniskill/data/assets/mani_skill2_ycb/models/073-a_lego_duplo
+mkdir -p "$output_dir"
+exec > "$output_dir/driver.log" 2>&1
+
+python_exec="$root/inputs/yam-env/bin/python"
+if [[ ! -f inputs/yam-env/.complete ]]; then
+    "$cluster_python" -m venv inputs/yam-env
+    "$python_exec" -m pip install --no-index --find-links inputs/yam-wheels -r inputs/yam-pypi.txt
+    touch inputs/yam-env/.complete
+fi
+"$python_exec" -c 'import torch; assert torch.cuda.is_available(); print(torch.cuda.get_device_name(0))'
+
+export MS_ASSET_DIR="$root/inputs/maniskill"
+export HF_HOME="$output_dir/hf"
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 PYTHONUNBUFFERED=1
+export OMP_NUM_THREADS=4
+export VK_DRIVER_FILES=/usr/share/vulkan/icd.d/lvp_icd.x86_64.json
+export VK_ICD_FILENAMES=$VK_DRIVER_FILES
+cache="$HF_HOME/hub/models--allenai--MolmoAct2-BimanualYAM"
+snapshot="$cache/snapshots/$revision"
+mkdir -p "$snapshot" "$cache/refs"
+printf '%s' "$revision" > "$cache/refs/main"
+for file in "$checkpoint"/*; do
+    destination="$snapshot/${file##*/}"
+    if [[ "$file" == *.py ]]; then
+        cp "$file" "$destination"
+    else
+        ln -s "$file" "$destination"
+    fi
+done
+
+# The upstream server patches its local cache for BF16. Keep that cache inside this run.
+server="$output_dir/host_server_yam.py"
+sed "s|~/.cache/huggingface|$HF_HOME|" "$source_dir/examples/yam/host_server_yam.py" > "$server"
+job_number=${PBS_JOBID%%.*}
+port=$((20000 + job_number % 10000))
+url="http://127.0.0.1:$port/act"
+"$python_exec" - "$server" "$port" "${STAYDONE_YAM_SEED:-42}" > "$output_dir/server.log" 2>&1 <<'PY' &
+import runpy
+import sys
+
+import torch
+
+server, port, seed = sys.argv[1:]
+torch.manual_seed(int(seed))
+sys.argv = [server, "--host", "127.0.0.1", "--port", port, "--no-warmup"]
+runpy.run_path(server, run_name="__main__")
+PY
+server_pid=$!
+trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+for attempt in {1..120}; do
+    if curl --noproxy '*' --fail --silent --max-time 2 "$url" > /dev/null; then
+        break
+    fi
+    if ! kill -0 "$server_pid" 2>/dev/null; then
+        tail -40 "$output_dir/server.log"
+        exit 1
+    fi
+    sleep 2
+done
+curl --noproxy '*' --fail --silent --show-error --max-time 2 "$url"
+
+cd "$source_dir"
+if [[ -n ${STAYDONE_YAM_PILOT_EPISODES:-} ]]; then
+    export PYTHONPATH="$source_dir${PYTHONPATH:+:$PYTHONPATH}"
+    "$python_exec" "$root/jobs/yam_hold_pilot.py" --url "$url" --output "$output_dir" \
+        --episodes "$STAYDONE_YAM_PILOT_EPISODES" --seed "${STAYDONE_YAM_SEED:-42}" \
+        --horizon "${STAYDONE_YAM_HORIZON:-900}"
+    exit
+fi
+"$python_exec" - "$url" "$output_dir" <<'PY'
+import json
+from pathlib import Path
+import sys
+
+from sim_eval import run_eval
+
+url, output_dir = sys.argv[1:]
+env_id = "BimanualYAMPutEverythingInBox-v1"
+run_eval.gym.spec(env_id).kwargs["render_backend"] = "cpu"
+# The upstream episode loop captures an overview even with save_video=False.
+# The CPU smoke test needs only the model's three RGB views.
+run_eval._capture_frame = lambda _env: None
+config = run_eval.EvalConfig(
+    remote_url=url, env_id=[env_id], n_episodes=1, max_episode_steps=24,
+    shader_pack="minimal", save_video=False, output_dir=output_dir,
+)
+client = run_eval.YAMClient(url=url, request_timeout=config.remote_request_timeout)
+summary = run_eval._evaluate_task(env_id, client, config)
+summary["render_backend"] = "cpu"
+results_path = Path(output_dir) / "results.json"
+results_path.write_text(json.dumps(summary, indent=2) + "\n")
+episodes = summary["episodes"]
+if len(episodes) != 1 or episodes[0]["steps"] < 1:
+    raise RuntimeError(f"YAM smoke test did not record a simulator episode in {results_path}")
+print(f"Verified {episodes[0]['steps']} simulator steps in {results_path}")
+PY

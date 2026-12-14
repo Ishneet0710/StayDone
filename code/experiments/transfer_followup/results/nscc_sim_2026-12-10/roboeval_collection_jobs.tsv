@@ -1,0 +1,9 @@
+family	collector	features
+CubeHandover	90008.pbs201	90009.pbs201
+StackTwoBlocks	90039.pbs201	90040.pbs201
+PickSingleBookFromTable	90012.pbs201	90013.pbs201
+LiftTray	90041.pbs201	90042.pbs201
+LiftPot	90016.pbs201	90017.pbs201
+StackSingleBookShelf	90748.pbs201	90749.pbs201
+PackBox	90043.pbs201	90044.pbs201
+RotateValve	90022.pbs201	90023.pbs201

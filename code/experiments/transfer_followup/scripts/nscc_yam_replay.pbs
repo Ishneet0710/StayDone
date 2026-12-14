@@ -1,0 +1,25 @@
+#!/bin/bash
+#PBS -N staydone_yam_replay
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:45:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+input=${STAYDONE_YAM_INPUT:?Submit with the completed rollout directory}
+output="$PWD/runs/yam-labels-$PBS_JOBID"
+mkdir -p "$output"
+exec > "$output/driver.log" 2>&1
+
+export MS_ASSET_DIR="$PWD/inputs/maniskill"
+export PYTHONPATH="$PWD/inputs/upstream/molmoact2-yam${PYTHONPATH:+:$PYTHONPATH}"
+export OMP_NUM_THREADS=4 PYTHONUNBUFFERED=1
+export VK_DRIVER_FILES=/usr/share/vulkan/icd.d/lvp_icd.x86_64.json
+export VK_ICD_FILENAMES=$VK_DRIVER_FILES
+extra=()
+if [[ ${STAYDONE_YAM_EVENTS:-0} == 1 ]]; then
+    extra+=(--events)
+fi
+inputs/yam-env/bin/python jobs/replay_yam_checkpoints.py --input "$input" --output "$output" "${extra[@]}"

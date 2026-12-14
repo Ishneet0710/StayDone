@@ -1,0 +1,17 @@
+#!/bin/bash
+#PBS -N staydone_roboeval_undo_control
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:40:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+manifest=${STAYDONE_ROBOEVAL_MANIFEST:?Set to the completed eight-family collection job manifest}
+output="$PWD/runs/roboeval-undo-control-$PBS_JOBID"
+mkdir -p "$output"
+exec > "$output/driver.log" 2>&1
+export HF_HUB_OFFLINE=1 PYTHONUNBUFFERED=1 OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2
+inputs/roboeval-winner/RoboEvalSolution/.venv/bin/python jobs/roboeval_winner/fit_roboeval_undo_control.py \
+    --manifest "$manifest" --runs runs --output "$output"

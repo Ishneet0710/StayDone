@@ -1,0 +1,150 @@
+#!/bin/bash
+#PBS -N staydone_roboeval_smoke
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:40:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+root=$PWD
+stage="$root/inputs/roboeval-winner"
+repo="$stage/RoboEvalSolution"
+checkpoint="$stage/checkpoint"
+helpers="$root/jobs/roboeval_winner"
+family=${STAYDONE_ROBOEVAL_FAMILY:-}
+output="$root/runs/roboeval-smoke-$PBS_JOBID"
+workers=2
+buckets=1,2
+if [[ -n "$family" ]]; then
+    output="$root/runs/roboeval-collection-$PBS_JOBID"
+    workers=4
+    buckets=1,2,4
+    # Timers fixed in the original challenge-winner evaluation, in 20 Hz steps.
+    case "$family" in
+        LiftPot) timer=110 ;;
+        LiftTray) timer=170 ;;
+        StackTwoBlocks|CubeHandover) timer=90 ;;
+        StackSingleBookShelf) timer=470 ;;
+        PackBox) timer=400 ;;
+        PickSingleBookFromTable) timer=120 ;;
+        RotateValve) timer=350 ;;
+        *) printf '%s\n' "Unknown RoboEval task $family" >&2; exit 2 ;;
+    esac
+fi
+mkdir -p "$output"
+exec > "$output/driver.log" 2>&1
+test -f "$stage/source.complete"
+test -f "$stage/weights.complete"
+test -f "$stage/openpi-cache/big_vision/paligemma_tokenizer.model"
+
+export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl MUJOCO_EGL_DEVICE_ID=0
+export __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+export LIBGL_ALWAYS_SOFTWARE=1 HF_HUB_OFFLINE=1 PYTHONUNBUFFERED=1
+export OPENPI_DATA_HOME="$stage/openpi-cache"
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2
+export LP_NUM_THREADS=2
+export EXT_FRAC=1.5 CLAMP=1 HOLD_AFTER=0
+export PYTHONPATH="$repo/src:$helpers${PYTHONPATH:+:$PYTHONPATH}"
+job_number=${PBS_JOBID%%.*}
+export STAYDONE_ROBOEVAL_PORT=$((17000 + 10#$job_number % 30000))
+
+cd "$repo"
+sim_python="$repo/.venv-sim/bin/python"
+rollout="$output/rollout_continued.py"
+"$sim_python" "$helpers/make_glue2.py" --source "$repo/scripts/rollout.py" --output "$rollout"
+nvidia-smi --query-gpu=name,driver_version --format=csv,noheader
+"$repo/.venv/bin/python" scripts/serve_policy.py --config-name pi05_roboeval \
+    --checkpoint-dir "$checkpoint" --num-candidates 6 --max-batch "$workers" --buckets "$buckets" \
+    --host 127.0.0.1 --port "$STAYDONE_ROBOEVAL_PORT" > "$output/server.log" 2>&1 &
+policy_pid=$!
+trap 'kill "$policy_pid" 2>/dev/null || true' EXIT
+
+for attempt in {1..120}; do
+    if ! kill -0 "$policy_pid" 2>/dev/null; then
+        tail -60 "$output/server.log"
+        exit 1
+    fi
+    if "$sim_python" -c 'import os, socket; socket.create_connection(("127.0.0.1", int(os.environ["STAYDONE_ROBOEVAL_PORT"])), timeout=1).close()' 2>/dev/null; then
+        break
+    fi
+    if (( attempt == 120 )); then
+        tail -60 "$output/server.log"
+        exit 1
+    fi
+    sleep 5
+done
+
+if [[ -n "$family" ]]; then
+    collect_attempts() {
+        local run="$1" seed_start="$2" episodes="$3" repeats="$4"
+        export TRACE_DIR="$run/trace" FRAME_DIR="$run/frames"
+        printf 'Collecting %s at %s with %s attempts and %s repeats per seed\n' "$family" "$run" "$episodes" "$repeats"
+        "$sim_python" "$rollout" --server "ws://127.0.0.1:$STAYDONE_ROBOEVAL_PORT" \
+            --out "$run" --tasks "$family" --episodes-per-task "$episodes" --repeats-per-seed "$repeats" \
+            --seed-start "$seed_start" --workers "$workers" --envs-per-worker 1 --gpus 0 --best configs/settings.json \
+            --record-cameras head left_wrist right_wrist
+    }
+    replay_split() {
+        local run="$1" episodes="$2"
+        "$sim_python" "$helpers/replay_all.py" --traces "$run/trace" --out "$run/verified_holds.jsonl" \
+            --timer "$timer" --episodes "$run/episodes.jsonl"
+        "$sim_python" - "$run" "$episodes" <<'PY'
+import json
+from pathlib import Path
+import sys
+
+run, expected = Path(sys.argv[1]), int(sys.argv[2])
+rows = [json.loads(line) for line in (run / "verified_holds.jsonl").read_text().splitlines()]
+tags = {row["tag"] for row in rows}
+assert len(rows) == len(tags) == expected, (run, len(rows), expected)
+assert tags == {path.stem for path in (run / "frames").glob("*.npz")}, run
+exact = sum(row["timer_exact"] is True for row in rows)
+forced = sum(row["forced_failure"] for row in rows)
+print(f"Saved {len(rows)} attempts at {run}. Exact timer replays: {exact}. Forced failures: {forced}.")
+PY
+    }
+    if [[ -n ${STAYDONE_ROBOEVAL_RESUME_FROM:-} ]]; then
+        recovery_args=(--previous "$root/$STAYDONE_ROBOEVAL_RESUME_FROM" --family "$family" --output "$output")
+        "$sim_python" "$helpers/recover_roboeval_attempts.py" plan "${recovery_args[@]}" > "$output/recovery_plan.txt"
+        while read -r seed repeats; do
+            collect_attempts "$output/recovery/$seed" "$seed" "$repeats" "$repeats"
+        done < "$output/recovery_plan.txt"
+        "$sim_python" "$helpers/recover_roboeval_attempts.py" merge "${recovery_args[@]}"
+    else
+        # Splits use disjoint new seed ranges. The three held attempts share their scene seed.
+        collect_attempts "$output/train" 8000000 16 1
+        replay_split "$output/train" 16
+        collect_attempts "$output/calibration" 9000000 18 3
+        replay_split "$output/calibration" 18
+        collect_attempts "$output/test" 10000000 30 3
+    fi
+    replay_split "$output/test" 30
+    exit 0
+fi
+
+export TRACE_DIR="$output/trace" FRAME_DIR="$output/frames"
+"$sim_python" "$rollout" --server "ws://127.0.0.1:$STAYDONE_ROBOEVAL_PORT" \
+    --out "$output" --tasks CubeHandover StackTwoBlocks --episodes-per-task 2 \
+    --seed-start 7100000 --workers 2 --envs-per-worker 1 --gpus 0 --best configs/settings.json
+"$sim_python" "$helpers/replay_all.py" --traces "$TRACE_DIR" --out "$output/verified_holds.jsonl"
+"$sim_python" - "$output" <<'PY'
+import json
+from pathlib import Path
+import sys
+
+import numpy as np
+
+out = Path(sys.argv[1])
+rows = [json.loads(line) for line in (out / "verified_holds.jsonl").read_text().splitlines()]
+assert len(rows) == 4 and len({row["tag"] for row in rows}) == 4, rows
+assert any(row.get("N_exact") for row in rows), rows
+assert all(row.get(key, True) for row in rows for key in ("N_exact", "fork_exact")), rows
+for row in rows:
+    with np.load(out / "frames" / f"{row['tag']}.npz") as frames:
+        assert len(frames["t"]) and all(camera in frames for camera in ("head", "left_wrist", "right_wrist")), row
+    with np.load(out / "trace" / f"{row['tag']}.npz") as trace:
+        assert len(trace["actions"]) == len(trace["succ"]) > 0, row
+print(f"Verified {len(rows)} saved RoboEval rollouts and their replayable hold labels.")
+PY

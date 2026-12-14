@@ -1,0 +1,25 @@
+#!/bin/bash
+#PBS -N staydone_molmo_env
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:30:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+test -f inputs/wheels/.complete
+
+cluster_python=/data/apps/python/uv/cpython-3.11-linux-x86_64-gnu/bin/python3.11
+"$cluster_python" -m venv inputs/molmobot-env
+python_exec="$PWD/inputs/molmobot-env/bin/python"
+export PIP_NO_INDEX=1
+export PIP_FIND_LINKS="$PWD/inputs/wheels"
+
+"$python_exec" -m pip install wheel setuptools Cython numpy==2.4.3
+"$python_exec" -m pip install --no-build-isolation --no-deps -r inputs/molmobot-pypi.txt
+"$python_exec" -m pip install --no-build-isolation --no-deps \
+    inputs/upstream/molmospaces-resources inputs/upstream/molmospaces \
+    inputs/upstream/MolmoBot/MolmoBot
+"$python_exec" -c 'import mujoco, torch; print("MuJoCo", mujoco.__version__, "PyTorch", torch.__version__)'
+touch inputs/molmobot-env/.complete

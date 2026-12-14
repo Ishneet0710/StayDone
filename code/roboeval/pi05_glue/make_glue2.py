@@ -7,13 +7,23 @@ Env vars read by rollout_v2.py:
   HOLD_AFTER (0=off) once success held this many consecutive steps: stop policy, zero ee delta + last gripper cmd
   HOLD_STEPS (100)
 """
-src=open('/mnt/nas/ishneet/qplan/roboeval/repo/scripts/rollout.py').read()
+import argparse
+from pathlib import Path
+
+root = Path('/mnt/nas/ishneet/qplan/roboeval')
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--source', type=Path, default=root / 'repo/scripts/rollout.py')
+parser.add_argument('--output', type=Path, default=root / 'glue/rollout_v2.py')
+args = parser.parse_args()
+src = args.source.read_text()
+source_modules = str(args.source.resolve().parents[1] / 'src')
+
 def rep(a,b,cnt=1):
     global src
     assert src.count(a)==cnt,(a,src.count(a))
     src=src.replace(a,b)
 rep('sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))',
-'''sys.path.insert(0, "/mnt/nas/ishneet/qplan/roboeval/repo/src")
+f'sys.path.insert(0, {source_modules!r})' + '''
 EXT_FRAC = float(os.environ.get("EXT_FRAC", "1.5"))
 HORIZON_EXTRA = int(os.environ.get("HORIZON_EXTRA", "0"))
 CLAMP = int(os.environ.get("CLAMP", "1"))
@@ -144,4 +154,4 @@ rep('''        job = self.job
             "cont": {"norm_steps": self.norm_steps, "max_steps": self.max_steps, "first_success": fs,
                      "succ": "".join(map(str, succ.tolist())), "final_termination": self.termination,
                      "hold_start": self.hold_start, "init_hash": self.init_hash, "tag": tag},''')
-open('/mnt/nas/ishneet/qplan/roboeval/glue/rollout_v2.py','w').write(src)
+args.output.write_text(src)

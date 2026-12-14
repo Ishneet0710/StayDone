@@ -1,0 +1,51 @@
+#!/bin/bash
+#PBS -N staydone_stage_yam
+#PBS -q mpn
+#PBS -l select=1:ncpus=1
+#PBS -l walltime=02:00:00
+#PBS -j oe
+
+set -euo pipefail
+revision=8dcbed66f2380e4393189c303ea72488eb9e63c2
+model_url="https://huggingface.co/allenai/MolmoAct2-BimanualYAM/resolve/$revision"
+checkpoint_dir="$PBS_O_WORKDIR/inputs/MolmoAct2-BimanualYAM/$revision"
+mkdir -p "$checkpoint_dir"
+cd "$checkpoint_dir"
+
+download() {
+    local name=$1 size=$2
+    if [[ -f "$name" ]] && [[ $(stat --format=%s "$name") == "$size" ]]; then
+        return
+    fi
+    curl --fail --location --silent --show-error --retry 3 --connect-timeout 15 \
+        --continue-at - "$model_url/$name" -o "$name.part"
+    test "$(stat --format=%s "$name.part")" = "$size"
+    mv "$name.part" "$name"
+}
+
+while read -r name size; do
+    download "$name" "$size"
+done <<'FILES'
+chat_template.jinja 3169
+config.json 4271
+configuration_molmoact2.py 20708
+generation_config.json 116
+image_processing_molmoact2.py 22359
+inference.py 25938
+modeling_molmoact2.py 190994
+norm_stats.json 10244
+processing_molmoact2.py 17254
+processor_config.json 1853
+tokenizer.json 11983605
+tokenizer_config.json 782
+video_processing_molmoact2.py 37191
+model.safetensors.index.json 131529
+model-00001-of-00005.safetensors 4919324120
+model-00002-of-00005.safetensors 4844690992
+model-00003-of-00005.safetensors 4844691024
+model-00004-of-00005.safetensors 4877619536
+model-00005-of-00005.safetensors 2282630240
+FILES
+
+touch .complete
+printf 'Staged MolmoAct2-BimanualYAM checkpoint %s in %s\n' "$revision" "$checkpoint_dir"

@@ -2,6 +2,8 @@
 
 The December 5 follow-up is complete. See the [results and replay instructions](../code/experiments/transfer_followup/results/hold_objective_2026-12-05/README.md) for the dense stopping sweep, LoRA, and RoboCasa experiments. The original experiment plan appears below.
 
+The NSCC follow-up includes 20 YAM test rollouts with 220 verified checkpoint replays, a 12-house MolmoSpaces placement pilot, and a YAM threshold diagnostic using six separate development seeds. The completed RoboEval ablation compares the two training sets on 80 test scenes across eight task families. The undo-negative arm reached 93.33% after-hold success, and the matched pre-success arm reached 93.75%. The paired 95% interval for the difference was −3.54 to +2.71 percentage points. [Simulation results and diagnostics](../code/experiments/transfer_followup/results/nscc_sim_2026-12-10/README.md)
+
 Start with the **current-state versus 100-step hold objective**. Use the same checkpoints and inputs for both heads, and compare how many goals survive at the same stopping budget. The existing data shows why this is the next experiment. The mixed continued head ranked ManiSkill deadline states better than the LIBERO-only head, but it barely stopped before the LIBERO deadline.
 
 ## What the completed runs show

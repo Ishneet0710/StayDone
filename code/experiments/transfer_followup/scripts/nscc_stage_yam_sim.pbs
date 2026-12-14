@@ -1,0 +1,39 @@
+#!/bin/bash
+#PBS -N staydone_stage_yam_sim
+#PBS -q mpn
+#PBS -l select=1:ncpus=1
+#PBS -l walltime=01:00:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+source_dir="$PWD/inputs/upstream/molmoact2-yam"
+wheel_dir="$PWD/inputs/yam-wheels"
+asset_revision=9332a64224ff0a813d9f77bd377b845270232513
+asset_url="https://huggingface.co/datasets/TreeePlanter/molmoact2-sim-eval-assets/resolve/$asset_revision"
+mkdir -p "$wheel_dir"
+
+while read -r name size; do
+    target="$source_dir/sim_eval/$name"
+    if [[ -f "$target" ]] && [[ $(stat --format=%s "$target") == "$size" ]]; then
+        continue
+    fi
+    mkdir -p "$(dirname "$target")"
+    curl --fail --location --silent --show-error --retry 2 --connect-timeout 15 \
+        "$asset_url/$name" -o "$target.part"
+    test "$(stat --format=%s "$target.part")" = "$size"
+    mv "$target.part" "$target"
+done < inputs/yam-asset-manifest.txt
+touch "$source_dir/sim_eval/assets/.yam-complete"
+
+python_exec=/usr/bin/python3.11
+if ! "$python_exec" -m pip --version >/dev/null 2>&1; then
+    "$python_exec" -m venv inputs/mpn-yam-python
+    python_exec="$PWD/inputs/mpn-yam-python/bin/python"
+fi
+export PIP_CACHE_DIR="$PWD/inputs/pip-cache-yam"
+export PIP_DISABLE_PIP_VERSION_CHECK=1
+"$python_exec" -m pip download --retries 2 --timeout 30 \
+    --extra-index-url https://download.pytorch.org/whl/cu128 \
+    -d "$wheel_dir" -r inputs/yam-pypi.txt
+touch "$wheel_dir/.complete"

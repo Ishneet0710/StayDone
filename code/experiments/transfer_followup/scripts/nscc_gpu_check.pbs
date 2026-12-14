@@ -1,0 +1,13 @@
+#!/bin/bash
+#PBS -N staydone_gpu_check
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:10:00
+#PBS -j oe
+
+set -eu
+cd "$PBS_O_WORKDIR"
+
+hostname
+nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv

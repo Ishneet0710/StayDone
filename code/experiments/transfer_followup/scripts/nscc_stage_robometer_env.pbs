@@ -1,0 +1,26 @@
+#!/bin/bash
+#PBS -N staydone_stage_rbm_env
+#PBS -q mpn
+#PBS -l select=1:ncpus=1
+#PBS -l walltime=01:00:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+mkdir -p inputs/robometer-wheels inputs/robometer-python
+export UV_PYTHON_INSTALL_DIR="$PWD/inputs/robometer-python"
+export UV_CACHE_DIR="$PWD/inputs/robometer-uv-cache"
+export PIP_CACHE_DIR="$PWD/inputs/robometer-pip-cache"
+bootstrap_python="$PWD/inputs/mpn-python/bin/python"
+uv="$PWD/inputs/robometer-uv/bin/uv"
+if [[ ! -x "$uv" ]]; then
+    "$bootstrap_python" -m pip install --no-deps --target inputs/robometer-uv uv==0.8.22
+fi
+"$uv" python install 3.10
+interpreter=$("$uv" python find --managed-python 3.10)
+printf '%s\n' "$interpreter" > inputs/robometer-python/interpreter.txt
+"$interpreter" -m venv inputs/robometer-download-env
+inputs/robometer-download-env/bin/python -m pip download --retries 2 --timeout 30 \
+    --extra-index-url https://download.pytorch.org/whl/cu128 \
+    -d inputs/robometer-wheels -r inputs/robometer-pypi.txt wheel setuptools
+touch inputs/robometer-wheels/.complete

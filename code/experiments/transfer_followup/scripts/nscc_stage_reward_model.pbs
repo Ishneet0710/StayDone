@@ -1,0 +1,31 @@
+#!/bin/bash
+#PBS -N staydone_stage_reward
+#PBS -q mpn
+#PBS -l select=1:ncpus=1
+#PBS -l walltime=02:00:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+label=${STAYDONE_REWARD_MODEL:?Submit with the staged model manifest label}
+manifest="$PWD/inputs/reward-manifests/$label.txt"
+read -r repo revision < "$manifest"
+checkpoint_dir="$PWD/inputs/reward-models/$label/$revision"
+mkdir -p "$checkpoint_dir"
+cd "$checkpoint_dir"
+base_url="https://huggingface.co/$repo/resolve/$revision"
+
+while read -r file expected_size; do
+    if [[ -f "$file" ]] && [[ $(stat --format=%s "$file") == "$expected_size" ]]; then
+        continue
+    fi
+    mkdir -p "$(dirname "$file")"
+    if [[ ! -f "$file.part" ]] || [[ $(stat --format=%s "$file.part") != "$expected_size" ]]; then
+        curl --fail --location --silent --show-error --retry 3 --connect-timeout 15 \
+            --continue-at - "$base_url/$file" -o "$file.part"
+    fi
+    test "$(stat --format=%s "$file.part")" = "$expected_size"
+    mv "$file.part" "$file"
+done < <(tail -n +2 "$manifest")
+touch .complete
+printf 'Staged %s at %s\n' "$repo@$revision" "$checkpoint_dir"

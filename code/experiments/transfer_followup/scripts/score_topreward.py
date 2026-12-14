@@ -19,7 +19,6 @@ HERE = Path(__file__).resolve()
 sys.path.insert(0, os.environ.get("REWARD_PANEL_DIR", str(HERE.parents[3] / "reward_panel")))  # repo code/reward_panel
 sys.path.insert(0, str(HERE.parents[1] / "pilot"))
 from models import TopReward  # noqa: E402
-from score import decode_clip  # noqa: E402
 
 p = argparse.ArgumentParser()
 p.add_argument("--input", type=Path, required=True)
@@ -40,6 +39,8 @@ def checkpoints(path):
             for record, clip in zip(records, data["clips"]):
                 yield record["split"], record["instruction"], record["step"], clip
         else:
+            from score import decode_clip
+
             meta = json.loads(str(data["metadata"]))
             steps = data["frame_steps"]
             for step in sorted(meta["hold_success"], key=int):

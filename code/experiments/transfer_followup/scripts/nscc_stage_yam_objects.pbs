@@ -1,0 +1,21 @@
+#!/bin/bash
+#PBS -N staydone_stage_yam_objects
+#PBS -q mpn
+#PBS -l select=1:ncpus=1
+#PBS -l walltime=00:10:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+mkdir -p inputs/maniskill/data/assets
+archive="$PWD/inputs/maniskill/ycb.zip"
+if [[ ! -f "$archive" ]]; then
+    curl --fail --location --silent --show-error --retry 2 --connect-timeout 15 \
+        https://huggingface.co/datasets/haosulab/ManiSkill2/resolve/a1988e0918a9a1f2a9cb46ad7984efc3d422ac63/data/mani_skill2_ycb.zip \
+        -o "$archive.part"
+    mv "$archive.part" "$archive"
+fi
+printf '%s  %s\n' 1551724fd1ac7bad9807ebcf46dd4a788caed5c9499c1225b9bfa080ffbefcb3 "$archive" | sha256sum -c
+/usr/bin/python3.11 -m zipfile -e "$archive" inputs/maniskill/data/assets
+test -d inputs/maniskill/data/assets/mani_skill2_ycb
+touch inputs/maniskill/.complete

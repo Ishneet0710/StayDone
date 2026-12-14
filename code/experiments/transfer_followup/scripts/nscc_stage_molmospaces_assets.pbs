@@ -1,0 +1,43 @@
+#!/bin/bash
+#PBS -N staydone_stage_molmo_assets
+#PBS -q mpn
+#PBS -l select=1:ncpus=1
+#PBS -l walltime=01:00:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+test -f inputs/molmobot-env/.complete
+
+export MLSPACES_ASSETS_DIR="$PWD/inputs/molmospaces-assets"
+export MLSPACES_CACHE_DIR="$PWD/inputs/molmospaces-cache"
+export STAYDONE_EPISODES=${STAYDONE_EPISODES:-1}
+inputs/molmobot-env/bin/python - <<'PY'
+import os
+from pathlib import Path
+
+from molmo_spaces.evaluation.benchmark_schema import load_all_episodes
+from molmo_spaces.molmo_spaces_constants import ASSETS_DIR, get_resource_manager, get_scenes
+from molmo_spaces.utils.lazy_loading_utils import (
+    install_scene_with_objects_and_grasps_from_path,
+    install_uid,
+)
+
+get_resource_manager()
+default_benchmark = ASSETS_DIR / (
+    "benchmarks/molmospaces-bench-v2/procthor-objaverse/FrankaPickandPlaceHardBench/"
+    "FrankaPickandPlaceHardBench_20260206_json_benchmark"
+)
+benchmark = Path(os.environ.get("STAYDONE_BENCHMARK_SUBSET", str(default_benchmark)))
+episodes = load_all_episodes(benchmark)[:int(os.environ["STAYDONE_EPISODES"])]
+if not episodes:
+    raise RuntimeError(f"No episodes found in {benchmark}")
+for episode in episodes:
+    scene = get_scenes(episode.scene_dataset, episode.data_split)[episode.data_split][episode.house_index]
+    scene_path = scene["base"] if isinstance(scene, dict) else scene
+    install_scene_with_objects_and_grasps_from_path(Path(scene_path))
+    for value in episode.scene_modifications.added_objects.values():
+        if not (ASSETS_DIR / value).exists():
+            install_uid(Path(value).stem)
+Path(f"inputs/molmospaces-assets-{len(episodes)}.ready").write_text(str(benchmark) + "\n")
+PY

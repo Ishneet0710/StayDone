@@ -10,9 +10,10 @@ Cap: <= 8 negatives per episode (2 latest pre-success grid frames + 6 random) .
 usage: CUDA_VISIBLE_DEVICES=g python train_head.py --policy fastwam --labels main [--unfreeze 0]
 out: verifier/models/<policy>_<labels>.pt + val go/no-go printout."""
 import argparse, json, sys
-import numpy as np, torch, torch.nn as nn, torch.nn.functional as F
+import numpy as np, torch, torch.nn.functional as F
 sys.path.insert(0, "/mnt/nas/ishneet/qplan/verifier")
 from common import *
+from verifier_head import Head
 torch.set_num_threads(4)
 
 
@@ -40,21 +41,6 @@ def samples(e, labels, rng, cap=8):
         out.append((699, 0))
         out += [(j, 0) for j in rng.choice(grid, cap - 1, replace=False).tolist()]
     return out
-
-
-class Head(nn.Module):
-    def __init__(self, d=256, ntask=10, ntok=34):
-        super().__init__()
-        self.ln = nn.LayerNorm(768); self.proj = nn.Linear(768, d); self.pos = nn.Parameter(torch.zeros(ntok, d))
-        self.task = nn.Embedding(ntask, d); self.attn = nn.MultiheadAttention(d, 4, batch_first=True, dropout=0.1)
-        self.mlp = nn.Sequential(nn.LayerNorm(2 * d), nn.Linear(2 * d, d), nn.GELU(), nn.Dropout(0.1), nn.Linear(d, 1))
-        self.tbias = nn.Embedding(ntask, 1); nn.init.zeros_(self.tbias.weight)
-
-    def forward(self, x, b):                       # x [B,34,768], b [B]
-        h = self.proj(self.ln(x.float())) + self.pos
-        q = self.task(b)[:, None]
-        p, _ = self.attn(q, h, h)
-        return self.mlp(torch.cat([p[:, 0], q[:, 0]], -1))[:, 0] + self.tbias(b)[:, 0]
 
 
 def build(policy, labels, val, rng):
