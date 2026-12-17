@@ -1,4 +1,4 @@
-"""Shared data access for StayDone on RoboEval (locked protocol LOCKED_PROTOCOL.md)."""
+"""Shared data access for StayDone on RoboEval (locked protocol LOCKED_PROTOCOL.txt)."""
 import json, glob
 from pathlib import Path
 import numpy as np

@@ -1,4 +1,4 @@
-"""StayDone on RoboEval (locked protocol LOCKED_PROTOCOL.md). Phases:
+"""StayDone on RoboEval (locked protocol LOCKED_PROTOCOL.txt). Phases:
   renderjobs POL          -> sd/render_jobs_<pol>.json (training-pool rollouts whose first success s is not a stored check frame)
   cutenc POL              -> sd/cutfeat/<pol>/<tag>.npz (DINOv2 of rendered first-success frames; GPU)
   train POL               -> sd/logits_<pol>.json  {cont|cut: {oof|test: {tag: {t: logit}}}}  (GPU)
