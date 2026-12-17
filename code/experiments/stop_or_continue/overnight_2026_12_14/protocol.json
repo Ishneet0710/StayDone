@@ -1,0 +1,38 @@
+{
+  "study": "Fresh development scenes, stopping and acceptance. One frozen RoboEval winner. No historical test outcomes, reserved policy outcomes or physical work.",
+  "tasks": {
+    "CubeHandover": [
+      400,
+      90,
+      "guarded"
+    ],
+    "StackTwoBlocks": [
+      400,
+      90,
+      "guarded"
+    ],
+    "PickSingleBookFromTable": [
+      300,
+      120,
+      "timer"
+    ],
+    "LiftTray": [
+      200,
+      170,
+      "timer"
+    ]
+  },
+  "fields": [
+    "normal deadline",
+    "historical task timer",
+    "fixed choice between guard and timer from train only, ties to timer"
+  ],
+  "first_seed": 8500000,
+  "count": 16,
+  "repeats": 1,
+  "hold": 100,
+  "hz": 20,
+  "primary": "Single attempt persistent success, fixed task-aware rule vs timer, paired fresh starts. All forced failures count. Show both win directions, steps and task breakdown. Resample paired starts within task.",
+  "secondary": "Deadline, immediate guarded and unguarded release, guarded +1,+3,+5. Compare fitting current success with fitting end-of-hold using same causal inputs. Evaluate wrong accepts, missed successes and stop outcomes separately. Action conditioning deferred until there is useful variation.",
+  "transfer": "Hold out each target task from model fitting and threshold choice. Fit on other archived train tasks. Evaluate the frozen models on the 16 new scenes in the excluded task. Report task-informed baselines separately. Same policy throughout. Development only."
+}

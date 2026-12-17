@@ -1,0 +1,1246 @@
+{
+  "compare": {
+    "cap_4": [
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600000_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600001_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600002_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600003_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600004_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600005_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600006_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600007_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600008_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600009_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600010_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600011_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600012_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": false,
+        "first_success_in_hold": null,
+        "success_at_stop": false,
+        "tag": "PackBox_8600013_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600014_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600015_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackSingleBookShelf_8600000_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 4,
+        "success_at_stop": false,
+        "tag": "StackSingleBookShelf_8600001_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackSingleBookShelf_8600002_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": false,
+        "tag": "StackSingleBookShelf_8600003_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 3,
+        "success_at_stop": false,
+        "tag": "StackSingleBookShelf_8600004_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackSingleBookShelf_8600005_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackSingleBookShelf_8600006_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 5,
+        "success_at_stop": false,
+        "tag": "StackSingleBookShelf_8600007_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 2,
+        "success_at_stop": false,
+        "tag": "StackSingleBookShelf_8600008_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackSingleBookShelf_8600009_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": false,
+        "tag": "StackSingleBookShelf_8600010_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackSingleBookShelf_8600011_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 5,
+        "success_at_stop": false,
+        "tag": "StackSingleBookShelf_8600012_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackSingleBookShelf_8600013_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackSingleBookShelf_8600014_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 9,
+        "success_at_stop": false,
+        "tag": "StackSingleBookShelf_8600015_r0"
+      },
+      {
+        "any_sampled": false,
+        "deadline": false,
+        "final": false,
+        "first_success_in_hold": null,
+        "success_at_stop": false,
+        "tag": "PickSingleBookFromTable_8600000_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600001_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600002_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600003_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600004_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600005_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600006_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600007_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600008_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600009_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600010_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600011_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600012_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600013_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600014_r0"
+      },
+      {
+        "any_sampled": false,
+        "deadline": false,
+        "final": false,
+        "first_success_in_hold": null,
+        "success_at_stop": false,
+        "tag": "PickSingleBookFromTable_8600015_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600000_r0"
+      },
+      {
+        "any_sampled": false,
+        "deadline": false,
+        "final": false,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600001_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600002_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": false,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600003_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600004_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600005_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600006_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": false,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600007_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600008_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600009_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600010_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600011_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": false,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600012_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600013_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": false,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600014_r0"
+      },
+      {
+        "any_sampled": false,
+        "deadline": false,
+        "final": false,
+        "first_success_in_hold": null,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600015_r0"
+      }
+    ],
+    "comparisons": [
+      {
+        "difference": 0.28125,
+        "first": "cap_4",
+        "losses": 0,
+        "percentile95": [
+          0.25,
+          0.328125
+        ],
+        "second": "first_guard_or_120",
+        "wins": 18
+      },
+      {
+        "difference": 0.3125,
+        "first": "cap_4",
+        "losses": 1,
+        "percentile95": [
+          0.21875,
+          0.40625
+        ],
+        "second": "deadline",
+        "wins": 21
+      },
+      {
+        "difference": 0.0625,
+        "first": "cap_4",
+        "losses": 1,
+        "percentile95": [
+          0.0,
+          0.140625
+        ],
+        "second": "historical",
+        "wins": 5
+      },
+      {
+        "difference": 0.0,
+        "first": "first_guard_or_half",
+        "losses": 0,
+        "percentile95": [
+          0.0,
+          0.0
+        ],
+        "second": "cap_4",
+        "wins": 0
+      },
+      {
+        "difference": 0.015625,
+        "first": "first_guard_or_task_timer",
+        "losses": 0,
+        "percentile95": [
+          0.0,
+          0.046875
+        ],
+        "second": "cap_4",
+        "wins": 1
+      },
+      {
+        "difference": -0.03125,
+        "first": "omitted_advantage",
+        "losses": 2,
+        "percentile95": [
+          -0.078125,
+          0.0
+        ],
+        "second": "first_guard_or_120",
+        "wins": 0
+      },
+      {
+        "difference": -0.28125,
+        "first": "omitted_advantage",
+        "losses": 18,
+        "percentile95": [
+          -0.359375,
+          -0.21875
+        ],
+        "second": "manual_wait",
+        "wins": 0
+      },
+      {
+        "difference": -0.015625,
+        "first": "known_advantage",
+        "losses": 1,
+        "percentile95": [
+          -0.046875,
+          0.0
+        ],
+        "second": "manual_wait",
+        "wins": 0
+      },
+      {
+        "difference": -0.3125,
+        "first": "omitted_advantage",
+        "losses": 20,
+        "percentile95": [
+          -0.375,
+          -0.265625
+        ],
+        "second": "cap_4",
+        "wins": 0
+      }
+    ],
+    "distinct_initial_images": 240,
+    "source_branches": 1608,
+    "source_settings_match": true,
+    "target_branches": 600,
+    "target_forced": 7
+  },
+  "scripted": {
+    "cap_4": [
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600000_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600001_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600002_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600003_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600004_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600005_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600006_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600007_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600008_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600009_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600010_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600011_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600012_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600013_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600014_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PackBox_8600015_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": false,
+        "tag": "StackSingleBookShelf_8600000_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": false,
+        "tag": "StackSingleBookShelf_8600001_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 2,
+        "success_at_stop": true,
+        "tag": "StackSingleBookShelf_8600002_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 5,
+        "success_at_stop": false,
+        "tag": "StackSingleBookShelf_8600003_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": false,
+        "tag": "StackSingleBookShelf_8600004_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 2,
+        "success_at_stop": false,
+        "tag": "StackSingleBookShelf_8600005_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": false,
+        "tag": "StackSingleBookShelf_8600006_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackSingleBookShelf_8600007_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": false,
+        "tag": "StackSingleBookShelf_8600008_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackSingleBookShelf_8600009_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 2,
+        "success_at_stop": false,
+        "tag": "StackSingleBookShelf_8600010_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 2,
+        "success_at_stop": true,
+        "tag": "StackSingleBookShelf_8600011_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 2,
+        "success_at_stop": true,
+        "tag": "StackSingleBookShelf_8600012_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackSingleBookShelf_8600013_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": false,
+        "tag": "StackSingleBookShelf_8600014_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 2,
+        "success_at_stop": false,
+        "tag": "StackSingleBookShelf_8600015_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600000_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600001_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600002_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600003_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600004_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600005_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600006_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600007_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600008_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600009_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600010_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600011_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600012_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600013_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600014_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "PickSingleBookFromTable_8600015_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600000_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600001_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600002_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600003_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600004_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600005_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600006_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600007_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600008_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600009_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600010_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600011_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600012_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600013_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600014_r0"
+      },
+      {
+        "any_sampled": true,
+        "deadline": true,
+        "final": true,
+        "first_success_in_hold": 1,
+        "success_at_stop": true,
+        "tag": "StackTwoBlocks_8600015_r0"
+      }
+    ],
+    "comparisons": [
+      {
+        "difference": 0.40625,
+        "first": "cap_4",
+        "losses": 0,
+        "percentile95": [
+          0.34375,
+          0.46875
+        ],
+        "second": "first_guard_or_120",
+        "wins": 26
+      },
+      {
+        "difference": 0.0,
+        "first": "cap_4",
+        "losses": 0,
+        "percentile95": [
+          0.0,
+          0.0
+        ],
+        "second": "deadline",
+        "wins": 0
+      },
+      {
+        "difference": 0.0,
+        "first": "cap_4",
+        "losses": 0,
+        "percentile95": [
+          0.0,
+          0.0
+        ],
+        "second": "historical",
+        "wins": 0
+      },
+      {
+        "difference": 0.0,
+        "first": "first_guard_or_half",
+        "losses": 0,
+        "percentile95": [
+          0.0,
+          0.0
+        ],
+        "second": "cap_4",
+        "wins": 0
+      },
+      {
+        "difference": 0.0,
+        "first": "first_guard_or_task_timer",
+        "losses": 0,
+        "percentile95": [
+          0.0,
+          0.0
+        ],
+        "second": "cap_4",
+        "wins": 0
+      },
+      {
+        "difference": 0.0625,
+        "first": "omitted_advantage",
+        "losses": 0,
+        "percentile95": [
+          0.015625,
+          0.125
+        ],
+        "second": "first_guard_or_120",
+        "wins": 4
+      },
+      {
+        "difference": -0.34375,
+        "first": "omitted_advantage",
+        "losses": 22,
+        "percentile95": [
+          -0.421875,
+          -0.265625
+        ],
+        "second": "manual_wait",
+        "wins": 0
+      },
+      {
+        "difference": -0.0625,
+        "first": "known_advantage",
+        "losses": 4,
+        "percentile95": [
+          -0.125,
+          -0.015625
+        ],
+        "second": "manual_wait",
+        "wins": 0
+      },
+      {
+        "difference": -0.34375,
+        "first": "omitted_advantage",
+        "losses": 22,
+        "percentile95": [
+          -0.421875,
+          -0.265625
+        ],
+        "second": "cap_4",
+        "wins": 0
+      }
+    ],
+    "distinct_initial_images": 240,
+    "source_branches": 1608,
+    "source_settings_match": true,
+    "target_branches": 588,
+    "target_forced": 0
+  }
+}

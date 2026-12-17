@@ -1,0 +1,27 @@
+#!/bin/bash
+#PBS -N sd850_dino
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:20:00
+#PBS -j oe
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+study="$PWD/jobs/stop_or_continue/overnight_2026_12_14"
+out="$PWD/runs/sd850-dino-$PBS_JOBID"
+mkdir "$out"
+exec > "$out/driver.log" 2>&1
+read -r _ revision < inputs/reward-manifests/dinov2-base.txt
+checkpoint="inputs/reward-models/dinov2-base/$revision"
+test -f "$checkpoint/.complete"
+export HF_HUB_OFFLINE=1 PYTHONUNBUFFERED=1 OMP_NUM_THREADS=2
+sha256sum jobs/roboeval_winner/encode_roboeval_dino.py
+mkdir "$out/frames"
+while read -r task job; do
+    files=("$PWD/runs/roboeval-pending-plan-study850-$job/frames/"*npz)
+    [[ ${#files[@]} == 16 ]]
+    ln -s "${files[@]}" "$out/frames/"
+done < "$study/collection.tsv"
+inputs/roboeval-winner/RoboEvalSolution/.venv/bin/python jobs/roboeval_winner/encode_roboeval_dino.py \
+    --frames "$out/frames" --checkpoint "$checkpoint" --output "$out/features"
+test "$(find "$out/features" -name '*.npz' | wc -l)" -eq 64

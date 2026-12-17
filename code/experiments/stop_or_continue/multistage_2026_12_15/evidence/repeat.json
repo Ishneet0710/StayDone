@@ -1,0 +1,390 @@
+{
+  "discovery": {
+    "PackBox": {
+      "all": {
+        "bad": 1,
+        "bad_approved": 1,
+        "ceiling": 113.515625,
+        "good": 15,
+        "good_rejected": 0,
+        "nref": 16,
+        "rejected": []
+      },
+      "first5": {
+        "bad": 1,
+        "bad_approved": 0,
+        "ceiling": 39.97395706176758,
+        "good": 15,
+        "good_rejected": 2,
+        "nref": 5,
+        "rejected": [
+          "PackBox_8600000_r0",
+          "PackBox_8600005_r0",
+          "PackBox_8600013_r0"
+        ]
+      },
+      "global_motion": {
+        "bad": 1,
+        "bad_approved": 1,
+        "ceiling": 168.5989532470703,
+        "good": 15,
+        "good_rejected": 0,
+        "nref": 114,
+        "rejected": []
+      },
+      "time": {
+        "bad": 1,
+        "bad_approved": 1,
+        "ceiling": 160,
+        "good": 15,
+        "good_rejected": 0,
+        "nref": 16,
+        "rejected": []
+      }
+    },
+    "PickSingleBookFromTable": {
+      "all": {
+        "bad": 2,
+        "bad_approved": 2,
+        "ceiling": 116.078125,
+        "good": 14,
+        "good_rejected": 1,
+        "nref": 12,
+        "rejected": [
+          "PickSingleBookFromTable_8600013_r0"
+        ]
+      },
+      "first5": {
+        "bad": 2,
+        "bad_approved": 2,
+        "ceiling": 116.078125,
+        "good": 14,
+        "good_rejected": 1,
+        "nref": 5,
+        "rejected": [
+          "PickSingleBookFromTable_8600013_r0"
+        ]
+      },
+      "global_motion": {
+        "bad": 2,
+        "bad_approved": 2,
+        "ceiling": 168.5989532470703,
+        "good": 14,
+        "good_rejected": 0,
+        "nref": 114,
+        "rejected": []
+      },
+      "time": {
+        "bad": 2,
+        "bad_approved": 2,
+        "ceiling": 120,
+        "good": 14,
+        "good_rejected": 0,
+        "nref": 12,
+        "rejected": []
+      }
+    },
+    "StackSingleBookShelf": {
+      "all": {
+        "bad": 0,
+        "bad_approved": 0,
+        "ceiling": 134.5729217529297,
+        "good": 16,
+        "good_rejected": 1,
+        "nref": 16,
+        "rejected": [
+          "StackSingleBookShelf_8600015_r0"
+        ]
+      },
+      "first5": {
+        "bad": 0,
+        "bad_approved": 0,
+        "ceiling": 95.02603912353516,
+        "good": 16,
+        "good_rejected": 3,
+        "nref": 5,
+        "rejected": [
+          "StackSingleBookShelf_8600007_r0",
+          "StackSingleBookShelf_8600011_r0",
+          "StackSingleBookShelf_8600015_r0"
+        ]
+      },
+      "global_motion": {
+        "bad": 0,
+        "bad_approved": 0,
+        "ceiling": 168.5989532470703,
+        "good": 16,
+        "good_rejected": 1,
+        "nref": 114,
+        "rejected": [
+          "StackSingleBookShelf_8600015_r0"
+        ]
+      },
+      "time": {
+        "bad": 0,
+        "bad_approved": 0,
+        "ceiling": 260,
+        "good": 16,
+        "good_rejected": 0,
+        "nref": 16,
+        "rejected": []
+      }
+    },
+    "StackTwoBlocks": {
+      "all": {
+        "bad": 5,
+        "bad_approved": 0,
+        "ceiling": 64.27603912353516,
+        "good": 11,
+        "good_rejected": 1,
+        "nref": 10,
+        "rejected": [
+          "StackTwoBlocks_8600001_r0",
+          "StackTwoBlocks_8600003_r0",
+          "StackTwoBlocks_8600005_r0",
+          "StackTwoBlocks_8600007_r0",
+          "StackTwoBlocks_8600012_r0",
+          "StackTwoBlocks_8600015_r0"
+        ]
+      },
+      "first5": {
+        "bad": 5,
+        "bad_approved": 0,
+        "ceiling": 40.046875,
+        "good": 11,
+        "good_rejected": 4,
+        "nref": 5,
+        "rejected": [
+          "StackTwoBlocks_8600001_r0",
+          "StackTwoBlocks_8600003_r0",
+          "StackTwoBlocks_8600005_r0",
+          "StackTwoBlocks_8600006_r0",
+          "StackTwoBlocks_8600007_r0",
+          "StackTwoBlocks_8600008_r0",
+          "StackTwoBlocks_8600012_r0",
+          "StackTwoBlocks_8600013_r0",
+          "StackTwoBlocks_8600015_r0"
+        ]
+      },
+      "global_motion": {
+        "bad": 5,
+        "bad_approved": 5,
+        "ceiling": 168.5989532470703,
+        "good": 11,
+        "good_rejected": 0,
+        "nref": 114,
+        "rejected": []
+      },
+      "time": {
+        "bad": 5,
+        "bad_approved": 4,
+        "ceiling": 79,
+        "good": 11,
+        "good_rejected": 1,
+        "nref": 10,
+        "rejected": [
+          "StackTwoBlocks_8600014_r0",
+          "StackTwoBlocks_8600015_r0"
+        ]
+      }
+    }
+  },
+  "earlier": {
+    "CubeHandover": {
+      "all": {
+        "bad": 0,
+        "bad_approved": 0,
+        "ceiling": 104.77083587646484,
+        "good": 16,
+        "good_rejected": 0,
+        "nref": 14,
+        "rejected": []
+      },
+      "first5": {
+        "bad": 0,
+        "bad_approved": 0,
+        "ceiling": 104.77083587646484,
+        "good": 16,
+        "good_rejected": 0,
+        "nref": 5,
+        "rejected": []
+      },
+      "global_motion": {
+        "bad": 0,
+        "bad_approved": 0,
+        "ceiling": 168.5989532470703,
+        "good": 16,
+        "good_rejected": 0,
+        "nref": 114,
+        "rejected": []
+      },
+      "time": {
+        "bad": 0,
+        "bad_approved": 0,
+        "ceiling": 114,
+        "good": 16,
+        "good_rejected": 0,
+        "nref": 14,
+        "rejected": []
+      }
+    },
+    "LiftTray": {
+      "all": {
+        "bad": 0,
+        "bad_approved": 0,
+        "ceiling": 168.5989532470703,
+        "good": 16,
+        "good_rejected": 3,
+        "nref": 16,
+        "rejected": [
+          "LiftTray_8500003_r0",
+          "LiftTray_8500010_r0",
+          "LiftTray_8500012_r0"
+        ]
+      },
+      "first5": {
+        "bad": 0,
+        "bad_approved": 0,
+        "ceiling": 159.1197967529297,
+        "good": 16,
+        "good_rejected": 4,
+        "nref": 5,
+        "rejected": [
+          "LiftTray_8500001_r0",
+          "LiftTray_8500003_r0",
+          "LiftTray_8500010_r0",
+          "LiftTray_8500012_r0"
+        ]
+      },
+      "global_motion": {
+        "bad": 0,
+        "bad_approved": 0,
+        "ceiling": 168.5989532470703,
+        "good": 16,
+        "good_rejected": 3,
+        "nref": 114,
+        "rejected": [
+          "LiftTray_8500003_r0",
+          "LiftTray_8500010_r0",
+          "LiftTray_8500012_r0"
+        ]
+      },
+      "time": {
+        "bad": 0,
+        "bad_approved": 0,
+        "ceiling": 80,
+        "good": 16,
+        "good_rejected": 16,
+        "nref": 16,
+        "rejected": [
+          "LiftTray_8500000_r0",
+          "LiftTray_8500001_r0",
+          "LiftTray_8500002_r0",
+          "LiftTray_8500003_r0",
+          "LiftTray_8500004_r0",
+          "LiftTray_8500005_r0",
+          "LiftTray_8500006_r0",
+          "LiftTray_8500007_r0",
+          "LiftTray_8500008_r0",
+          "LiftTray_8500009_r0",
+          "LiftTray_8500010_r0",
+          "LiftTray_8500011_r0",
+          "LiftTray_8500012_r0",
+          "LiftTray_8500013_r0",
+          "LiftTray_8500014_r0",
+          "LiftTray_8500015_r0"
+        ]
+      }
+    },
+    "PickSingleBookFromTable": {
+      "all": {
+        "bad": 2,
+        "bad_approved": 2,
+        "ceiling": 116.078125,
+        "good": 14,
+        "good_rejected": 0,
+        "nref": 12,
+        "rejected": []
+      },
+      "first5": {
+        "bad": 2,
+        "bad_approved": 2,
+        "ceiling": 116.078125,
+        "good": 14,
+        "good_rejected": 0,
+        "nref": 5,
+        "rejected": []
+      },
+      "global_motion": {
+        "bad": 2,
+        "bad_approved": 2,
+        "ceiling": 168.5989532470703,
+        "good": 14,
+        "good_rejected": 0,
+        "nref": 114,
+        "rejected": []
+      },
+      "time": {
+        "bad": 2,
+        "bad_approved": 2,
+        "ceiling": 120,
+        "good": 14,
+        "good_rejected": 0,
+        "nref": 12,
+        "rejected": []
+      }
+    },
+    "StackTwoBlocks": {
+      "all": {
+        "bad": 4,
+        "bad_approved": 2,
+        "ceiling": 64.27603912353516,
+        "good": 12,
+        "good_rejected": 0,
+        "nref": 10,
+        "rejected": [
+          "StackTwoBlocks_8500009_r0",
+          "StackTwoBlocks_8500011_r0"
+        ]
+      },
+      "first5": {
+        "bad": 4,
+        "bad_approved": 0,
+        "ceiling": 40.046875,
+        "good": 12,
+        "good_rejected": 4,
+        "nref": 5,
+        "rejected": [
+          "StackTwoBlocks_8500000_r0",
+          "StackTwoBlocks_8500001_r0",
+          "StackTwoBlocks_8500005_r0",
+          "StackTwoBlocks_8500007_r0",
+          "StackTwoBlocks_8500008_r0",
+          "StackTwoBlocks_8500009_r0",
+          "StackTwoBlocks_8500010_r0",
+          "StackTwoBlocks_8500011_r0"
+        ]
+      },
+      "global_motion": {
+        "bad": 4,
+        "bad_approved": 4,
+        "ceiling": 168.5989532470703,
+        "good": 12,
+        "good_rejected": 0,
+        "nref": 114,
+        "rejected": []
+      },
+      "time": {
+        "bad": 4,
+        "bad_approved": 4,
+        "ceiling": 79,
+        "good": 12,
+        "good_rejected": 1,
+        "nref": 10,
+        "rejected": [
+          "StackTwoBlocks_8500005_r0"
+        ]
+      }
+    }
+  }
+}

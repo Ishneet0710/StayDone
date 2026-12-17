@@ -1,0 +1,19 @@
+#!/bin/bash
+#PBS -N sd860_stream
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:15:00
+#PBS -j oe
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+study="$PWD/jobs/stop_or_continue/multistage_2026_12_15"
+out="$PWD/runs/sd860-stream-$PBS_JOBID"
+mkdir "$out"
+exec > "$out/driver.log" 2>&1
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 PYTHONUNBUFFERED=1
+read -r _ rev < inputs/reward-manifests/dinov2-base.txt
+sha256sum "$study"/{stream_gpu.py,frozen_inputs/stream.txt,camera_verifier.py,references_only.json}
+inputs/roboeval-winner/RoboEvalSolution/.venv/bin/python "$study/stream_gpu.py" \
+    "$PWD/inputs/stop-or-continue/stream860" "$PWD/inputs/stop-or-continue/terminal860/clips" \
+    "inputs/reward-models/dinov2-base/$rev" "$out"

@@ -1,0 +1,31 @@
+{
+  "job": "97223.pbs201",
+  "family": "StackTwoBlocks",
+  "split": "development",
+  "protocol": "replication",
+  "collection_horizon_multiplier": 1.0,
+  "policy_max_batch": 1,
+  "scenes": [
+    8300000,
+    8300001,
+    8300002,
+    8300003,
+    8300004,
+    8300005,
+    8300006,
+    8300007,
+    8300008,
+    8300009,
+    8300010,
+    8300011,
+    8300012,
+    8300013,
+    8300014,
+    8300015
+  ],
+  "repeats": 1,
+  "roboeval_solution_git": "05b530d8c6e9686002136f94241d428d90ef78ca",
+  "roboeval_policy_checkpoint": "2bc39d46f595713c9e2f97007b4267473c01ca14",
+  "recorder_sha256": "59a879c9a7e3e1164a35e7bb2c730dbf86bbcd8be62209daf8720455f261d880",
+  "gpu": "NVIDIA H200, 610.57.04"
+}

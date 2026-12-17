@@ -1,0 +1,514 @@
+[
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 84.171875,
+    "tag": "CubeHandover_8500000_r0",
+    "task": "CubeHandover",
+    "time": 95
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 48.77083206176758,
+    "tag": "CubeHandover_8500001_r0",
+    "task": "CubeHandover",
+    "time": 89
+  },
+  {
+    "at_stop": false,
+    "held": true,
+    "peak": 65.55728912353516,
+    "tag": "CubeHandover_8500002_r0",
+    "task": "CubeHandover",
+    "time": 73
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 57.45833206176758,
+    "tag": "CubeHandover_8500003_r0",
+    "task": "CubeHandover",
+    "time": 91
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 97.08853912353516,
+    "tag": "CubeHandover_8500004_r0",
+    "task": "CubeHandover",
+    "time": 94
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 41.625,
+    "tag": "CubeHandover_8500005_r0",
+    "task": "CubeHandover",
+    "time": 81
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 52.625,
+    "tag": "CubeHandover_8500006_r0",
+    "task": "CubeHandover",
+    "time": 61
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 64.86458587646484,
+    "tag": "CubeHandover_8500007_r0",
+    "task": "CubeHandover",
+    "time": 68
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 75.28125,
+    "tag": "CubeHandover_8500008_r0",
+    "task": "CubeHandover",
+    "time": 110
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 41.64583206176758,
+    "tag": "CubeHandover_8500009_r0",
+    "task": "CubeHandover",
+    "time": 81
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 60.69791793823242,
+    "tag": "CubeHandover_8500010_r0",
+    "task": "CubeHandover",
+    "time": 73
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 34.15625,
+    "tag": "CubeHandover_8500011_r0",
+    "task": "CubeHandover",
+    "time": 81
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 37.296875,
+    "tag": "CubeHandover_8500012_r0",
+    "task": "CubeHandover",
+    "time": 67
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 52.03125,
+    "tag": "CubeHandover_8500013_r0",
+    "task": "CubeHandover",
+    "time": 94
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 37.45833206176758,
+    "tag": "CubeHandover_8500014_r0",
+    "task": "CubeHandover",
+    "time": 81
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 28.29166603088379,
+    "tag": "CubeHandover_8500015_r0",
+    "task": "CubeHandover",
+    "time": 79
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 4.046875,
+    "tag": "LiftTray_8500000_r0",
+    "task": "LiftTray",
+    "time": 170
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 162.5260467529297,
+    "tag": "LiftTray_8500001_r0",
+    "task": "LiftTray",
+    "time": 170
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 6.375,
+    "tag": "LiftTray_8500002_r0",
+    "task": "LiftTray",
+    "time": 170
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 200.9791717529297,
+    "tag": "LiftTray_8500003_r0",
+    "task": "LiftTray",
+    "time": 170
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 6.234375,
+    "tag": "LiftTray_8500004_r0",
+    "task": "LiftTray",
+    "time": 170
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 4.697916507720947,
+    "tag": "LiftTray_8500005_r0",
+    "task": "LiftTray",
+    "time": 170
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 6.932291507720947,
+    "tag": "LiftTray_8500006_r0",
+    "task": "LiftTray",
+    "time": 170
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 16.828125,
+    "tag": "LiftTray_8500007_r0",
+    "task": "LiftTray",
+    "time": 170
+  },
+  {
+    "at_stop": false,
+    "held": true,
+    "peak": 8.296875,
+    "tag": "LiftTray_8500008_r0",
+    "task": "LiftTray",
+    "time": 170
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 31.296875,
+    "tag": "LiftTray_8500009_r0",
+    "task": "LiftTray",
+    "time": 170
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 170.109375,
+    "tag": "LiftTray_8500010_r0",
+    "task": "LiftTray",
+    "time": 170
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 10.848958015441895,
+    "tag": "LiftTray_8500011_r0",
+    "task": "LiftTray",
+    "time": 170
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 222.875,
+    "tag": "LiftTray_8500012_r0",
+    "task": "LiftTray",
+    "time": 170
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 138.25,
+    "tag": "LiftTray_8500013_r0",
+    "task": "LiftTray",
+    "time": 170
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 11.71875,
+    "tag": "LiftTray_8500014_r0",
+    "task": "LiftTray",
+    "time": 170
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 29.59375,
+    "tag": "LiftTray_8500015_r0",
+    "task": "LiftTray",
+    "time": 170
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 14.395833015441895,
+    "tag": "PickSingleBookFromTable_8500000_r0",
+    "task": "PickSingleBookFromTable",
+    "time": 120
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 76.15625,
+    "tag": "PickSingleBookFromTable_8500001_r0",
+    "task": "PickSingleBookFromTable",
+    "time": 120
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 78.52603912353516,
+    "tag": "PickSingleBookFromTable_8500002_r0",
+    "task": "PickSingleBookFromTable",
+    "time": 120
+  },
+  {
+    "at_stop": false,
+    "held": false,
+    "peak": 47.23958206176758,
+    "tag": "PickSingleBookFromTable_8500003_r0",
+    "task": "PickSingleBookFromTable",
+    "time": 120
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 32.63020706176758,
+    "tag": "PickSingleBookFromTable_8500004_r0",
+    "task": "PickSingleBookFromTable",
+    "time": 120
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 22.47916603088379,
+    "tag": "PickSingleBookFromTable_8500005_r0",
+    "task": "PickSingleBookFromTable",
+    "time": 120
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 14.5,
+    "tag": "PickSingleBookFromTable_8500006_r0",
+    "task": "PickSingleBookFromTable",
+    "time": 120
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 16.65625,
+    "tag": "PickSingleBookFromTable_8500007_r0",
+    "task": "PickSingleBookFromTable",
+    "time": 120
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 13.635416984558105,
+    "tag": "PickSingleBookFromTable_8500008_r0",
+    "task": "PickSingleBookFromTable",
+    "time": 120
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 17.58854103088379,
+    "tag": "PickSingleBookFromTable_8500009_r0",
+    "task": "PickSingleBookFromTable",
+    "time": 120
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 23.390625,
+    "tag": "PickSingleBookFromTable_8500010_r0",
+    "task": "PickSingleBookFromTable",
+    "time": 120
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 14.53125,
+    "tag": "PickSingleBookFromTable_8500011_r0",
+    "task": "PickSingleBookFromTable",
+    "time": 120
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 18.02604103088379,
+    "tag": "PickSingleBookFromTable_8500012_r0",
+    "task": "PickSingleBookFromTable",
+    "time": 120
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 49.28125,
+    "tag": "PickSingleBookFromTable_8500013_r0",
+    "task": "PickSingleBookFromTable",
+    "time": 120
+  },
+  {
+    "at_stop": false,
+    "held": false,
+    "peak": 74.1875,
+    "tag": "PickSingleBookFromTable_8500014_r0",
+    "task": "PickSingleBookFromTable",
+    "time": 120
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 26.21875,
+    "tag": "PickSingleBookFromTable_8500015_r0",
+    "task": "PickSingleBookFromTable",
+    "time": 120
+  },
+  {
+    "at_stop": true,
+    "held": false,
+    "peak": 64.015625,
+    "tag": "StackTwoBlocks_8500000_r0",
+    "task": "StackTwoBlocks",
+    "time": 59
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 42.36979293823242,
+    "tag": "StackTwoBlocks_8500001_r0",
+    "task": "StackTwoBlocks",
+    "time": 62
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 27.484375,
+    "tag": "StackTwoBlocks_8500002_r0",
+    "task": "StackTwoBlocks",
+    "time": 58
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 36.421875,
+    "tag": "StackTwoBlocks_8500003_r0",
+    "task": "StackTwoBlocks",
+    "time": 73
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 22.02604103088379,
+    "tag": "StackTwoBlocks_8500004_r0",
+    "task": "StackTwoBlocks",
+    "time": 50
+  },
+  {
+    "at_stop": false,
+    "held": true,
+    "peak": 40.296875,
+    "tag": "StackTwoBlocks_8500005_r0",
+    "task": "StackTwoBlocks",
+    "time": 91
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 31.88020896911621,
+    "tag": "StackTwoBlocks_8500006_r0",
+    "task": "StackTwoBlocks",
+    "time": 59
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 43.15625,
+    "tag": "StackTwoBlocks_8500007_r0",
+    "task": "StackTwoBlocks",
+    "time": 52
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 47.01041793823242,
+    "tag": "StackTwoBlocks_8500008_r0",
+    "task": "StackTwoBlocks",
+    "time": 72
+  },
+  {
+    "at_stop": true,
+    "held": false,
+    "peak": 79.21353912353516,
+    "tag": "StackTwoBlocks_8500009_r0",
+    "task": "StackTwoBlocks",
+    "time": 63
+  },
+  {
+    "at_stop": true,
+    "held": false,
+    "peak": 63.16145706176758,
+    "tag": "StackTwoBlocks_8500010_r0",
+    "task": "StackTwoBlocks",
+    "time": 66
+  },
+  {
+    "at_stop": false,
+    "held": false,
+    "peak": 106.64583587646484,
+    "tag": "StackTwoBlocks_8500011_r0",
+    "task": "StackTwoBlocks",
+    "time": 61
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 24.78645896911621,
+    "tag": "StackTwoBlocks_8500012_r0",
+    "task": "StackTwoBlocks",
+    "time": 74
+  },
+  {
+    "at_stop": false,
+    "held": true,
+    "peak": 32.47395706176758,
+    "tag": "StackTwoBlocks_8500013_r0",
+    "task": "StackTwoBlocks",
+    "time": 63
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 23.34375,
+    "tag": "StackTwoBlocks_8500014_r0",
+    "task": "StackTwoBlocks",
+    "time": 61
+  },
+  {
+    "at_stop": true,
+    "held": true,
+    "peak": 23.578125,
+    "tag": "StackTwoBlocks_8500015_r0",
+    "task": "StackTwoBlocks",
+    "time": 75
+  }
+]

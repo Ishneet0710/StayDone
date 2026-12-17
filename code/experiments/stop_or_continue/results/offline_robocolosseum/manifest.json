@@ -1,0 +1,97 @@
+{
+  "dataset": "RoboColosseum/RoboColosseum-25K",
+  "revision": "92ce78c1e34068547a8a7759736671081373316b",
+  "groups": {
+    "cups-pi05": {
+      "role": "development",
+      "top_camera_trials": 25,
+      "annotated_trials": 25,
+      "human_outcomes": {
+        "partial": 6,
+        "success": 18,
+        "failure": 1
+      },
+      "outcome_disagreements": 3,
+      "duration_s": {
+        "min": 11.4,
+        "median": 12.133333333333333,
+        "max": 15.733333333333333
+      },
+      "recorded_fps": 30,
+      "state_shape": [
+        14
+      ],
+      "action_shape": [
+        14
+      ]
+    },
+    "drawer-pi05": {
+      "role": "development",
+      "top_camera_trials": 25,
+      "annotated_trials": 25,
+      "human_outcomes": {
+        "success": 24,
+        "partial": 1
+      },
+      "outcome_disagreements": 0,
+      "duration_s": {
+        "min": 25.233333333333334,
+        "median": 30.066666666666666,
+        "max": 49.5
+      },
+      "recorded_fps": 30,
+      "state_shape": [
+        14
+      ],
+      "action_shape": [
+        14
+      ]
+    },
+    "drawer-molmoact2": {
+      "role": "locked_policy_test",
+      "top_camera_trials": 25
+    }
+  },
+  "preview": [
+    "cups-pi05-001",
+    "cups-pi05-002",
+    "cups-pi05-003",
+    "cups-pi05-005",
+    "drawer-pi05-001",
+    "drawer-pi05-002",
+    "drawer-pi05-003",
+    "drawer-pi05-004"
+  ],
+  "preprocessing": {
+    "verified_clips_by_group": {
+      "cups-pi05": 167,
+      "drawer-pi05": 398
+    },
+    "trials": 50,
+    "interval_s": 2,
+    "frames_per_clip": 8,
+    "camera": "top",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  "judges": {
+    "robometer": {
+      "checkpoint_revision": "beef63bc914c5c189329d49c6d712d96d632aa34",
+      "base_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+      "nscc_job": "96023.pbs201",
+      "verified_trials": 50,
+      "verified_prefixes": 565
+    },
+    "topreward": {
+      "checkpoint_revision": "0cfaf48183f594c314753d30a4c4974bc75f3ccb",
+      "nscc_job": "96143.pbs201",
+      "verified_trials": 50,
+      "verified_prefixes": 565,
+      "runtime": "NSCC robometer-env with Python 3.10, Transformers 4.57.6 and qwen-vl-utils 0.0.14",
+      "retry_reason": "The earlier staged environment was unavailable on the compute node and the Python 3.12 retry stalled while loading weights."
+    },
+    "threshold_source": "code/experiments/transfer_followup/results/nscc_sim_2026-12-10/yam_test_stopping_results.json"
+  }
+}

@@ -1,0 +1,129 @@
+tag,task,first_step,reason,deadline_end,loo_rule,other_successes,loo_end,forced_deadline,lost_within_1s,first_end,first_at_6s,extra_at_6s
+CubeHandover_8000000_r0,CubeHandover,114,,False,guarded,immediate initial_guard plus_one transition_only,True,False,True,True,True,True
+CubeHandover_8000001_r0,CubeHandover,97,,False,guarded,immediate initial_guard plus_five plus_one plus_three transition_only,True,False,True,True,True,False
+CubeHandover_8000002_r0,CubeHandover,153,,True,guarded,deadline,False,False,True,False,False,True
+CubeHandover_8000003_r0,CubeHandover,93,,False,guarded,immediate initial_guard plus_five plus_one plus_three transition_only,True,False,True,True,True,True
+CubeHandover_8000004_r0,CubeHandover,103,,False,guarded,immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+CubeHandover_8000005_r0,CubeHandover,94,,False,guarded,immediate initial_guard plus_five plus_one plus_three transition_only,True,False,True,True,True,True
+CubeHandover_8000006_r0,CubeHandover,74,,True,guarded,deadline immediate initial_guard plus_five plus_one plus_three timer transition_only,True,False,False,True,True,True
+CubeHandover_8000007_r0,CubeHandover,90,,False,guarded,immediate initial_guard plus_five plus_one plus_three timer transition_only,True,False,True,True,True,False
+CubeHandover_8000008_r0,CubeHandover,73,,True,guarded,deadline immediate initial_guard plus_five plus_three timer transition_only,True,False,True,True,True,True
+CubeHandover_8000009_r0,CubeHandover,97,,False,guarded,immediate initial_guard plus_five plus_one plus_three transition_only,True,False,True,True,True,True
+CubeHandover_8000010_r0,CubeHandover,58,,False,guarded,immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+CubeHandover_8000011_r0,CubeHandover,102,,True,guarded,deadline immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+CubeHandover_8000012_r0,CubeHandover,110,,False,guarded,immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+CubeHandover_8000013_r0,CubeHandover,82,,True,guarded,deadline immediate initial_guard plus_five plus_one plus_three timer transition_only,True,False,False,True,True,True
+CubeHandover_8000014_r0,CubeHandover,124,,False,guarded,,False,False,False,True,True,True
+CubeHandover_8000015_r0,CubeHandover,66,,False,guarded,immediate initial_guard plus_five plus_one plus_three timer transition_only,True,False,False,True,True,True
+StackTwoBlocks_8000000_r0,StackTwoBlocks,88,,False,guarded,,False,False,True,False,False,False
+StackTwoBlocks_8000001_r0,StackTwoBlocks,62,,False,guarded,immediate initial_guard plus_one plus_three,True,False,True,True,True,False
+StackTwoBlocks_8000002_r0,StackTwoBlocks,98,,False,guarded,plus_one,False,False,True,False,False,False
+StackTwoBlocks_8000003_r0,StackTwoBlocks,50,,False,guarded,immediate initial_guard plus_five plus_one plus_three timer,True,False,False,True,True,True
+StackTwoBlocks_8000004_r0,StackTwoBlocks,59,,False,guarded,immediate initial_guard plus_five plus_one plus_three timer,True,False,False,True,True,True
+StackTwoBlocks_8000005_r0,StackTwoBlocks,109,,False,guarded,,False,False,True,False,False,False
+StackTwoBlocks_8000006_r0,StackTwoBlocks,90,,False,guarded,,False,False,True,False,False,False
+StackTwoBlocks_8000007_r0,StackTwoBlocks,47,,False,guarded,immediate initial_guard plus_five plus_one plus_three timer,True,False,False,True,True,True
+StackTwoBlocks_8000008_r0,StackTwoBlocks,51,,False,guarded,immediate initial_guard plus_five plus_one plus_three timer,True,False,False,True,True,True
+StackTwoBlocks_8000009_r0,StackTwoBlocks,67,,False,guarded,immediate initial_guard plus_five plus_one plus_three timer,True,False,False,True,True,True
+StackTwoBlocks_8000010_r0,StackTwoBlocks,81,,False,guarded,,False,False,True,False,False,False
+StackTwoBlocks_8000011_r0,StackTwoBlocks,79,,False,guarded,immediate initial_guard plus_one plus_three,True,False,True,True,True,False
+StackTwoBlocks_8000012_r0,StackTwoBlocks,56,,True,guarded,deadline immediate initial_guard plus_five plus_one plus_three timer,True,False,False,True,True,True
+StackTwoBlocks_8000013_r0,StackTwoBlocks,62,,True,guarded,deadline immediate initial_guard plus_five plus_one plus_three,True,False,True,True,True,False
+StackTwoBlocks_8000014_r0,StackTwoBlocks,52,,False,guarded,immediate initial_guard plus_five plus_one plus_three timer,True,False,False,True,True,True
+StackTwoBlocks_8000015_r0,StackTwoBlocks,72,,False,guarded,,False,False,True,False,False,False
+PickSingleBookFromTable_8000000_r0,PickSingleBookFromTable,53,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+PickSingleBookFromTable_8000001_r0,PickSingleBookFromTable,101,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+PickSingleBookFromTable_8000002_r0,PickSingleBookFromTable,102,,False,timer,,False,True,True,True,True,False
+PickSingleBookFromTable_8000003_r0,PickSingleBookFromTable,103,,False,timer,,True,True,False,True,True,True
+PickSingleBookFromTable_8000004_r0,PickSingleBookFromTable,102,,False,timer,,True,False,False,True,True,True
+PickSingleBookFromTable_8000005_r0,PickSingleBookFromTable,95,,False,timer,,True,False,False,True,True,True
+PickSingleBookFromTable_8000006_r0,PickSingleBookFromTable,,unreached,False,timer,,False,True,,,,
+PickSingleBookFromTable_8000007_r0,PickSingleBookFromTable,105,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,True,True,True,True
+PickSingleBookFromTable_8000008_r0,PickSingleBookFromTable,99,,False,timer,,True,False,False,True,True,True
+PickSingleBookFromTable_8000009_r0,PickSingleBookFromTable,104,,False,timer,,True,False,False,True,True,True
+PickSingleBookFromTable_8000010_r0,PickSingleBookFromTable,,unreached,False,timer,,False,False,,,,
+PickSingleBookFromTable_8000011_r0,PickSingleBookFromTable,98,,False,timer,,True,True,False,True,True,True
+PickSingleBookFromTable_8000012_r0,PickSingleBookFromTable,96,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+PickSingleBookFromTable_8000013_r0,PickSingleBookFromTable,93,,False,timer,,True,False,False,True,True,True
+PickSingleBookFromTable_8000014_r0,PickSingleBookFromTable,112,,False,timer,,True,False,False,True,True,True
+PickSingleBookFromTable_8000015_r0,PickSingleBookFromTable,55,,False,timer,,False,False,False,True,True,True
+LiftTray_8000000_r0,LiftTray,64,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,True,False,False,True
+LiftTray_8000001_r0,LiftTray,61,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftTray_8000002_r0,LiftTray,57,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftTray_8000003_r0,LiftTray,74,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftTray_8000004_r0,LiftTray,59,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,False,False,True
+LiftTray_8000005_r0,LiftTray,64,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftTray_8000006_r0,LiftTray,64,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftTray_8000007_r0,LiftTray,75,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftTray_8000008_r0,LiftTray,58,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,False,True,True
+LiftTray_8000009_r0,LiftTray,62,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftTray_8000010_r0,LiftTray,82,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftTray_8000011_r0,LiftTray,59,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftTray_8000012_r0,LiftTray,62,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftTray_8000013_r0,LiftTray,54,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftTray_8000014_r0,LiftTray,67,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftTray_8000015_r0,LiftTray,53,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,True,False,False,True
+LiftPot_8000000_r0,LiftPot,64,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftPot_8000001_r0,LiftPot,58,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftPot_8000002_r0,LiftPot,60,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftPot_8000003_r0,LiftPot,60,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftPot_8000004_r0,LiftPot,56,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftPot_8000005_r0,LiftPot,57,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftPot_8000006_r0,LiftPot,64,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftPot_8000007_r0,LiftPot,57,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftPot_8000008_r0,LiftPot,58,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftPot_8000009_r0,LiftPot,61,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftPot_8000010_r0,LiftPot,58,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,True,True,True,True
+LiftPot_8000011_r0,LiftPot,51,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftPot_8000012_r0,LiftPot,58,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftPot_8000013_r0,LiftPot,53,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftPot_8000014_r0,LiftPot,54,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+LiftPot_8000015_r0,LiftPot,59,,False,timer,,True,False,False,True,True,True
+StackSingleBookShelf_8000000_r0,StackSingleBookShelf,128,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+StackSingleBookShelf_8000001_r0,StackSingleBookShelf,150,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+StackSingleBookShelf_8000002_r0,StackSingleBookShelf,136,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+StackSingleBookShelf_8000003_r0,StackSingleBookShelf,138,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+StackSingleBookShelf_8000004_r0,StackSingleBookShelf,141,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,True,True,True,True
+StackSingleBookShelf_8000005_r0,StackSingleBookShelf,141,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,True,True,True,True
+StackSingleBookShelf_8000006_r0,StackSingleBookShelf,142,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+StackSingleBookShelf_8000007_r0,StackSingleBookShelf,135,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+StackSingleBookShelf_8000008_r0,StackSingleBookShelf,140,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+StackSingleBookShelf_8000009_r0,StackSingleBookShelf,133,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+StackSingleBookShelf_8000010_r0,StackSingleBookShelf,134,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+StackSingleBookShelf_8000011_r0,StackSingleBookShelf,135,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+StackSingleBookShelf_8000012_r0,StackSingleBookShelf,137,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,True,True,True,True
+StackSingleBookShelf_8000013_r0,StackSingleBookShelf,235,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,True,False,False,False
+StackSingleBookShelf_8000014_r0,StackSingleBookShelf,143,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+StackSingleBookShelf_8000015_r0,StackSingleBookShelf,136,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+PackBox_8000000_r0,PackBox,117,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+PackBox_8000001_r0,PackBox,116,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+PackBox_8000002_r0,PackBox,138,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+PackBox_8000003_r0,PackBox,121,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+PackBox_8000004_r0,PackBox,117,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+PackBox_8000005_r0,PackBox,126,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+PackBox_8000006_r0,PackBox,129,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+PackBox_8000007_r0,PackBox,132,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+PackBox_8000008_r0,PackBox,130,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+PackBox_8000009_r0,PackBox,124,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+PackBox_8000010_r0,PackBox,111,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+PackBox_8000011_r0,PackBox,123,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+PackBox_8000012_r0,PackBox,102,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+PackBox_8000013_r0,PackBox,128,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+PackBox_8000014_r0,PackBox,161,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+PackBox_8000015_r0,PackBox,123,,True,timer,deadline guarded initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+RotateValve_8000000_r0,RotateValve,109,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+RotateValve_8000001_r0,RotateValve,72,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+RotateValve_8000002_r0,RotateValve,90,,False,timer,transition_only,True,False,False,True,True,True
+RotateValve_8000003_r0,RotateValve,81,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+RotateValve_8000004_r0,RotateValve,169,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+RotateValve_8000005_r0,RotateValve,81,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+RotateValve_8000006_r0,RotateValve,90,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+RotateValve_8000007_r0,RotateValve,70,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+RotateValve_8000008_r0,RotateValve,129,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+RotateValve_8000009_r0,RotateValve,,unreached,False,timer,,False,False,,,,
+RotateValve_8000010_r0,RotateValve,79,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+RotateValve_8000011_r0,RotateValve,114,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+RotateValve_8000012_r0,RotateValve,69,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True
+RotateValve_8000013_r0,RotateValve,129,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three,True,False,False,True,True,True
+RotateValve_8000014_r0,RotateValve,173,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three,True,False,False,True,True,True
+RotateValve_8000015_r0,RotateValve,73,,True,timer,deadline guarded immediate initial_guard plus_five plus_one plus_three transition_only,True,False,False,True,True,True

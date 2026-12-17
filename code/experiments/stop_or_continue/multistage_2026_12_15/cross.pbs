@@ -1,0 +1,19 @@
+#!/bin/bash
+#PBS -N sd860_cross
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:10:00
+#PBS -j oe
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+study="$PWD/jobs/stop_or_continue/multistage_2026_12_15"
+out="$PWD/runs/sd860-cross-$PBS_JOBID"
+mkdir "$out"
+exec > "$out/driver.log" 2>&1
+export PYTHONPATH="$PWD/jobs/stop_or_continue"
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=2
+read -r _ rev < inputs/reward-manifests/dinov2-base.txt
+sha256sum "$study/cross_camera.py"
+inputs/roboeval-winner/RoboEvalSolution/.venv/bin/python "$study/cross_camera.py" \
+    "inputs/reward-models/dinov2-base/$rev" "$out"

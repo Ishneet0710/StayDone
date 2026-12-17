@@ -1,0 +1,22 @@
+#!/bin/bash
+#PBS -N sd850_tray
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:05:00
+#PBS -j oe
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+stage="$PWD/jobs/stop_or_continue"
+study="$stage/overnight_2026_12_14"
+repo="$PWD/inputs/roboeval-winner/RoboEvalSolution"
+prev="$PWD/runs/sd850-scripted-$(cat "$study/scripted.id")"
+out="$PWD/runs/sd850-tray-$PBS_JOBID"
+mkdir "$out"
+exec > "$out/driver.log" 2>&1
+export PYTHONPATH="$repo/src:$PWD/jobs/roboeval_winner:$stage"
+export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl MUJOCO_EGL_DEVICE_ID=0
+export __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+export LIBGL_ALWAYS_SOFTWARE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 LP_NUM_THREADS=2
+sha256sum "$study"/{tray_check.py,scripted.py,thresholds.json}
+"$repo/.venv-sim/bin/python" "$study/tray_check.py" "$prev" "$out"

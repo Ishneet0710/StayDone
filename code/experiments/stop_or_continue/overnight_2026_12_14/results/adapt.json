@@ -1,0 +1,490 @@
+{
+  "shared_held_delta": {
+    "CubeHandover": {
+      "1": {
+        "steps": 205.5078125,
+        "success": 6.375
+      },
+      "16": {
+        "steps": 258.75,
+        "success": 5.0
+      },
+      "2": {
+        "steps": 191.30729166666666,
+        "success": 6.675
+      },
+      "4": {
+        "steps": 199.15247252747253,
+        "success": 6.332417582417582
+      },
+      "8": {
+        "steps": 222.79166666666666,
+        "success": 5.894483294483295
+      },
+      "hindsight_threshold": {
+        "steps": 106.875,
+        "success": 10
+      },
+      "source": {
+        "steps": 253.75,
+        "success": 5
+      }
+    },
+    "LiftTray": {
+      "1": {
+        "steps": 158.046875,
+        "success": 13.25
+      },
+      "16": {
+        "steps": 186.25,
+        "success": 15.0
+      },
+      "2": {
+        "steps": 170.875,
+        "success": 14.0
+      },
+      "4": {
+        "steps": 181.92651098901098,
+        "success": 14.79945054945055
+      },
+      "8": {
+        "steps": 184.29827117327116,
+        "success": 14.974358974358974
+      },
+      "hindsight_threshold": {
+        "steps": 120.0,
+        "success": 15
+      },
+      "source": {
+        "steps": 190.0,
+        "success": 15
+      }
+    },
+    "PickSingleBookFromTable": {
+      "1": {
+        "steps": 152.80078125,
+        "success": 2.0
+      },
+      "16": {
+        "steps": 93.75,
+        "success": 3.0
+      },
+      "2": {
+        "steps": 147.59479166666668,
+        "success": 2.2
+      },
+      "4": {
+        "steps": 143.68574862637362,
+        "success": 2.4543956043956046
+      },
+      "8": {
+        "steps": 145.23107031857032,
+        "success": 2.904040404040404
+      },
+      "hindsight_threshold": {
+        "steps": 88.125,
+        "success": 4
+      },
+      "source": {
+        "steps": 263.875,
+        "success": 3
+      }
+    },
+    "StackTwoBlocks": {
+      "1": {
+        "steps": 138.59375,
+        "success": 5.625
+      },
+      "16": {
+        "steps": 71.25,
+        "success": 8.0
+      },
+      "2": {
+        "steps": 101.9375,
+        "success": 6.783333333333333
+      },
+      "4": {
+        "steps": 80.12122252747253,
+        "success": 7.5115384615384615
+      },
+      "8": {
+        "steps": 73.47280497280498,
+        "success": 7.815306915306915
+      },
+      "hindsight_threshold": {
+        "steps": 69.375,
+        "success": 8
+      },
+      "source": {
+        "steps": 400.0,
+        "success": 0
+      }
+    }
+  },
+  "shared_held_raw": {
+    "CubeHandover": {
+      "1": {
+        "steps": 162.3046875,
+        "success": 6.3125
+      },
+      "16": {
+        "steps": 258.125,
+        "success": 6.0
+      },
+      "2": {
+        "steps": 143.17708333333334,
+        "success": 6.483333333333333
+      },
+      "4": {
+        "steps": 163.31730769230768,
+        "success": 6.311538461538461
+      },
+      "8": {
+        "steps": 198.85207847707846,
+        "success": 6.24988344988345
+      },
+      "hindsight_threshold": {
+        "steps": 124.375,
+        "success": 11
+      },
+      "source": {
+        "steps": 87.5,
+        "success": 7
+      }
+    },
+    "LiftTray": {
+      "1": {
+        "steps": 145.9375,
+        "success": 12.8125
+      },
+      "16": {
+        "steps": 140.0,
+        "success": 15.0
+      },
+      "2": {
+        "steps": 149.25,
+        "success": 13.85
+      },
+      "4": {
+        "steps": 148.14972527472528,
+        "success": 14.704945054945055
+      },
+      "8": {
+        "steps": 144.87296037296036,
+        "success": 14.935664335664336
+      },
+      "hindsight_threshold": {
+        "steps": 121.25,
+        "success": 15
+      },
+      "source": {
+        "steps": 200.0,
+        "success": 15
+      }
+    },
+    "PickSingleBookFromTable": {
+      "1": {
+        "steps": 148.7265625,
+        "success": 1.875
+      },
+      "16": {
+        "steps": 147.375,
+        "success": 4.0
+      },
+      "2": {
+        "steps": 145.20520833333333,
+        "success": 1.9333333333333333
+      },
+      "4": {
+        "steps": 145.45288461538462,
+        "success": 2.086813186813187
+      },
+      "8": {
+        "steps": 147.42391705516707,
+        "success": 2.333255633255633
+      },
+      "hindsight_threshold": {
+        "steps": 145.5,
+        "success": 4
+      },
+      "source": {
+        "steps": 63.75,
+        "success": 0
+      }
+    },
+    "StackTwoBlocks": {
+      "1": {
+        "steps": 175.78125,
+        "success": 4.5
+      },
+      "16": {
+        "steps": 75.0,
+        "success": 8.0
+      },
+      "2": {
+        "steps": 132.640625,
+        "success": 5.808333333333334
+      },
+      "4": {
+        "steps": 109.99862637362638,
+        "success": 6.512087912087912
+      },
+      "8": {
+        "steps": 89.51927933177933,
+        "success": 7.226884226884227
+      },
+      "hindsight_threshold": {
+        "steps": 69.375,
+        "success": 8
+      },
+      "source": {
+        "steps": 75.0,
+        "success": 8
+      }
+    }
+  },
+  "shared_now_delta": {
+    "CubeHandover": {
+      "1": {
+        "steps": 211.7578125,
+        "success": 5.5625
+      },
+      "16": {
+        "steps": 231.25,
+        "success": 4.0
+      },
+      "2": {
+        "steps": 202.41145833333334,
+        "success": 5.708333333333333
+      },
+      "4": {
+        "steps": 210.6459478021978,
+        "success": 5.252747252747253
+      },
+      "8": {
+        "steps": 229.7381993006993,
+        "success": 4.714529914529915
+      },
+      "hindsight_threshold": {
+        "steps": 90.0,
+        "success": 10
+      },
+      "source": {
+        "steps": 202.5,
+        "success": 6
+      }
+    },
+    "LiftTray": {
+      "1": {
+        "steps": 156.640625,
+        "success": 13.375
+      },
+      "16": {
+        "steps": 181.25,
+        "success": 15.0
+      },
+      "2": {
+        "steps": 164.71875,
+        "success": 14.191666666666666
+      },
+      "4": {
+        "steps": 176.57348901098902,
+        "success": 14.913186813186813
+      },
+      "8": {
+        "steps": 183.4329836829837,
+        "success": 15.133100233100233
+      },
+      "hindsight_threshold": {
+        "steps": 168.75,
+        "success": 16
+      },
+      "source": {
+        "steps": 193.75,
+        "success": 15
+      }
+    },
+    "PickSingleBookFromTable": {
+      "1": {
+        "steps": 134.2734375,
+        "success": 0.625
+      },
+      "16": {
+        "steps": 88.75,
+        "success": 0.0
+      },
+      "2": {
+        "steps": 132.24322916666668,
+        "success": 0.7666666666666667
+      },
+      "4": {
+        "steps": 137.65367445054946,
+        "success": 0.8428571428571429
+      },
+      "8": {
+        "steps": 136.4869658119658,
+        "success": 0.8495726495726496
+      },
+      "hindsight_threshold": {
+        "steps": 263.3125,
+        "success": 3
+      },
+      "source": {
+        "steps": 263.875,
+        "success": 3
+      }
+    },
+    "StackTwoBlocks": {
+      "1": {
+        "steps": 148.203125,
+        "success": 5.25
+      },
+      "16": {
+        "steps": 78.125,
+        "success": 8.0
+      },
+      "2": {
+        "steps": 113.13541666666667,
+        "success": 6.3
+      },
+      "4": {
+        "steps": 92.06662087912088,
+        "success": 7.06043956043956
+      },
+      "8": {
+        "steps": 81.06070318570319,
+        "success": 7.657187257187257
+      },
+      "hindsight_threshold": {
+        "steps": 69.375,
+        "success": 8
+      },
+      "source": {
+        "steps": 400.0,
+        "success": 0
+      }
+    }
+  },
+  "shared_now_raw": {
+    "CubeHandover": {
+      "1": {
+        "steps": 177.7734375,
+        "success": 6.1875
+      },
+      "16": {
+        "steps": 218.125,
+        "success": 6.0
+      },
+      "2": {
+        "steps": 158.640625,
+        "success": 6.65
+      },
+      "4": {
+        "steps": 171.86229395604394,
+        "success": 6.556043956043956
+      },
+      "8": {
+        "steps": 199.2927836052836,
+        "success": 6.5643356643356645
+      },
+      "hindsight_threshold": {
+        "steps": 91.875,
+        "success": 10
+      },
+      "source": {
+        "steps": 122.5,
+        "success": 9
+      }
+    },
+    "LiftTray": {
+      "1": {
+        "steps": 153.203125,
+        "success": 13.4375
+      },
+      "16": {
+        "steps": 182.5,
+        "success": 15.0
+      },
+      "2": {
+        "steps": 159.14583333333334,
+        "success": 14.408333333333333
+      },
+      "4": {
+        "steps": 163.9375,
+        "success": 15.252197802197802
+      },
+      "8": {
+        "steps": 170.5928515928516,
+        "success": 15.438383838383839
+      },
+      "hindsight_threshold": {
+        "steps": 130.0,
+        "success": 16
+      },
+      "source": {
+        "steps": 191.25,
+        "success": 15
+      }
+    },
+    "PickSingleBookFromTable": {
+      "1": {
+        "steps": 145.9140625,
+        "success": 1.375
+      },
+      "16": {
+        "steps": 145.0,
+        "success": 2.0
+      },
+      "2": {
+        "steps": 142.58645833333333,
+        "success": 1.5166666666666666
+      },
+      "4": {
+        "steps": 156.94931318681319,
+        "success": 1.7631868131868131
+      },
+      "8": {
+        "steps": 165.96805555555557,
+        "success": 2.0756798756798758
+      },
+      "hindsight_threshold": {
+        "steps": 150.625,
+        "success": 3
+      },
+      "source": {
+        "steps": 61.875,
+        "success": 0
+      }
+    },
+    "StackTwoBlocks": {
+      "1": {
+        "steps": 163.5546875,
+        "success": 4.25
+      },
+      "16": {
+        "steps": 71.25,
+        "success": 8.0
+      },
+      "2": {
+        "steps": 133.53125,
+        "success": 5.325
+      },
+      "4": {
+        "steps": 108.82486263736264,
+        "success": 6.170329670329671
+      },
+      "8": {
+        "steps": 94.73008935508936,
+        "success": 6.846775446775447
+      },
+      "hindsight_threshold": {
+        "steps": 69.375,
+        "success": 8
+      },
+      "source": {
+        "steps": 141.25,
+        "success": 5
+      }
+    }
+  }
+}

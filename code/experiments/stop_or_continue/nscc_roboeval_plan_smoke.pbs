@@ -1,0 +1,183 @@
+#!/bin/bash
+#PBS -N staydone_plan_smoke
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:40:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+root=$PWD
+stage="$root/jobs/stop_or_continue"
+helpers="$root/jobs/roboeval_winner"
+inputs="$root/inputs/roboeval-winner"
+repo="$inputs/RoboEvalSolution"
+sim_python="$repo/.venv-sim/bin/python"
+family=${STAYDONE_PLAN_FAMILY:?Select a pilot task}
+mode=${STAYDONE_PLAN_MODE:-smoke}
+case "$family" in
+    CubeHandover|StackTwoBlocks|LiftTray) ;;
+    *) printf 'Unsupported pilot task %s\n' "$family" >&2; exit 2 ;;
+esac
+
+first_seed=8100000
+episodes=4
+workers=2
+horizon_multiplier=1.5
+if [[ "$mode" == release_history ]]; then
+    [[ "$family" != LiftTray ]] || exit 2
+    first_seed=8400000
+    episodes=16
+    workers=8
+    horizon_multiplier=1.0
+    protocol="$stage/results/release_history_2026-12-14/protocol.json"
+    test "$(sha256sum "$protocol" | cut -d' ' -f1)" = 05cdd5d40394e96f74da78c848d7e7b00ff894c883bc5a8604d7f807f9c05c2b
+elif [[ "$mode" == replication ]]; then
+    [[ "$family" != LiftTray ]] || exit 2
+    first_seed=8300000
+    episodes=16
+    workers=8
+    horizon_multiplier=1.0
+    protocol="$stage/results/roboeval_replication_2026-12-14/protocol.json"
+    test "$(sha256sum "$protocol" | cut -d' ' -f1)" = 2aa299d3933ea6a07ac0da8380ac58e49c1cb9e5c2e441b4fb984cbebae96d92
+elif [[ "$mode" == development ]]; then
+    if [[ "$family" == LiftTray ]]; then
+        printf 'The locked development split covers CubeHandover and StackTwoBlocks\n' >&2
+        exit 2
+    fi
+    first_seed=8200000
+    episodes=8
+    horizon_multiplier=1.0
+    source_calibration="$root/runs/stop-or-continue-ten-step-20261214/confirmed-trigger/locked_config.json"
+    test -s "$source_calibration"
+elif [[ "$mode" != smoke ]]; then
+    printf 'Unknown pending-plan study %s\n' "$mode" >&2
+    exit 2
+fi
+output="$root/runs/roboeval-pending-plan-$mode-$PBS_JOBID"
+mkdir -p "$output"
+exec > "$output/driver.log" 2>&1
+test -f "$inputs/source.complete"
+test -f "$inputs/weights.complete"
+test -f "$inputs/openpi-cache/big_vision/paligemma_tokenizer.model"
+export OPENPI_DATA_HOME="$inputs/openpi-cache"
+export HF_HUB_OFFLINE=1 PYTHONUNBUFFERED=1
+export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl MUJOCO_EGL_DEVICE_ID=0
+export __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+export LIBGL_ALWAYS_SOFTWARE=1
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 LP_NUM_THREADS=2
+export EXT_FRAC="$horizon_multiplier" CLAMP=1 HOLD_AFTER=0
+export PLAN_DIR="$output/plans" TRACE_DIR="$output/trace" FRAME_DIR="$output/frames"
+export PYTHONPATH="$repo/src:$helpers:$stage"
+job_number=${PBS_JOBID%%.*}
+port=$((17000 + 10#$job_number % 30000))
+cd "$repo"
+"$sim_python" "$helpers/make_glue2.py" --source scripts/rollout.py --output "$output/rollout_continued.py"
+"$sim_python" "$stage/roboeval_plan_log.py" --source "$output/rollout_continued.py" --output "$output/rollout_plans.py"
+if [[ "$mode" == replication || "$mode" == release_history ]]; then
+    cp "$protocol" "$output/protocol.json"
+    sed -i 's/^from roboeval_plan_log import BoundaryLog$/from roboeval_replication_log import BoundaryLog/' "$output/rollout_plans.py"
+    grep -q '^from roboeval_replication_log import BoundaryLog$' "$output/rollout_plans.py"
+    sha256sum "$output/protocol.json" "$stage/roboeval_replication_log.py"
+fi
+"$sim_python" - "$output" "$family" "$first_seed" "$episodes" "$stage/roboeval_plan_log.py" "$mode" <<'PY'
+import hashlib
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+
+out, family, seed, episodes, recorder, mode = sys.argv[1:]
+manifest = {
+    "job": os.environ["PBS_JOBID"],
+    "family": family,
+    "split": "development",
+    "protocol": mode,
+    "collection_horizon_multiplier": float(os.environ["EXT_FRAC"]),
+    "policy_max_batch": 1,
+    "scenes": list(range(int(seed), int(seed) + int(episodes))),
+    "repeats": 1,
+    "roboeval_solution_git": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
+    "roboeval_policy_checkpoint": Path("../weights.complete").read_text().strip(),
+    "recorder_sha256": hashlib.sha256(Path(recorder).read_bytes()).hexdigest(),
+    "gpu": subprocess.check_output(["nvidia-smi", "--query-gpu=name,driver_version",
+                                     "--format=csv,noheader"], text=True).strip(),
+}
+(Path(out) / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
+PY
+
+"$repo/.venv/bin/python" scripts/serve_policy.py --config-name pi05_roboeval \
+    --checkpoint-dir "$inputs/checkpoint" --num-candidates 6 --max-batch 1 --buckets 1 \
+    --host 127.0.0.1 --port "$port" > "$output/server.log" 2>&1 &
+policy_pid=$!
+trap 'kill "$policy_pid" 2>/dev/null || true' EXIT
+printf 'Waiting for π0.5 policy startup on port %s\n' "$port"
+for attempt in {1..240}; do
+    if ! kill -0 "$policy_pid" 2>/dev/null; then
+        tail -60 "$output/server.log"
+        exit 1
+    fi
+    if "$sim_python" -c 'import socket,sys; socket.create_connection(("127.0.0.1", int(sys.argv[1])), timeout=1).close()' "$port" 2>/dev/null; then
+        break
+    fi
+    if (( attempt == 240 )); then
+        printf 'Policy startup did not reach the listening socket within 20 minutes\n' >&2
+        tail -60 "$output/server.log"
+        exit 1
+    fi
+    sleep 5
+done
+
+"$sim_python" "$output/rollout_plans.py" --server "ws://127.0.0.1:$port" \
+    --out "$output" --tasks "$family" --episodes-per-task "$episodes" --repeats-per-seed 1 \
+    --seed-start "$first_seed" --workers "$workers" --envs-per-worker 1 --gpus 0 --best configs/settings.json \
+    --record-cameras head
+if [[ "$mode" == replication || "$mode" == release_history ]]; then
+    test "$(wc -l < "$output/episodes.jsonl")" -eq "$episodes"
+    exit 0
+fi
+if [[ "$mode" == development ]]; then
+    kill "$policy_pid" 2>/dev/null || true
+    wait "$policy_pid" || true
+    trap - EXIT
+    cd "$root"
+    read -r _ revision < inputs/reward-manifests/robometer.txt
+    read -r _ base_revision < inputs/reward-manifests/robometer-base.txt
+    checkpoint="$root/inputs/reward-models/robometer/$revision"
+    base="$root/inputs/reward-models/robometer-base/$base_revision"
+    test -f "$checkpoint/.complete"
+    test -f "$base/.complete"
+    test -f "$root/inputs/robometer-env/.complete"
+    native="$output/native-robometer"
+    mkdir -p "$native"
+    ln -s "$base" "$native/Qwen3-VL-4B-Instruct"
+    for file in "$checkpoint"/*; do
+        name=${file##*/}
+        if [[ "$name" == config.yaml ]]; then
+            sed -e 's/use_unsloth: true/use_unsloth: false/' \
+                -e "s|base_model_id: Qwen/Qwen3-VL-4B-Instruct|base_model_id: $native/Qwen3-VL-4B-Instruct|" \
+                "$file" > "$native/$name"
+        else
+            ln -s "$file" "$native/$name"
+        fi
+    done
+    PYTHONPATH="$root/inputs/upstream/robometer:$stage" HF_HOME="$output/hf" \
+        "$root/inputs/robometer-env/bin/python" "$stage/roboeval_pending_development.py" score \
+        --run "$output" --family "$family" --checkpoint "$native" --source "$source_calibration"
+    "$sim_python" "$stage/roboeval_pending_development.py" replay --run "$output" --family "$family"
+    exit 0
+fi
+"$sim_python" "$stage/roboeval_plan_log.py" --verify-smoke "$output"
+"$sim_python" - "$output" <<'PY'
+import json
+from pathlib import Path
+import sys
+
+out = Path(sys.argv[1])
+manifest = json.loads((out / "manifest.json").read_text())
+rows = [json.loads(line) for line in (out / "smoke_replay.jsonl").read_text().splitlines()]
+assert sorted(row["scene"] for row in rows) == manifest["scenes"], rows
+assert any(row["status"] == "verified" for row in rows), rows
+PY

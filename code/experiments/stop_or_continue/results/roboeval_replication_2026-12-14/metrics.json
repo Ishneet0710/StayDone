@@ -1,0 +1,622 @@
+{
+  "all_waits": {
+    "CubeHandover": {
+      "best": 13,
+      "extra": 2,
+      "fixed": {
+        "now": 1,
+        "one": 7,
+        "three": 12,
+        "two": 13
+      },
+      "oracle": 15
+    },
+    "StackTwoBlocks": {
+      "best": 6,
+      "extra": 1,
+      "fixed": {
+        "now": 6,
+        "one": 6,
+        "three": 5,
+        "two": 6
+      },
+      "oracle": 7
+    }
+  },
+  "alternative_vs_timer": {
+    "deadline": {
+      "ci_pp": [
+        -56.25,
+        -18.75
+      ],
+      "delta_pp": -37.5,
+      "losses": 13,
+      "p": 0.0018310546875,
+      "ties": 18,
+      "wins": 1
+    },
+    "late_two": {
+      "ci_pp": [
+        -34.375,
+        9.375
+      ],
+      "delta_pp": -12.5,
+      "losses": 8,
+      "p": 0.3876953125,
+      "ties": 20,
+      "wins": 4
+    },
+    "now": {
+      "ci_pp": [
+        -43.75,
+        -12.5
+      ],
+      "delta_pp": -28.125,
+      "losses": 10,
+      "p": 0.01171875,
+      "ties": 21,
+      "wins": 1
+    },
+    "one": {
+      "ci_pp": [
+        -31.25,
+        12.5
+      ],
+      "delta_pp": -9.375,
+      "losses": 8,
+      "p": 0.5810546875,
+      "ties": 19,
+      "wins": 5
+    },
+    "policy": {
+      "ci_pp": [
+        -65.625,
+        -31.25
+      ],
+      "delta_pp": -50.0,
+      "losses": 16,
+      "p": 3.0517578125e-05,
+      "ties": 16,
+      "wins": 0
+    },
+    "release": {
+      "ci_pp": [
+        -21.875,
+        12.5
+      ],
+      "delta_pp": -3.125,
+      "losses": 8,
+      "p": 1.0,
+      "ties": 17,
+      "wins": 7
+    },
+    "shared": {
+      "ci_pp": [
+        -9.375,
+        21.875
+      ],
+      "delta_pp": 6.25,
+      "losses": 3,
+      "p": 0.7265625,
+      "ties": 24,
+      "wins": 5
+    },
+    "three": {
+      "ci_pp": [
+        -15.625,
+        18.75
+      ],
+      "delta_pp": 3.125,
+      "losses": 4,
+      "p": 1.0,
+      "ties": 23,
+      "wins": 5
+    },
+    "two": {
+      "ci_pp": [
+        -3.125,
+        21.875
+      ],
+      "delta_pp": 9.375,
+      "losses": 2,
+      "p": 0.453125,
+      "ties": 25,
+      "wins": 5
+    }
+  },
+  "common_changes": {
+    "now": [],
+    "one": [],
+    "three": [],
+    "two": []
+  },
+  "common_endpoint": {
+    "CubeHandover": {
+      "best": 13,
+      "extra": 2,
+      "fixed": {
+        "now": 1,
+        "one": 7,
+        "three": 12,
+        "two": 13
+      },
+      "oracle": 15
+    },
+    "StackTwoBlocks": {
+      "best": 6,
+      "extra": 1,
+      "fixed": {
+        "now": 6,
+        "one": 6,
+        "three": 5,
+        "two": 6
+      },
+      "oracle": 7
+    }
+  },
+  "first_success": 32,
+  "jobs": {
+    "CubeHandover": "97222.pbs201",
+    "StackTwoBlocks": "97223.pbs201"
+  },
+  "metrics": {
+    "CubeHandover": {
+      "deadline": {
+        "all_hold": 3,
+        "forced": 0,
+        "n": 16,
+        "request_s": 8.23642338396894,
+        "requests": 50,
+        "score_s": 0,
+        "scores": 0,
+        "steps": 400,
+        "success": 3
+      },
+      "late_two": {
+        "all_hold": 7,
+        "forced": 0,
+        "n": 16,
+        "request_s": 4.763457328539516,
+        "requests": 28.3125,
+        "score_s": 0.4342985358744045,
+        "scores": 8.375,
+        "steps": 226.5,
+        "success": 7
+      },
+      "now": {
+        "all_hold": 1,
+        "forced": 0,
+        "n": 16,
+        "request_s": 2.4584116978148813,
+        "requests": 14.3125,
+        "score_s": 1.2545801571177435,
+        "scores": 14.3125,
+        "steps": 106.5,
+        "success": 1
+      },
+      "one": {
+        "all_hold": 7,
+        "forced": 0,
+        "n": 16,
+        "request_s": 2.4584116978148813,
+        "requests": 14.3125,
+        "score_s": 1.2545801571177435,
+        "scores": 14.3125,
+        "steps": 114.5,
+        "success": 7
+      },
+      "policy": {
+        "all_hold": 0,
+        "forced": 0,
+        "n": 16,
+        "request_s": 1.287329547572881,
+        "requests": 7.5,
+        "score_s": 0,
+        "scores": 0,
+        "steps": 52,
+        "success": 0
+      },
+      "release": {
+        "all_hold": 15,
+        "forced": 0,
+        "n": 16,
+        "request_s": 2.019312925178383,
+        "requests": 11.625,
+        "score_s": 0,
+        "scores": 0,
+        "steps": 89.8125,
+        "success": 15
+      },
+      "shared": {
+        "all_hold": 10,
+        "forced": 0,
+        "n": 16,
+        "request_s": 2.063929637923138,
+        "requests": 12,
+        "score_s": 0,
+        "scores": 0,
+        "steps": 90,
+        "success": 10
+      },
+      "three": {
+        "all_hold": 11,
+        "forced": 0,
+        "n": 16,
+        "request_s": 2.7694782647959073,
+        "requests": 16.3125,
+        "score_s": 1.2545801571177435,
+        "scores": 14.3125,
+        "steps": 130.5,
+        "success": 12
+      },
+      "timer": {
+        "all_hold": 8,
+        "forced": 0,
+        "n": 16,
+        "request_s": 2.233642091610818,
+        "requests": 13,
+        "score_s": 0,
+        "scores": 0,
+        "steps": 101,
+        "success": 8
+      },
+      "two": {
+        "all_hold": 13,
+        "forced": 0,
+        "n": 16,
+        "request_s": 2.6135013908788096,
+        "requests": 15.3125,
+        "score_s": 1.2545801571177435,
+        "scores": 14.3125,
+        "steps": 122.5,
+        "success": 13
+      }
+    },
+    "StackTwoBlocks": {
+      "deadline": {
+        "all_hold": 1,
+        "forced": 0,
+        "n": 16,
+        "request_s": 6.598021245372365,
+        "requests": 45,
+        "score_s": 0,
+        "scores": 0,
+        "steps": 400,
+        "success": 1
+      },
+      "late_two": {
+        "all_hold": 4,
+        "forced": 0,
+        "n": 16,
+        "request_s": 3.4947686999148573,
+        "requests": 23.375,
+        "score_s": 0.2733180293289479,
+        "scores": 5.375,
+        "steps": 210.0625,
+        "success": 5
+      },
+      "now": {
+        "all_hold": 6,
+        "forced": 0,
+        "n": 16,
+        "request_s": 1.743997042918636,
+        "requests": 11.25,
+        "score_s": 0.5896606523165246,
+        "scores": 11.1875,
+        "steps": 92.5,
+        "success": 6
+      },
+      "one": {
+        "all_hold": 6,
+        "forced": 0,
+        "n": 16,
+        "request_s": 1.743997042918636,
+        "requests": 11.25,
+        "score_s": 0.5896606523165246,
+        "scores": 11.1875,
+        "steps": 100.9375,
+        "success": 6
+      },
+      "policy": {
+        "all_hold": 0,
+        "forced": 0,
+        "n": 16,
+        "request_s": 0.8428814504368347,
+        "requests": 5.375,
+        "score_s": 0,
+        "scores": 0,
+        "steps": 39.375,
+        "success": 0
+      },
+      "release": {
+        "all_hold": 0,
+        "forced": 0,
+        "n": 16,
+        "request_s": 0.8138754116880591,
+        "requests": 5.1875,
+        "score_s": 0,
+        "scores": 0,
+        "steps": 42.4375,
+        "success": 0
+      },
+      "shared": {
+        "all_hold": 8,
+        "forced": 0,
+        "n": 16,
+        "request_s": 1.5755602455246844,
+        "requests": 10,
+        "score_s": 0,
+        "scores": 0,
+        "steps": 90,
+        "success": 8
+      },
+      "three": {
+        "all_hold": 5,
+        "forced": 0,
+        "n": 16,
+        "request_s": 2.0328488410887076,
+        "requests": 13.125,
+        "score_s": 0.5896606523165246,
+        "scores": 11.1875,
+        "steps": 117.8125,
+        "success": 5
+      },
+      "timer": {
+        "all_hold": 8,
+        "forced": 0,
+        "n": 16,
+        "request_s": 1.5755602455246844,
+        "requests": 10,
+        "score_s": 0,
+        "scores": 0,
+        "steps": 90,
+        "success": 8
+      },
+      "two": {
+        "all_hold": 6,
+        "forced": 0,
+        "n": 16,
+        "request_s": 1.882743419475446,
+        "requests": 12.1875,
+        "score_s": 0.5896606523165246,
+        "scores": 11.1875,
+        "steps": 109.375,
+        "success": 6
+      }
+    },
+    "pooled": {
+      "deadline": {
+        "all_hold": 4,
+        "forced": 0,
+        "n": 32,
+        "request_s": 7.417222314670653,
+        "requests": 47.5,
+        "score_s": 0,
+        "scores": 0,
+        "steps": 400,
+        "success": 4
+      },
+      "late_two": {
+        "all_hold": 11,
+        "forced": 0,
+        "n": 32,
+        "request_s": 4.129113014227187,
+        "requests": 25.84375,
+        "score_s": 0.3538082826016762,
+        "scores": 6.875,
+        "steps": 218.28125,
+        "success": 12
+      },
+      "now": {
+        "all_hold": 7,
+        "forced": 0,
+        "n": 32,
+        "request_s": 2.1012043703667587,
+        "requests": 12.78125,
+        "score_s": 0.9221204047171341,
+        "scores": 12.75,
+        "steps": 99.5,
+        "success": 7
+      },
+      "one": {
+        "all_hold": 13,
+        "forced": 0,
+        "n": 32,
+        "request_s": 2.1012043703667587,
+        "requests": 12.78125,
+        "score_s": 0.9221204047171341,
+        "scores": 12.75,
+        "steps": 107.71875,
+        "success": 13
+      },
+      "policy": {
+        "all_hold": 0,
+        "forced": 0,
+        "n": 32,
+        "request_s": 1.0651054990048578,
+        "requests": 6.4375,
+        "score_s": 0,
+        "scores": 0,
+        "steps": 45.6875,
+        "success": 0
+      },
+      "release": {
+        "all_hold": 15,
+        "forced": 0,
+        "n": 32,
+        "request_s": 1.416594168433221,
+        "requests": 8.40625,
+        "score_s": 0,
+        "scores": 0,
+        "steps": 66.125,
+        "success": 15
+      },
+      "shared": {
+        "all_hold": 18,
+        "forced": 0,
+        "n": 32,
+        "request_s": 1.8197449417239113,
+        "requests": 11,
+        "score_s": 0,
+        "scores": 0,
+        "steps": 90,
+        "success": 18
+      },
+      "three": {
+        "all_hold": 16,
+        "forced": 0,
+        "n": 32,
+        "request_s": 2.4011635529423074,
+        "requests": 14.71875,
+        "score_s": 0.9221204047171341,
+        "scores": 12.75,
+        "steps": 124.15625,
+        "success": 17
+      },
+      "timer": {
+        "all_hold": 16,
+        "forced": 0,
+        "n": 32,
+        "request_s": 1.9046011685677513,
+        "requests": 11.5,
+        "score_s": 0,
+        "scores": 0,
+        "steps": 95.5,
+        "success": 16
+      },
+      "two": {
+        "all_hold": 19,
+        "forced": 0,
+        "n": 32,
+        "request_s": 2.248122405177128,
+        "requests": 13.75,
+        "score_s": 0.9221204047171341,
+        "scores": 12.75,
+        "steps": 115.9375,
+        "success": 19
+      }
+    }
+  },
+  "n": 32,
+  "one_chunk": {
+    "CubeHandover": {
+      "best": 7,
+      "extra": 0,
+      "fixed": {
+        "now": 1,
+        "one": 7
+      },
+      "oracle": 7
+    },
+    "StackTwoBlocks": {
+      "best": 6,
+      "extra": 0,
+      "fixed": {
+        "now": 6,
+        "one": 6
+      },
+      "oracle": 6
+    }
+  },
+  "primary": {
+    "ci_pp": [
+      -3.125,
+      21.875
+    ],
+    "delta_pp": 9.375,
+    "losses": 2,
+    "p": 0.453125,
+    "ties": 25,
+    "wins": 5
+  },
+  "sha256": {
+    "CubeHandover/episodes.jsonl": "aed77fae55c1f18dd1db233278417e16d57e40a72e0138d727c88827b27f4989",
+    "CubeHandover/manifest.json": "dcfad5f58326cf3564c2a6cff41f3030cda525c3ddd7cc4ac1d385e537083359",
+    "CubeHandover/protocol.json": "2aa299d3933ea6a07ac0da8380ac58e49c1cb9e5c2e441b4fb984cbebae96d92",
+    "CubeHandover/replication.jsonl": "1077c73ec80d17dd5918fe511afa193fc5a4210a6dfc2037b2bf959d898e7b72",
+    "StackTwoBlocks/episodes.jsonl": "aced6a3310be9bf0ab047d6f456871a9082af1576a0734fa33367ad850b0827c",
+    "StackTwoBlocks/manifest.json": "22e5a5a6b6fe7396df80ed7c78dea85c369c6a30fca60f7dc49833a91b9c4506",
+    "StackTwoBlocks/protocol.json": "2aa299d3933ea6a07ac0da8380ac58e49c1cb9e5c2e441b4fb984cbebae96d92",
+    "StackTwoBlocks/replication.jsonl": "baeb5eb268709de41faf5e75107f4d6a7490deeb1e72627103ae5829dfbf73b8"
+  },
+  "shared_vs_deadline": {
+    "ci_pp": [
+      28.125,
+      62.5
+    ],
+    "delta_pp": 43.75,
+    "losses": 0,
+    "p": 0.0001220703125,
+    "ties": 18,
+    "wins": 14
+  },
+  "timing_diagnostics": {
+    "CubeHandover": {
+      "policy_stops_before_first_success": 16,
+      "release_step_minus_first_success": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "StackTwoBlocks": {
+      "policy_stops_before_first_success": 16,
+      "release_step_minus_first_success": [
+        -24,
+        -25,
+        -24,
+        -36,
+        -26,
+        -39,
+        -17,
+        -20,
+        -52,
+        -28,
+        -20,
+        -48,
+        -31,
+        -26,
+        -27,
+        -45
+      ]
+    }
+  },
+  "triggers": {
+    "CubeHandover": {
+      "early": 16,
+      "late": 15,
+      "policy": 16,
+      "release": 16
+    },
+    "StackTwoBlocks": {
+      "early": 15,
+      "late": 15,
+      "policy": 16,
+      "release": 16
+    }
+  },
+  "two_vs_shared": {
+    "ci_pp": [
+      -15.625,
+      18.75
+    ],
+    "delta_pp": 3.125,
+    "losses": 4,
+    "p": 1.0,
+    "ties": 23,
+    "wins": 5
+  }
+}

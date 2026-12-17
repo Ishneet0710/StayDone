@@ -1,0 +1,17 @@
+{
+  "both": 4,
+  "common_endpoint_counts": [
+    4,
+    1,
+    1,
+    2
+  ],
+  "family": "StackTwoBlocks",
+  "neither": 2,
+  "now_only": 1,
+  "planned": 8,
+  "triggered": 8,
+  "valid": 8,
+  "wait_only": 1,
+  "within_task_oracle_gain_over_fixed": 0.125
+}

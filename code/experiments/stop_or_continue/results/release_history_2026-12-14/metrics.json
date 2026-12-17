@@ -1,0 +1,795 @@
+{
+  "diagnostics": {
+    "CubeHandover": {
+      "accepted_at_first": 15,
+      "early_successes_in_lost_scenes": {
+        "both": 0,
+        "deadline": 0,
+        "first": 8,
+        "floor": 8,
+        "history": 8,
+        "immediate": 10,
+        "per_task": 8,
+        "robometer": 7,
+        "timer": 6
+      },
+      "history_stop_before_first": 0,
+      "history_vs_90": {
+        "both": 10,
+        "left_only": 2,
+        "neither": 2,
+        "right_only": 2
+      },
+      "history_vs_deadline": {
+        "both": 4,
+        "left_only": 8,
+        "neither": 2,
+        "right_only": 2
+      },
+      "history_vs_immediate": {
+        "both": 12,
+        "left_only": 0,
+        "neither": 0,
+        "right_only": 4
+      },
+      "history_vs_reference": {
+        "both": 12,
+        "left_only": 0,
+        "neither": 4,
+        "right_only": 0
+      },
+      "immediate_vs_90": {
+        "both": 12,
+        "left_only": 4,
+        "neither": 0,
+        "right_only": 0
+      },
+      "immediate_vs_deadline": {
+        "both": 6,
+        "left_only": 10,
+        "neither": 0,
+        "right_only": 0
+      },
+      "reached": 16,
+      "reached_but_lost_at_deadline_hold": 10
+    },
+    "LiftTray": {
+      "accepted_at_first": 0,
+      "early_successes_in_lost_scenes": {
+        "both": 0,
+        "deadline": 0,
+        "first": 0,
+        "floor": 0,
+        "historical": 0,
+        "history": 0,
+        "immediate": 0,
+        "timer": 0
+      },
+      "history_stop_before_first": 0,
+      "history_vs_90": {
+        "both": 16,
+        "left_only": 0,
+        "neither": 0,
+        "right_only": 0
+      },
+      "history_vs_deadline": {
+        "both": 16,
+        "left_only": 0,
+        "neither": 0,
+        "right_only": 0
+      },
+      "history_vs_immediate": {
+        "both": 16,
+        "left_only": 0,
+        "neither": 0,
+        "right_only": 0
+      },
+      "history_vs_reference": {
+        "both": 16,
+        "left_only": 0,
+        "neither": 0,
+        "right_only": 0
+      },
+      "immediate_vs_90": {
+        "both": 16,
+        "left_only": 0,
+        "neither": 0,
+        "right_only": 0
+      },
+      "immediate_vs_deadline": {
+        "both": 16,
+        "left_only": 0,
+        "neither": 0,
+        "right_only": 0
+      },
+      "reached": 16,
+      "reached_but_lost_at_deadline_hold": 0
+    },
+    "PackBox": {
+      "accepted_at_first": 0,
+      "early_successes_in_lost_scenes": {
+        "both": 0,
+        "deadline": 0,
+        "first": 0,
+        "floor": 0,
+        "historical": 0,
+        "history": 0,
+        "immediate": 0,
+        "timer": 0
+      },
+      "history_stop_before_first": 16,
+      "history_vs_90": {
+        "both": 0,
+        "left_only": 0,
+        "neither": 15,
+        "right_only": 1
+      },
+      "history_vs_deadline": {
+        "both": 0,
+        "left_only": 0,
+        "neither": 0,
+        "right_only": 16
+      },
+      "history_vs_immediate": {
+        "both": 0,
+        "left_only": 0,
+        "neither": 16,
+        "right_only": 0
+      },
+      "history_vs_reference": {
+        "both": 0,
+        "left_only": 0,
+        "neither": 0,
+        "right_only": 16
+      },
+      "immediate_vs_90": {
+        "both": 0,
+        "left_only": 0,
+        "neither": 15,
+        "right_only": 1
+      },
+      "immediate_vs_deadline": {
+        "both": 0,
+        "left_only": 0,
+        "neither": 0,
+        "right_only": 16
+      },
+      "reached": 16,
+      "reached_but_lost_at_deadline_hold": 0
+    },
+    "StackSingleBookShelf": {
+      "accepted_at_first": 0,
+      "early_successes_in_lost_scenes": {
+        "both": 0,
+        "deadline": 0,
+        "first": 0,
+        "floor": 0,
+        "historical": 0,
+        "history": 0,
+        "immediate": 0,
+        "timer": 0
+      },
+      "history_stop_before_first": 16,
+      "history_vs_90": {
+        "both": 0,
+        "left_only": 0,
+        "neither": 16,
+        "right_only": 0
+      },
+      "history_vs_deadline": {
+        "both": 0,
+        "left_only": 0,
+        "neither": 0,
+        "right_only": 16
+      },
+      "history_vs_immediate": {
+        "both": 0,
+        "left_only": 0,
+        "neither": 16,
+        "right_only": 0
+      },
+      "history_vs_reference": {
+        "both": 0,
+        "left_only": 0,
+        "neither": 0,
+        "right_only": 16
+      },
+      "immediate_vs_90": {
+        "both": 0,
+        "left_only": 0,
+        "neither": 16,
+        "right_only": 0
+      },
+      "immediate_vs_deadline": {
+        "both": 0,
+        "left_only": 0,
+        "neither": 0,
+        "right_only": 16
+      },
+      "reached": 16,
+      "reached_but_lost_at_deadline_hold": 0
+    },
+    "StackTwoBlocks": {
+      "accepted_at_first": 16,
+      "early_successes_in_lost_scenes": {
+        "both": 11,
+        "deadline": 0,
+        "first": 0,
+        "floor": 9,
+        "history": 11,
+        "immediate": 12,
+        "per_task": 12,
+        "robometer": 10,
+        "timer": 12
+      },
+      "history_stop_before_first": 0,
+      "history_vs_90": {
+        "both": 13,
+        "left_only": 1,
+        "neither": 1,
+        "right_only": 1
+      },
+      "history_vs_deadline": {
+        "both": 3,
+        "left_only": 11,
+        "neither": 2,
+        "right_only": 0
+      },
+      "history_vs_immediate": {
+        "both": 14,
+        "left_only": 0,
+        "neither": 1,
+        "right_only": 1
+      },
+      "history_vs_reference": {
+        "both": 13,
+        "left_only": 1,
+        "neither": 1,
+        "right_only": 1
+      },
+      "immediate_vs_90": {
+        "both": 14,
+        "left_only": 1,
+        "neither": 1,
+        "right_only": 0
+      },
+      "immediate_vs_deadline": {
+        "both": 3,
+        "left_only": 12,
+        "neither": 1,
+        "right_only": 0
+      },
+      "reached": 16,
+      "reached_but_lost_at_deadline_hold": 13
+    }
+  },
+  "history_minus": {
+    "both": {
+      "ci_pp": [
+        9.375,
+        37.5
+      ],
+      "delta_pp": 25.0,
+      "losses": 1,
+      "p": 0.021484375,
+      "ties": 22,
+      "wins": 9
+    },
+    "deadline": {
+      "ci_pp": [
+        31.25,
+        71.875
+      ],
+      "delta_pp": 53.125,
+      "losses": 2,
+      "p": 0.00022125244140625,
+      "ties": 11,
+      "wins": 19
+    },
+    "first": {
+      "ci_pp": [
+        34.375,
+        50.0
+      ],
+      "delta_pp": 43.75,
+      "losses": 0,
+      "p": 0.0001220703125,
+      "ties": 18,
+      "wins": 14
+    },
+    "floor": {
+      "ci_pp": [
+        -3.125,
+        21.875
+      ],
+      "delta_pp": 9.375,
+      "losses": 1,
+      "p": 0.375,
+      "ties": 27,
+      "wins": 4
+    },
+    "immediate": {
+      "ci_pp": [
+        -28.125,
+        -6.25
+      ],
+      "delta_pp": -15.625,
+      "losses": 5,
+      "p": 0.0625,
+      "ties": 27,
+      "wins": 0
+    },
+    "per_task": {
+      "ci_pp": [
+        -9.375,
+        9.375
+      ],
+      "delta_pp": 0,
+      "losses": 1,
+      "p": 1.0,
+      "ties": 30,
+      "wins": 1
+    },
+    "robometer": {
+      "ci_pp": [
+        -9.375,
+        28.125
+      ],
+      "delta_pp": 9.375,
+      "losses": 4,
+      "p": 0.548828125,
+      "ties": 21,
+      "wins": 7
+    },
+    "timer": {
+      "ci_pp": [
+        -15.625,
+        15.625
+      ],
+      "delta_pp": 0,
+      "losses": 3,
+      "p": 1.0,
+      "ties": 26,
+      "wins": 3
+    }
+  },
+  "metrics": {
+    "CubeHandover": {
+      "both": {
+        "all_hold": 4,
+        "forced": 0,
+        "n": 16,
+        "steps": 331.6875,
+        "success": 4,
+        "triggered": 5,
+        "triggered_success": 0
+      },
+      "deadline": {
+        "all_hold": 6,
+        "forced": 0,
+        "n": 16,
+        "steps": 400,
+        "success": 6
+      },
+      "first": {
+        "all_hold": 12,
+        "forced": 0,
+        "n": 16,
+        "steps": 91.1875,
+        "success": 12,
+        "triggered": 16,
+        "triggered_success": 12
+      },
+      "floor": {
+        "all_hold": 12,
+        "forced": 0,
+        "n": 16,
+        "steps": 91.1875,
+        "success": 12,
+        "triggered": 16,
+        "triggered_success": 12
+      },
+      "history": {
+        "all_hold": 12,
+        "forced": 0,
+        "n": 16,
+        "steps": 91.1875,
+        "success": 12,
+        "triggered": 16,
+        "triggered_success": 12
+      },
+      "immediate": {
+        "all_hold": 16,
+        "forced": 0,
+        "n": 16,
+        "steps": 86.1875,
+        "success": 16
+      },
+      "per_task": {
+        "all_hold": 12,
+        "forced": 0,
+        "n": 16,
+        "steps": 91.1875,
+        "success": 12
+      },
+      "robometer": {
+        "all_hold": 10,
+        "calls": 16.9375,
+        "forced": 0,
+        "n": 16,
+        "score_seconds": 1.631204996512679,
+        "steps": 143,
+        "success": 11,
+        "triggered": 15
+      },
+      "timer": {
+        "all_hold": 12,
+        "forced": 0,
+        "n": 16,
+        "steps": 90,
+        "success": 12
+      }
+    },
+    "LiftTray": {
+      "both": {
+        "all_hold": 16,
+        "forced": 0,
+        "n": 16,
+        "steps": 200,
+        "success": 16,
+        "triggered": 0,
+        "triggered_success": 0
+      },
+      "deadline": {
+        "all_hold": 16,
+        "forced": 0,
+        "n": 16,
+        "steps": 200,
+        "success": 16
+      },
+      "first": {
+        "all_hold": 16,
+        "forced": 0,
+        "n": 16,
+        "steps": 200,
+        "success": 16,
+        "triggered": 0,
+        "triggered_success": 0
+      },
+      "floor": {
+        "all_hold": 16,
+        "forced": 0,
+        "n": 16,
+        "steps": 200,
+        "success": 16,
+        "triggered": 0,
+        "triggered_success": 0
+      },
+      "historical": {
+        "all_hold": 16,
+        "forced": 0,
+        "n": 16,
+        "steps": 170,
+        "success": 16
+      },
+      "history": {
+        "all_hold": 16,
+        "forced": 0,
+        "n": 16,
+        "steps": 200,
+        "success": 16,
+        "triggered": 0,
+        "triggered_success": 0
+      },
+      "immediate": {
+        "all_hold": 16,
+        "forced": 0,
+        "n": 16,
+        "steps": 200,
+        "success": 16
+      },
+      "timer": {
+        "all_hold": 16,
+        "forced": 0,
+        "n": 16,
+        "steps": 90,
+        "success": 16
+      }
+    },
+    "PackBox": {
+      "both": {
+        "all_hold": 0,
+        "forced": 0,
+        "n": 16,
+        "steps": 37.875,
+        "success": 0,
+        "triggered": 16,
+        "triggered_success": 0
+      },
+      "deadline": {
+        "all_hold": 15,
+        "forced": 0,
+        "n": 16,
+        "steps": 400,
+        "success": 16
+      },
+      "first": {
+        "all_hold": 0,
+        "forced": 0,
+        "n": 16,
+        "steps": 37.4375,
+        "success": 0,
+        "triggered": 16,
+        "triggered_success": 0
+      },
+      "floor": {
+        "all_hold": 15,
+        "forced": 0,
+        "n": 16,
+        "steps": 400,
+        "success": 16,
+        "triggered": 0,
+        "triggered_success": 0
+      },
+      "historical": {
+        "all_hold": 15,
+        "forced": 0,
+        "n": 16,
+        "steps": 400,
+        "success": 16
+      },
+      "history": {
+        "all_hold": 0,
+        "forced": 0,
+        "n": 16,
+        "steps": 37.875,
+        "success": 0,
+        "triggered": 16,
+        "triggered_success": 0
+      },
+      "immediate": {
+        "all_hold": 0,
+        "forced": 0,
+        "n": 16,
+        "steps": 32.875,
+        "success": 0
+      },
+      "timer": {
+        "all_hold": 0,
+        "forced": 0,
+        "n": 16,
+        "steps": 90,
+        "success": 1
+      }
+    },
+    "StackSingleBookShelf": {
+      "both": {
+        "all_hold": 0,
+        "forced": 0,
+        "n": 16,
+        "steps": 53.4375,
+        "success": 0,
+        "triggered": 16,
+        "triggered_success": 0
+      },
+      "deadline": {
+        "all_hold": 16,
+        "forced": 0,
+        "n": 16,
+        "steps": 800,
+        "success": 16
+      },
+      "first": {
+        "all_hold": 0,
+        "forced": 0,
+        "n": 16,
+        "steps": 53.4375,
+        "success": 0,
+        "triggered": 16,
+        "triggered_success": 0
+      },
+      "floor": {
+        "all_hold": 8,
+        "forced": 0,
+        "n": 16,
+        "steps": 97.75,
+        "success": 8,
+        "triggered": 16,
+        "triggered_success": 8
+      },
+      "historical": {
+        "all_hold": 16,
+        "forced": 0,
+        "n": 16,
+        "steps": 470,
+        "success": 16
+      },
+      "history": {
+        "all_hold": 0,
+        "forced": 0,
+        "n": 16,
+        "steps": 53.4375,
+        "success": 0,
+        "triggered": 16,
+        "triggered_success": 0
+      },
+      "immediate": {
+        "all_hold": 0,
+        "forced": 0,
+        "n": 16,
+        "steps": 48.4375,
+        "success": 0
+      },
+      "timer": {
+        "all_hold": 0,
+        "forced": 0,
+        "n": 16,
+        "steps": 90,
+        "success": 0
+      }
+    },
+    "StackTwoBlocks": {
+      "both": {
+        "all_hold": 14,
+        "forced": 0,
+        "n": 16,
+        "steps": 71.75,
+        "success": 14,
+        "triggered": 16,
+        "triggered_success": 14
+      },
+      "deadline": {
+        "all_hold": 2,
+        "forced": 0,
+        "n": 16,
+        "steps": 400,
+        "success": 3
+      },
+      "first": {
+        "all_hold": 0,
+        "forced": 0,
+        "n": 16,
+        "steps": 43.875,
+        "success": 0,
+        "triggered": 16,
+        "triggered_success": 0
+      },
+      "floor": {
+        "all_hold": 11,
+        "forced": 0,
+        "n": 16,
+        "steps": 73.1875,
+        "success": 11,
+        "triggered": 16,
+        "triggered_success": 11
+      },
+      "history": {
+        "all_hold": 14,
+        "forced": 0,
+        "n": 16,
+        "steps": 71.75,
+        "success": 14,
+        "triggered": 16,
+        "triggered_success": 14
+      },
+      "immediate": {
+        "all_hold": 15,
+        "forced": 0,
+        "n": 16,
+        "steps": 66.75,
+        "success": 15
+      },
+      "per_task": {
+        "all_hold": 14,
+        "forced": 0,
+        "n": 16,
+        "steps": 90,
+        "success": 14
+      },
+      "robometer": {
+        "all_hold": 12,
+        "calls": 11,
+        "forced": 0,
+        "n": 16,
+        "score_seconds": 1.3238117502914974,
+        "steps": 108,
+        "success": 12,
+        "triggered": 16
+      },
+      "timer": {
+        "all_hold": 14,
+        "forced": 0,
+        "n": 16,
+        "steps": 90,
+        "success": 14
+      }
+    },
+    "pooled": {
+      "both": {
+        "all_hold": 18,
+        "forced": 0,
+        "n": 32,
+        "steps": 201.71875,
+        "success": 18,
+        "triggered": 21,
+        "triggered_success": 14
+      },
+      "deadline": {
+        "all_hold": 8,
+        "forced": 0,
+        "n": 32,
+        "steps": 400,
+        "success": 9
+      },
+      "first": {
+        "all_hold": 12,
+        "forced": 0,
+        "n": 32,
+        "steps": 67.53125,
+        "success": 12,
+        "triggered": 32,
+        "triggered_success": 12
+      },
+      "floor": {
+        "all_hold": 23,
+        "forced": 0,
+        "n": 32,
+        "steps": 82.1875,
+        "success": 23,
+        "triggered": 32,
+        "triggered_success": 23
+      },
+      "history": {
+        "all_hold": 26,
+        "forced": 0,
+        "n": 32,
+        "steps": 81.46875,
+        "success": 26,
+        "triggered": 32,
+        "triggered_success": 26
+      },
+      "immediate": {
+        "all_hold": 31,
+        "forced": 0,
+        "n": 32,
+        "steps": 76.46875,
+        "success": 31
+      },
+      "per_task": {
+        "all_hold": 26,
+        "forced": 0,
+        "n": 32,
+        "steps": 90.59375,
+        "success": 26
+      },
+      "robometer": {
+        "all_hold": 22,
+        "calls": 13.96875,
+        "forced": 0,
+        "n": 32,
+        "score_seconds": 1.4775083734020882,
+        "steps": 125.5,
+        "success": 23,
+        "triggered": 31
+      },
+      "timer": {
+        "all_hold": 26,
+        "forced": 0,
+        "n": 32,
+        "steps": 90,
+        "success": 26
+      }
+    }
+  },
+  "primary": {
+    "ci_pp": [
+      -9.375,
+      9.375
+    ],
+    "delta_pp": 0,
+    "losses": 1,
+    "p": 1.0,
+    "ties": 30,
+    "wins": 1
+  }
+}

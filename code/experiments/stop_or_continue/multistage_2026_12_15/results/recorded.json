@@ -1,0 +1,610 @@
+{
+  "cups-gr00t": {
+    "accept_all": {
+      "accepted_bad": 25,
+      "auc": null,
+      "kept_good": 0,
+      "rejected_bad": 0,
+      "rejected_good": 0,
+      "success": 0,
+      "total": 25
+    },
+    "annotation_milestone_only": {
+      "accepted_bad": 10,
+      "auc": null,
+      "kept_good": 0,
+      "rejected_bad": 15,
+      "rejected_good": 0,
+      "success": 0,
+      "total": 25
+    },
+    "first_open": {
+      "accepted_bad": 13,
+      "auc": null,
+      "kept_good": 0,
+      "rejected_bad": 12,
+      "rejected_good": 0,
+      "success": 0,
+      "total": 25
+    },
+    "motor": {
+      "accepted_bad": 13,
+      "auc": null,
+      "kept_good": 0,
+      "rejected_bad": 12,
+      "rejected_good": 0,
+      "success": 0,
+      "total": 25
+    },
+    "rbm_default": {
+      "accepted_bad": 2,
+      "auc": null,
+      "kept_good": 0,
+      "rejected_bad": 23,
+      "rejected_good": 0,
+      "success": 0,
+      "total": 25
+    },
+    "rbm_difference": {
+      "accepted_bad": 2,
+      "auc": null,
+      "cut": 0.0703125,
+      "kept_good": 0,
+      "rejected_bad": 23,
+      "rejected_good": 0,
+      "success": 0,
+      "total": 25
+    },
+    "rbm_full": {
+      "accepted_bad": 9,
+      "auc": null,
+      "cut": 0.1708984375,
+      "kept_good": 0,
+      "rejected_bad": 16,
+      "rejected_good": 0,
+      "success": 0,
+      "total": 25
+    },
+    "rbm_milestones": {
+      "accepted_bad": 4,
+      "auc": null,
+      "kept_good": 0,
+      "rejected_bad": 6,
+      "rejected_good": 0,
+      "success": 0,
+      "total": 10
+    },
+    "rbm_motor": {
+      "accepted_bad": 3,
+      "auc": null,
+      "kept_good": 0,
+      "rejected_bad": 22,
+      "rejected_good": 0,
+      "success": 0,
+      "total": 25
+    },
+    "rbm_partial": {
+      "accepted_bad": 13,
+      "auc": null,
+      "cut": 0.2265625,
+      "kept_good": 0,
+      "rejected_bad": 12,
+      "rejected_good": 0,
+      "success": 0,
+      "total": 25
+    },
+    "top_default": {
+      "accepted_bad": 0,
+      "auc": null,
+      "kept_good": 0,
+      "rejected_bad": 25,
+      "rejected_good": 0,
+      "success": 0,
+      "total": 25
+    },
+    "top_difference": {
+      "accepted_bad": 1,
+      "auc": null,
+      "cut": 0.37499952316284185,
+      "kept_good": 0,
+      "rejected_bad": 24,
+      "rejected_good": 0,
+      "success": 0,
+      "total": 25
+    },
+    "top_full": {
+      "accepted_bad": 20,
+      "auc": null,
+      "cut": -4.625,
+      "kept_good": 0,
+      "rejected_bad": 5,
+      "rejected_good": 0,
+      "success": 0,
+      "total": 25
+    },
+    "top_milestones": {
+      "accepted_bad": 8,
+      "auc": null,
+      "kept_good": 0,
+      "rejected_bad": 2,
+      "rejected_good": 0,
+      "success": 0,
+      "total": 10
+    },
+    "top_motor": {
+      "accepted_bad": 9,
+      "auc": null,
+      "kept_good": 0,
+      "rejected_bad": 16,
+      "rejected_good": 0,
+      "success": 0,
+      "total": 25
+    },
+    "top_partial": {
+      "accepted_bad": 15,
+      "auc": null,
+      "cut": -3.4999998807907104,
+      "kept_good": 0,
+      "rejected_bad": 10,
+      "rejected_good": 0,
+      "success": 0,
+      "total": 25
+    }
+  },
+  "cups-pi05": {
+    "accept_all": {
+      "accepted_bad": 7,
+      "auc": null,
+      "kept_good": 18,
+      "rejected_bad": 0,
+      "rejected_good": 0,
+      "success": 18,
+      "total": 25
+    },
+    "annotation_milestone_only": {
+      "accepted_bad": 3,
+      "auc": null,
+      "kept_good": 18,
+      "rejected_bad": 4,
+      "rejected_good": 0,
+      "success": 18,
+      "total": 25
+    },
+    "first_open": {
+      "accepted_bad": 7,
+      "auc": null,
+      "kept_good": 18,
+      "rejected_bad": 0,
+      "rejected_good": 0,
+      "success": 18,
+      "total": 25
+    },
+    "motor": {
+      "accepted_bad": 7,
+      "auc": null,
+      "kept_good": 18,
+      "rejected_bad": 0,
+      "rejected_good": 0,
+      "success": 18,
+      "total": 25
+    },
+    "rbm_default": {
+      "accepted_bad": 1,
+      "auc": null,
+      "kept_good": 17,
+      "rejected_bad": 6,
+      "rejected_good": 1,
+      "success": 18,
+      "total": 25
+    },
+    "rbm_difference": {
+      "accepted_bad": 0,
+      "auc": 0.9246031746031746,
+      "cut": 0.0703125,
+      "kept_good": 14,
+      "rejected_bad": 7,
+      "rejected_good": 4,
+      "success": 18,
+      "total": 25
+    },
+    "rbm_full": {
+      "accepted_bad": 1,
+      "auc": 0.9682539682539683,
+      "cut": 0.1708984375,
+      "kept_good": 18,
+      "rejected_bad": 6,
+      "rejected_good": 0,
+      "success": 18,
+      "total": 25
+    },
+    "rbm_milestones": {
+      "accepted_bad": 1,
+      "auc": 0.9259259259259259,
+      "kept_good": 18,
+      "rejected_bad": 2,
+      "rejected_good": 0,
+      "success": 18,
+      "total": 21
+    },
+    "rbm_motor": {
+      "accepted_bad": 1,
+      "auc": null,
+      "kept_good": 18,
+      "rejected_bad": 6,
+      "rejected_good": 0,
+      "success": 18,
+      "total": 25
+    },
+    "rbm_partial": {
+      "accepted_bad": 1,
+      "auc": 0.9444444444444444,
+      "cut": 0.2265625,
+      "kept_good": 18,
+      "rejected_bad": 6,
+      "rejected_good": 0,
+      "success": 18,
+      "total": 25
+    },
+    "top_default": {
+      "accepted_bad": 0,
+      "auc": null,
+      "kept_good": 0,
+      "rejected_bad": 7,
+      "rejected_good": 18,
+      "success": 18,
+      "total": 25
+    },
+    "top_difference": {
+      "accepted_bad": 0,
+      "auc": 0.09523809523809523,
+      "cut": 0.37499952316284185,
+      "kept_good": 0,
+      "rejected_bad": 7,
+      "rejected_good": 18,
+      "success": 18,
+      "total": 25
+    },
+    "top_full": {
+      "accepted_bad": 1,
+      "auc": 0.8650793650793651,
+      "cut": -4.625,
+      "kept_good": 18,
+      "rejected_bad": 6,
+      "rejected_good": 0,
+      "success": 18,
+      "total": 25
+    },
+    "top_milestones": {
+      "accepted_bad": 0,
+      "auc": 1.0,
+      "kept_good": 18,
+      "rejected_bad": 3,
+      "rejected_good": 0,
+      "success": 18,
+      "total": 21
+    },
+    "top_motor": {
+      "accepted_bad": 1,
+      "auc": null,
+      "kept_good": 18,
+      "rejected_bad": 6,
+      "rejected_good": 0,
+      "success": 18,
+      "total": 25
+    },
+    "top_partial": {
+      "accepted_bad": 1,
+      "auc": 0.8611111111111112,
+      "cut": -3.4999998807907104,
+      "kept_good": 17,
+      "rejected_bad": 6,
+      "rejected_good": 1,
+      "success": 18,
+      "total": 25
+    }
+  },
+  "drawer-gr00t": {
+    "accept_all": {
+      "accepted_bad": 24,
+      "auc": null,
+      "kept_good": 1,
+      "rejected_bad": 0,
+      "rejected_good": 0,
+      "success": 1,
+      "total": 25
+    },
+    "annotation_milestone_only": {
+      "accepted_bad": 20,
+      "auc": null,
+      "kept_good": 1,
+      "rejected_bad": 4,
+      "rejected_good": 0,
+      "success": 1,
+      "total": 25
+    },
+    "first_open": {
+      "accepted_bad": 24,
+      "auc": null,
+      "kept_good": 1,
+      "rejected_bad": 0,
+      "rejected_good": 0,
+      "success": 1,
+      "total": 25
+    },
+    "motor": {
+      "accepted_bad": 14,
+      "auc": null,
+      "kept_good": 1,
+      "rejected_bad": 10,
+      "rejected_good": 0,
+      "success": 1,
+      "total": 25
+    },
+    "rbm_default": {
+      "accepted_bad": 7,
+      "auc": null,
+      "kept_good": 0,
+      "rejected_bad": 17,
+      "rejected_good": 1,
+      "success": 1,
+      "total": 25
+    },
+    "rbm_difference": {
+      "accepted_bad": 0,
+      "auc": 0.3333333333333333,
+      "cut": 0.3447265625,
+      "kept_good": 0,
+      "rejected_bad": 24,
+      "rejected_good": 1,
+      "success": 1,
+      "total": 25
+    },
+    "rbm_full": {
+      "accepted_bad": 2,
+      "auc": 0.5,
+      "cut": 0.625,
+      "kept_good": 0,
+      "rejected_bad": 22,
+      "rejected_good": 1,
+      "success": 1,
+      "total": 25
+    },
+    "rbm_milestones": {
+      "accepted_bad": 2,
+      "auc": 0.45,
+      "kept_good": 0,
+      "rejected_bad": 18,
+      "rejected_good": 1,
+      "success": 1,
+      "total": 21
+    },
+    "rbm_motor": {
+      "accepted_bad": 1,
+      "auc": null,
+      "kept_good": 0,
+      "rejected_bad": 23,
+      "rejected_good": 1,
+      "success": 1,
+      "total": 25
+    },
+    "rbm_partial": {
+      "accepted_bad": 10,
+      "auc": 0.6666666666666666,
+      "cut": 0.357421875,
+      "kept_good": 1,
+      "rejected_bad": 14,
+      "rejected_good": 0,
+      "success": 1,
+      "total": 25
+    },
+    "top_default": {
+      "accepted_bad": 0,
+      "auc": null,
+      "kept_good": 0,
+      "rejected_bad": 24,
+      "rejected_good": 1,
+      "success": 1,
+      "total": 25
+    },
+    "top_difference": {
+      "accepted_bad": 1,
+      "auc": 0.20833333333333334,
+      "cut": -5.960464477539063e-08,
+      "kept_good": 0,
+      "rejected_bad": 23,
+      "rejected_good": 1,
+      "success": 1,
+      "total": 25
+    },
+    "top_full": {
+      "accepted_bad": 13,
+      "auc": 0.5625,
+      "cut": -2.2500001192092896,
+      "kept_good": 1,
+      "rejected_bad": 11,
+      "rejected_good": 0,
+      "success": 1,
+      "total": 25
+    },
+    "top_milestones": {
+      "accepted_bad": 13,
+      "auc": 0.475,
+      "kept_good": 1,
+      "rejected_bad": 7,
+      "rejected_good": 0,
+      "success": 1,
+      "total": 21
+    },
+    "top_motor": {
+      "accepted_bad": 7,
+      "auc": null,
+      "kept_good": 1,
+      "rejected_bad": 17,
+      "rejected_good": 0,
+      "success": 1,
+      "total": 25
+    },
+    "top_partial": {
+      "accepted_bad": 18,
+      "auc": 0.7083333333333334,
+      "cut": -2.2499999403953552,
+      "kept_good": 1,
+      "rejected_bad": 6,
+      "rejected_good": 0,
+      "success": 1,
+      "total": 25
+    }
+  },
+  "drawer-pi05": {
+    "accept_all": {
+      "accepted_bad": 1,
+      "auc": null,
+      "kept_good": 24,
+      "rejected_bad": 0,
+      "rejected_good": 0,
+      "success": 24,
+      "total": 25
+    },
+    "annotation_milestone_only": {
+      "accepted_bad": 1,
+      "auc": null,
+      "kept_good": 24,
+      "rejected_bad": 0,
+      "rejected_good": 0,
+      "success": 24,
+      "total": 25
+    },
+    "first_open": {
+      "accepted_bad": 1,
+      "auc": null,
+      "kept_good": 24,
+      "rejected_bad": 0,
+      "rejected_good": 0,
+      "success": 24,
+      "total": 25
+    },
+    "motor": {
+      "accepted_bad": 1,
+      "auc": null,
+      "kept_good": 24,
+      "rejected_bad": 0,
+      "rejected_good": 0,
+      "success": 24,
+      "total": 25
+    },
+    "rbm_default": {
+      "accepted_bad": 1,
+      "auc": null,
+      "kept_good": 6,
+      "rejected_bad": 0,
+      "rejected_good": 18,
+      "success": 24,
+      "total": 25
+    },
+    "rbm_difference": {
+      "accepted_bad": 0,
+      "auc": 0.041666666666666664,
+      "cut": 0.3447265625,
+      "kept_good": 1,
+      "rejected_bad": 1,
+      "rejected_good": 23,
+      "success": 24,
+      "total": 25
+    },
+    "rbm_full": {
+      "accepted_bad": 0,
+      "auc": 0.16666666666666666,
+      "cut": 0.625,
+      "kept_good": 4,
+      "rejected_bad": 1,
+      "rejected_good": 20,
+      "success": 24,
+      "total": 25
+    },
+    "rbm_milestones": {
+      "accepted_bad": 0,
+      "auc": 0.16666666666666666,
+      "kept_good": 4,
+      "rejected_bad": 1,
+      "rejected_good": 20,
+      "success": 24,
+      "total": 25
+    },
+    "rbm_motor": {
+      "accepted_bad": 0,
+      "auc": null,
+      "kept_good": 4,
+      "rejected_bad": 1,
+      "rejected_good": 20,
+      "success": 24,
+      "total": 25
+    },
+    "rbm_partial": {
+      "accepted_bad": 0,
+      "auc": 0.375,
+      "cut": 0.357421875,
+      "kept_good": 9,
+      "rejected_bad": 1,
+      "rejected_good": 15,
+      "success": 24,
+      "total": 25
+    },
+    "top_default": {
+      "accepted_bad": 0,
+      "auc": null,
+      "kept_good": 0,
+      "rejected_bad": 1,
+      "rejected_good": 24,
+      "success": 24,
+      "total": 25
+    },
+    "top_difference": {
+      "accepted_bad": 0,
+      "auc": 0.4166666666666667,
+      "cut": -5.960464477539063e-08,
+      "kept_good": 10,
+      "rejected_bad": 1,
+      "rejected_good": 14,
+      "success": 24,
+      "total": 25
+    },
+    "top_full": {
+      "accepted_bad": 0,
+      "auc": 0.25,
+      "cut": -2.2500001192092896,
+      "kept_good": 6,
+      "rejected_bad": 1,
+      "rejected_good": 18,
+      "success": 24,
+      "total": 25
+    },
+    "top_milestones": {
+      "accepted_bad": 0,
+      "auc": 0.25,
+      "kept_good": 6,
+      "rejected_bad": 1,
+      "rejected_good": 18,
+      "success": 24,
+      "total": 25
+    },
+    "top_motor": {
+      "accepted_bad": 0,
+      "auc": null,
+      "kept_good": 6,
+      "rejected_bad": 1,
+      "rejected_good": 18,
+      "success": 24,
+      "total": 25
+    },
+    "top_partial": {
+      "accepted_bad": 0,
+      "auc": 0.5416666666666666,
+      "cut": -2.2499999403953552,
+      "kept_good": 13,
+      "rejected_bad": 1,
+      "rejected_good": 11,
+      "success": 24,
+      "total": 25
+    }
+  }
+}

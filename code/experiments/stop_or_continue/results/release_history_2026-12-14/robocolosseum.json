@@ -1,0 +1,178 @@
+{
+  "dataset": "RoboColosseum/RoboColosseum-25K",
+  "revision": "92ce78c1e34068547a8a7759736671081373316b",
+  "groups": {
+    "cups-pi05": {
+      "run": "20261008_140024_PI05",
+      "sha256": {
+        "episode_logs.json": "c9978c69872386b2166bf177268baf2067e0a53365bdc1d16d2638a5c235fb86",
+        "annotation_cups.yaml": "5b1619547096bace16a8c458b52aa27f5cf2f9764f0295e57babc0bf71f77385"
+      },
+      "ordered_names": [
+        "Left_pickup",
+        "Right_pickup",
+        "Left_drop",
+        "Right_drop"
+      ],
+      "milestone_any": [
+        "Left_drop",
+        "Right_drop"
+      ],
+      "logs": 25,
+      "annotated": 25,
+      "excluded": 0,
+      "patterns": {
+        "0000": 1,
+        "1100": 3,
+        "1101": 2,
+        "1110": 1,
+        "1111": 18
+      },
+      "success": 18,
+      "partial": 6,
+      "failure": 1,
+      "milestone": 21,
+      "milestone_without_full_success": 3
+    },
+    "cups-gr00t": {
+      "run": "20261008_151023_GROOT",
+      "sha256": {
+        "episode_logs.json": "26cad43a698664ea3e739f49cc0723cb7bfda2a4fb6141f8c577bd1388e08086",
+        "annotation_cups.yaml": "5b1619547096bace16a8c458b52aa27f5cf2f9764f0295e57babc0bf71f77385"
+      },
+      "ordered_names": [
+        "Left_pickup",
+        "Right_pickup",
+        "Left_drop",
+        "Right_drop"
+      ],
+      "milestone_any": [
+        "Left_drop",
+        "Right_drop"
+      ],
+      "logs": 25,
+      "annotated": 25,
+      "excluded": 0,
+      "patterns": {
+        "0000": 3,
+        "0100": 3,
+        "1000": 5,
+        "1010": 2,
+        "1100": 4,
+        "1110": 8
+      },
+      "success": 0,
+      "partial": 22,
+      "failure": 3,
+      "milestone": 10,
+      "milestone_without_full_success": 10
+    },
+    "drawer-pi05": {
+      "run": "20261007_204204_PI05",
+      "sha256": {
+        "episode_logs.json": "27d4309f76a0582eb7a46de9a0a3a8869ad4ff26df9a482a488a446e05dbd474",
+        "annotation_drawer.yaml": "ae7399c7bef3d394b0990346993c7d004debfed3b09b28c7fad316b314e8e347"
+      },
+      "ordered_names": [
+        "Left_pickup",
+        "Right_pickup",
+        "Right_drop",
+        "Close_drawer"
+      ],
+      "milestone_any": [
+        "Right_drop"
+      ],
+      "logs": 25,
+      "annotated": 25,
+      "excluded": 0,
+      "patterns": {
+        "1110": 1,
+        "1111": 24
+      },
+      "success": 24,
+      "partial": 1,
+      "failure": 0,
+      "milestone": 25,
+      "milestone_without_full_success": 1
+    },
+    "drawer-gr00t": {
+      "run": "20261007_210649_GROOT",
+      "sha256": {
+        "episode_logs.json": "5bf95e3b55b75acfe6af0cd660134ee2f96bcd5316183be1b50f23b8e4282c0d",
+        "annotation_drawer.yaml": "ae7399c7bef3d394b0990346993c7d004debfed3b09b28c7fad316b314e8e347"
+      },
+      "ordered_names": [
+        "Left_pickup",
+        "Right_pickup",
+        "Right_drop",
+        "Close_drawer"
+      ],
+      "milestone_any": [
+        "Right_drop"
+      ],
+      "logs": 25,
+      "annotated": 25,
+      "excluded": 0,
+      "patterns": {
+        "1000": 4,
+        "1110": 20,
+        "1111": 1
+      },
+      "success": 1,
+      "partial": 24,
+      "failure": 0,
+      "milestone": 21,
+      "milestone_without_full_success": 20
+    },
+    "microwave-pi05": {
+      "run": "20261007_153438_PI05",
+      "sha256": {
+        "episode_logs.json": "efb0f3ea75a00b220ee59e3c9efe1873e91917e88faecea71fa33f6a59e7d91c",
+        "annotation_microwave.yaml": "5f9cb52fafe63a903dc65e3cb69a2ed0f78041c4f3dc2b2e058eed080b30b69a"
+      },
+      "ordered_names": [
+        "Left_open",
+        "Right_pickup",
+        "Left_close"
+      ],
+      "milestone_any": [
+        "Right_pickup"
+      ],
+      "logs": 25,
+      "annotated": 25,
+      "excluded": 0,
+      "patterns": {
+        "111": 25
+      },
+      "success": 25,
+      "partial": 0,
+      "failure": 0,
+      "milestone": 25,
+      "milestone_without_full_success": 0
+    },
+    "microwave-gr00t": {
+      "run": "20261007_150236_GROOT",
+      "sha256": {
+        "episode_logs.json": "b6c06587492854c42f080c399d1e4b1a4c4d7b57b7f14cec4f071fcb02f63281",
+        "annotation_microwave.yaml": "5f9cb52fafe63a903dc65e3cb69a2ed0f78041c4f3dc2b2e058eed080b30b69a"
+      },
+      "ordered_names": [
+        "Left_open",
+        "Right_pickup",
+        "Left_close"
+      ],
+      "milestone_any": [
+        "Right_pickup"
+      ],
+      "logs": 9,
+      "annotated": 0,
+      "excluded": 9,
+      "patterns": {},
+      "success": 0,
+      "partial": 0,
+      "failure": 0,
+      "milestone": 0,
+      "milestone_without_full_success": 0
+    }
+  }
+}

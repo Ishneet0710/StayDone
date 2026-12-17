@@ -1,0 +1,21 @@
+#!/bin/bash
+#PBS -N staydone_timers
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:10:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+root=$PWD
+stage="$root/jobs/stop_or_continue"
+repo="$root/inputs/roboeval-winner/RoboEvalSolution"
+output="$root/runs/roboeval-timers-$PBS_JOBID"
+mkdir "$output"
+export PYTHONPATH="$repo/src:$root/jobs/roboeval_winner:$stage"
+export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl MUJOCO_EGL_DEVICE_ID=0
+export __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+export LIBGL_ALWAYS_SOFTWARE=1
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 LP_NUM_THREADS=2
+"$repo/.venv-sim/bin/python" "$stage/roboeval_timers.py" "$output" > "$output/driver.log" 2>&1

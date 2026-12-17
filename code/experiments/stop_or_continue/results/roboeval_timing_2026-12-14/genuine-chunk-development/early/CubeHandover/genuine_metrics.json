@@ -1,0 +1,17 @@
+{
+  "both": 3,
+  "common_endpoint_counts": [
+    3,
+    0,
+    2,
+    3
+  ],
+  "family": "CubeHandover",
+  "neither": 3,
+  "now_only": 0,
+  "planned": 8,
+  "triggered": 8,
+  "valid": 8,
+  "wait_only": 2,
+  "within_task_oracle_gain_over_fixed": 0.0
+}

@@ -1,0 +1,53 @@
+#!/bin/bash
+#PBS -N staydone_early
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:25:00
+#PBS -j oe
+
+# Change only eligibility on the original development scenes. Reuse the stored policy responses.
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+root=$PWD
+stage="$root/jobs/stop_or_continue"
+repo="$root/inputs/roboeval-winner/RoboEvalSolution"
+output="$root/runs/roboeval-early-$PBS_JOBID"
+mkdir "$output"
+exec > "$output/driver.log" 2>&1
+export HF_HUB_OFFLINE=1 PYTHONUNBUFFERED=1
+export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl MUJOCO_EGL_DEVICE_ID=0
+export __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+export LIBGL_ALWAYS_SOFTWARE=1
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 LP_NUM_THREADS=2
+source_config="$root/runs/stop-or-continue-ten-step-20261214/confirmed-trigger/locked_config.json"
+checkpoint="$root/runs/roboeval-pending-plan-development-96230.pbs201/native-robometer"
+sha256sum "$source_config" "$stage/roboeval_pending_development.py" "$stage/roboeval_continuation.py"
+for pair in CubeHandover:96230 StackTwoBlocks:96231; do
+    original="$root/runs/roboeval-pending-plan-development-${pair#*:}.pbs201"
+    run="$output/${pair%:*}"
+    mkdir "$run"
+    for item in manifest.json episodes.jsonl plans frames trace; do
+        ln -s "$original/$item" "$run/$item"
+    done
+done
+PYTHONPATH="$root/inputs/upstream/robometer:$stage" HF_HOME="$output/hf" \
+    "$root/inputs/robometer-env/bin/python" - "$output" "$source_config" "$checkpoint" <<'PY'
+from pathlib import Path
+import sys
+
+from roboeval_pending_development import FAMILIES, score
+from score import Scorer
+
+output, source, checkpoint = map(Path, sys.argv[1:])
+scorer = Scorer(str(checkpoint))
+for family in FAMILIES:
+    score(output / family, family, checkpoint, source, early=True, scorer=scorer)
+PY
+export PYTHONPATH="$repo/src:$root/jobs/roboeval_winner:$stage"
+for family in CubeHandover StackTwoBlocks; do
+    run="$output/$family"
+    "$repo/.venv-sim/bin/python" "$stage/roboeval_pending_development.py" replay --family "$family" --run "$run"
+    "$repo/.venv-sim/bin/python" "$stage/roboeval_continuation.py" --family "$family" --run "$run"
+    "$repo/.venv-sim/bin/python" "$stage/roboeval_continuation.py" --family "$family" --run "$run" --controls
+done

@@ -1,0 +1,963 @@
+{
+  "older_camera": {
+    "bad": 6,
+    "good": 58,
+    "n": 64,
+    "results": {
+      "heldout_shared_held": {
+        "0": {
+          "bad_approved": 6,
+          "good_rejected": 17
+        },
+        "100": {
+          "bad_approved": 6,
+          "good_rejected": 14
+        },
+        "20": {
+          "bad_approved": 6,
+          "good_rejected": 14
+        },
+        "5": {
+          "bad_approved": 6,
+          "good_rejected": 15
+        },
+        "both_0_5": {
+          "bad_approved": 6,
+          "good_rejected": 19
+        },
+        "either_0_5": {
+          "bad_approved": 6,
+          "good_rejected": 13
+        },
+        "two_of_three": {
+          "bad_approved": 6,
+          "good_rejected": 14
+        }
+      },
+      "heldout_shared_now": {
+        "0": {
+          "bad_approved": 6,
+          "good_rejected": 21
+        },
+        "100": {
+          "bad_approved": 6,
+          "good_rejected": 17
+        },
+        "20": {
+          "bad_approved": 6,
+          "good_rejected": 18
+        },
+        "5": {
+          "bad_approved": 6,
+          "good_rejected": 18
+        },
+        "both_0_5": {
+          "bad_approved": 6,
+          "good_rejected": 22
+        },
+        "either_0_5": {
+          "bad_approved": 6,
+          "good_rejected": 17
+        },
+        "two_of_three": {
+          "bad_approved": 6,
+          "good_rejected": 18
+        }
+      },
+      "seen_indexed_held": {
+        "0": {
+          "bad_approved": 0,
+          "good_rejected": 13
+        },
+        "100": {
+          "bad_approved": 2,
+          "good_rejected": 10
+        },
+        "20": {
+          "bad_approved": 2,
+          "good_rejected": 12
+        },
+        "5": {
+          "bad_approved": 2,
+          "good_rejected": 9
+        },
+        "both_0_5": {
+          "bad_approved": 0,
+          "good_rejected": 14
+        },
+        "either_0_5": {
+          "bad_approved": 2,
+          "good_rejected": 8
+        },
+        "two_of_three": {
+          "bad_approved": 2,
+          "good_rejected": 9
+        }
+      },
+      "seen_indexed_now": {
+        "0": {
+          "bad_approved": 2,
+          "good_rejected": 12
+        },
+        "100": {
+          "bad_approved": 4,
+          "good_rejected": 6
+        },
+        "20": {
+          "bad_approved": 3,
+          "good_rejected": 9
+        },
+        "5": {
+          "bad_approved": 4,
+          "good_rejected": 8
+        },
+        "both_0_5": {
+          "bad_approved": 2,
+          "good_rejected": 13
+        },
+        "either_0_5": {
+          "bad_approved": 4,
+          "good_rejected": 7
+        },
+        "two_of_three": {
+          "bad_approved": 4,
+          "good_rejected": 8
+        }
+      },
+      "seen_shared_held": {
+        "0": {
+          "bad_approved": 4,
+          "good_rejected": 7
+        },
+        "100": {
+          "bad_approved": 5,
+          "good_rejected": 2
+        },
+        "20": {
+          "bad_approved": 5,
+          "good_rejected": 2
+        },
+        "5": {
+          "bad_approved": 5,
+          "good_rejected": 2
+        },
+        "both_0_5": {
+          "bad_approved": 4,
+          "good_rejected": 7
+        },
+        "either_0_5": {
+          "bad_approved": 5,
+          "good_rejected": 2
+        },
+        "two_of_three": {
+          "bad_approved": 5,
+          "good_rejected": 2
+        }
+      }
+    }
+  },
+  "physics": {
+    "fresh": {
+      "PackBox": {
+        "0": {
+          "bad": 1,
+          "bad_approved": 0,
+          "caught_incomplete": 1,
+          "caught_loss": 0,
+          "good": 15,
+          "good_approved": 15,
+          "good_rejected": 0,
+          "n": 16,
+          "rejected_settled": 0
+        },
+        "10": {
+          "bad": 1,
+          "bad_approved": 0,
+          "caught_incomplete": 1,
+          "caught_loss": 0,
+          "good": 15,
+          "good_approved": 15,
+          "good_rejected": 0,
+          "n": 16,
+          "rejected_settled": 0
+        },
+        "20": {
+          "bad": 1,
+          "bad_approved": 0,
+          "caught_incomplete": 1,
+          "caught_loss": 0,
+          "good": 15,
+          "good_approved": 15,
+          "good_rejected": 0,
+          "n": 16,
+          "rejected_settled": 0
+        },
+        "40": {
+          "bad": 1,
+          "bad_approved": 0,
+          "caught_incomplete": 1,
+          "caught_loss": 0,
+          "good": 15,
+          "good_approved": 15,
+          "good_rejected": 0,
+          "n": 16,
+          "rejected_settled": 0
+        },
+        "5": {
+          "bad": 1,
+          "bad_approved": 0,
+          "caught_incomplete": 1,
+          "caught_loss": 0,
+          "good": 15,
+          "good_approved": 15,
+          "good_rejected": 0,
+          "n": 16,
+          "rejected_settled": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "0": {
+          "bad": 2,
+          "bad_approved": 0,
+          "caught_incomplete": 2,
+          "caught_loss": 0,
+          "good": 14,
+          "good_approved": 14,
+          "good_rejected": 0,
+          "n": 16,
+          "rejected_settled": 0
+        },
+        "10": {
+          "bad": 2,
+          "bad_approved": 0,
+          "caught_incomplete": 2,
+          "caught_loss": 0,
+          "good": 14,
+          "good_approved": 14,
+          "good_rejected": 0,
+          "n": 16,
+          "rejected_settled": 0
+        },
+        "20": {
+          "bad": 2,
+          "bad_approved": 0,
+          "caught_incomplete": 2,
+          "caught_loss": 0,
+          "good": 14,
+          "good_approved": 14,
+          "good_rejected": 0,
+          "n": 16,
+          "rejected_settled": 0
+        },
+        "40": {
+          "bad": 2,
+          "bad_approved": 0,
+          "caught_incomplete": 2,
+          "caught_loss": 0,
+          "good": 14,
+          "good_approved": 14,
+          "good_rejected": 0,
+          "n": 16,
+          "rejected_settled": 0
+        },
+        "5": {
+          "bad": 2,
+          "bad_approved": 0,
+          "caught_incomplete": 2,
+          "caught_loss": 0,
+          "good": 14,
+          "good_approved": 14,
+          "good_rejected": 0,
+          "n": 16,
+          "rejected_settled": 0
+        }
+      },
+      "StackSingleBookShelf": {
+        "0": {
+          "bad": 0,
+          "bad_approved": 0,
+          "caught_incomplete": 0,
+          "caught_loss": 0,
+          "good": 16,
+          "good_approved": 8,
+          "good_rejected": 8,
+          "n": 16,
+          "rejected_settled": 8
+        },
+        "10": {
+          "bad": 0,
+          "bad_approved": 0,
+          "caught_incomplete": 0,
+          "caught_loss": 0,
+          "good": 16,
+          "good_approved": 16,
+          "good_rejected": 0,
+          "n": 16,
+          "rejected_settled": 0
+        },
+        "20": {
+          "bad": 0,
+          "bad_approved": 0,
+          "caught_incomplete": 0,
+          "caught_loss": 0,
+          "good": 16,
+          "good_approved": 16,
+          "good_rejected": 0,
+          "n": 16,
+          "rejected_settled": 0
+        },
+        "40": {
+          "bad": 0,
+          "bad_approved": 0,
+          "caught_incomplete": 0,
+          "caught_loss": 0,
+          "good": 16,
+          "good_approved": 16,
+          "good_rejected": 0,
+          "n": 16,
+          "rejected_settled": 0
+        },
+        "5": {
+          "bad": 0,
+          "bad_approved": 0,
+          "caught_incomplete": 0,
+          "caught_loss": 0,
+          "good": 16,
+          "good_approved": 14,
+          "good_rejected": 2,
+          "n": 16,
+          "rejected_settled": 2
+        }
+      },
+      "StackTwoBlocks": {
+        "0": {
+          "bad": 5,
+          "bad_approved": 5,
+          "caught_incomplete": 0,
+          "caught_loss": 0,
+          "good": 11,
+          "good_approved": 11,
+          "good_rejected": 0,
+          "n": 16,
+          "rejected_settled": 0
+        },
+        "10": {
+          "bad": 5,
+          "bad_approved": 0,
+          "caught_incomplete": 0,
+          "caught_loss": 5,
+          "good": 11,
+          "good_approved": 11,
+          "good_rejected": 0,
+          "n": 16,
+          "rejected_settled": 0
+        },
+        "20": {
+          "bad": 5,
+          "bad_approved": 0,
+          "caught_incomplete": 0,
+          "caught_loss": 5,
+          "good": 11,
+          "good_approved": 11,
+          "good_rejected": 0,
+          "n": 16,
+          "rejected_settled": 0
+        },
+        "40": {
+          "bad": 5,
+          "bad_approved": 0,
+          "caught_incomplete": 0,
+          "caught_loss": 5,
+          "good": 11,
+          "good_approved": 11,
+          "good_rejected": 0,
+          "n": 16,
+          "rejected_settled": 0
+        },
+        "5": {
+          "bad": 5,
+          "bad_approved": 0,
+          "caught_incomplete": 0,
+          "caught_loss": 5,
+          "good": 11,
+          "good_approved": 11,
+          "good_rejected": 0,
+          "n": 16,
+          "rejected_settled": 0
+        }
+      },
+      "all": {
+        "0": {
+          "bad": 8,
+          "bad_approved": 5,
+          "caught_incomplete": 3,
+          "caught_loss": 0,
+          "good": 56,
+          "good_approved": 48,
+          "good_rejected": 8,
+          "n": 64,
+          "rejected_settled": 8
+        },
+        "10": {
+          "bad": 8,
+          "bad_approved": 0,
+          "caught_incomplete": 3,
+          "caught_loss": 5,
+          "good": 56,
+          "good_approved": 56,
+          "good_rejected": 0,
+          "n": 64,
+          "rejected_settled": 0
+        },
+        "20": {
+          "bad": 8,
+          "bad_approved": 0,
+          "caught_incomplete": 3,
+          "caught_loss": 5,
+          "good": 56,
+          "good_approved": 56,
+          "good_rejected": 0,
+          "n": 64,
+          "rejected_settled": 0
+        },
+        "40": {
+          "bad": 8,
+          "bad_approved": 0,
+          "caught_incomplete": 3,
+          "caught_loss": 5,
+          "good": 56,
+          "good_approved": 56,
+          "good_rejected": 0,
+          "n": 64,
+          "rejected_settled": 0
+        },
+        "5": {
+          "bad": 8,
+          "bad_approved": 0,
+          "caught_incomplete": 3,
+          "caught_loss": 5,
+          "good": 56,
+          "good_approved": 54,
+          "good_rejected": 2,
+          "n": 64,
+          "rejected_settled": 2
+        }
+      }
+    },
+    "source": {
+      "CubeHandover": {
+        "0": {
+          "bad": 3,
+          "bad_approved": 0,
+          "caught_incomplete": 3,
+          "caught_loss": 0,
+          "good": 19,
+          "good_approved": 19,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "10": {
+          "bad": 3,
+          "bad_approved": 0,
+          "caught_incomplete": 3,
+          "caught_loss": 0,
+          "good": 19,
+          "good_approved": 19,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "20": {
+          "bad": 3,
+          "bad_approved": 0,
+          "caught_incomplete": 3,
+          "caught_loss": 0,
+          "good": 19,
+          "good_approved": 19,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "40": {
+          "bad": 3,
+          "bad_approved": 0,
+          "caught_incomplete": 3,
+          "caught_loss": 0,
+          "good": 19,
+          "good_approved": 19,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "5": {
+          "bad": 3,
+          "bad_approved": 0,
+          "caught_incomplete": 3,
+          "caught_loss": 0,
+          "good": 19,
+          "good_approved": 19,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        }
+      },
+      "LiftPot": {
+        "0": {
+          "bad": 0,
+          "bad_approved": 0,
+          "caught_incomplete": 0,
+          "caught_loss": 0,
+          "good": 22,
+          "good_approved": 22,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "10": {
+          "bad": 0,
+          "bad_approved": 0,
+          "caught_incomplete": 0,
+          "caught_loss": 0,
+          "good": 22,
+          "good_approved": 22,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "20": {
+          "bad": 0,
+          "bad_approved": 0,
+          "caught_incomplete": 0,
+          "caught_loss": 0,
+          "good": 22,
+          "good_approved": 22,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "40": {
+          "bad": 0,
+          "bad_approved": 0,
+          "caught_incomplete": 0,
+          "caught_loss": 0,
+          "good": 22,
+          "good_approved": 22,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "5": {
+          "bad": 0,
+          "bad_approved": 0,
+          "caught_incomplete": 0,
+          "caught_loss": 0,
+          "good": 22,
+          "good_approved": 22,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        }
+      },
+      "LiftTray": {
+        "0": {
+          "bad": 1,
+          "bad_approved": 0,
+          "caught_incomplete": 1,
+          "caught_loss": 0,
+          "good": 21,
+          "good_approved": 19,
+          "good_rejected": 2,
+          "n": 22,
+          "rejected_settled": 2
+        },
+        "10": {
+          "bad": 1,
+          "bad_approved": 0,
+          "caught_incomplete": 1,
+          "caught_loss": 0,
+          "good": 21,
+          "good_approved": 21,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "20": {
+          "bad": 1,
+          "bad_approved": 0,
+          "caught_incomplete": 1,
+          "caught_loss": 0,
+          "good": 21,
+          "good_approved": 21,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "40": {
+          "bad": 1,
+          "bad_approved": 0,
+          "caught_incomplete": 1,
+          "caught_loss": 0,
+          "good": 21,
+          "good_approved": 21,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "5": {
+          "bad": 1,
+          "bad_approved": 0,
+          "caught_incomplete": 1,
+          "caught_loss": 0,
+          "good": 21,
+          "good_approved": 21,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        }
+      },
+      "PackBox": {
+        "0": {
+          "bad": 2,
+          "bad_approved": 0,
+          "caught_incomplete": 2,
+          "caught_loss": 0,
+          "good": 20,
+          "good_approved": 19,
+          "good_rejected": 1,
+          "n": 22,
+          "rejected_settled": 1
+        },
+        "10": {
+          "bad": 2,
+          "bad_approved": 0,
+          "caught_incomplete": 2,
+          "caught_loss": 0,
+          "good": 20,
+          "good_approved": 20,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "20": {
+          "bad": 2,
+          "bad_approved": 0,
+          "caught_incomplete": 2,
+          "caught_loss": 0,
+          "good": 20,
+          "good_approved": 20,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "40": {
+          "bad": 2,
+          "bad_approved": 0,
+          "caught_incomplete": 2,
+          "caught_loss": 0,
+          "good": 20,
+          "good_approved": 20,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "5": {
+          "bad": 2,
+          "bad_approved": 0,
+          "caught_incomplete": 2,
+          "caught_loss": 0,
+          "good": 20,
+          "good_approved": 20,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "0": {
+          "bad": 4,
+          "bad_approved": 0,
+          "caught_incomplete": 4,
+          "caught_loss": 0,
+          "good": 18,
+          "good_approved": 18,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "10": {
+          "bad": 4,
+          "bad_approved": 0,
+          "caught_incomplete": 4,
+          "caught_loss": 0,
+          "good": 18,
+          "good_approved": 18,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "20": {
+          "bad": 4,
+          "bad_approved": 0,
+          "caught_incomplete": 4,
+          "caught_loss": 0,
+          "good": 18,
+          "good_approved": 18,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "40": {
+          "bad": 4,
+          "bad_approved": 0,
+          "caught_incomplete": 4,
+          "caught_loss": 0,
+          "good": 18,
+          "good_approved": 18,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "5": {
+          "bad": 4,
+          "bad_approved": 0,
+          "caught_incomplete": 4,
+          "caught_loss": 0,
+          "good": 18,
+          "good_approved": 18,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        }
+      },
+      "RotateValve": {
+        "0": {
+          "bad": 2,
+          "bad_approved": 0,
+          "caught_incomplete": 2,
+          "caught_loss": 0,
+          "good": 20,
+          "good_approved": 19,
+          "good_rejected": 1,
+          "n": 22,
+          "rejected_settled": 1
+        },
+        "10": {
+          "bad": 2,
+          "bad_approved": 0,
+          "caught_incomplete": 2,
+          "caught_loss": 0,
+          "good": 20,
+          "good_approved": 19,
+          "good_rejected": 1,
+          "n": 22,
+          "rejected_settled": 1
+        },
+        "20": {
+          "bad": 2,
+          "bad_approved": 0,
+          "caught_incomplete": 2,
+          "caught_loss": 0,
+          "good": 20,
+          "good_approved": 19,
+          "good_rejected": 1,
+          "n": 22,
+          "rejected_settled": 1
+        },
+        "40": {
+          "bad": 2,
+          "bad_approved": 0,
+          "caught_incomplete": 2,
+          "caught_loss": 0,
+          "good": 20,
+          "good_approved": 19,
+          "good_rejected": 1,
+          "n": 22,
+          "rejected_settled": 1
+        },
+        "5": {
+          "bad": 2,
+          "bad_approved": 0,
+          "caught_incomplete": 2,
+          "caught_loss": 0,
+          "good": 20,
+          "good_approved": 19,
+          "good_rejected": 1,
+          "n": 22,
+          "rejected_settled": 1
+        }
+      },
+      "StackSingleBookShelf": {
+        "0": {
+          "bad": 0,
+          "bad_approved": 0,
+          "caught_incomplete": 0,
+          "caught_loss": 0,
+          "good": 22,
+          "good_approved": 3,
+          "good_rejected": 19,
+          "n": 22,
+          "rejected_settled": 19
+        },
+        "10": {
+          "bad": 0,
+          "bad_approved": 0,
+          "caught_incomplete": 0,
+          "caught_loss": 0,
+          "good": 22,
+          "good_approved": 21,
+          "good_rejected": 1,
+          "n": 22,
+          "rejected_settled": 1
+        },
+        "20": {
+          "bad": 0,
+          "bad_approved": 0,
+          "caught_incomplete": 0,
+          "caught_loss": 0,
+          "good": 22,
+          "good_approved": 22,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "40": {
+          "bad": 0,
+          "bad_approved": 0,
+          "caught_incomplete": 0,
+          "caught_loss": 0,
+          "good": 22,
+          "good_approved": 22,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "5": {
+          "bad": 0,
+          "bad_approved": 0,
+          "caught_incomplete": 0,
+          "caught_loss": 0,
+          "good": 22,
+          "good_approved": 20,
+          "good_rejected": 2,
+          "n": 22,
+          "rejected_settled": 2
+        }
+      },
+      "StackTwoBlocks": {
+        "0": {
+          "bad": 7,
+          "bad_approved": 6,
+          "caught_incomplete": 1,
+          "caught_loss": 0,
+          "good": 15,
+          "good_approved": 15,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "10": {
+          "bad": 7,
+          "bad_approved": 1,
+          "caught_incomplete": 1,
+          "caught_loss": 5,
+          "good": 15,
+          "good_approved": 15,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "20": {
+          "bad": 7,
+          "bad_approved": 1,
+          "caught_incomplete": 1,
+          "caught_loss": 5,
+          "good": 15,
+          "good_approved": 15,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "40": {
+          "bad": 7,
+          "bad_approved": 1,
+          "caught_incomplete": 1,
+          "caught_loss": 5,
+          "good": 15,
+          "good_approved": 15,
+          "good_rejected": 0,
+          "n": 22,
+          "rejected_settled": 0
+        },
+        "5": {
+          "bad": 7,
+          "bad_approved": 1,
+          "caught_incomplete": 1,
+          "caught_loss": 5,
+          "good": 15,
+          "good_approved": 14,
+          "good_rejected": 1,
+          "n": 22,
+          "rejected_settled": 0
+        }
+      },
+      "all": {
+        "0": {
+          "bad": 19,
+          "bad_approved": 6,
+          "caught_incomplete": 13,
+          "caught_loss": 0,
+          "good": 157,
+          "good_approved": 134,
+          "good_rejected": 23,
+          "n": 176,
+          "rejected_settled": 23
+        },
+        "10": {
+          "bad": 19,
+          "bad_approved": 1,
+          "caught_incomplete": 13,
+          "caught_loss": 5,
+          "good": 157,
+          "good_approved": 155,
+          "good_rejected": 2,
+          "n": 176,
+          "rejected_settled": 2
+        },
+        "20": {
+          "bad": 19,
+          "bad_approved": 1,
+          "caught_incomplete": 13,
+          "caught_loss": 5,
+          "good": 157,
+          "good_approved": 156,
+          "good_rejected": 1,
+          "n": 176,
+          "rejected_settled": 1
+        },
+        "40": {
+          "bad": 19,
+          "bad_approved": 1,
+          "caught_incomplete": 13,
+          "caught_loss": 5,
+          "good": 157,
+          "good_approved": 156,
+          "good_rejected": 1,
+          "n": 176,
+          "rejected_settled": 1
+        },
+        "5": {
+          "bad": 19,
+          "bad_approved": 1,
+          "caught_incomplete": 13,
+          "caught_loss": 5,
+          "good": 157,
+          "good_approved": 153,
+          "good_rejected": 4,
+          "n": 176,
+          "rejected_settled": 3
+        }
+      }
+    }
+  }
+}

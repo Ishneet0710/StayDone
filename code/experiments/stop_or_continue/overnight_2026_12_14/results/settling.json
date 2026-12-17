@@ -1,0 +1,305 @@
+{
+  "max_scene_rgb_mae": 0.2848425971137153,
+  "mean_rgb_mae": 0.05090792973836264,
+  "results": {
+    "heldout_shared_held": {
+      "0": {
+        "accepted": 39,
+        "accepted_failures": [
+          "StackTwoBlocks_8500000_r0",
+          "StackTwoBlocks_8500009_r0",
+          "StackTwoBlocks_8500011_r0",
+          "PickSingleBookFromTable_8500003_r0",
+          "PickSingleBookFromTable_8500014_r0"
+        ],
+        "rejected_successes": 24,
+        "wrong_keeps": 5
+      },
+      "100": {
+        "accepted": 45,
+        "accepted_failures": [
+          "StackTwoBlocks_8500000_r0",
+          "StackTwoBlocks_8500009_r0",
+          "StackTwoBlocks_8500010_r0",
+          "StackTwoBlocks_8500011_r0",
+          "PickSingleBookFromTable_8500003_r0",
+          "PickSingleBookFromTable_8500014_r0"
+        ],
+        "rejected_successes": 19,
+        "wrong_keeps": 6
+      },
+      "20": {
+        "accepted": 44,
+        "accepted_failures": [
+          "StackTwoBlocks_8500000_r0",
+          "StackTwoBlocks_8500009_r0",
+          "StackTwoBlocks_8500010_r0",
+          "StackTwoBlocks_8500011_r0",
+          "PickSingleBookFromTable_8500003_r0",
+          "PickSingleBookFromTable_8500014_r0"
+        ],
+        "rejected_successes": 20,
+        "wrong_keeps": 6
+      },
+      "5": {
+        "accepted": 43,
+        "accepted_failures": [
+          "StackTwoBlocks_8500000_r0",
+          "StackTwoBlocks_8500009_r0",
+          "StackTwoBlocks_8500010_r0",
+          "StackTwoBlocks_8500011_r0",
+          "PickSingleBookFromTable_8500003_r0",
+          "PickSingleBookFromTable_8500014_r0"
+        ],
+        "rejected_successes": 21,
+        "wrong_keeps": 6
+      },
+      "cached": {
+        "accepted": 38,
+        "accepted_failures": [
+          "StackTwoBlocks_8500000_r0",
+          "StackTwoBlocks_8500009_r0",
+          "StackTwoBlocks_8500011_r0",
+          "PickSingleBookFromTable_8500003_r0",
+          "PickSingleBookFromTable_8500014_r0"
+        ],
+        "rejected_successes": 25,
+        "wrong_keeps": 5
+      }
+    },
+    "heldout_shared_now": {
+      "0": {
+        "accepted": 28,
+        "accepted_failures": [
+          "StackTwoBlocks_8500000_r0",
+          "PickSingleBookFromTable_8500003_r0",
+          "PickSingleBookFromTable_8500014_r0"
+        ],
+        "rejected_successes": 33,
+        "wrong_keeps": 3
+      },
+      "100": {
+        "accepted": 37,
+        "accepted_failures": [
+          "StackTwoBlocks_8500000_r0",
+          "StackTwoBlocks_8500009_r0",
+          "StackTwoBlocks_8500010_r0",
+          "PickSingleBookFromTable_8500003_r0",
+          "PickSingleBookFromTable_8500014_r0"
+        ],
+        "rejected_successes": 26,
+        "wrong_keeps": 5
+      },
+      "20": {
+        "accepted": 36,
+        "accepted_failures": [
+          "StackTwoBlocks_8500000_r0",
+          "StackTwoBlocks_8500009_r0",
+          "StackTwoBlocks_8500010_r0",
+          "PickSingleBookFromTable_8500003_r0",
+          "PickSingleBookFromTable_8500014_r0"
+        ],
+        "rejected_successes": 27,
+        "wrong_keeps": 5
+      },
+      "5": {
+        "accepted": 36,
+        "accepted_failures": [
+          "StackTwoBlocks_8500000_r0",
+          "StackTwoBlocks_8500009_r0",
+          "StackTwoBlocks_8500010_r0",
+          "PickSingleBookFromTable_8500003_r0",
+          "PickSingleBookFromTable_8500014_r0"
+        ],
+        "rejected_successes": 27,
+        "wrong_keeps": 5
+      },
+      "cached": {
+        "accepted": 30,
+        "accepted_failures": [
+          "StackTwoBlocks_8500000_r0",
+          "StackTwoBlocks_8500009_r0",
+          "StackTwoBlocks_8500011_r0",
+          "PickSingleBookFromTable_8500003_r0",
+          "PickSingleBookFromTable_8500014_r0"
+        ],
+        "rejected_successes": 33,
+        "wrong_keeps": 5
+      }
+    },
+    "seen_indexed_held": {
+      "0": {
+        "accepted": 28,
+        "accepted_failures": [],
+        "rejected_successes": 30,
+        "wrong_keeps": 0
+      },
+      "100": {
+        "accepted": 31,
+        "accepted_failures": [],
+        "rejected_successes": 27,
+        "wrong_keeps": 0
+      },
+      "20": {
+        "accepted": 31,
+        "accepted_failures": [],
+        "rejected_successes": 27,
+        "wrong_keeps": 0
+      },
+      "5": {
+        "accepted": 29,
+        "accepted_failures": [],
+        "rejected_successes": 29,
+        "wrong_keeps": 0
+      },
+      "cached": {
+        "accepted": 27,
+        "accepted_failures": [],
+        "rejected_successes": 31,
+        "wrong_keeps": 0
+      }
+    },
+    "seen_indexed_now": {
+      "0": {
+        "accepted": 39,
+        "accepted_failures": [
+          "PickSingleBookFromTable_8500014_r0"
+        ],
+        "rejected_successes": 20,
+        "wrong_keeps": 1
+      },
+      "100": {
+        "accepted": 42,
+        "accepted_failures": [
+          "PickSingleBookFromTable_8500003_r0"
+        ],
+        "rejected_successes": 17,
+        "wrong_keeps": 1
+      },
+      "20": {
+        "accepted": 40,
+        "accepted_failures": [
+          "PickSingleBookFromTable_8500003_r0"
+        ],
+        "rejected_successes": 19,
+        "wrong_keeps": 1
+      },
+      "5": {
+        "accepted": 41,
+        "accepted_failures": [
+          "PickSingleBookFromTable_8500003_r0"
+        ],
+        "rejected_successes": 18,
+        "wrong_keeps": 1
+      },
+      "cached": {
+        "accepted": 38,
+        "accepted_failures": [
+          "PickSingleBookFromTable_8500014_r0"
+        ],
+        "rejected_successes": 21,
+        "wrong_keeps": 1
+      }
+    },
+    "seen_shared_held": {
+      "0": {
+        "accepted": 37,
+        "accepted_failures": [
+          "StackTwoBlocks_8500000_r0",
+          "PickSingleBookFromTable_8500003_r0",
+          "PickSingleBookFromTable_8500014_r0"
+        ],
+        "rejected_successes": 24,
+        "wrong_keeps": 3
+      },
+      "100": {
+        "accepted": 44,
+        "accepted_failures": [
+          "StackTwoBlocks_8500011_r0",
+          "PickSingleBookFromTable_8500003_r0",
+          "PickSingleBookFromTable_8500014_r0"
+        ],
+        "rejected_successes": 17,
+        "wrong_keeps": 3
+      },
+      "20": {
+        "accepted": 43,
+        "accepted_failures": [
+          "StackTwoBlocks_8500011_r0",
+          "PickSingleBookFromTable_8500003_r0",
+          "PickSingleBookFromTable_8500014_r0"
+        ],
+        "rejected_successes": 18,
+        "wrong_keeps": 3
+      },
+      "5": {
+        "accepted": 43,
+        "accepted_failures": [
+          "StackTwoBlocks_8500011_r0",
+          "PickSingleBookFromTable_8500003_r0",
+          "PickSingleBookFromTable_8500014_r0"
+        ],
+        "rejected_successes": 18,
+        "wrong_keeps": 3
+      },
+      "cached": {
+        "accepted": 34,
+        "accepted_failures": [
+          "PickSingleBookFromTable_8500003_r0",
+          "PickSingleBookFromTable_8500014_r0"
+        ],
+        "rejected_successes": 26,
+        "wrong_keeps": 2
+      }
+    },
+    "seen_shared_now": {
+      "0": {
+        "accepted": 36,
+        "accepted_failures": [
+          "StackTwoBlocks_8500000_r0",
+          "PickSingleBookFromTable_8500014_r0"
+        ],
+        "rejected_successes": 24,
+        "wrong_keeps": 2
+      },
+      "100": {
+        "accepted": 44,
+        "accepted_failures": [
+          "StackTwoBlocks_8500011_r0",
+          "PickSingleBookFromTable_8500003_r0"
+        ],
+        "rejected_successes": 16,
+        "wrong_keeps": 2
+      },
+      "20": {
+        "accepted": 44,
+        "accepted_failures": [
+          "StackTwoBlocks_8500011_r0",
+          "PickSingleBookFromTable_8500003_r0"
+        ],
+        "rejected_successes": 16,
+        "wrong_keeps": 2
+      },
+      "5": {
+        "accepted": 47,
+        "accepted_failures": [
+          "StackTwoBlocks_8500011_r0",
+          "PickSingleBookFromTable_8500003_r0",
+          "PickSingleBookFromTable_8500014_r0"
+        ],
+        "rejected_successes": 14,
+        "wrong_keeps": 3
+      },
+      "cached": {
+        "accepted": 32,
+        "accepted_failures": [
+          "StackTwoBlocks_8500000_r0",
+          "PickSingleBookFromTable_8500003_r0",
+          "PickSingleBookFromTable_8500014_r0"
+        ],
+        "rejected_successes": 29,
+        "wrong_keeps": 3
+      }
+    }
+  }
+}

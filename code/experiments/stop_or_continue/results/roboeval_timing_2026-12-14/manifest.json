@@ -1,0 +1,36 @@
+{
+  "sources": {
+    "staydone_base_commit": "99fff571f133db184dfdf0b19676272bac034df8",
+    "roboeval_solution_git": "05b530d8c6e9686002136f94241d428d90ef78ca",
+    "pilot_code_sha256": "5ac07d4e5c3c374b9b2612e4c38db3b7e80f383d7c0b1f3edecd0656f8748b4f",
+    "roboeval_policy_checkpoint": "2bc39d46f595713c9e2f97007b4267473c01ca14",
+    "robometer": "robometer/Robometer-4B beef63bc914c5c189329d49c6d712d96d632aa34",
+    "robometer-base": "Qwen/Qwen3-VL-4B-Instruct ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  "sim_python": "3.10.18 (main, Sep 18 2025, 19:50:32) [Clang 20.1.4 ]",
+  "resources": {
+    "initial_job": "95987.pbs201",
+    "gpu": "NVIDIA H200, 143771 MiB, 610.57.04",
+    "score_jobs": [
+      "95987.pbs201",
+      "96025.pbs201",
+      "96026.pbs201"
+    ],
+    "replay_job": "96093.pbs201",
+    "peak_scorer_allocated_mib": 8804
+  },
+  "input_directories": [
+    "runs/roboeval-collection-90008.pbs201/calibration",
+    "runs/roboeval-collection-90008.pbs201/train",
+    "runs/roboeval-collection-90039.pbs201/calibration",
+    "runs/roboeval-collection-90039.pbs201/train",
+    "runs/roboeval-collection-90041.pbs201/calibration",
+    "runs/roboeval-collection-90041.pbs201/train"
+  ],
+  "split_ids": "split_ids.jsonl",
+  "commands": {
+    "resume_score": "qsub -v STAYDONE_TIMING_MODE=score,STAYDONE_TIMING_OUTPUT=runs/stop-or-continue-ten-step-20261214,STAYDONE_TIMING_REVISION=99fff571f133db184dfdf0b19676272bac034df8,STAYDONE_TIMING_SHARDS=3,STAYDONE_TIMING_SHARD=<index> jobs/stop_or_continue/nscc_roboeval_timing.pbs",
+    "replay": "qsub -v STAYDONE_TIMING_MODE=replay,STAYDONE_TIMING_OUTPUT=runs/stop-or-continue-ten-step-20261214,STAYDONE_TIMING_REVISION=99fff571f133db184dfdf0b19676272bac034df8 jobs/stop_or_continue/nscc_roboeval_timing.pbs"
+  },
+  "local_archive": "The input directories are relative to the cluster project scratch directory."
+}

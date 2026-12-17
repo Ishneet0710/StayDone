@@ -1,0 +1,28 @@
+#!/bin/bash
+#PBS -N sd850_reward
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:50:00
+#PBS -j oe
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+stage="$PWD/jobs/stop_or_continue"
+study="$stage/overnight_2026_12_14"
+out="$PWD/runs/sd850-scores-$PBS_JOBID"
+mkdir "$out"
+exec > "$out/driver.log" 2>&1
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 PYTHONUNBUFFERED=1 HF_HOME="$out/hf"
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2
+export PYTHONPATH="$stage:$PWD/jobs/reward_panel:$PWD/inputs/upstream/robometer"
+if [[ "$JUDGE" == robometer ]]; then
+    model="$PWD/runs/roboeval-pending-plan-replication-97222.pbs201/native-97265.pbs201"
+    test -s "$model/config.yaml"
+else
+    [[ "$JUDGE" == topreward ]]
+    read -r _ revision < inputs/reward-manifests/topreward.txt
+    model="$PWD/inputs/reward-models/topreward/$revision"
+    test -f "$model/.complete"
+fi
+sha256sum "$study"/{scores.py,holds.py,protocol.json} "$stage/score.py" jobs/reward_panel/*.py
+inputs/robometer-env/bin/python "$study/scores.py" "$JUDGE" "$SHARD" "$SHARDS" "$out" "$model"

@@ -1,0 +1,18 @@
+#!/bin/bash
+#PBS -N sd860_local
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:10:00
+#PBS -j oe
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+study="$PWD/jobs/stop_or_continue/multistage_2026_12_15"
+out="$PWD/runs/sd860-local-$PBS_JOBID"
+mkdir "$out"
+exec > "$out/driver.log" 2>&1
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=2
+read -r _ rev < inputs/reward-manifests/dinov2-base.txt
+sha256sum "$study/camera_features.py"
+inputs/roboeval-winner/RoboEvalSolution/.venv/bin/python "$study/camera_features.py" \
+    "$PWD/inputs/stop-or-continue/terminal860" "inputs/reward-models/dinov2-base/$rev" "$out"

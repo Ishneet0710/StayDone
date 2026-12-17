@@ -1,0 +1,42 @@
+{
+  "cups": {
+    "calibration": [
+      "cups-pi05-018",
+      "cups-pi05-016",
+      "cups-pi05-025",
+      "cups-pi05-006",
+      "cups-pi05-017",
+      "cups-pi05-020",
+      "cups-pi05-015",
+      "cups-pi05-022",
+      "cups-pi05-009"
+    ],
+    "reference": [
+      "cups-pi05-012",
+      "cups-pi05-013",
+      "cups-pi05-011",
+      "cups-pi05-003",
+      "cups-pi05-005"
+    ]
+  },
+  "drawer": {
+    "calibration": [
+      "drawer-pi05-020",
+      "drawer-pi05-001",
+      "drawer-pi05-010",
+      "drawer-pi05-025",
+      "drawer-pi05-003",
+      "drawer-pi05-009",
+      "drawer-pi05-013",
+      "drawer-pi05-024",
+      "drawer-pi05-014"
+    ],
+    "reference": [
+      "drawer-pi05-019",
+      "drawer-pi05-016",
+      "drawer-pi05-017",
+      "drawer-pi05-012",
+      "drawer-pi05-008"
+    ]
+  }
+}

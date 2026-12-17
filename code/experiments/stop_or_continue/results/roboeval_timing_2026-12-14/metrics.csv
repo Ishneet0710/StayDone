@@ -1,0 +1,5 @@
+task,valid,triggered,both,now_only,wait_only,neither,bound_pp
+all,48,33,20,1,6,21,2.083
+CubeHandover,16,10,3,1,1,11,6.25
+StackTwoBlocks,16,16,2,0,5,9,0.0
+LiftTray,16,7,15,0,0,1,0.0

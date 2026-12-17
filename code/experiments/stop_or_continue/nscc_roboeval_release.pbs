@@ -1,0 +1,45 @@
+#!/bin/bash
+#PBS -N staydone_release
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:30:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+root=$PWD
+stage="$root/jobs/stop_or_continue"
+repo="$root/inputs/roboeval-winner/RoboEvalSolution"
+script="$stage/roboeval_release.py"
+protocol="$stage/results/release_history_2026-12-14/protocol.json"
+collection=${STAYDONE_COLLECTION:?Supply archive or a release collection job ID}
+if [[ "$collection" == archive ]]; then
+    run="$root/runs/roboeval-release-archive-$PBS_JOBID"
+    mkdir "$run"
+    cp "$protocol" "$run/protocol.json"
+    phase=archive
+else
+    [[ "$collection" =~ ^[0-9]+\.pbs201$ ]]
+    run="$root/runs/roboeval-pending-plan-release_history-$collection"
+    test "$(wc -l < "$run/episodes.jsonl")" -eq 16
+    phase=replay
+fi
+test ! -e "$run/release.jsonl"
+exec > "$run/evaluate-$PBS_JOBID.log" 2>&1
+cmp "$protocol" "$run/protocol.json"
+sha256sum "$script" "$protocol"
+export HF_HUB_OFFLINE=1 PYTHONUNBUFFERED=1
+export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl MUJOCO_EGL_DEVICE_ID=0
+export __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+export LIBGL_ALWAYS_SOFTWARE=1
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 LP_NUM_THREADS=2
+if [[ "$phase" == replay && "${STAYDONE_REPLAY_ONLY:-0}" != 1 ]]; then
+    native="$root/runs/roboeval-pending-plan-replication-97222.pbs201/native-97265.pbs201"
+    test -s "$native/config.yaml"
+    PYTHONPATH="$root/inputs/upstream/robometer:$stage" HF_HOME="$run/hf" \
+        "$root/inputs/robometer-env/bin/python" "$script" score "$run" --checkpoint "$native"
+fi
+PYTHONPATH="$repo/src:$root/jobs/roboeval_winner:$stage" \
+    "$repo/.venv-sim/bin/python" "$script" "$phase" "$run" --workers 6
+wc -l "$run/release.jsonl"

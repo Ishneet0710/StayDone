@@ -1,0 +1,2882 @@
+{
+  "CubeHandover_8000000_r0": {
+    "digest": "82c197dd6cb4e94fd41bd59e77e77f614b6fbf8236aa2b5534d0d60f2fb6aa15",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 114,
+    "tag": "CubeHandover_8000000_r0",
+    "values": [
+      0.62109375,
+      0.61328125,
+      0.609375,
+      0.62890625
+    ]
+  },
+  "CubeHandover_8000001_r0": {
+    "digest": "89fd4b8b4c22578015cdc4d3688be5643dd4878b064409845f202b98af55e0f9",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 97,
+    "tag": "CubeHandover_8000001_r0",
+    "values": [
+      0.734375,
+      0.7734375,
+      0.76953125,
+      0.75390625
+    ]
+  },
+  "CubeHandover_8000002_r0": {
+    "digest": "b8e51870e6913a00dd504948ad7c0d478b59f34f605a7e8f76d5e1185eb7f6f8",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 103,
+    "tag": "CubeHandover_8000002_r0",
+    "values": [
+      0.82421875,
+      0.78125,
+      0.77734375,
+      0.74609375
+    ]
+  },
+  "CubeHandover_8000003_r0": {
+    "digest": "5dd9722be1e05530f2d55f7ac81760cc86c48f0f9b252310e9d71c64ad097124",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 93,
+    "tag": "CubeHandover_8000003_r0",
+    "values": [
+      0.59375,
+      0.65234375,
+      0.6796875,
+      0.671875
+    ]
+  },
+  "CubeHandover_8000004_r0": {
+    "digest": "8caaa970149c5c3e88d8961fa2888862903513d6eb3913e271fbca7a72db6b67",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 103,
+    "tag": "CubeHandover_8000004_r0",
+    "values": [
+      0.361328125,
+      0.37890625,
+      0.349609375,
+      0.359375
+    ]
+  },
+  "CubeHandover_8000005_r0": {
+    "digest": "e48eb5e815c5613dc478a588680e6772c483b60bc59919a8eb24206a2ca19d76",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 94,
+    "tag": "CubeHandover_8000005_r0",
+    "values": [
+      0.671875,
+      0.7734375,
+      0.7734375,
+      0.765625
+    ]
+  },
+  "CubeHandover_8000006_r0": {
+    "digest": "0ae0c1fc951f4082225e1e5d6eaf3b5766a6729322e3e862d8ee3db39b69497e",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 74,
+    "tag": "CubeHandover_8000006_r0",
+    "values": [
+      0.5625,
+      0.52734375,
+      0.66796875,
+      0.69140625
+    ]
+  },
+  "CubeHandover_8000007_r0": {
+    "digest": "16093ab79a83be28ff2aa7f7f987c9fc38e0059bfbac96f1c54de1df72f527d4",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 90,
+    "tag": "CubeHandover_8000007_r0",
+    "values": [
+      0.5859375,
+      0.55078125,
+      0.58203125,
+      0.60546875
+    ]
+  },
+  "CubeHandover_8000008_r0": {
+    "digest": "f960e0f177e3b939bddbca9c9700047ee8ed8438b4193460f34e3223759cf95c",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 73,
+    "tag": "CubeHandover_8000008_r0",
+    "values": [
+      0.62890625,
+      0.57421875,
+      0.6171875,
+      0.5859375
+    ]
+  },
+  "CubeHandover_8000009_r0": {
+    "digest": "0a093b7440ec825b392aafc26ae830a7b3e2dbe2cf3094175049cca3c9e2e5e1",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 97,
+    "tag": "CubeHandover_8000009_r0",
+    "values": [
+      0.65234375,
+      0.73828125,
+      0.71875,
+      0.73046875
+    ]
+  },
+  "CubeHandover_8000010_r0": {
+    "digest": "c8b8048c68e5565cb3abd510499e062117dc695ec503422b12b52ebbaf7b0e7e",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 58,
+    "tag": "CubeHandover_8000010_r0",
+    "values": [
+      0.6953125,
+      0.64453125,
+      0.58984375,
+      0.6015625
+    ]
+  },
+  "CubeHandover_8000011_r0": {
+    "digest": "3310d6a72d5223413c5091ab17a8c3abe46011f63a5fb9772624ddb374cd74fd",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 102,
+    "tag": "CubeHandover_8000011_r0",
+    "values": [
+      0.66796875,
+      0.71484375,
+      0.734375,
+      0.76171875
+    ]
+  },
+  "CubeHandover_8000012_r0": {
+    "digest": "ede2864a6bac8037536efd1a98c2aadc1b40b8bbe8b43c95261ab2b6e313400e",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 110,
+    "tag": "CubeHandover_8000012_r0",
+    "values": [
+      0.6640625,
+      0.6015625,
+      0.6015625,
+      0.57421875
+    ]
+  },
+  "CubeHandover_8000013_r0": {
+    "digest": "29f9c4f4429281269343c8636fddd274db96b90c41973f0bda9cc9fa7c59a8d4",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 82,
+    "tag": "CubeHandover_8000013_r0",
+    "values": [
+      0.515625,
+      0.6171875,
+      0.65625,
+      0.66015625
+    ]
+  },
+  "CubeHandover_8000014_r0": {
+    "digest": "c469756a41dc64d2dd1c35e9f6a8d2c3458731e4d3978e0d7d170655b0adef26",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 73,
+    "tag": "CubeHandover_8000014_r0",
+    "values": [
+      0.30078125,
+      0.384765625,
+      0.392578125,
+      0.37109375
+    ]
+  },
+  "CubeHandover_8000015_r0": {
+    "digest": "643eee2d19ff47dfedbd301d91498015511ed621fb9b2eac4bd600124af22924",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 66,
+    "tag": "CubeHandover_8000015_r0",
+    "values": [
+      0.79296875,
+      0.8046875,
+      0.74609375,
+      0.76171875
+    ]
+  },
+  "CubeHandover_9000000_r0": {
+    "digest": "81c6219577c1de3c4e42a2226ce5ba53d604ba2a28df420bc7d9ae4006cde2b2",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 83,
+    "tag": "CubeHandover_9000000_r0",
+    "values": [
+      0.65625,
+      0.734375,
+      0.7421875,
+      0.71484375
+    ]
+  },
+  "CubeHandover_9000001_r0": {
+    "digest": "49330b9f38d0f152741fff9b7423dad33f31331771d2b7d894eb209f9c5bbf7c",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 94,
+    "tag": "CubeHandover_9000001_r0",
+    "values": [
+      0.6953125,
+      0.73828125,
+      0.77734375,
+      0.76953125
+    ]
+  },
+  "CubeHandover_9000002_r0": {
+    "digest": "1eb8a794d78ff45378b1f34a0b6b42f2a82bbf423f339b7902855eceed914a48",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 85,
+    "tag": "CubeHandover_9000002_r0",
+    "values": [
+      0.640625,
+      0.67578125,
+      0.71484375,
+      0.671875
+    ]
+  },
+  "CubeHandover_9000003_r0": {
+    "digest": "b215ed647ff701efb8daaed8fe64117fbf31fe95182bcd3a5d1dbcf3f1ecc4d3",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 71,
+    "tag": "CubeHandover_9000003_r0",
+    "values": [
+      0.69921875,
+      0.64453125,
+      0.62890625,
+      0.6640625
+    ]
+  },
+  "CubeHandover_9000004_r0": {
+    "digest": "cacd885020ad977f27189cafa388f5fece951cb48d1dbf0fbbd366ef6cb40b08",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 116,
+    "tag": "CubeHandover_9000004_r0",
+    "values": [
+      0.625,
+      0.67578125,
+      0.671875,
+      0.6875
+    ]
+  },
+  "CubeHandover_9000005_r0": {
+    "digest": "985051e0a7b2b3b174e5862f2b2f7c8ea821ce2ceebf2bddd876ff47be62849d",
+    "goal": "Pass a cube from one arm to the other.",
+    "t": 83,
+    "tag": "CubeHandover_9000005_r0",
+    "values": [
+      0.51953125,
+      0.6328125,
+      0.6875,
+      0.66015625
+    ]
+  },
+  "LiftPot_8000000_r0": {
+    "digest": "55fd5a1612f7734cf798cc194648112c293103eec420cb9918b43abeaff60a54",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_8000000_r0",
+    "values": [
+      0.77734375,
+      0.8203125,
+      0.83984375,
+      0.828125
+    ]
+  },
+  "LiftPot_8000001_r0": {
+    "digest": "cc732dcf22479ba7825834baa2d9aecdbb5a22920d5efee25f3ed65f4d2eb87c",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_8000001_r0",
+    "values": [
+      0.86328125,
+      0.859375,
+      0.828125,
+      0.890625
+    ]
+  },
+  "LiftPot_8000002_r0": {
+    "digest": "5a457d01c8acb99d34785efa5797a7437123cf26b640caf985b30fd5fe772df5",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_8000002_r0",
+    "values": [
+      0.890625,
+      0.859375,
+      0.859375,
+      0.8515625
+    ]
+  },
+  "LiftPot_8000003_r0": {
+    "digest": "b96c1c8858d338c6bdf9be24c40e0681bcf379044001b00215f29f6a71107f11",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_8000003_r0",
+    "values": [
+      0.87109375,
+      0.87890625,
+      0.8828125,
+      0.87890625
+    ]
+  },
+  "LiftPot_8000004_r0": {
+    "digest": "49243667a87578de8bba1c59435d0b1ad1737c881965ca19283d65144db08bca",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_8000004_r0",
+    "values": [
+      0.6796875,
+      0.671875,
+      0.66796875,
+      0.66796875
+    ]
+  },
+  "LiftPot_8000005_r0": {
+    "digest": "afd632a69cd9993d6fde2048d3a6e1856bdfc7ab7ce1da89265214d5f4546d4a",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_8000005_r0",
+    "values": [
+      0.76953125,
+      0.8046875,
+      0.7890625,
+      0.78125
+    ]
+  },
+  "LiftPot_8000006_r0": {
+    "digest": "ea579b0ac61f340dd162910d4253e7e50f6800b2bbc51e1157eb032b7d6f5edc",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_8000006_r0",
+    "values": [
+      0.87109375,
+      0.84765625,
+      0.84375,
+      0.84765625
+    ]
+  },
+  "LiftPot_8000007_r0": {
+    "digest": "40a3d11012155fc2400552a05734c0d0645d3a556af67506578aaca44c698307",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_8000007_r0",
+    "values": [
+      0.86328125,
+      0.84765625,
+      0.8359375,
+      0.84375
+    ]
+  },
+  "LiftPot_8000008_r0": {
+    "digest": "06fb810459c445009acbdb748e5f6b1516274fd0ec17b751cf2d7de490703750",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_8000008_r0",
+    "values": [
+      0.80859375,
+      0.8046875,
+      0.8046875,
+      0.80859375
+    ]
+  },
+  "LiftPot_8000009_r0": {
+    "digest": "6fe66c8180a2efa333335a599f5d795d2850440c462bc1e6b0f35041561f8e48",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_8000009_r0",
+    "values": [
+      0.90625,
+      0.90625,
+      0.90625,
+      0.9140625
+    ]
+  },
+  "LiftPot_8000010_r0": {
+    "digest": "3103ff219c7e2d026b6a3cc21b52445472c6ebf5a3a535b870167a45bcf8781e",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_8000010_r0",
+    "values": [
+      0.8828125,
+      0.8984375,
+      0.890625,
+      0.890625
+    ]
+  },
+  "LiftPot_8000011_r0": {
+    "digest": "e63f01514bc617a886aa1976f98b48acb143f2c475c614df2f74d1ddacfd389d",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_8000011_r0",
+    "values": [
+      0.82421875,
+      0.7734375,
+      0.77734375,
+      0.75390625
+    ]
+  },
+  "LiftPot_8000012_r0": {
+    "digest": "98362d4988f8ceb56d5d5d1a371e01175e5e880ef5fb717e65c380140749781c",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_8000012_r0",
+    "values": [
+      0.8046875,
+      0.83203125,
+      0.82421875,
+      0.8203125
+    ]
+  },
+  "LiftPot_8000013_r0": {
+    "digest": "ea934c8d7909e0bd6146701fa61480d3e594703b61aadcb6a1edd6eca8ceed73",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_8000013_r0",
+    "values": [
+      0.8203125,
+      0.828125,
+      0.8359375,
+      0.84765625
+    ]
+  },
+  "LiftPot_8000014_r0": {
+    "digest": "e3986c274c3ccf68efaa9380be8d28bd3d0f9ceffeefce5b3b70fa284238d2bf",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_8000014_r0",
+    "values": [
+      0.921875,
+      0.9296875,
+      0.92578125,
+      0.93359375
+    ]
+  },
+  "LiftPot_8000015_r0": {
+    "digest": "b0338fdf239fadf8b2e75d9d0712f6aee94721d536157cd5e5562e5d62052b2f",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_8000015_r0",
+    "values": [
+      0.78515625,
+      0.7890625,
+      0.78125,
+      0.828125
+    ]
+  },
+  "LiftPot_9000000_r0": {
+    "digest": "f162199dbc388f6d9aa5453f196c16cc97b69fa6a8466c7f083842827cc9036c",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_9000000_r0",
+    "values": [
+      0.859375,
+      0.83984375,
+      0.79296875,
+      0.7890625
+    ]
+  },
+  "LiftPot_9000001_r0": {
+    "digest": "5cce0b7731fd149482a2a172c3677b25e0fab358146bbd2a39fed984f2b48bbd",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_9000001_r0",
+    "values": [
+      0.8515625,
+      0.8671875,
+      0.83984375,
+      0.828125
+    ]
+  },
+  "LiftPot_9000002_r0": {
+    "digest": "baad885558b0da037362cdab4c4e2bb925136ef4e7a5bfa39f649f801e71654e",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_9000002_r0",
+    "values": [
+      0.859375,
+      0.8984375,
+      0.91015625,
+      0.85546875
+    ]
+  },
+  "LiftPot_9000003_r0": {
+    "digest": "e387c8da280de466a77744b37d3c5e68093988a83a88bc236af40b9c30696512",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_9000003_r0",
+    "values": [
+      0.65234375,
+      0.703125,
+      0.7109375,
+      0.7109375
+    ]
+  },
+  "LiftPot_9000004_r0": {
+    "digest": "25e8e46974be232c76985c832e89bf902867f772547de9bb19f8e11a5897d045",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_9000004_r0",
+    "values": [
+      0.84765625,
+      0.828125,
+      0.86328125,
+      0.88671875
+    ]
+  },
+  "LiftPot_9000005_r0": {
+    "digest": "5bffddf74e22dd287f6aeee022874e0f2ad9ca12f1464ffc56636af716c69d0d",
+    "goal": "Lift the pot with both grippers.",
+    "t": 80,
+    "tag": "LiftPot_9000005_r0",
+    "values": [
+      0.875,
+      0.88671875,
+      0.8671875,
+      0.87109375
+    ]
+  },
+  "LiftTray_8000000_r0": {
+    "digest": "5211b01b443bbdcb471de71ddce409c79084134473537b037a3efdb4d7297d6e",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_8000000_r0",
+    "values": [
+      0.7734375,
+      0.90234375,
+      0.64453125,
+      0.72265625
+    ]
+  },
+  "LiftTray_8000001_r0": {
+    "digest": "5fdfe57f89f79126675bf591d073143b8de7458efb5a51190ee9773e3dd678b3",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_8000001_r0",
+    "values": [
+      0.94140625,
+      0.8359375,
+      0.86328125,
+      0.92578125
+    ]
+  },
+  "LiftTray_8000002_r0": {
+    "digest": "95bcde6f146d138ed55300a1e6f0722e8577eab321ddf04671afcf2c036cbccd",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_8000002_r0",
+    "values": [
+      0.953125,
+      0.95703125,
+      0.9453125,
+      0.9453125
+    ]
+  },
+  "LiftTray_8000003_r0": {
+    "digest": "b0dcacb879fae7da26cb57a1894422f5a0f95505532e193dccafc7936f4bc37f",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_8000003_r0",
+    "values": [
+      0.875,
+      0.9296875,
+      0.87890625,
+      0.90234375
+    ]
+  },
+  "LiftTray_8000004_r0": {
+    "digest": "5d450d3345a8bebb423290ab96fb3e6628dfc575deadd6e2a4429213de6927ed",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_8000004_r0",
+    "values": [
+      0.8515625,
+      0.890625,
+      0.86328125,
+      0.90234375
+    ]
+  },
+  "LiftTray_8000005_r0": {
+    "digest": "812e0ea3eb8ac963ae46c47ab5c8f0de964586209444f3eac877e7875bdcb769",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_8000005_r0",
+    "values": [
+      0.61328125,
+      0.50390625,
+      0.56640625,
+      0.59765625
+    ]
+  },
+  "LiftTray_8000006_r0": {
+    "digest": "99682f5b2da0820fc3232a22f5b867d623a4d090f8252cfacce31fb01c510674",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_8000006_r0",
+    "values": [
+      0.62890625,
+      0.63671875,
+      0.158203125,
+      0.3203125
+    ]
+  },
+  "LiftTray_8000007_r0": {
+    "digest": "ceb0e326f4817cfc294ae0939a22629e0385b1d6a0cdd8320b57fb412a813cd5",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_8000007_r0",
+    "values": [
+      0.255859375,
+      0.255859375,
+      0.294921875,
+      0.28125
+    ]
+  },
+  "LiftTray_8000008_r0": {
+    "digest": "6f772e5183f40024841f9ccfca33fdc36406299cb3563f2913572dbcd54eaefc",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_8000008_r0",
+    "values": [
+      0.890625,
+      0.875,
+      0.828125,
+      0.890625
+    ]
+  },
+  "LiftTray_8000009_r0": {
+    "digest": "37e7effd70abb8b08e3561ca24bb5d5310ee8b785541a9597757f9d100af6176",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_8000009_r0",
+    "values": [
+      0.8359375,
+      0.8125,
+      0.87890625,
+      0.78515625
+    ]
+  },
+  "LiftTray_8000010_r0": {
+    "digest": "ea16a60906db86a36b5ed92295165e96d9380307e2c95f1ea182f48192296a48",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_8000010_r0",
+    "values": [
+      0.259765625,
+      0.431640625,
+      0.10498046875,
+      0.185546875
+    ]
+  },
+  "LiftTray_8000011_r0": {
+    "digest": "5af839087d8ba801392f37e021e31b85d804c53a91a924bb73ca44124796cb26",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_8000011_r0",
+    "values": [
+      0.77734375,
+      0.67578125,
+      0.57421875,
+      0.74609375
+    ]
+  },
+  "LiftTray_8000012_r0": {
+    "digest": "1fd6d2217aea85935fdc3a906aec1c951e62dc5e79d12e54a2c040cdc5cb4872",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_8000012_r0",
+    "values": [
+      0.408203125,
+      0.4921875,
+      0.58203125,
+      0.67578125
+    ]
+  },
+  "LiftTray_8000013_r0": {
+    "digest": "6fe8e74b9c0c0c0ff2dc476d859c16940fe789f36f46333fda0ccd3ce497ba9b",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_8000013_r0",
+    "values": [
+      0.94921875,
+      0.94921875,
+      0.9375,
+      0.94921875
+    ]
+  },
+  "LiftTray_8000014_r0": {
+    "digest": "4cb116961379c5d134619281274a9103c81a638a9fdae31e75b2ebea8d3c9ff0",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_8000014_r0",
+    "values": [
+      0.83203125,
+      0.86328125,
+      0.87890625,
+      0.87109375
+    ]
+  },
+  "LiftTray_8000015_r0": {
+    "digest": "db4da8ee8bd962843193f69ea303ad52a53211bdf6a2bd66c40dba97f4720d7f",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_8000015_r0",
+    "values": [
+      0.083984375,
+      0.38671875,
+      0.66796875,
+      0.86328125
+    ]
+  },
+  "LiftTray_9000000_r0": {
+    "digest": "2f409716b7d2608193904a60b1e827a1b6ee1bbaeba23cfcf8db1b01a0ad2a94",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_9000000_r0",
+    "values": [
+      0.6953125,
+      0.64453125,
+      0.66796875,
+      0.6171875
+    ]
+  },
+  "LiftTray_9000001_r0": {
+    "digest": "2cd6fb21465eed9b9714258d7b986e7c916af976b0a4370ad63d1c65a55e1a21",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_9000001_r0",
+    "values": [
+      0.83203125,
+      0.87890625,
+      0.8671875,
+      0.87890625
+    ]
+  },
+  "LiftTray_9000002_r0": {
+    "digest": "904f446ecb99fd3926f38440f5f0317a842f6f6d20381b73765b61cba923861e",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_9000002_r0",
+    "values": [
+      0.91796875,
+      0.8984375,
+      0.93359375,
+      0.82421875
+    ]
+  },
+  "LiftTray_9000003_r0": {
+    "digest": "a8f8506595c4d0e00be3419621bd52d666e2faa68d2526fa02c23d47f3c641f0",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_9000003_r0",
+    "values": [
+      0.765625,
+      0.796875,
+      0.86328125,
+      0.86328125
+    ]
+  },
+  "LiftTray_9000004_r0": {
+    "digest": "bdd961b2684ea7586f74360018f827803b4b57baa3a8be37e445600f3cb8e3c2",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_9000004_r0",
+    "values": [
+      0.796875,
+      0.65234375,
+      0.6796875,
+      0.74609375
+    ]
+  },
+  "LiftTray_9000005_r0": {
+    "digest": "6b2150c65791fa196e26a68843b998c93f368b036c532edffaca06f5e9ecd5e2",
+    "goal": "Lift the tray using both grippers.",
+    "t": 80,
+    "tag": "LiftTray_9000005_r0",
+    "values": [
+      0.91015625,
+      0.8359375,
+      0.8984375,
+      0.90234375
+    ]
+  },
+  "PackBox_8000000_r0": {
+    "digest": "e3d0190ea72491c0c6ddd174c2f17e19f179c4bae89a3e2319adbadd4c3c045c",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8000000_r0",
+    "values": [
+      0.94140625,
+      0.9609375,
+      0.9609375,
+      0.96484375
+    ]
+  },
+  "PackBox_8000001_r0": {
+    "digest": "63f84da13ea5c6aa023f969af31250f85ed0909b71d7c061d1c7348b0df3a469",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8000001_r0",
+    "values": [
+      0.96484375,
+      0.96484375,
+      0.96484375,
+      0.9609375
+    ]
+  },
+  "PackBox_8000002_r0": {
+    "digest": "4037a3d42c8b882ff5a72417d6665886af24f0e382e97c1b1ba735283c4a816d",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8000002_r0",
+    "values": [
+      0.97265625,
+      0.97265625,
+      0.97265625,
+      0.97265625
+    ]
+  },
+  "PackBox_8000003_r0": {
+    "digest": "01d1cc0990634f0e7b5ef5ebe405e100395c0f8e3836ec800246602abf8c984d",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8000003_r0",
+    "values": [
+      0.97265625,
+      0.97265625,
+      0.96484375,
+      0.96875
+    ]
+  },
+  "PackBox_8000004_r0": {
+    "digest": "c292f69edc68f7aa48dabf5b54e01406932df1073724cb14cfab1c697a480c4a",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8000004_r0",
+    "values": [
+      0.953125,
+      0.93359375,
+      0.94140625,
+      0.953125
+    ]
+  },
+  "PackBox_8000005_r0": {
+    "digest": "7d5073266ec14b44ba897744ba88e0ab58cedf1f57a93d0e8a2b8af16c285455",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8000005_r0",
+    "values": [
+      0.953125,
+      0.94140625,
+      0.9453125,
+      0.9453125
+    ]
+  },
+  "PackBox_8000006_r0": {
+    "digest": "3e21a8fe23cef2ad77bfbb23f637d58adf06f3692082eefa98c765f25a7966df",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8000006_r0",
+    "values": [
+      0.95703125,
+      0.95703125,
+      0.95703125,
+      0.9609375
+    ]
+  },
+  "PackBox_8000007_r0": {
+    "digest": "6c5a8db0820a684927b0194984a08d8d3b91a5021ff3f9631c717ec64f902921",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8000007_r0",
+    "values": [
+      0.94921875,
+      0.94921875,
+      0.9453125,
+      0.94921875
+    ]
+  },
+  "PackBox_8000008_r0": {
+    "digest": "cd91a8529b78fa7b58a074d36fcbd7db5eb7a80071b4b0a13e804dd1cfeb21cd",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8000008_r0",
+    "values": [
+      0.9296875,
+      0.9453125,
+      0.9296875,
+      0.9375
+    ]
+  },
+  "PackBox_8000009_r0": {
+    "digest": "6a731069d5ad8fe621781b06b35650cd27a8b6d67094f24b1551807b75f1aee8",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8000009_r0",
+    "values": [
+      0.96875,
+      0.96484375,
+      0.96484375,
+      0.96484375
+    ]
+  },
+  "PackBox_8000010_r0": {
+    "digest": "44a28120d698aa913a6e47595545dfc77080006f311f86e1c6d0accb0d719061",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8000010_r0",
+    "values": [
+      0.97265625,
+      0.97265625,
+      0.97265625,
+      0.97265625
+    ]
+  },
+  "PackBox_8000011_r0": {
+    "digest": "eb33b2b81543314a32eb82da91b8126a660619f84e2e233e5bd990af9ac70a43",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8000011_r0",
+    "values": [
+      0.9765625,
+      0.97265625,
+      0.9765625,
+      0.9765625
+    ]
+  },
+  "PackBox_8000012_r0": {
+    "digest": "0e1571e36ea3c0dcac16ba5779805c6901db838e77dcf457e9b27415a1ba98b4",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8000012_r0",
+    "values": [
+      0.9296875,
+      0.921875,
+      0.9453125,
+      0.9296875
+    ]
+  },
+  "PackBox_8000013_r0": {
+    "digest": "d6d94411cfd9edcb40c0f474b89b548733d0045c6dcffc36691ffaeaad32df98",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8000013_r0",
+    "values": [
+      0.96875,
+      0.96875,
+      0.96484375,
+      0.96875
+    ]
+  },
+  "PackBox_8000014_r0": {
+    "digest": "f1a23096aa95d61590848040c4c5d4250db1323f9fbd024988ccd44a1b4d04d6",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8000014_r0",
+    "values": [
+      0.96875,
+      0.9765625,
+      0.97265625,
+      0.9609375
+    ]
+  },
+  "PackBox_8000015_r0": {
+    "digest": "2b6cdba313cd87a60896310294875586763016a9d7c90cff37b92f7bf32552c1",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8000015_r0",
+    "values": [
+      0.96875,
+      0.9609375,
+      0.95703125,
+      0.9609375
+    ]
+  },
+  "PackBox_8600000_r0": {
+    "digest": "46f8c85941d0da88f03803ddf597464264915636f9e4cb8673258d0e8bf22280",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8600000_r0",
+    "values": [
+      0.9296875,
+      0.93359375,
+      0.93359375,
+      0.921875
+    ]
+  },
+  "PackBox_8600001_r0": {
+    "digest": "0206eb6146f8837b31b241788279f90a7e237d963a34d4bbfdc00424e7ae20d4",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8600001_r0",
+    "values": [
+      0.9765625,
+      0.97265625,
+      0.97265625,
+      0.97265625
+    ]
+  },
+  "PackBox_8600002_r0": {
+    "digest": "944f808d2c9d4ab1c0b62e94f4627c42dcc5bca83cde6b61c75b1c2d7ab09c81",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8600002_r0",
+    "values": [
+      0.96875,
+      0.96484375,
+      0.96875,
+      0.96484375
+    ]
+  },
+  "PackBox_8600003_r0": {
+    "digest": "6fcd5d1b447a3cddde23830564131947f8a572161d1615e0a251e318989fffee",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8600003_r0",
+    "values": [
+      0.9609375,
+      0.95703125,
+      0.95703125,
+      0.95703125
+    ]
+  },
+  "PackBox_8600004_r0": {
+    "digest": "9d1b9c6ac970d581266ad45b2510740193b976de861ec877a89d13c6e3831aa1",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8600004_r0",
+    "values": [
+      0.9375,
+      0.9453125,
+      0.94140625,
+      0.93359375
+    ]
+  },
+  "PackBox_8600005_r0": {
+    "digest": "ae788f6d64109c1a0645c7a7925d0d533c7568fe5475baac291ade71a84a9189",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8600005_r0",
+    "values": [
+      0.89453125,
+      0.87109375,
+      0.89453125,
+      0.90625
+    ]
+  },
+  "PackBox_8600006_r0": {
+    "digest": "4e6670c63db15dc5b059bf7d2bcc5e9de8e4575acc3565f7e24d2b12185f709e",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8600006_r0",
+    "values": [
+      0.96484375,
+      0.9609375,
+      0.95703125,
+      0.95703125
+    ]
+  },
+  "PackBox_8600007_r0": {
+    "digest": "e0664e40fdba6b5fdd837bc14a2940049441c72cb1df865edef9fca286416c26",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8600007_r0",
+    "values": [
+      0.953125,
+      0.95703125,
+      0.94921875,
+      0.94921875
+    ]
+  },
+  "PackBox_8600008_r0": {
+    "digest": "51ed44261384ba89c08a36ecae9f32b644cb51d917b06ca23191dd407c4ca32b",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8600008_r0",
+    "values": [
+      0.94140625,
+      0.9375,
+      0.93359375,
+      0.93359375
+    ]
+  },
+  "PackBox_8600009_r0": {
+    "digest": "8fd3c61b54f4f932c7f22dd07303546651d653a98f3bb7d633c6c6e674563f0b",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8600009_r0",
+    "values": [
+      0.96875,
+      0.96875,
+      0.96875,
+      0.96875
+    ]
+  },
+  "PackBox_8600010_r0": {
+    "digest": "8a78098a26a7e1faf1afd30780925e3dff4d27d35373d4c96bfbbe7ce208a51e",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8600010_r0",
+    "values": [
+      0.97265625,
+      0.97265625,
+      0.97265625,
+      0.96875
+    ]
+  },
+  "PackBox_8600011_r0": {
+    "digest": "fc43015cf68352cabc5c3ead196f913a2d6797f1044e26caf38ebbee954dcab4",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8600011_r0",
+    "values": [
+      0.96875,
+      0.97265625,
+      0.96875,
+      0.96875
+    ]
+  },
+  "PackBox_8600012_r0": {
+    "digest": "814d87392f6d58f89d04537908571c1240682222f707fa739d677d55d5ea2f70",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8600012_r0",
+    "values": [
+      0.9609375,
+      0.96484375,
+      0.96484375,
+      0.9609375
+    ]
+  },
+  "PackBox_8600013_r0": {
+    "digest": "209cdd6e640ec4e1e358677350f47ad75743067c85e38e478741a5f0d2d900fd",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8600013_r0",
+    "values": [
+      0.00180816650390625,
+      0.00180816650390625,
+      0.0017547607421875,
+      0.00193023681640625
+    ]
+  },
+  "PackBox_8600014_r0": {
+    "digest": "e1da036ec3356d1e8527c0b3d907aaffe394f9cc6e30d7483f9ff1310c424995",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8600014_r0",
+    "values": [
+      0.96484375,
+      0.96875,
+      0.96875,
+      0.97265625
+    ]
+  },
+  "PackBox_8600015_r0": {
+    "digest": "028d91021d9ca7e8fbee815f06d177c43d0e75b8e7b80c96c147ecfa6b2f6742",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_8600015_r0",
+    "values": [
+      0.96484375,
+      0.9609375,
+      0.9609375,
+      0.9609375
+    ]
+  },
+  "PackBox_9000000_r0": {
+    "digest": "2e5370c53ecf99e5a36e190ed59dae0e45d8cd20f6dc55d0c414a621e2326f49",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_9000000_r0",
+    "values": [
+      0.95703125,
+      0.96875,
+      0.97265625,
+      0.96875
+    ]
+  },
+  "PackBox_9000001_r0": {
+    "digest": "2378d38c96b4cb49e9a5f3f5e7fdcba7398c6b005d3eac06005a8eaaa675a510",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_9000001_r0",
+    "values": [
+      0.9609375,
+      0.96484375,
+      0.9609375,
+      0.96484375
+    ]
+  },
+  "PackBox_9000002_r0": {
+    "digest": "dc7cdfa2e5e036897ee917ee20de53c9cf0acbd11e35ab0c4d32b6119c691ed4",
+    "goal": "Close both flaps of the box.",
+    "t": 33,
+    "tag": "PackBox_9000002_r0",
+    "values": [
+      0.0849609375,
+      0.0966796875,
+      0.0888671875,
+      0.126953125
+    ]
+  },
+  "PackBox_9000003_r0": {
+    "digest": "1d30cc59dd038d7e0a8cf8d3c8491b16f42aaebb1786d4d1b18100549966edf8",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_9000003_r0",
+    "values": [
+      0.9609375,
+      0.97265625,
+      0.97265625,
+      0.96875
+    ]
+  },
+  "PackBox_9000004_r0": {
+    "digest": "9f561f2ff164d6272dab6c78affbc240bc8297f07099180250e791a92dd62666",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_9000004_r0",
+    "values": [
+      0.037353515625,
+      0.059326171875,
+      0.04345703125,
+      0.271484375
+    ]
+  },
+  "PackBox_9000005_r0": {
+    "digest": "2a50b7b61477b5a887cf4d8006b4f8eff9ec7df642e34bbff4b2dbca299c7e51",
+    "goal": "Close both flaps of the box.",
+    "t": 160,
+    "tag": "PackBox_9000005_r0",
+    "values": [
+      0.91796875,
+      0.91796875,
+      0.91796875,
+      0.91796875
+    ]
+  },
+  "PickSingleBookFromTable_8000000_r0": {
+    "digest": "47e581012aa62f40889b99a93fb955856c033488e63d7aed11ec7cdc181fd793",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8000000_r0",
+    "values": [
+      0.80859375,
+      0.86328125,
+      0.640625,
+      0.62890625
+    ]
+  },
+  "PickSingleBookFromTable_8000001_r0": {
+    "digest": "9dbd8002322e95c83f394b9b2cec1ff21009b57523e75dc0ecec6cff5619a11e",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8000001_r0",
+    "values": [
+      0.859375,
+      0.82421875,
+      0.796875,
+      0.80859375
+    ]
+  },
+  "PickSingleBookFromTable_8000002_r0": {
+    "digest": "da489c95f76aa145b2f937d1513a02a490617b4700b6bfff51d1ddc17f5ed3ca",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 111,
+    "tag": "PickSingleBookFromTable_8000002_r0",
+    "values": [
+      0.69140625,
+      0.89453125,
+      0.59765625,
+      0.59765625
+    ]
+  },
+  "PickSingleBookFromTable_8000003_r0": {
+    "digest": "1595a29a080fdd2121dac7d11c50936cde0328788719eb1fb6a8e273b0e4f055",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8000003_r0",
+    "values": [
+      0.28125,
+      0.341796875,
+      0.279296875,
+      0.2734375
+    ]
+  },
+  "PickSingleBookFromTable_8000004_r0": {
+    "digest": "90836ed6e66b45b9473df95ea6f11e55b66da25a6685f3a2aef0e244887eb4ce",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8000004_r0",
+    "values": [
+      0.90625,
+      0.82421875,
+      0.7890625,
+      0.7890625
+    ]
+  },
+  "PickSingleBookFromTable_8000005_r0": {
+    "digest": "5b6f1a096843973342e2f962af9e896783e1043f302a9aec627a12aa98f40e3b",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8000005_r0",
+    "values": [
+      0.87890625,
+      0.88671875,
+      0.89453125,
+      0.90234375
+    ]
+  },
+  "PickSingleBookFromTable_8000006_r0": {
+    "digest": "479648b502089940dfd80d2cdc3c62bf06dcf8778545f59a2545e1486dd5ac8f",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8000006_r0",
+    "values": [
+      0.1845703125,
+      0.28515625,
+      0.390625,
+      0.302734375
+    ]
+  },
+  "PickSingleBookFromTable_8000007_r0": {
+    "digest": "750bc4a9a3f29f7c1df04a7aaffb0bdc7dd95655ea26c8f6039286cb29034ee3",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8000007_r0",
+    "values": [
+      0.54296875,
+      0.8125,
+      0.6484375,
+      0.58203125
+    ]
+  },
+  "PickSingleBookFromTable_8000008_r0": {
+    "digest": "bf9842c9d991ca6ba5d459acb9d160b2b53247b6adcad82a16bff312db797f6a",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8000008_r0",
+    "values": [
+      0.8046875,
+      0.8515625,
+      0.81640625,
+      0.828125
+    ]
+  },
+  "PickSingleBookFromTable_8000009_r0": {
+    "digest": "0e8fc4181633cf4cc841b9bf35e325c22be9c421ff0a373d466f1fd19a6b9f9f",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8000009_r0",
+    "values": [
+      0.9140625,
+      0.90625,
+      0.91796875,
+      0.91796875
+    ]
+  },
+  "PickSingleBookFromTable_8000010_r0": {
+    "digest": "5220c71673912d9c909cf9f4d1dc6659deabac4e1d80f6576b4fcbb8d38ab373",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 105,
+    "tag": "PickSingleBookFromTable_8000010_r0",
+    "values": [
+      0.3515625,
+      0.318359375,
+      0.283203125,
+      0.287109375
+    ]
+  },
+  "PickSingleBookFromTable_8000011_r0": {
+    "digest": "48fb863f7961c956d6a6cb16a9f891a356f107b21fd4afbb6d23a0d81d5ec374",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8000011_r0",
+    "values": [
+      0.6796875,
+      0.66796875,
+      0.6640625,
+      0.6640625
+    ]
+  },
+  "PickSingleBookFromTable_8000012_r0": {
+    "digest": "ea13dfa9dd4895cc9ab18a2aeee6c493812d8514f008d248efb8adf5663d753a",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8000012_r0",
+    "values": [
+      0.67578125,
+      0.70703125,
+      0.71484375,
+      0.71484375
+    ]
+  },
+  "PickSingleBookFromTable_8000013_r0": {
+    "digest": "0c6de71b8acb4dd9fb6a8108dd86f760c9c6d70214f0ebd0c677a2558a8bf9fb",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8000013_r0",
+    "values": [
+      0.7265625,
+      0.83203125,
+      0.8359375,
+      0.83984375
+    ]
+  },
+  "PickSingleBookFromTable_8000014_r0": {
+    "digest": "68f5769b410405b9b8c66430f5dd915e811b3c75b3fcee47a5ebe49ac61f55a7",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8000014_r0",
+    "values": [
+      0.93359375,
+      0.9375,
+      0.9375,
+      0.9375
+    ]
+  },
+  "PickSingleBookFromTable_8000015_r0": {
+    "digest": "e005411d2d33f16ef528dd3f78b302c36cdcc84a8a74cb85c17203e8393aa6af",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 118,
+    "tag": "PickSingleBookFromTable_8000015_r0",
+    "values": [
+      0.328125,
+      0.055908203125,
+      0.0966796875,
+      0.20703125
+    ]
+  },
+  "PickSingleBookFromTable_8600000_r0": {
+    "digest": "5ea2753551ae3484e1e2ebcf6f5eb148f788e0e97bc4f44cfc05cd74b657e49c",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 112,
+    "tag": "PickSingleBookFromTable_8600000_r0",
+    "values": [
+      0.796875,
+      0.8125,
+      0.8515625,
+      0.84375
+    ]
+  },
+  "PickSingleBookFromTable_8600001_r0": {
+    "digest": "9a040ce59eed309c350b0bf01552b7283ba060f70d48318abcc6e9f476aa52ea",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8600001_r0",
+    "values": [
+      0.5859375,
+      0.67578125,
+      0.69140625,
+      0.68359375
+    ]
+  },
+  "PickSingleBookFromTable_8600002_r0": {
+    "digest": "f393cbcdb3dda4c96fe996212990a473c587624adc4260aa2f7a64ca29dec3d0",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8600002_r0",
+    "values": [
+      0.8359375,
+      0.80859375,
+      0.8359375,
+      0.76171875
+    ]
+  },
+  "PickSingleBookFromTable_8600003_r0": {
+    "digest": "32f91485aa69ad9d578d25bb8df5e33f5768ed7f2e00008765da3fe45c35dfb3",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8600003_r0",
+    "values": [
+      0.6875,
+      0.671875,
+      0.7265625,
+      0.72265625
+    ]
+  },
+  "PickSingleBookFromTable_8600004_r0": {
+    "digest": "d3c707775eafd45407889f70685d70fe612183ef0bb4a355b63ebb62163bf4b9",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8600004_r0",
+    "values": [
+      0.380859375,
+      0.373046875,
+      0.484375,
+      0.546875
+    ]
+  },
+  "PickSingleBookFromTable_8600005_r0": {
+    "digest": "8ca5cc532f48f524ca105fb2d04a31464ac30062445c9f1942c57b5ca8268180",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8600005_r0",
+    "values": [
+      0.74609375,
+      0.7734375,
+      0.78125,
+      0.78515625
+    ]
+  },
+  "PickSingleBookFromTable_8600006_r0": {
+    "digest": "db305887e071e1cfe6ba380b97ff53c06c3fc3691ea591cf841bdce8d7fc0150",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8600006_r0",
+    "values": [
+      0.9453125,
+      0.8984375,
+      0.8828125,
+      0.8515625
+    ]
+  },
+  "PickSingleBookFromTable_8600007_r0": {
+    "digest": "5fcd661a699795daabf4183e383fc0389c180a9759d03288fa96135dd37c0c07",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8600007_r0",
+    "values": [
+      0.609375,
+      0.609375,
+      0.52734375,
+      0.52734375
+    ]
+  },
+  "PickSingleBookFromTable_8600008_r0": {
+    "digest": "49eb86e6f0adeaf7f6edce94554557bf72d85828983284aec5cb860e0681b194",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8600008_r0",
+    "values": [
+      0.703125,
+      0.6875,
+      0.7578125,
+      0.75390625
+    ]
+  },
+  "PickSingleBookFromTable_8600009_r0": {
+    "digest": "a299bfdec9ae9cfb43f42a8c9d4a083de46b29a7489feeb0cebf6642ac220494",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8600009_r0",
+    "values": [
+      0.81640625,
+      0.8359375,
+      0.8359375,
+      0.8125
+    ]
+  },
+  "PickSingleBookFromTable_8600010_r0": {
+    "digest": "fb85873cc27b517425481a67762a987e110eae49596286a76282be602e5a324b",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8600010_r0",
+    "values": [
+      0.828125,
+      0.84375,
+      0.859375,
+      0.859375
+    ]
+  },
+  "PickSingleBookFromTable_8600011_r0": {
+    "digest": "48a0e4d7e362fabede501dd10ec1721e58b09d2ba2f8a64d02ba4ae5da9bee31",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8600011_r0",
+    "values": [
+      0.83984375,
+      0.87890625,
+      0.875,
+      0.8671875
+    ]
+  },
+  "PickSingleBookFromTable_8600012_r0": {
+    "digest": "da94b5c7ea74a798c1ee89f228c2d783d873cbd177c1fa94a67bd11b76cd5263",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8600012_r0",
+    "values": [
+      0.66015625,
+      0.61328125,
+      0.7265625,
+      0.7578125
+    ]
+  },
+  "PickSingleBookFromTable_8600013_r0": {
+    "digest": "8b5ad504d2a9217583aaad9a4880d8c6e588d70f303db880af3b65a00742e59c",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8600013_r0",
+    "values": [
+      0.609375,
+      0.61328125,
+      0.59765625,
+      0.59375
+    ]
+  },
+  "PickSingleBookFromTable_8600014_r0": {
+    "digest": "fb6b64627a1cf223b4d80bcfec26351f2afff086fd6bdb4e562db0e326bda52d",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_8600014_r0",
+    "values": [
+      0.859375,
+      0.84375,
+      0.84765625,
+      0.84765625
+    ]
+  },
+  "PickSingleBookFromTable_8600015_r0": {
+    "digest": "e8dcf35844b1bb033699342b1113134d04adee582a8466a601e05a1e331f8069",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 119,
+    "tag": "PickSingleBookFromTable_8600015_r0",
+    "values": [
+      0.81640625,
+      0.3984375,
+      0.73828125,
+      0.4765625
+    ]
+  },
+  "PickSingleBookFromTable_9000000_r0": {
+    "digest": "cad447988245ea926b6ccbfdf6228474892a12ce146fcdf6c5aca15a641990c6",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_9000000_r0",
+    "values": [
+      0.447265625,
+      0.48046875,
+      0.5,
+      0.486328125
+    ]
+  },
+  "PickSingleBookFromTable_9000001_r0": {
+    "digest": "8ba7c65c11804e1617225b946f5c3e13591d178fdabd779b05848065fc8e2c5e",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_9000001_r0",
+    "values": [
+      0.921875,
+      0.9375,
+      0.93359375,
+      0.9375
+    ]
+  },
+  "PickSingleBookFromTable_9000002_r0": {
+    "digest": "cf5ace44ab938775e87a1444b8cd1aaad69060fcac7653b0b5f95332f35059c2",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_9000002_r0",
+    "values": [
+      0.8359375,
+      0.8359375,
+      0.81640625,
+      0.81640625
+    ]
+  },
+  "PickSingleBookFromTable_9000003_r0": {
+    "digest": "5938184e0b337b66ec17362ef936c9988492fdff79c07d1149a3b537a505b18c",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_9000003_r0",
+    "values": [
+      0.6484375,
+      0.66015625,
+      0.6640625,
+      0.703125
+    ]
+  },
+  "PickSingleBookFromTable_9000004_r0": {
+    "digest": "e6bc08cf09c98b8eb1e3abad30f2ea9a2cffcf0f4b9f49b499d1d6b8c55b494d",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_9000004_r0",
+    "values": [
+      0.61328125,
+      0.58984375,
+      0.58203125,
+      0.57421875
+    ]
+  },
+  "PickSingleBookFromTable_9000005_r0": {
+    "digest": "294b876e595141cec4847a2a04e0fc4b504470f9576dfa94acbb9a3be7a1540e",
+    "goal": "Pick up the book from the table and keep holding it.",
+    "t": 120,
+    "tag": "PickSingleBookFromTable_9000005_r0",
+    "values": [
+      0.26171875,
+      0.33203125,
+      0.287109375,
+      0.28515625
+    ]
+  },
+  "RotateValve_8000000_r0": {
+    "digest": "6f852beb51903a079f949ef2482f907bb5414e8b53ca9ede330a77ae40d41ae3",
+    "goal": "Rotate the valve.",
+    "t": 144,
+    "tag": "RotateValve_8000000_r0",
+    "values": [
+      0.625,
+      0.72265625,
+      0.66015625,
+      0.72265625
+    ]
+  },
+  "RotateValve_8000001_r0": {
+    "digest": "1ac6e3fb7624da2c8bdbc3780d1ca99de7a2c703555523f2bd0a02c0e7801c1f",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_8000001_r0",
+    "values": [
+      0.80078125,
+      0.79296875,
+      0.77734375,
+      0.83203125
+    ]
+  },
+  "RotateValve_8000002_r0": {
+    "digest": "7d3bfb9c1290b36c2829cd08b17aee6940895d1bb55babcff1d9532a89975c6f",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_8000002_r0",
+    "values": [
+      0.6484375,
+      0.578125,
+      0.640625,
+      0.6328125
+    ]
+  },
+  "RotateValve_8000003_r0": {
+    "digest": "e123d892c6bea4aa397b14b6c3fb9026050e8c09742c5ed0ffad382291123078",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_8000003_r0",
+    "values": [
+      0.6640625,
+      0.67578125,
+      0.6953125,
+      0.67578125
+    ]
+  },
+  "RotateValve_8000004_r0": {
+    "digest": "2100b0f93375190d629973c4484146327d1cfc32b62f8b84d2330d73969c48b2",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_8000004_r0",
+    "values": [
+      0.4921875,
+      0.5234375,
+      0.53515625,
+      0.53125
+    ]
+  },
+  "RotateValve_8000005_r0": {
+    "digest": "8ea81438a5ad557c666f9537fb66c93e7e9936e5cdc2a279f2e5220ffe7eb131",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_8000005_r0",
+    "values": [
+      0.7109375,
+      0.6953125,
+      0.72265625,
+      0.69921875
+    ]
+  },
+  "RotateValve_8000006_r0": {
+    "digest": "fa388b09ebe61b2313bb736cbc81609404542c9088789174eb156208020f1fec",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_8000006_r0",
+    "values": [
+      0.353515625,
+      0.38671875,
+      0.54296875,
+      0.427734375
+    ]
+  },
+  "RotateValve_8000007_r0": {
+    "digest": "ee056679f0066e053abee831e37033e491d9d0d9f9aaf42775a66f53f2b4e6c1",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_8000007_r0",
+    "values": [
+      0.486328125,
+      0.50390625,
+      0.5625,
+      0.44140625
+    ]
+  },
+  "RotateValve_8000008_r0": {
+    "digest": "2e41826f9b68faf4300f1cf50b42e01ff578894cc5360741e671c08c380ce350",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_8000008_r0",
+    "values": [
+      0.625,
+      0.6015625,
+      0.60546875,
+      0.58203125
+    ]
+  },
+  "RotateValve_8000009_r0": {
+    "digest": "b46cf1ebb0cfb06c5020053f59a7e1378157e7534766fb35efa6f9640bdee252",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_8000009_r0",
+    "values": [
+      0.35546875,
+      0.369140625,
+      0.369140625,
+      0.33203125
+    ]
+  },
+  "RotateValve_8000010_r0": {
+    "digest": "2664061076e70ae0e4424190c7a3f5a69794560c99b7560f721167382ee8a0b7",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_8000010_r0",
+    "values": [
+      0.416015625,
+      0.4609375,
+      0.392578125,
+      0.40625
+    ]
+  },
+  "RotateValve_8000011_r0": {
+    "digest": "6c8622afb7c6817a933a7cbdfd65e0e6392ccd19012abd97379db8114dde2876",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_8000011_r0",
+    "values": [
+      0.73046875,
+      0.7109375,
+      0.71484375,
+      0.7109375
+    ]
+  },
+  "RotateValve_8000012_r0": {
+    "digest": "e11a4405ffd14f43c1294a791716af6402b43883624aeb0d6f8de8a52bf751ef",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_8000012_r0",
+    "values": [
+      0.5234375,
+      0.52734375,
+      0.52734375,
+      0.515625
+    ]
+  },
+  "RotateValve_8000013_r0": {
+    "digest": "0096b00ec1911965537e2664ab1b5b885ac4081b90afee088d25b7a7a67b7629",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_8000013_r0",
+    "values": [
+      0.64453125,
+      0.66796875,
+      0.58984375,
+      0.61328125
+    ]
+  },
+  "RotateValve_8000014_r0": {
+    "digest": "880cd05a3218ebf4d5dd15492aac5f5c1a81aed67d41918926e198df8a865afe",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_8000014_r0",
+    "values": [
+      0.46484375,
+      0.53515625,
+      0.59375,
+      0.57421875
+    ]
+  },
+  "RotateValve_8000015_r0": {
+    "digest": "c9f0f632ef8f79d40fdf39a22bbed00fc36d044780ec755eb26e1107cb783342",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_8000015_r0",
+    "values": [
+      0.78515625,
+      0.7734375,
+      0.796875,
+      0.796875
+    ]
+  },
+  "RotateValve_9000000_r0": {
+    "digest": "f4151d8fcfa20e82521fa90b6afedfeba6a0eeed740275e672b2f903b94d855f",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_9000000_r0",
+    "values": [
+      0.7109375,
+      0.62890625,
+      0.54296875,
+      0.71484375
+    ]
+  },
+  "RotateValve_9000001_r0": {
+    "digest": "b732189a37fb41c27849b5ce230e9a122a0eb023fc6d241cbf7191379f955cb7",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_9000001_r0",
+    "values": [
+      0.7890625,
+      0.8359375,
+      0.7890625,
+      0.84375
+    ]
+  },
+  "RotateValve_9000002_r0": {
+    "digest": "76012e13633f2214ef6f6385f8a2351450a2b7f8486cdb371af63e5165b69c68",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_9000002_r0",
+    "values": [
+      0.359375,
+      0.39453125,
+      0.33984375,
+      0.37109375
+    ]
+  },
+  "RotateValve_9000003_r0": {
+    "digest": "8c3ceead0728e512bd7d62e48d434691418f8579466942be28320e318f74c541",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_9000003_r0",
+    "values": [
+      0.59765625,
+      0.5546875,
+      0.59375,
+      0.51171875
+    ]
+  },
+  "RotateValve_9000004_r0": {
+    "digest": "6dae6b07a299dac99d8e5383eb53137846ea56202c4fbaec200f7384bf4cce7f",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_9000004_r0",
+    "values": [
+      0.376953125,
+      0.404296875,
+      0.421875,
+      0.40234375
+    ]
+  },
+  "RotateValve_9000005_r0": {
+    "digest": "e3ecc3df58097f128f0d13a64c042aa402b33f9926e8f2d0489cc3bfb997aac8",
+    "goal": "Rotate the valve.",
+    "t": 160,
+    "tag": "RotateValve_9000005_r0",
+    "values": [
+      0.83203125,
+      0.78125,
+      0.8046875,
+      0.84375
+    ]
+  },
+  "StackSingleBookShelf_8000000_r0": {
+    "digest": "1d76cf39ca5f5cb3aea19ba1606345d885e296bb053ed0c74e723c7fd1cdd39d",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 126,
+    "tag": "StackSingleBookShelf_8000000_r0",
+    "values": [
+      0.494140625,
+      0.49609375,
+      0.49609375,
+      0.56640625
+    ]
+  },
+  "StackSingleBookShelf_8000001_r0": {
+    "digest": "4e948810809759bb2b1879c8095f57dd173f97e6cf6db63677f02e16efd9dbf5",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 149,
+    "tag": "StackSingleBookShelf_8000001_r0",
+    "values": [
+      0.7734375,
+      0.72265625,
+      0.78125,
+      0.71484375
+    ]
+  },
+  "StackSingleBookShelf_8000002_r0": {
+    "digest": "5a8b694e6c39ed21c34ac6b1d39b004dbc5cfad9a3d3470c8ad48aa8e845cce2",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 132,
+    "tag": "StackSingleBookShelf_8000002_r0",
+    "values": [
+      0.546875,
+      0.306640625,
+      0.37890625,
+      0.373046875
+    ]
+  },
+  "StackSingleBookShelf_8000003_r0": {
+    "digest": "705865251d306233f5541f552dd91ff17cf6a0531ff0af4758da306eff0e85a0",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 137,
+    "tag": "StackSingleBookShelf_8000003_r0",
+    "values": [
+      0.4609375,
+      0.51171875,
+      0.5,
+      0.5546875
+    ]
+  },
+  "StackSingleBookShelf_8000004_r0": {
+    "digest": "f40ae2bb17adff29604033b75ccb279e69f3ef3e54ccdb3f2d82b9ce8957ebfd",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 141,
+    "tag": "StackSingleBookShelf_8000004_r0",
+    "values": [
+      0.5,
+      0.5625,
+      0.609375,
+      0.57421875
+    ]
+  },
+  "StackSingleBookShelf_8000005_r0": {
+    "digest": "fafe3b616295fa9ba369bd5e42441c189dc9a0852b7e6ab63ddfd6e85c77e96c",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 141,
+    "tag": "StackSingleBookShelf_8000005_r0",
+    "values": [
+      0.32421875,
+      0.353515625,
+      0.392578125,
+      0.375
+    ]
+  },
+  "StackSingleBookShelf_8000006_r0": {
+    "digest": "c76a6aad975a3b3fc7f29bd8c4beb2095edad5cfe6140c5965970d85d9b2b469",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 140,
+    "tag": "StackSingleBookShelf_8000006_r0",
+    "values": [
+      0.40625,
+      0.3515625,
+      0.3515625,
+      0.373046875
+    ]
+  },
+  "StackSingleBookShelf_8000007_r0": {
+    "digest": "4882aa6ed49d16e7516722bf4a73eabce4da2fdc7f620fa2991e6a54441b579a",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 132,
+    "tag": "StackSingleBookShelf_8000007_r0",
+    "values": [
+      0.82421875,
+      0.796875,
+      0.78515625,
+      0.78515625
+    ]
+  },
+  "StackSingleBookShelf_8000008_r0": {
+    "digest": "add3ad9fece9e9d78ff05851cbecf90f1c76f4d8320c02bfa35fed89737a2818",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 140,
+    "tag": "StackSingleBookShelf_8000008_r0",
+    "values": [
+      0.32421875,
+      0.28125,
+      0.326171875,
+      0.283203125
+    ]
+  },
+  "StackSingleBookShelf_8000009_r0": {
+    "digest": "ee282570014fd62335fb74b02eb3caf86738a4a85a468103627c952da9d0108a",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 132,
+    "tag": "StackSingleBookShelf_8000009_r0",
+    "values": [
+      0.6875,
+      0.66796875,
+      0.703125,
+      0.671875
+    ]
+  },
+  "StackSingleBookShelf_8000010_r0": {
+    "digest": "5094e832e7afe945cf80aae32e7582cc4ea7e879df26fb71fbc0fc6b9b085b7b",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 132,
+    "tag": "StackSingleBookShelf_8000010_r0",
+    "values": [
+      0.455078125,
+      0.421875,
+      0.423828125,
+      0.44140625
+    ]
+  },
+  "StackSingleBookShelf_8000011_r0": {
+    "digest": "8c9c72c174dc1b3dc0e2876be9f663f3e03937e174e2efcf7ffbafa3cd5f182e",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 133,
+    "tag": "StackSingleBookShelf_8000011_r0",
+    "values": [
+      0.5390625,
+      0.57421875,
+      0.5546875,
+      0.61328125
+    ]
+  },
+  "StackSingleBookShelf_8000012_r0": {
+    "digest": "0dd1a27c26b1a59afee9c9d0a7ef5afeb46c6cfd79460a8b465d79625fdf1520",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 135,
+    "tag": "StackSingleBookShelf_8000012_r0",
+    "values": [
+      0.51171875,
+      0.66015625,
+      0.73828125,
+      0.73046875
+    ]
+  },
+  "StackSingleBookShelf_8000013_r0": {
+    "digest": "a3549373547f80015995a9d4293b1da03c205a7be4b5d456bc253620b715191b",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 260,
+    "tag": "StackSingleBookShelf_8000013_r0",
+    "values": [
+      0.404296875,
+      0.357421875,
+      0.30859375,
+      0.34375
+    ]
+  },
+  "StackSingleBookShelf_8000014_r0": {
+    "digest": "698c7926141c1f5de700a32d75269744c316d73bc840266affb1dfb635c2c255",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 142,
+    "tag": "StackSingleBookShelf_8000014_r0",
+    "values": [
+      0.298828125,
+      0.236328125,
+      0.2412109375,
+      0.2578125
+    ]
+  },
+  "StackSingleBookShelf_8000015_r0": {
+    "digest": "ff8ec0d77dabf43c94a08a58a91ae11a9e71ba39a8cd571b6b65e9073222edcc",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 135,
+    "tag": "StackSingleBookShelf_8000015_r0",
+    "values": [
+      0.7734375,
+      0.6796875,
+      0.6953125,
+      0.734375
+    ]
+  },
+  "StackSingleBookShelf_8600000_r0": {
+    "digest": "7c91f8299c9543ed94eb5b803b54b0dbc5ccce18462c1c1090b4aefd30ae815b",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 151,
+    "tag": "StackSingleBookShelf_8600000_r0",
+    "values": [
+      0.71484375,
+      0.65625,
+      0.69921875,
+      0.703125
+    ]
+  },
+  "StackSingleBookShelf_8600001_r0": {
+    "digest": "35eceb6820b448b4d70ae60a3e268aa4f7aef2a3274713aa26eb40e709eabe1a",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 254,
+    "tag": "StackSingleBookShelf_8600001_r0",
+    "values": [
+      0.51953125,
+      0.404296875,
+      0.45703125,
+      0.484375
+    ]
+  },
+  "StackSingleBookShelf_8600002_r0": {
+    "digest": "cffa43c37b2ba74b148c6b3b09a06f654278922a84f41a532acdaaa202c1a96f",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 133,
+    "tag": "StackSingleBookShelf_8600002_r0",
+    "values": [
+      0.4765625,
+      0.39453125,
+      0.427734375,
+      0.392578125
+    ]
+  },
+  "StackSingleBookShelf_8600003_r0": {
+    "digest": "3ded3c9ce2a1a26f8b065bea607e7f281b738679a79e7a667dca0b53226b753a",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 132,
+    "tag": "StackSingleBookShelf_8600003_r0",
+    "values": [
+      0.72265625,
+      0.83203125,
+      0.81640625,
+      0.83203125
+    ]
+  },
+  "StackSingleBookShelf_8600004_r0": {
+    "digest": "57e37d87d6c61c68014af0804de9dbf1fb65d2265907fd18959667b39c69cab5",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 135,
+    "tag": "StackSingleBookShelf_8600004_r0",
+    "values": [
+      0.65625,
+      0.51171875,
+      0.51171875,
+      0.5625
+    ]
+  },
+  "StackSingleBookShelf_8600005_r0": {
+    "digest": "2cdf5fc75623374259ee7b35be8be2eba2087d577a50409c480b5e75fbc32d5a",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 149,
+    "tag": "StackSingleBookShelf_8600005_r0",
+    "values": [
+      0.89453125,
+      0.8828125,
+      0.9140625,
+      0.9140625
+    ]
+  },
+  "StackSingleBookShelf_8600006_r0": {
+    "digest": "86013cff98b32455fa1c08af519750018969354cbd07022342dc8e5143a1b7c9",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 139,
+    "tag": "StackSingleBookShelf_8600006_r0",
+    "values": [
+      0.359375,
+      0.326171875,
+      0.333984375,
+      0.296875
+    ]
+  },
+  "StackSingleBookShelf_8600007_r0": {
+    "digest": "9c2b46ba3dec907c96145f4566ac6e309a2ed0b2081cbdf5a99f74292746ee0a",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 131,
+    "tag": "StackSingleBookShelf_8600007_r0",
+    "values": [
+      0.458984375,
+      0.4921875,
+      0.5546875,
+      0.4921875
+    ]
+  },
+  "StackSingleBookShelf_8600008_r0": {
+    "digest": "a4ebe9206dbbddd1c157c127ed0dbd1c5a372709063d969306d97b19b786b139",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 139,
+    "tag": "StackSingleBookShelf_8600008_r0",
+    "values": [
+      0.49609375,
+      0.546875,
+      0.5234375,
+      0.53515625
+    ]
+  },
+  "StackSingleBookShelf_8600009_r0": {
+    "digest": "2a10cc1644e8b0a3ed889ed95ad6818081d891e5392221e3f33834154c5ddc1a",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 140,
+    "tag": "StackSingleBookShelf_8600009_r0",
+    "values": [
+      0.470703125,
+      0.48828125,
+      0.61328125,
+      0.51171875
+    ]
+  },
+  "StackSingleBookShelf_8600010_r0": {
+    "digest": "3570c23c0bfec845df05e113a43e5104cbf25ac114e4712b2f6602058be6d823",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 148,
+    "tag": "StackSingleBookShelf_8600010_r0",
+    "values": [
+      0.43359375,
+      0.4765625,
+      0.40234375,
+      0.412109375
+    ]
+  },
+  "StackSingleBookShelf_8600011_r0": {
+    "digest": "43147af6348e42f4399a22dee9ba997bc075fc74fe1abe0b8bfe0b0059b7fee6",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 141,
+    "tag": "StackSingleBookShelf_8600011_r0",
+    "values": [
+      0.34375,
+      0.78125,
+      0.73046875,
+      0.6484375
+    ]
+  },
+  "StackSingleBookShelf_8600012_r0": {
+    "digest": "80108cf563da694eabda0bb9358da23ba1e60f2b33fd7e6bf6a1c37b85fbcd54",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 133,
+    "tag": "StackSingleBookShelf_8600012_r0",
+    "values": [
+      0.41015625,
+      0.38671875,
+      0.39453125,
+      0.404296875
+    ]
+  },
+  "StackSingleBookShelf_8600013_r0": {
+    "digest": "a6abab3e0fedc2739d498381d585604bf1928d4e4c1e590837ffd4537d80f3c1",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 139,
+    "tag": "StackSingleBookShelf_8600013_r0",
+    "values": [
+      0.88671875,
+      0.88671875,
+      0.8828125,
+      0.90625
+    ]
+  },
+  "StackSingleBookShelf_8600014_r0": {
+    "digest": "ba8d767acddd8d7740063c32e4e59b8c30ba548f136dad933a044be9753cbc06",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 205,
+    "tag": "StackSingleBookShelf_8600014_r0",
+    "values": [
+      0.326171875,
+      0.2080078125,
+      0.3125,
+      0.265625
+    ]
+  },
+  "StackSingleBookShelf_8600015_r0": {
+    "digest": "c835e35653061db0eb6e255060b8c231eb4bda2b918650479df1775f03c7d908",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 133,
+    "tag": "StackSingleBookShelf_8600015_r0",
+    "values": [
+      0.5,
+      0.51171875,
+      0.48046875,
+      0.5078125
+    ]
+  },
+  "StackSingleBookShelf_9000000_r0": {
+    "digest": "e0a7dd1dcae8c9ee9a97ab817b8fee8e0265d49bf528076c1dcd4daa3300b63b",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 133,
+    "tag": "StackSingleBookShelf_9000000_r0",
+    "values": [
+      0.31640625,
+      0.32421875,
+      0.46875,
+      0.427734375
+    ]
+  },
+  "StackSingleBookShelf_9000001_r0": {
+    "digest": "1ad824e581b6a659c213a6aae61cddb68a0da7fa4b6f9cb7f0818508406529c6",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 139,
+    "tag": "StackSingleBookShelf_9000001_r0",
+    "values": [
+      0.376953125,
+      0.45703125,
+      0.40234375,
+      0.357421875
+    ]
+  },
+  "StackSingleBookShelf_9000002_r0": {
+    "digest": "f2bebeb431da4f066efb8d8918ae3dd383971ef0db014ee081706957236f36de",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 143,
+    "tag": "StackSingleBookShelf_9000002_r0",
+    "values": [
+      0.86328125,
+      0.828125,
+      0.84765625,
+      0.83203125
+    ]
+  },
+  "StackSingleBookShelf_9000003_r0": {
+    "digest": "e07b8ad03f277e41d6653e503dbe6a9d9bcd925baec5aafc60298f0e4a27629f",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 131,
+    "tag": "StackSingleBookShelf_9000003_r0",
+    "values": [
+      0.345703125,
+      0.357421875,
+      0.30078125,
+      0.302734375
+    ]
+  },
+  "StackSingleBookShelf_9000004_r0": {
+    "digest": "f3591fd6f0fe95f174d97f296eef6691e0bf19e2f8129135626b5ae77b1e4720",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 131,
+    "tag": "StackSingleBookShelf_9000004_r0",
+    "values": [
+      0.6640625,
+      0.58984375,
+      0.65625,
+      0.66015625
+    ]
+  },
+  "StackSingleBookShelf_9000005_r0": {
+    "digest": "376525ae51276a0480e8747bd01e9b24b5e972ce4b395813490953c6943d09e0",
+    "goal": "Place the book on the shelf and release it.",
+    "t": 143,
+    "tag": "StackSingleBookShelf_9000005_r0",
+    "values": [
+      0.74609375,
+      0.7734375,
+      0.7890625,
+      0.7265625
+    ]
+  },
+  "StackTwoBlocks_8000000_r0": {
+    "digest": "d22f7a9ca8af36281c5f1a3714ec0d8172d96a3d94014cd324ff2a74916afee4",
+    "goal": "Stack one block on top of the other.",
+    "t": 88,
+    "tag": "StackTwoBlocks_8000000_r0",
+    "values": [
+      0.81640625,
+      0.94921875,
+      0.890625,
+      0.8828125
+    ]
+  },
+  "StackTwoBlocks_8000001_r0": {
+    "digest": "df20c0144c27a0f1f62cc9a31160aa27195ea9fb607c5531272d43b7a9507a0d",
+    "goal": "Stack one block on top of the other.",
+    "t": 62,
+    "tag": "StackTwoBlocks_8000001_r0",
+    "values": [
+      0.8046875,
+      0.8125,
+      0.8515625,
+      0.828125
+    ]
+  },
+  "StackTwoBlocks_8000002_r0": {
+    "digest": "ef59f04fc39dc41d6bc2e62f104307d0dc3c870d4b7481184e009b25b7902c6c",
+    "goal": "Stack one block on top of the other.",
+    "t": 98,
+    "tag": "StackTwoBlocks_8000002_r0",
+    "values": [
+      0.8671875,
+      0.8515625,
+      0.86328125,
+      0.875
+    ]
+  },
+  "StackTwoBlocks_8000003_r0": {
+    "digest": "f52202a5a81832abdfd465e036a9895b15261a6f3769a27415ed9fcb82c60168",
+    "goal": "Stack one block on top of the other.",
+    "t": 50,
+    "tag": "StackTwoBlocks_8000003_r0",
+    "values": [
+      0.94921875,
+      0.94921875,
+      0.94921875,
+      0.94921875
+    ]
+  },
+  "StackTwoBlocks_8000004_r0": {
+    "digest": "693014d75b499f836dde43e63ecec52fa45bdadf005263eea83403cbd50e5ae3",
+    "goal": "Stack one block on top of the other.",
+    "t": 59,
+    "tag": "StackTwoBlocks_8000004_r0",
+    "values": [
+      0.84375,
+      0.90234375,
+      0.90234375,
+      0.90234375
+    ]
+  },
+  "StackTwoBlocks_8000005_r0": {
+    "digest": "dc1923623dc88df98a4aa418136fa15322bd27f19757c3c4db086457237178e9",
+    "goal": "Stack one block on top of the other.",
+    "t": 68,
+    "tag": "StackTwoBlocks_8000005_r0",
+    "values": [
+      0.90625,
+      0.81640625,
+      0.84375,
+      0.82421875
+    ]
+  },
+  "StackTwoBlocks_8000006_r0": {
+    "digest": "fcce2639bcad0918947645a90548a53387fff07c680f4cb0202dbe23f5728925",
+    "goal": "Stack one block on top of the other.",
+    "t": 90,
+    "tag": "StackTwoBlocks_8000006_r0",
+    "values": [
+      0.9296875,
+      0.33984375,
+      0.2392578125,
+      0.5625
+    ]
+  },
+  "StackTwoBlocks_8000007_r0": {
+    "digest": "8f45ff5f3e162b5e7faaa8d88ea109221ef3b80e36b548dba04da6e641dfefc7",
+    "goal": "Stack one block on top of the other.",
+    "t": 47,
+    "tag": "StackTwoBlocks_8000007_r0",
+    "values": [
+      0.96875,
+      0.97265625,
+      0.97265625,
+      0.97265625
+    ]
+  },
+  "StackTwoBlocks_8000008_r0": {
+    "digest": "ba455383d67dd0a7013a93e7130c7818c22f2a6845c0e420a786f2e6e37e6ca6",
+    "goal": "Stack one block on top of the other.",
+    "t": 51,
+    "tag": "StackTwoBlocks_8000008_r0",
+    "values": [
+      0.953125,
+      0.9375,
+      0.9296875,
+      0.93359375
+    ]
+  },
+  "StackTwoBlocks_8000009_r0": {
+    "digest": "459941756219c4cc8457a2b11e4964182267b5e0f551bc5843715e4fd5c0bcb2",
+    "goal": "Stack one block on top of the other.",
+    "t": 67,
+    "tag": "StackTwoBlocks_8000009_r0",
+    "values": [
+      0.9296875,
+      0.93359375,
+      0.93359375,
+      0.9375
+    ]
+  },
+  "StackTwoBlocks_8000010_r0": {
+    "digest": "6f5420b71b7e950110b22eeaec00bd407e40e76752a12f27f3faff4cc7c879f9",
+    "goal": "Stack one block on top of the other.",
+    "t": 81,
+    "tag": "StackTwoBlocks_8000010_r0",
+    "values": [
+      0.953125,
+      0.97265625,
+      0.9765625,
+      0.97265625
+    ]
+  },
+  "StackTwoBlocks_8000011_r0": {
+    "digest": "43df859e812c8c8b169c361dbad412fac2351c84d8a8ab46d4d3353ef3c1e5cf",
+    "goal": "Stack one block on top of the other.",
+    "t": 79,
+    "tag": "StackTwoBlocks_8000011_r0",
+    "values": [
+      0.953125,
+      0.8828125,
+      0.94140625,
+      0.94140625
+    ]
+  },
+  "StackTwoBlocks_8000012_r0": {
+    "digest": "7d619c031177da7cf9f691e3e0a20b95cf18be3d8f18d1535ed4daddd5d40c84",
+    "goal": "Stack one block on top of the other.",
+    "t": 56,
+    "tag": "StackTwoBlocks_8000012_r0",
+    "values": [
+      0.921875,
+      0.9453125,
+      0.92578125,
+      0.92578125
+    ]
+  },
+  "StackTwoBlocks_8000013_r0": {
+    "digest": "850731a117f511033501b89ea536ad1198ffc7f8bf5769ef86571f15d461ba4c",
+    "goal": "Stack one block on top of the other.",
+    "t": 62,
+    "tag": "StackTwoBlocks_8000013_r0",
+    "values": [
+      0.92578125,
+      0.953125,
+      0.94140625,
+      0.953125
+    ]
+  },
+  "StackTwoBlocks_8000014_r0": {
+    "digest": "fcd5d5eed56733a740c7e1e0868f9d154302819e7311df6e5700fa06c8e8773d",
+    "goal": "Stack one block on top of the other.",
+    "t": 52,
+    "tag": "StackTwoBlocks_8000014_r0",
+    "values": [
+      0.91015625,
+      0.93359375,
+      0.93359375,
+      0.93359375
+    ]
+  },
+  "StackTwoBlocks_8000015_r0": {
+    "digest": "0f91ed6cc4930921a75981d4fc0de9c2b8c363c20ec989aa41890d83fd7dbe40",
+    "goal": "Stack one block on top of the other.",
+    "t": 72,
+    "tag": "StackTwoBlocks_8000015_r0",
+    "values": [
+      0.86328125,
+      0.92578125,
+      0.8203125,
+      0.80078125
+    ]
+  },
+  "StackTwoBlocks_8600000_r0": {
+    "digest": "5fceb69641b6751fd26875944dc03ec821eabe5fc9bbb1cc37a467353b99004b",
+    "goal": "Stack one block on top of the other.",
+    "t": 66,
+    "tag": "StackTwoBlocks_8600000_r0",
+    "values": [
+      0.94140625,
+      0.91796875,
+      0.92578125,
+      0.92578125
+    ]
+  },
+  "StackTwoBlocks_8600001_r0": {
+    "digest": "ceed3916e71b06436d366964a2b35980f40f16602e9bb64c1b206cf85b4f3ebe",
+    "goal": "Stack one block on top of the other.",
+    "t": 79,
+    "tag": "StackTwoBlocks_8600001_r0",
+    "values": [
+      0.8828125,
+      0.89453125,
+      0.83984375,
+      0.8515625
+    ]
+  },
+  "StackTwoBlocks_8600002_r0": {
+    "digest": "55bef868e2bb03ae24b4894fc479d911a60478dbd963012a9f894241cecc60e3",
+    "goal": "Stack one block on top of the other.",
+    "t": 48,
+    "tag": "StackTwoBlocks_8600002_r0",
+    "values": [
+      0.9765625,
+      0.97265625,
+      0.97265625,
+      0.97265625
+    ]
+  },
+  "StackTwoBlocks_8600003_r0": {
+    "digest": "afe2dc08ea0d380107a1d4ad0674bb21bc47fd62f7dacc1a2a4c8fa90c07a07b",
+    "goal": "Stack one block on top of the other.",
+    "t": 72,
+    "tag": "StackTwoBlocks_8600003_r0",
+    "values": [
+      0.96875,
+      0.98046875,
+      0.98046875,
+      0.98046875
+    ]
+  },
+  "StackTwoBlocks_8600004_r0": {
+    "digest": "4e060edc77224b7acf358bddf09327b0620c8030e34590dacafe18d6ba01a8be",
+    "goal": "Stack one block on top of the other.",
+    "t": 50,
+    "tag": "StackTwoBlocks_8600004_r0",
+    "values": [
+      0.9765625,
+      0.96875,
+      0.9765625,
+      0.9765625
+    ]
+  },
+  "StackTwoBlocks_8600005_r0": {
+    "digest": "90086554563730b00238b03b037bf97b970c0a582062c2aeefc800adccf97670",
+    "goal": "Stack one block on top of the other.",
+    "t": 62,
+    "tag": "StackTwoBlocks_8600005_r0",
+    "values": [
+      0.91796875,
+      0.95703125,
+      0.94140625,
+      0.953125
+    ]
+  },
+  "StackTwoBlocks_8600006_r0": {
+    "digest": "7dee408ac429ccc010e15175cc5a3e853ee64d3ed4191e52e20984d5552633ed",
+    "goal": "Stack one block on top of the other.",
+    "t": 77,
+    "tag": "StackTwoBlocks_8600006_r0",
+    "values": [
+      0.94921875,
+      0.84765625,
+      0.875,
+      0.8671875
+    ]
+  },
+  "StackTwoBlocks_8600007_r0": {
+    "digest": "081346d9efd6e9ae0291a49706ce5858057acc4653dd5d1e6e257e1776c61294",
+    "goal": "Stack one block on top of the other.",
+    "t": 61,
+    "tag": "StackTwoBlocks_8600007_r0",
+    "values": [
+      0.875,
+      0.875,
+      0.88671875,
+      0.89453125
+    ]
+  },
+  "StackTwoBlocks_8600008_r0": {
+    "digest": "1a183f6ced05761ca887d88247b12818eacfffdc804786858c5c2b1ebb5ea314",
+    "goal": "Stack one block on top of the other.",
+    "t": 78,
+    "tag": "StackTwoBlocks_8600008_r0",
+    "values": [
+      0.8984375,
+      0.890625,
+      0.890625,
+      0.89453125
+    ]
+  },
+  "StackTwoBlocks_8600009_r0": {
+    "digest": "0ea1724b80e41dedcac966b9468f3ddacf6c1e3731b2b1e180cc6d01471450d5",
+    "goal": "Stack one block on top of the other.",
+    "t": 67,
+    "tag": "StackTwoBlocks_8600009_r0",
+    "values": [
+      0.8671875,
+      0.84765625,
+      0.875,
+      0.87109375
+    ]
+  },
+  "StackTwoBlocks_8600010_r0": {
+    "digest": "3b2a751da1cfc50c14c782e7da7a7163a63ab386673eb22a96585e3017b0ae6f",
+    "goal": "Stack one block on top of the other.",
+    "t": 53,
+    "tag": "StackTwoBlocks_8600010_r0",
+    "values": [
+      0.90625,
+      0.84765625,
+      0.87890625,
+      0.875
+    ]
+  },
+  "StackTwoBlocks_8600011_r0": {
+    "digest": "7b463070ee2acdf213c609fefc5e8141de1bc3bee801365b337a75323847080b",
+    "goal": "Stack one block on top of the other.",
+    "t": 74,
+    "tag": "StackTwoBlocks_8600011_r0",
+    "values": [
+      0.94140625,
+      0.93359375,
+      0.94140625,
+      0.9375
+    ]
+  },
+  "StackTwoBlocks_8600012_r0": {
+    "digest": "42feeb13121f0f691e4f85958b5b68f23e301d34be7720761ae8f5eca3d37801",
+    "goal": "Stack one block on top of the other.",
+    "t": 69,
+    "tag": "StackTwoBlocks_8600012_r0",
+    "values": [
+      0.96875,
+      0.96484375,
+      0.97265625,
+      0.97265625
+    ]
+  },
+  "StackTwoBlocks_8600013_r0": {
+    "digest": "0fcbf1da2616eb479f50f6823e20bd58b0056e865fca8073fb5d60abb4bf87a0",
+    "goal": "Stack one block on top of the other.",
+    "t": 63,
+    "tag": "StackTwoBlocks_8600013_r0",
+    "values": [
+      0.87890625,
+      0.91796875,
+      0.90625,
+      0.921875
+    ]
+  },
+  "StackTwoBlocks_8600014_r0": {
+    "digest": "28c3947ab2971c956948bf4d1d65491747b5f663480f20f41c0146304c51f4c4",
+    "goal": "Stack one block on top of the other.",
+    "t": 82,
+    "tag": "StackTwoBlocks_8600014_r0",
+    "values": [
+      0.9296875,
+      0.9140625,
+      0.921875,
+      0.921875
+    ]
+  },
+  "StackTwoBlocks_8600015_r0": {
+    "digest": "b2dbb757f06e9ec57d6fd6bb9645827ced52b8913b60d0bf508e5a965031bd7b",
+    "goal": "Stack one block on top of the other.",
+    "t": 99,
+    "tag": "StackTwoBlocks_8600015_r0",
+    "values": [
+      0.91015625,
+      0.78125,
+      0.84765625,
+      0.88671875
+    ]
+  },
+  "StackTwoBlocks_9000000_r0": {
+    "digest": "a0fcba4d67ccf537bce1fce0d456723442917370996c033b06ad2ffd83500cdb",
+    "goal": "Stack one block on top of the other.",
+    "t": 72,
+    "tag": "StackTwoBlocks_9000000_r0",
+    "values": [
+      0.8125,
+      0.86328125,
+      0.89453125,
+      0.89453125
+    ]
+  },
+  "StackTwoBlocks_9000001_r0": {
+    "digest": "885bc2854df11fdbdb08455c3b034fb34cd838c2d614d41ad987ea6f95b68bee",
+    "goal": "Stack one block on top of the other.",
+    "t": 60,
+    "tag": "StackTwoBlocks_9000001_r0",
+    "values": [
+      0.8828125,
+      0.94140625,
+      0.9453125,
+      0.9453125
+    ]
+  },
+  "StackTwoBlocks_9000002_r0": {
+    "digest": "7a1a5a74edbead08a8f80d30dfdfccb39b528a2dc6444c405f72a0d5c726c0a6",
+    "goal": "Stack one block on top of the other.",
+    "t": 76,
+    "tag": "StackTwoBlocks_9000002_r0",
+    "values": [
+      0.9375,
+      0.92578125,
+      0.9453125,
+      0.9453125
+    ]
+  },
+  "StackTwoBlocks_9000003_r0": {
+    "digest": "0aa62aee9a73a6a2a00ec3b07d1bdf5d2270d72ed79f2f41627e575f5a877412",
+    "goal": "Stack one block on top of the other.",
+    "t": 78,
+    "tag": "StackTwoBlocks_9000003_r0",
+    "values": [
+      0.921875,
+      0.91015625,
+      0.9140625,
+      0.9140625
+    ]
+  },
+  "StackTwoBlocks_9000004_r0": {
+    "digest": "c8c1442384551f3db14faf641d7d2b0138cb4629b4786472a1db6e80957fda15",
+    "goal": "Stack one block on top of the other.",
+    "t": 72,
+    "tag": "StackTwoBlocks_9000004_r0",
+    "values": [
+      0.77734375,
+      0.734375,
+      0.73046875,
+      0.734375
+    ]
+  },
+  "StackTwoBlocks_9000005_r0": {
+    "digest": "c5372f3f89fd6d528889347850c24ccd6830a70282f7f85d4556b48541ad53b6",
+    "goal": "Stack one block on top of the other.",
+    "t": 78,
+    "tag": "StackTwoBlocks_9000005_r0",
+    "values": [
+      0.91796875,
+      0.9609375,
+      0.92578125,
+      0.9296875
+    ]
+  }
+}

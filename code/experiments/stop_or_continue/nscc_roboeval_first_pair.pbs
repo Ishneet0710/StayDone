@@ -1,0 +1,31 @@
+#!/bin/bash
+#PBS -N staydone_first
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:15:00
+#PBS -j oe
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+repo="$PWD/inputs/roboeval-winner/RoboEvalSolution"
+stage="$PWD/jobs/stop_or_continue"
+out="$PWD/runs/roboeval-first-pair-$PBS_JOBID"
+mkdir "$out"
+exec > "$out/driver.log" 2>&1
+export PYTHONPATH="$repo/src:$PWD/jobs/roboeval_winner:$stage"
+export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl MUJOCO_EGL_DEVICE_ID=0
+export __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+export LIBGL_ALWAYS_SOFTWARE=1
+# Match the reference replay's numerical thread settings for strict prefix checks.
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 LP_NUM_THREADS=2
+(cd "$stage"; sha256sum roboeval_first_pair.py roboeval_timing.py roboeval_guard.py) > "$out/driver.sha256"
+pids=()
+for family in CubeHandover StackTwoBlocks StackSingleBookShelf PackBox LiftTray LiftPot PickSingleBookFromTable RotateValve; do
+    for shard in 0 1; do
+        "$repo/.venv-sim/bin/python" "$stage/roboeval_first_pair.py" "$family" "$shard" "$out" &
+        pids+=("$!")
+    done
+done
+rc=0
+for pid in "${pids[@]}"; do wait "$pid" || rc=1; done
+exit "$rc"

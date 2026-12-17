@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StayDone · Camera review</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f5f4;color:#142c38;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1130px;margin:auto;padding:26px 32px}
+header,.row,.between{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.kicker{font-size:12px;font-weight:750;letter-spacing:1.6px;text-transform:uppercase;color:#006f68}
+h1{font-size:30px;letter-spacing:-.95px;line-height:1.1;margin:6px 0 9px}
+h2{font-size:18px;margin:0}
+p{margin:6px 0;color:#455e6c}
+select,button{font:inherit;color:inherit;background:white;border:1px solid #bfcdd2;border-radius:7px;padding:8px 12px;cursor:pointer}
+select:focus-visible,button:focus-visible{outline:3px solid #2c96ac}
+.controls{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.tiles{margin:17px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.tile,.panel{border:1px solid #dae3e4;background:white;border-radius:12px;padding:14px 18px}
+.tile label,small{font-size:13px;color:#54707c;display:block}
+.tile strong{font-size:24px;color:#132e3d;line-height:1.18}
+.tile .amber{color:#a3441a}
+.panel{padding:20px}
+.images{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:14px 0}
+figure{margin:0}
+figcaption{font-size:14px;font-weight:620;margin:6px 0}
+.crop{position:relative;aspect-ratio:16/9;overflow:hidden;background:#132a32;border-radius:7px}
+.crop img,.crop svg{width:100%;position:absolute;top:50%;left:0;transform:translateY(-50%)}
+.hide svg{visibility:hidden}
+input{accent-color:#087970}
+#chart{width:100%;height:auto;display:block}
+.tag{font-size:13px;display:inline-block;border-radius:20px;padding:4px 9px;background:#e7f1f0;color:#126660;font-weight:650}
+.warn{background:#fff1e5;color:#853e1c}
+#comment{padding:10px 13px;margin:10px 0 2px;background:#f4f7f8;border-left:3px solid #356683}
+a{color:#146672}footer{margin:14px 0 20px;font-size:13px;color:#566a73}
+@media(max-width:760px){main{padding:18px 12px}.tiles{grid-template-columns:1fr 1fr}.panel,.tile{padding:12px}.images{grid-template-columns:1fr}h1{font-size:25px}.tile strong{font-size:20px}}
+</style>
+<main>
+<header><div><div class="kicker">StayDone &nbsp; / &nbsp; Recorded YAM evaluation</div><h1>When would the camera approve?</h1></div>
+<div class="controls"><select aria-label="Task and policy" id="group"></select><select aria-label="Recorded attempt" id="trial"></select><button id="prev" aria-label="Previous episode">←</button><button id="next" aria-label="Next episode">→</button></div></header>
+<p>Two consecutive readings above or at the cutoff trigger approval. Each reading uses the top camera, sampled every 0.5 seconds.</p>
+<div id="counts" class="tiles"></div>
+<section class="panel">
+<div class="between"><div class="controls"><h2 id="heading"></h2><span id="tag" class="tag"></span></div><label><input type="checkbox" id="regions" checked> Show the 12 selected regions</label></div>
+<div class="images" id="shots"></div>
+<div class="between"><h2>Visual score over time</h2><small id="limit"></small></div>
+<svg id="chart" viewBox="0 0 960 180" role="img" aria-label="Camera score and fixed cutoff over recording time"></svg>
+<div id="comment"></div>
+</section>
+<footer>The labels describe how the entire attempt ended. A trigger can come before the goal is achieved. No robot action was interrupted. The last camera sample can precede the final video frame by up to 0.47 seconds. Each task uses five successful π₀.₅ examples and nine separate successes to set its cutoff. Those 14 clips are excluded from the counts. Source imagery comes from the public <a href="https://huggingface.co/datasets/RoboColosseum/RoboColosseum-25K/tree/92ce78c1e34068547a8a7759736671081373316b/fine-tune">RoboColosseum recordings</a>.</footer>
+</main>
+<script>
+const data=__CAMERA_DATA__;
+const el=id=>document.getElementById(id);
+const group=el('group'),trial=el('trial'),sec=t=>t.toFixed(1)+' s';
+data.forEach((g,i)=>group.add(new Option(g.name,i)));
+function loadGroup(initial=false){
+ const g=data[group.selectedIndex],ts=g.trials;
+ trial.length=0;
+ ts.forEach((t,i)=>trial.add(new Option('Trial '+t.id,i)));
+ if(initial && g.name==='Drawer · GR00T')trial.selectedIndex=ts.findIndex(t=>t.id==='020');
+ const hit=t=>t.hit!==null,good=ts.filter(t=>t.outcome==='success'),bad=ts.filter(t=>t.outcome!=='success');
+ const tiles=[['Recorded attempts',ts.length],['Successes triggering',good.length?good.filter(hit).length+' / '+good.length:'No successes'],['Incomplete attempts triggering',bad.filter(hit).length+' / '+bad.length],['Triggers later reversing',ts.filter(t=>hit(t)&&!t.sustained).length+' / '+ts.filter(hit).length]];
+ if(!ts.some(hit))tiles[3][1]='No triggers';
+ el('counts').innerHTML=tiles.map(([k,v],i)=>'<div class="tile"><label>'+k+'</label><strong class="'+(i===2?'amber':'')+'">'+v+'</strong></div>').join('');
+ show();
+}
+function show(){
+ const g=data[group.selectedIndex],t=g.trials[trial.selectedIndex],hit=t.hit!==null;
+ el('heading').textContent=g.name+'   /   '+t.id;
+ el('tag').textContent='Human outcome · '+t.outcome;
+ el('tag').className=t.outcome==='success'?'tag':'tag warn';
+ const text=['Initial view',hit?'First approval':'Highest score','Last sampled view'],ii=[0,t.mid,t.curve.length-1];
+ const rects=g.patches.map(p=>'<rect x="'+((p%16)*14)+'" y="'+(Math.floor(p/16)*14)+'" width="14" height="14" fill="#ffdc61" fill-opacity=".12" stroke="#ffdc61" stroke-width=".8"/>').join('');
+ el('shots').innerHTML=ii.map((j,k)=>'<figure><div class="crop"><img alt="'+text[k]+'" src="data:image/jpeg;base64,'+t.images[k]+'"><svg viewBox="0 0 224 224">'+rects+'</svg></div><figcaption>'+text[k]+' · '+sec(j/2)+'</figcaption></figure>').join('');
+ el('limit').textContent='Cutoff '+g.cut.toFixed(3)+'   /   Sampled '+t.curve.length+' times';
+ const low=Math.min(...t.curve,g.cut)-.06,high=Math.max(...t.curve,g.cut)+.06;
+ const x=i=>53+881*i/(t.curve.length-1),y=v=>146-127*(v-low)/(high-low);
+ let s='';
+ for(let i=0;i<=3;i++){let v=low+i*(high-low)/3;s+='<path stroke="#dbe5e7" d="M53 '+y(v)+'H934"/><text x="44" y="'+(y(v)+4)+'" text-anchor="end">'+v.toFixed(2)+'</text>'}
+ for(let i=0;i<=5;i++){let j=Math.round(i*(t.curve.length-1)/5);s+='<text x="'+x(j)+'" y="168" text-anchor="middle">'+sec(j/2)+'</text>'}
+ s+='<path stroke="#ae5929" stroke-dasharray="5 5" stroke-width="2" d="M53 '+y(g.cut)+'H934"/>';
+ s+='<polyline fill="none" stroke="#087c78" stroke-width="2.8" points="'+t.curve.map((v,i)=>x(i)+','+y(v)).join(' ')+'"/>';
+ if(hit)s+='<path stroke="#263e57" d="M'+x(t.mid)+' 12V146"/><circle cx="'+x(t.mid)+'" cy="'+y(t.curve[t.mid])+'" r="5.8" fill="#263e57" stroke="white" stroke-width="1.6"/>';
+ el('chart').innerHTML='<g font-size="13" fill="#526a79">'+s+'</g>';
+ el('comment').textContent=hit?'The verifier first approved at '+sec(t.hit)+'. '+(t.sustained?'Every subsequent sample stayed above or at the cutoff.':'The score later fell below the cutoff.')+(t.outcome!=='success'?' The trial ended incomplete.':''):'The verifier never approved this attempt. '+(t.outcome==='success'?'The human label records a success.':'The trial ended incomplete.');
+}
+group.onchange=()=>loadGroup();trial.onchange=show;
+el('regions').onchange=()=>el('shots').classList.toggle('hide',!el('regions').checked);
+for(const [id,d] of [['next',1],['prev',-1]])el(id).onclick=()=>{trial.selectedIndex=(trial.selectedIndex+trial.length+d)%trial.length;show()};
+loadGroup(true);
+</script>
+</html>

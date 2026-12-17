@@ -1,0 +1,35 @@
+#!/bin/bash
+#PBS -N sd850_settle
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:18:00
+#PBS -j oe
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+stage="$PWD/jobs/stop_or_continue"
+study="$stage/overnight_2026_12_14"
+repo="$PWD/inputs/roboeval-winner/RoboEvalSolution"
+out="$PWD/runs/sd850-settle-$PBS_JOBID"
+mkdir "$out"
+mkdir "$out"/{frames,verified}
+exec > "$out/driver.log" 2>&1
+export HF_HUB_OFFLINE=1 PYTHONUNBUFFERED=1
+export PYTHONPATH="$repo/src:$PWD/jobs/roboeval_winner:$stage"
+export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl MUJOCO_EGL_DEVICE_ID=0
+export __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+export LIBGL_ALWAYS_SOFTWARE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 LP_NUM_THREADS=2
+sha256sum "$study"/{settle.py,thresholds.json}
+pids=()
+for task in CubeHandover StackTwoBlocks PickSingleBookFromTable LiftTray; do
+    "$repo/.venv-sim/bin/python" "$study/settle.py" "$task" "$out" > "$out/$task.log" 2>&1 &
+    pids+=("$!")
+done
+rc=0
+for pid in "${pids[@]}"; do wait "$pid" || rc=1; done
+[[ $rc = 0 ]]
+[[ $(ls "$out"/verified/*.json|wc -l) == 64 ]]
+read -r _ revision < inputs/reward-manifests/dinov2-base.txt
+"$repo/.venv/bin/python" jobs/roboeval_winner/encode_roboeval_dino.py --frames "$out/frames" \
+ --output "$out/features" --checkpoint "inputs/reward-models/dinov2-base/$revision"
+"$repo/.venv/bin/python" "$study/settle.py" infer "$out"

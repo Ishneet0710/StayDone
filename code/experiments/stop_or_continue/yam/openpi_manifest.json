@@ -1,0 +1,162 @@
+{
+  "cups": {
+    "repo": "RoboColosseum/yam-cups-pi0.5",
+    "revision": "a94aadc2534e32b834bbb8c673a66d85180f30d4",
+    "files": {
+      "assets/Cups_joint_v21/norm_stats.json": {
+        "bytes": 3499,
+        "git_blob": "dd0ba0b8ff9f21aa9dc965f0a6f65d202336001e"
+      },
+      "params/_METADATA": {
+        "bytes": 23498,
+        "git_blob": "ca11c05cb67739bca1a18d5e736f0160257d7e3d"
+      },
+      "params/_sharding": {
+        "bytes": 15300,
+        "git_blob": "42309f2de5421347abc27fe10b9184c46824cf83"
+      },
+      "params/array_metadatas/process_0": {
+        "bytes": 9072,
+        "git_blob": "a45cbbcc7e35267104a0f2961ffad3606e3f302b"
+      },
+      "params/d/cdf6196438bb279251fd963980578cee": {
+        "bytes": 13504,
+        "git_blob": "d32b49b65925d8950ffe3461c371b41bc1b7e806"
+      },
+      "params/manifest.ocdbt": {
+        "bytes": 118,
+        "git_blob": "ace90106cc208d479d5608776a227d24819248c0"
+      },
+      "params/ocdbt.process_0/d/0ea26f7318638131f000d970038a8097": {
+        "bytes": 2240289703,
+        "sha256": "a9f24c67bc69e0a98ecc9b0011829e29de3d5056f1d6780a794ee4d923023cb5"
+      },
+      "params/ocdbt.process_0/d/4946ad49784d88274b52a5de1f624e50": {
+        "bytes": 2624860086,
+        "sha256": "cbd040a17aa80a6c5f13d516e9d03810416191386653914aa8ec4d8c4eea401d"
+      },
+      "params/ocdbt.process_0/d/4f2f7e8c60467dd8a5002c658d95696e": {
+        "bytes": 2240301468,
+        "sha256": "deab334dae858334f0246987fea6a900182184e41b6cff4441a6a3819563138e"
+      },
+      "params/ocdbt.process_0/d/4fc58d8c06af30a8f2f4f223ceec318a": {
+        "bytes": 5650,
+        "git_blob": "7d57e8e590179003183b17f527b0717531de40d4"
+      },
+      "params/ocdbt.process_0/d/53a615fbe51f2f030c2fcc5b2b94b423": {
+        "bytes": 855111830,
+        "sha256": "ea8ba7b9a1ffedec14d80b2aace3c6dc4b628f39c67789d488ecf0ff3fb204f1"
+      },
+      "params/ocdbt.process_0/d/7e3ed076cdb55fc8b5cc55797ce823e3": {
+        "bytes": 979,
+        "git_blob": "b8f574885e431522f58ccf1b4cba43845d1cec3d"
+      },
+      "params/ocdbt.process_0/d/ae520286a513c46e854e2e3aef6555d5": {
+        "bytes": 13488,
+        "git_blob": "2e4af32c47c4f3a7a4b4159acbbc033d2b4982ab"
+      },
+      "params/ocdbt.process_0/d/c3b5b5a765c6fb96fc225e1443a65524": {
+        "bytes": 2239276230,
+        "sha256": "05af9e7b9b4eefad77d9d3f76c77ed2bb2527c99ad9b5fea05dd34af85f83f1c"
+      },
+      "params/ocdbt.process_0/d/d376927a380d16131a81a71e69a207a3": {
+        "bytes": 2240584399,
+        "sha256": "6734f922d1f7452e9c35b209d41a98e720abb33a8d980ad31affa98b5dc73b50"
+      },
+      "params/ocdbt.process_0/d/d9b46f8018151bcd0a26e8b5ccaf2338": {
+        "bytes": 217,
+        "git_blob": "15aaae2455bbb76aad4af551b7ecedd4c25aaf6b"
+      },
+      "params/ocdbt.process_0/manifest.ocdbt": {
+        "bytes": 304,
+        "git_blob": "e06155e9d35c07d2e61cdae844321d9a3f2c81a6"
+      },
+      "train_config.py": {
+        "bytes": 1716,
+        "git_blob": "6424c43b601ca1236b29254b933e2177766b1cca"
+      }
+    }
+  },
+  "drawer": {
+    "repo": "RoboColosseum/yam-drawer-pi0.5",
+    "revision": "707319e0b716dae82f5512abaf796e9cbabce98e",
+    "files": {
+      "assets/Drawer_joint_v21/norm_stats.json": {
+        "bytes": 3481,
+        "git_blob": "7243c3dc7e5eb960ce944de5c725c5b277bb2464"
+      },
+      "params/_METADATA": {
+        "bytes": 23498,
+        "git_blob": "ca11c05cb67739bca1a18d5e736f0160257d7e3d"
+      },
+      "params/_sharding": {
+        "bytes": 15300,
+        "git_blob": "42309f2de5421347abc27fe10b9184c46824cf83"
+      },
+      "params/array_metadatas/process_0": {
+        "bytes": 9072,
+        "git_blob": "a45cbbcc7e35267104a0f2961ffad3606e3f302b"
+      },
+      "params/d/57247046ffae834b633164e7cd5a210a": {
+        "bytes": 14600,
+        "git_blob": "88c31518450bfa9784f80dbcd529234d93a70a0f"
+      },
+      "params/manifest.ocdbt": {
+        "bytes": 118,
+        "git_blob": "a1b6840c5bebc797cdd60d871333ca73efece80f"
+      },
+      "params/ocdbt.process_0/d/045927a6c9bd29879cab28002681354c": {
+        "bytes": 3897320,
+        "sha256": "7561ddabaee7286cdee93aeff372366683a20a953570d513de011fd2f2f5872a"
+      },
+      "params/ocdbt.process_0/d/0c8aec99b3ab286f382a50ee7969dd5c": {
+        "bytes": 2169580835,
+        "sha256": "7f096ad179c4e153bbe1b0f3c6ac1a4ebf593da2454964284d78ab64b3dda9ad"
+      },
+      "params/ocdbt.process_0/d/2f0ac944cb4660d4311688dd81cfa110": {
+        "bytes": 2184947705,
+        "sha256": "c259210622b0f5ce58e00f649098c92c3afafe23e75935ca29ec30300b6ad90c"
+      },
+      "params/ocdbt.process_0/d/34375e187372624537ca7b51bc6f3e5d": {
+        "bytes": 14584,
+        "git_blob": "c7900ac0fe5da09253e1c3588b759a2c863b28f7"
+      },
+      "params/ocdbt.process_0/d/4758f11bc6af6e9954f78c57d43214b7": {
+        "bytes": 2240293687,
+        "sha256": "a2aff876fa28e5cd0a23f2ffcd6e48afd0a63c50044acbf51a407630b4787d61"
+      },
+      "params/ocdbt.process_0/d/6f3bc258755cf1e1b4d498873a9628d1": {
+        "bytes": 1093,
+        "git_blob": "6f83362339604c12d2d1ca068993e2f1fb06a1d5"
+      },
+      "params/ocdbt.process_0/d/77cb32bcaf9ff3d2f35c1b9b776db751": {
+        "bytes": 2800439617,
+        "sha256": "9a7744c783bcc50de598ad88bdf246242e95dd717ae6a452cf75c8e8b411e5ee"
+      },
+      "params/ocdbt.process_0/d/94994f93fa14cf0c367354017ecddcc0": {
+        "bytes": 2485510692,
+        "sha256": "eec2213db13a8165c2204a0efea92e27908e9c59661ceba04a3f1e7a22115193"
+      },
+      "params/ocdbt.process_0/d/97ac0578288ac4111061faa90244f218": {
+        "bytes": 217,
+        "git_blob": "15aaae2455bbb76aad4af551b7ecedd4c25aaf6b"
+      },
+      "params/ocdbt.process_0/d/a03f5013f5abda4afd0aeb6663ed855e": {
+        "bytes": 555763299,
+        "sha256": "056c96df3f45ebe01bcec32798221768a77fd20139ab590b43568aa80eea734e"
+      },
+      "params/ocdbt.process_0/d/eaa201f02379afc6eb5a0a9f9468372a": {
+        "bytes": 5651,
+        "git_blob": "9d420a5a6f34b0c3b2429e81c016b4d898045eab"
+      },
+      "params/ocdbt.process_0/manifest.ocdbt": {
+        "bytes": 400,
+        "git_blob": "c06e9882e4e4339b628be6014b3c261eeb220731"
+      },
+      "train_config.py": {
+        "bytes": 1720,
+        "git_blob": "f7adfba3938521b684d56cf143796a38949a67a6"
+      }
+    }
+  }
+}

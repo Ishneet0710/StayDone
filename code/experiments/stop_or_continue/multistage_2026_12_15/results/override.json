@@ -1,0 +1,2162 @@
+{
+  "cuts": {
+    "PackBox": {
+      "known": {
+        "advantage": -0.07196476893815436,
+        "fail": 0.3269717361212965,
+        "motor": 0.1132789977120377,
+        "sign": 0.0
+      },
+      "omitted": {
+        "advantage": 0.11732516531717108,
+        "fail": 0.3413941473562915,
+        "motor": 0.20011625132475525,
+        "sign": 0.0
+      }
+    },
+    "PickSingleBookFromTable": {
+      "known": {
+        "advantage": -0.07196476893815436,
+        "fail": 0.3269717361212965,
+        "motor": 0.1132789977120377,
+        "sign": 0.0
+      },
+      "omitted": {
+        "advantage": -0.04120830027100147,
+        "fail": 0.32520901140506275,
+        "motor": -0.07051775360482747,
+        "sign": 0.0
+      }
+    },
+    "StackSingleBookShelf": {
+      "known": {
+        "advantage": -0.07196476893815436,
+        "fail": 0.3269717361212965,
+        "motor": 0.1132789977120377,
+        "sign": 0.0
+      },
+      "omitted": {
+        "advantage": 0.05609346084787434,
+        "fail": 0.3504320789752413,
+        "motor": 0.15796295258620557,
+        "sign": 0.0
+      }
+    },
+    "StackTwoBlocks": {
+      "known": {
+        "advantage": -0.07196476893815436,
+        "fail": 0.3269717361212965,
+        "motor": 0.1132789977120377,
+        "sign": 0.0
+      },
+      "omitted": {
+        "advantage": -0.15849934973264923,
+        "fail": 0.20463614724755358,
+        "motor": 0.011587448610587053,
+        "sign": 0.0
+      }
+    }
+  },
+  "decisions": [
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600000_r0",
+      "task": "PackBox"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": true,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600001_r0",
+      "task": "PackBox"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": true,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600002_r0",
+      "task": "PackBox"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": true,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600003_r0",
+      "task": "PackBox"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600004_r0",
+      "task": "PackBox"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600005_r0",
+      "task": "PackBox"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600006_r0",
+      "task": "PackBox"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600007_r0",
+      "task": "PackBox"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600008_r0",
+      "task": "PackBox"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600009_r0",
+      "task": "PackBox"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600010_r0",
+      "task": "PackBox"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600011_r0",
+      "task": "PackBox"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600012_r0",
+      "task": "PackBox"
+    },
+    {
+      "end": [
+        false,
+        true
+      ],
+      "options": {
+        "known_advantage": true,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600013_r0",
+      "task": "PackBox"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600014_r0",
+      "task": "PackBox"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600015_r0",
+      "task": "PackBox"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        151,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600000_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        254,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600001_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        133,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600002_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": true,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        132,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600003_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": true,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        135,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600004_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        149,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600005_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        139,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600006_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": true,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        131,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600007_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": true,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        139,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600008_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        140,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600009_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        148,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600010_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": true,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": true,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        141,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600011_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": true,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        133,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600012_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        139,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600013_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        205,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600014_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": true,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": true,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        133,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600015_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "end": [
+        false,
+        false
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_sign": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        112,
+        120
+      ],
+      "tag": "PickSingleBookFromTable_8600000_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_sign": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        300
+      ],
+      "tag": "PickSingleBookFromTable_8600001_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "end": [
+        true,
+        false
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        165
+      ],
+      "tag": "PickSingleBookFromTable_8600002_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_sign": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        300
+      ],
+      "tag": "PickSingleBookFromTable_8600003_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_sign": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        300
+      ],
+      "tag": "PickSingleBookFromTable_8600004_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "end": [
+        true,
+        false
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        161
+      ],
+      "tag": "PickSingleBookFromTable_8600005_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "end": [
+        true,
+        false
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        151
+      ],
+      "tag": "PickSingleBookFromTable_8600006_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "end": [
+        true,
+        false
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_sign": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        186
+      ],
+      "tag": "PickSingleBookFromTable_8600007_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_sign": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        300
+      ],
+      "tag": "PickSingleBookFromTable_8600008_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "end": [
+        true,
+        false
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        161
+      ],
+      "tag": "PickSingleBookFromTable_8600009_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "end": [
+        true,
+        false
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        164
+      ],
+      "tag": "PickSingleBookFromTable_8600010_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "end": [
+        true,
+        false
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_sign": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        181
+      ],
+      "tag": "PickSingleBookFromTable_8600011_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "end": [
+        true,
+        false
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        166
+      ],
+      "tag": "PickSingleBookFromTable_8600012_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "end": [
+        true,
+        false
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_sign": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        264
+      ],
+      "tag": "PickSingleBookFromTable_8600013_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "end": [
+        true,
+        false
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_sign": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        162
+      ],
+      "tag": "PickSingleBookFromTable_8600014_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "end": [
+        false,
+        false
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        119,
+        120
+      ],
+      "tag": "PickSingleBookFromTable_8600015_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        66,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600000_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "end": [
+        false,
+        false
+      ],
+      "options": {
+        "known_advantage": true,
+        "known_fail": true,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        79,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600001_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "end": [
+        true,
+        false
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        48,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600002_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "end": [
+        false,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": true,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        72,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600003_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "end": [
+        true,
+        false
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        50,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600004_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "end": [
+        true,
+        false
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": true,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        62,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600005_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "end": [
+        true,
+        false
+      ],
+      "options": {
+        "known_advantage": true,
+        "known_fail": true,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        77,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600006_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "end": [
+        false,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        61,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600007_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "end": [
+        true,
+        false
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": true,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        78,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600008_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        67,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600009_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        53,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600010_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "end": [
+        true,
+        false
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        74,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600011_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "end": [
+        false,
+        true
+      ],
+      "options": {
+        "known_advantage": true,
+        "known_fail": true,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        69,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600012_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "end": [
+        true,
+        false
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": true,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        63,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600013_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "end": [
+        true,
+        true
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        82,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600014_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "end": [
+        false,
+        false
+      ],
+      "options": {
+        "known_advantage": false,
+        "known_fail": true,
+        "known_motor": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_sign": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        99,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600015_r0",
+      "task": "StackTwoBlocks"
+    }
+  ],
+  "groups": {
+    "PackBox": {
+      "ceiling": 16,
+      "n": 16,
+      "table": {
+        "known_advantage": {
+          "losses": 0,
+          "mean_steps": 220.0,
+          "success": 16,
+          "waits": 4,
+          "wins": 1
+        },
+        "known_fail": {
+          "losses": 0,
+          "mean_steps": 160.0,
+          "success": 15,
+          "waits": 0,
+          "wins": 0
+        },
+        "known_motor": {
+          "losses": 0,
+          "mean_steps": 160.0,
+          "success": 15,
+          "waits": 0,
+          "wins": 0
+        },
+        "known_sign": {
+          "losses": 0,
+          "mean_steps": 160.0,
+          "success": 15,
+          "waits": 0,
+          "wins": 0
+        },
+        "omitted_advantage": {
+          "losses": 0,
+          "mean_steps": 160.0,
+          "success": 15,
+          "waits": 0,
+          "wins": 0
+        },
+        "omitted_fail": {
+          "losses": 0,
+          "mean_steps": 160.0,
+          "success": 15,
+          "waits": 0,
+          "wins": 0
+        },
+        "omitted_motor": {
+          "losses": 0,
+          "mean_steps": 160.0,
+          "success": 15,
+          "waits": 0,
+          "wins": 0
+        },
+        "omitted_sign": {
+          "losses": 0,
+          "mean_steps": 160.0,
+          "success": 15,
+          "waits": 0,
+          "wins": 0
+        },
+        "stop": {
+          "losses": 0,
+          "mean_steps": 160.0,
+          "success": 15,
+          "waits": 0,
+          "wins": 0
+        },
+        "task_rule": {
+          "losses": 0,
+          "mean_steps": 160.0,
+          "success": 15,
+          "waits": 0,
+          "wins": 0
+        },
+        "wait": {
+          "losses": 0,
+          "mean_steps": 400.0,
+          "success": 16,
+          "waits": 16,
+          "wins": 1
+        }
+      }
+    },
+    "PickSingleBookFromTable": {
+      "ceiling": 14,
+      "n": 16,
+      "table": {
+        "known_advantage": {
+          "losses": 0,
+          "mean_steps": 119.4375,
+          "success": 14,
+          "waits": 0,
+          "wins": 0
+        },
+        "known_fail": {
+          "losses": 0,
+          "mean_steps": 119.4375,
+          "success": 14,
+          "waits": 0,
+          "wins": 0
+        },
+        "known_motor": {
+          "losses": 0,
+          "mean_steps": 119.4375,
+          "success": 14,
+          "waits": 0,
+          "wins": 0
+        },
+        "known_sign": {
+          "losses": 0,
+          "mean_steps": 119.4375,
+          "success": 14,
+          "waits": 0,
+          "wins": 0
+        },
+        "omitted_advantage": {
+          "losses": 10,
+          "mean_steps": 200.0,
+          "success": 4,
+          "waits": 15,
+          "wins": 0
+        },
+        "omitted_fail": {
+          "losses": 0,
+          "mean_steps": 119.4375,
+          "success": 14,
+          "waits": 0,
+          "wins": 0
+        },
+        "omitted_motor": {
+          "losses": 10,
+          "mean_steps": 200.0,
+          "success": 4,
+          "waits": 15,
+          "wins": 0
+        },
+        "omitted_sign": {
+          "losses": 4,
+          "mean_steps": 184.5,
+          "success": 10,
+          "waits": 9,
+          "wins": 0
+        },
+        "stop": {
+          "losses": 0,
+          "mean_steps": 119.4375,
+          "success": 14,
+          "waits": 0,
+          "wins": 0
+        },
+        "task_rule": {
+          "losses": 0,
+          "mean_steps": 119.4375,
+          "success": 14,
+          "waits": 0,
+          "wins": 0
+        },
+        "wait": {
+          "losses": 10,
+          "mean_steps": 200.0625,
+          "success": 4,
+          "waits": 16,
+          "wins": 0
+        }
+      }
+    },
+    "StackSingleBookShelf": {
+      "ceiling": 16,
+      "n": 16,
+      "table": {
+        "known_advantage": {
+          "losses": 0,
+          "mean_steps": 173.0,
+          "success": 16,
+          "waits": 2,
+          "wins": 0
+        },
+        "known_fail": {
+          "losses": 0,
+          "mean_steps": 150.125,
+          "success": 16,
+          "waits": 0,
+          "wins": 0
+        },
+        "known_motor": {
+          "losses": 0,
+          "mean_steps": 150.125,
+          "success": 16,
+          "waits": 0,
+          "wins": 0
+        },
+        "known_sign": {
+          "losses": 0,
+          "mean_steps": 150.125,
+          "success": 16,
+          "waits": 0,
+          "wins": 0
+        },
+        "omitted_advantage": {
+          "losses": 0,
+          "mean_steps": 150.125,
+          "success": 16,
+          "waits": 0,
+          "wins": 0
+        },
+        "omitted_fail": {
+          "losses": 0,
+          "mean_steps": 231.125,
+          "success": 16,
+          "waits": 7,
+          "wins": 0
+        },
+        "omitted_motor": {
+          "losses": 0,
+          "mean_steps": 150.125,
+          "success": 16,
+          "waits": 0,
+          "wins": 0
+        },
+        "omitted_sign": {
+          "losses": 0,
+          "mean_steps": 150.125,
+          "success": 16,
+          "waits": 0,
+          "wins": 0
+        },
+        "stop": {
+          "losses": 0,
+          "mean_steps": 150.125,
+          "success": 16,
+          "waits": 0,
+          "wins": 0
+        },
+        "task_rule": {
+          "losses": 0,
+          "mean_steps": 150.125,
+          "success": 16,
+          "waits": 0,
+          "wins": 0
+        },
+        "wait": {
+          "losses": 0,
+          "mean_steps": 320.0,
+          "success": 16,
+          "waits": 16,
+          "wins": 0
+        }
+      }
+    },
+    "StackTwoBlocks": {
+      "ceiling": 14,
+      "n": 16,
+      "table": {
+        "known_advantage": {
+          "losses": 1,
+          "mean_steps": 84.6875,
+          "success": 11,
+          "waits": 3,
+          "wins": 1
+        },
+        "known_fail": {
+          "losses": 4,
+          "mean_steps": 111.3125,
+          "success": 9,
+          "waits": 8,
+          "wins": 2
+        },
+        "known_motor": {
+          "losses": 0,
+          "mean_steps": 68.75,
+          "success": 11,
+          "waits": 0,
+          "wins": 0
+        },
+        "known_sign": {
+          "losses": 0,
+          "mean_steps": 68.75,
+          "success": 11,
+          "waits": 0,
+          "wins": 0
+        },
+        "omitted_advantage": {
+          "losses": 7,
+          "mean_steps": 160.0,
+          "success": 7,
+          "waits": 16,
+          "wins": 3
+        },
+        "omitted_fail": {
+          "losses": 0,
+          "mean_steps": 68.75,
+          "success": 11,
+          "waits": 0,
+          "wins": 0
+        },
+        "omitted_motor": {
+          "losses": 0,
+          "mean_steps": 68.75,
+          "success": 11,
+          "waits": 0,
+          "wins": 0
+        },
+        "omitted_sign": {
+          "losses": 3,
+          "mean_steps": 104.5625,
+          "success": 9,
+          "waits": 7,
+          "wins": 1
+        },
+        "stop": {
+          "losses": 0,
+          "mean_steps": 68.75,
+          "success": 11,
+          "waits": 0,
+          "wins": 0
+        },
+        "task_rule": {
+          "losses": 0,
+          "mean_steps": 68.75,
+          "success": 11,
+          "waits": 0,
+          "wins": 0
+        },
+        "wait": {
+          "losses": 7,
+          "mean_steps": 160.0,
+          "success": 7,
+          "waits": 16,
+          "wins": 3
+        }
+      }
+    },
+    "all": {
+      "ceiling": 60,
+      "n": 64,
+      "table": {
+        "known_advantage": {
+          "losses": 1,
+          "mean_steps": 149.28125,
+          "success": 57,
+          "waits": 9,
+          "wins": 2
+        },
+        "known_fail": {
+          "losses": 4,
+          "mean_steps": 135.21875,
+          "success": 54,
+          "waits": 8,
+          "wins": 2
+        },
+        "known_motor": {
+          "losses": 0,
+          "mean_steps": 124.578125,
+          "success": 56,
+          "waits": 0,
+          "wins": 0
+        },
+        "known_sign": {
+          "losses": 0,
+          "mean_steps": 124.578125,
+          "success": 56,
+          "waits": 0,
+          "wins": 0
+        },
+        "omitted_advantage": {
+          "losses": 17,
+          "mean_steps": 167.53125,
+          "success": 42,
+          "waits": 31,
+          "wins": 3
+        },
+        "omitted_fail": {
+          "losses": 0,
+          "mean_steps": 144.828125,
+          "success": 56,
+          "waits": 7,
+          "wins": 0
+        },
+        "omitted_motor": {
+          "losses": 10,
+          "mean_steps": 144.71875,
+          "success": 46,
+          "waits": 15,
+          "wins": 0
+        },
+        "omitted_sign": {
+          "losses": 7,
+          "mean_steps": 149.796875,
+          "success": 50,
+          "waits": 16,
+          "wins": 1
+        },
+        "stop": {
+          "losses": 0,
+          "mean_steps": 124.578125,
+          "success": 56,
+          "waits": 0,
+          "wins": 0
+        },
+        "task_rule": {
+          "losses": 0,
+          "mean_steps": 124.578125,
+          "success": 56,
+          "waits": 0,
+          "wins": 0
+        },
+        "wait": {
+          "losses": 17,
+          "mean_steps": 270.015625,
+          "success": 43,
+          "waits": 64,
+          "wins": 4
+        }
+      }
+    },
+    "primary": {
+      "ceiling": 32,
+      "n": 32,
+      "table": {
+        "known_advantage": {
+          "losses": 0,
+          "mean_steps": 196.5,
+          "success": 32,
+          "waits": 6,
+          "wins": 1
+        },
+        "known_fail": {
+          "losses": 0,
+          "mean_steps": 155.0625,
+          "success": 31,
+          "waits": 0,
+          "wins": 0
+        },
+        "known_motor": {
+          "losses": 0,
+          "mean_steps": 155.0625,
+          "success": 31,
+          "waits": 0,
+          "wins": 0
+        },
+        "known_sign": {
+          "losses": 0,
+          "mean_steps": 155.0625,
+          "success": 31,
+          "waits": 0,
+          "wins": 0
+        },
+        "omitted_advantage": {
+          "losses": 0,
+          "mean_steps": 155.0625,
+          "success": 31,
+          "waits": 0,
+          "wins": 0
+        },
+        "omitted_fail": {
+          "losses": 0,
+          "mean_steps": 195.5625,
+          "success": 31,
+          "waits": 7,
+          "wins": 0
+        },
+        "omitted_motor": {
+          "losses": 0,
+          "mean_steps": 155.0625,
+          "success": 31,
+          "waits": 0,
+          "wins": 0
+        },
+        "omitted_sign": {
+          "losses": 0,
+          "mean_steps": 155.0625,
+          "success": 31,
+          "waits": 0,
+          "wins": 0
+        },
+        "stop": {
+          "losses": 0,
+          "mean_steps": 155.0625,
+          "success": 31,
+          "waits": 0,
+          "wins": 0
+        },
+        "task_rule": {
+          "losses": 0,
+          "mean_steps": 155.0625,
+          "success": 31,
+          "waits": 0,
+          "wins": 0
+        },
+        "wait": {
+          "losses": 0,
+          "mean_steps": 360.0,
+          "success": 32,
+          "waits": 32,
+          "wins": 1
+        }
+      }
+    }
+  }
+}

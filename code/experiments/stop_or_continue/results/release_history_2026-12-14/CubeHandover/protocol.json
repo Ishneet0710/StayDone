@@ -1,0 +1,14 @@
+{
+  "study": "Does the timing of the two gripper commands identify which release to trust?",
+  "fresh": {"CubeHandover": 400, "StackTwoBlocks": 400},
+  "start": 8400000, "count": 16, "repeats": 1, "rate_hz": 20, "hold": 100,
+  "archive": {"StackSingleBookShelf": [90748, 800, 470], "PackBox": [90043, 400, 400], "LiftTray": [90041, 200, 170]},
+  "archive_split": "Earlier train recordings only, 8000000 through 8000015, repeat zero. Separate transfer stress tests, never pooled with fresh starts. LiftTray is a non-release control.",
+  "close_steps": 3, "gap_steps": 20, "settle": 5, "floor": 50, "timer": 90,
+  "rule": "After at least 3 consecutive close commands for one hand, accept its opening if the other hand is now commanded open or the releasing hand has been commanded closed for at least 20 steps longer than the other hand immediately before release. Stop five steps after the first accepted command.",
+  "primary": "On fresh starts compare the shared history rule with the previously proposed per-task rule (first release plus five on handover, step 90 on stacking). Equal task weights, success at the end of the 100-step hold, one attempt.",
+  "alternatives": "Shared step 90, first release, first release at or after step 50, release leaving both open, history without five-step delay, deadline. All release baselines except the immediate one execute five more steps. For the archive compare to the historical task timers as well.",
+  "robometer": "On fresh starts also replay the previous early two-reading Robometer rule with two complete action intervals (0.75390625). No scoring floor. Cap at the normal deadline.",
+  "fallback": "Missed triggers use the normal deadline. Keep forced failures in the denominator. Require exact scene and prefix matches. No controller receives simulator labels. No fitting on these records.",
+  "statistics": "10000 paired bootstrap replicates within each fresh task, seed 8400000, exact two-sided sign test on discordant pairs for the primary comparison. All other contrasts descriptive. Include trigger coverage, all-hold success and realized steps."
+}

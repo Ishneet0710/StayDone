@@ -1,0 +1,5221 @@
+{
+  "all_trials": {
+    "at_event": {
+      "dino_goal_0": {
+        "gained": 1,
+        "late": 3,
+        "lost": 0,
+        "mean_steps": 131.03125,
+        "success": 57
+      },
+      "dino_local_0": {
+        "gained": 1,
+        "late": 11,
+        "lost": 2,
+        "mean_steps": 152.09375,
+        "success": 55
+      },
+      "dino_local_goal_0": {
+        "gained": 1,
+        "late": 6,
+        "lost": 0,
+        "mean_steps": 143.5625,
+        "success": 57
+      },
+      "dino_whole_0": {
+        "gained": 1,
+        "late": 10,
+        "lost": 1,
+        "mean_steps": 155.65625,
+        "success": 56
+      },
+      "known_advantage": {
+        "gained": 2,
+        "late": 9,
+        "lost": 1,
+        "mean_steps": 149.28125,
+        "success": 57
+      },
+      "known_balanced_latest_0": {
+        "gained": 2,
+        "late": 9,
+        "lost": 5,
+        "mean_steps": 137.46875,
+        "success": 53
+      },
+      "known_balanced_rbm_0": {
+        "gained": 1,
+        "late": 1,
+        "lost": 0,
+        "mean_steps": 128.328125,
+        "success": 57
+      },
+      "known_fail": {
+        "gained": 2,
+        "late": 8,
+        "lost": 4,
+        "mean_steps": 135.21875,
+        "success": 54
+      },
+      "known_motor": {
+        "gained": 0,
+        "late": 0,
+        "lost": 0,
+        "mean_steps": 124.578125,
+        "success": 56
+      },
+      "known_retain95_latest_0": {
+        "gained": 2,
+        "late": 12,
+        "lost": 7,
+        "mean_steps": 141.296875,
+        "success": 51
+      },
+      "known_retain95_rbm_0": {
+        "gained": 1,
+        "late": 3,
+        "lost": 0,
+        "mean_steps": 132.921875,
+        "success": 57
+      },
+      "known_sign": {
+        "gained": 0,
+        "late": 0,
+        "lost": 0,
+        "mean_steps": 124.578125,
+        "success": 56
+      },
+      "omitted_advantage": {
+        "gained": 3,
+        "late": 31,
+        "lost": 17,
+        "mean_steps": 167.53125,
+        "success": 42
+      },
+      "omitted_balanced_latest_0": {
+        "gained": 4,
+        "late": 40,
+        "lost": 7,
+        "mean_steps": 227.78125,
+        "success": 53
+      },
+      "omitted_balanced_rbm_0": {
+        "gained": 1,
+        "late": 2,
+        "lost": 0,
+        "mean_steps": 132.078125,
+        "success": 57
+      },
+      "omitted_fail": {
+        "gained": 0,
+        "late": 7,
+        "lost": 0,
+        "mean_steps": 144.828125,
+        "success": 56
+      },
+      "omitted_motor": {
+        "gained": 0,
+        "late": 15,
+        "lost": 10,
+        "mean_steps": 144.71875,
+        "success": 46
+      },
+      "omitted_retain95_latest_0": {
+        "gained": 1,
+        "late": 14,
+        "lost": 0,
+        "mean_steps": 167.46875,
+        "success": 57
+      },
+      "omitted_retain95_rbm_0": {
+        "gained": 1,
+        "late": 3,
+        "lost": 0,
+        "mean_steps": 132.921875,
+        "success": 57
+      },
+      "omitted_sign": {
+        "gained": 1,
+        "late": 16,
+        "lost": 7,
+        "mean_steps": 149.796875,
+        "success": 50
+      },
+      "rgb_goal_0": {
+        "gained": 2,
+        "late": 9,
+        "lost": 2,
+        "mean_steps": 141.765625,
+        "success": 56
+      },
+      "rgb_local_0": {
+        "gained": 2,
+        "late": 9,
+        "lost": 0,
+        "mean_steps": 150.109375,
+        "success": 58
+      },
+      "rgb_local_goal_0": {
+        "gained": 1,
+        "late": 9,
+        "lost": 3,
+        "mean_steps": 141.359375,
+        "success": 54
+      },
+      "rgb_whole_0": {
+        "gained": 1,
+        "late": 9,
+        "lost": 0,
+        "mean_steps": 151.484375,
+        "success": 57
+      },
+      "stop": {
+        "gained": 0,
+        "late": 0,
+        "lost": 0,
+        "mean_steps": 124.578125,
+        "success": 56
+      },
+      "task_rule": {
+        "gained": 0,
+        "late": 0,
+        "lost": 0,
+        "mean_steps": 124.578125,
+        "success": 56
+      },
+      "wait": {
+        "gained": 4,
+        "late": 64,
+        "lost": 17,
+        "mean_steps": 270.015625,
+        "success": 43
+      }
+    },
+    "delayed_overlap_only": {
+      "dino_local_10": {
+        "both_bad": 0,
+        "both_good": 9,
+        "harmed": 3,
+        "helped": 1
+      },
+      "joint_all_10": {
+        "both_bad": 2,
+        "both_good": 10,
+        "harmed": 4,
+        "helped": 4
+      },
+      "known_balanced_combined_10": {
+        "both_bad": 3,
+        "both_good": 9,
+        "harmed": 8,
+        "helped": 3
+      },
+      "known_balanced_motion_fit_5": {
+        "both_bad": 3,
+        "both_good": 2,
+        "harmed": 4,
+        "helped": 3
+      },
+      "known_retain95_combined_10": {
+        "both_bad": 3,
+        "both_good": 2,
+        "harmed": 4,
+        "helped": 3
+      },
+      "known_retain95_motion_fit_5": {
+        "both_bad": 3,
+        "both_good": 2,
+        "harmed": 4,
+        "helped": 3
+      },
+      "motion_all": {
+        "both_bad": 2,
+        "both_good": 1,
+        "harmed": 2,
+        "helped": 3
+      },
+      "omitted_balanced_combined_10": {
+        "both_bad": 1,
+        "both_good": 21,
+        "harmed": 0,
+        "helped": 1
+      },
+      "omitted_balanced_motion_fit_5": {
+        "both_bad": 3,
+        "both_good": 9,
+        "harmed": 5,
+        "helped": 3
+      },
+      "omitted_retain95_combined_10": {
+        "both_bad": 0,
+        "both_good": 10,
+        "harmed": 0,
+        "helped": 0
+      },
+      "omitted_retain95_motion_fit_5": {
+        "both_bad": 2,
+        "both_good": 2,
+        "harmed": 0,
+        "helped": 1
+      }
+    },
+    "historical_guard_or_timer": {
+      "gained": 1,
+      "lost": 0,
+      "mean_steps": 184.4375,
+      "success": 57
+    },
+    "n": 64,
+    "oracle": 60,
+    "outcomes": {
+      "both_bad": 4,
+      "both_good": 39,
+      "harmed": 17,
+      "helped": 4
+    }
+  },
+  "by_task": {
+    "PackBox": {
+      "at_event": {
+        "dino_goal_0": {
+          "gained": 1,
+          "late": 1,
+          "lost": 0,
+          "mean_steps": 175.0,
+          "success": 16
+        },
+        "dino_local_0": {
+          "gained": 1,
+          "late": 2,
+          "lost": 0,
+          "mean_steps": 190.0,
+          "success": 16
+        },
+        "dino_local_goal_0": {
+          "gained": 1,
+          "late": 4,
+          "lost": 0,
+          "mean_steps": 220.0,
+          "success": 16
+        },
+        "dino_whole_0": {
+          "gained": 1,
+          "late": 5,
+          "lost": 0,
+          "mean_steps": 235.0,
+          "success": 16
+        },
+        "known_advantage": {
+          "gained": 1,
+          "late": 4,
+          "lost": 0,
+          "mean_steps": 220.0,
+          "success": 16
+        },
+        "known_balanced_latest_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 160.0,
+          "success": 15
+        },
+        "known_balanced_rbm_0": {
+          "gained": 1,
+          "late": 1,
+          "lost": 0,
+          "mean_steps": 175.0,
+          "success": 16
+        },
+        "known_fail": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 160.0,
+          "success": 15
+        },
+        "known_motor": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 160.0,
+          "success": 15
+        },
+        "known_retain95_latest_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 160.0,
+          "success": 15
+        },
+        "known_retain95_rbm_0": {
+          "gained": 1,
+          "late": 1,
+          "lost": 0,
+          "mean_steps": 175.0,
+          "success": 16
+        },
+        "known_sign": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 160.0,
+          "success": 15
+        },
+        "omitted_advantage": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 160.0,
+          "success": 15
+        },
+        "omitted_balanced_latest_0": {
+          "gained": 1,
+          "late": 13,
+          "lost": 0,
+          "mean_steps": 355.0,
+          "success": 16
+        },
+        "omitted_balanced_rbm_0": {
+          "gained": 1,
+          "late": 2,
+          "lost": 0,
+          "mean_steps": 190.0,
+          "success": 16
+        },
+        "omitted_fail": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 160.0,
+          "success": 15
+        },
+        "omitted_motor": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 160.0,
+          "success": 15
+        },
+        "omitted_retain95_latest_0": {
+          "gained": 1,
+          "late": 3,
+          "lost": 0,
+          "mean_steps": 205.0,
+          "success": 16
+        },
+        "omitted_retain95_rbm_0": {
+          "gained": 1,
+          "late": 1,
+          "lost": 0,
+          "mean_steps": 175.0,
+          "success": 16
+        },
+        "omitted_sign": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 160.0,
+          "success": 15
+        },
+        "rgb_goal_0": {
+          "gained": 1,
+          "late": 1,
+          "lost": 0,
+          "mean_steps": 175.0,
+          "success": 16
+        },
+        "rgb_local_0": {
+          "gained": 1,
+          "late": 3,
+          "lost": 0,
+          "mean_steps": 205.0,
+          "success": 16
+        },
+        "rgb_local_goal_0": {
+          "gained": 0,
+          "late": 1,
+          "lost": 0,
+          "mean_steps": 175.0,
+          "success": 15
+        },
+        "rgb_whole_0": {
+          "gained": 1,
+          "late": 3,
+          "lost": 0,
+          "mean_steps": 205.0,
+          "success": 16
+        },
+        "stop": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 160.0,
+          "success": 15
+        },
+        "task_rule": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 160.0,
+          "success": 15
+        },
+        "wait": {
+          "gained": 1,
+          "late": 16,
+          "lost": 0,
+          "mean_steps": 400.0,
+          "success": 16
+        }
+      },
+      "delayed_overlap_only": {
+        "dino_local_10": {
+          "both_bad": 0,
+          "both_good": 1,
+          "harmed": 0,
+          "helped": 1
+        },
+        "joint_all_10": {
+          "both_bad": 0,
+          "both_good": 1,
+          "harmed": 0,
+          "helped": 1
+        },
+        "known_balanced_combined_10": {
+          "both_bad": 0,
+          "both_good": 2,
+          "harmed": 0,
+          "helped": 0
+        },
+        "known_balanced_motion_fit_5": {
+          "both_bad": 0,
+          "both_good": 0,
+          "harmed": 0,
+          "helped": 0
+        },
+        "known_retain95_combined_10": {
+          "both_bad": 0,
+          "both_good": 1,
+          "harmed": 0,
+          "helped": 0
+        },
+        "known_retain95_motion_fit_5": {
+          "both_bad": 0,
+          "both_good": 0,
+          "harmed": 0,
+          "helped": 0
+        },
+        "motion_all": {
+          "both_bad": 0,
+          "both_good": 0,
+          "harmed": 0,
+          "helped": 0
+        },
+        "omitted_balanced_combined_10": {
+          "both_bad": 0,
+          "both_good": 8,
+          "harmed": 0,
+          "helped": 0
+        },
+        "omitted_balanced_motion_fit_5": {
+          "both_bad": 0,
+          "both_good": 0,
+          "harmed": 0,
+          "helped": 0
+        },
+        "omitted_retain95_combined_10": {
+          "both_bad": 0,
+          "both_good": 2,
+          "harmed": 0,
+          "helped": 0
+        },
+        "omitted_retain95_motion_fit_5": {
+          "both_bad": 0,
+          "both_good": 0,
+          "harmed": 0,
+          "helped": 0
+        }
+      },
+      "historical_guard_or_timer": {
+        "gained": 1,
+        "lost": 0,
+        "mean_steps": 400.0,
+        "success": 16
+      },
+      "n": 16,
+      "oracle": 16,
+      "outcomes": {
+        "both_bad": 0,
+        "both_good": 15,
+        "harmed": 0,
+        "helped": 1
+      }
+    },
+    "PickSingleBookFromTable": {
+      "at_event": {
+        "dino_goal_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 119.4375,
+          "success": 14
+        },
+        "dino_local_0": {
+          "gained": 0,
+          "late": 5,
+          "lost": 2,
+          "mean_steps": 161.125,
+          "success": 12
+        },
+        "dino_local_goal_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 119.4375,
+          "success": 14
+        },
+        "dino_whole_0": {
+          "gained": 0,
+          "late": 2,
+          "lost": 1,
+          "mean_steps": 134.5,
+          "success": 13
+        },
+        "known_advantage": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 119.4375,
+          "success": 14
+        },
+        "known_balanced_latest_0": {
+          "gained": 0,
+          "late": 1,
+          "lost": 1,
+          "mean_steps": 128.4375,
+          "success": 13
+        },
+        "known_balanced_rbm_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 119.4375,
+          "success": 14
+        },
+        "known_fail": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 119.4375,
+          "success": 14
+        },
+        "known_motor": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 119.4375,
+          "success": 14
+        },
+        "known_retain95_latest_0": {
+          "gained": 0,
+          "late": 2,
+          "lost": 2,
+          "mean_steps": 131.0,
+          "success": 12
+        },
+        "known_retain95_rbm_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 119.4375,
+          "success": 14
+        },
+        "known_sign": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 119.4375,
+          "success": 14
+        },
+        "omitted_advantage": {
+          "gained": 0,
+          "late": 15,
+          "lost": 10,
+          "mean_steps": 200.0,
+          "success": 4
+        },
+        "omitted_balanced_latest_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 119.4375,
+          "success": 14
+        },
+        "omitted_balanced_rbm_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 119.4375,
+          "success": 14
+        },
+        "omitted_fail": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 119.4375,
+          "success": 14
+        },
+        "omitted_motor": {
+          "gained": 0,
+          "late": 15,
+          "lost": 10,
+          "mean_steps": 200.0,
+          "success": 4
+        },
+        "omitted_retain95_latest_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 119.4375,
+          "success": 14
+        },
+        "omitted_retain95_rbm_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 119.4375,
+          "success": 14
+        },
+        "omitted_sign": {
+          "gained": 0,
+          "late": 9,
+          "lost": 4,
+          "mean_steps": 184.5,
+          "success": 10
+        },
+        "rgb_goal_0": {
+          "gained": 0,
+          "late": 3,
+          "lost": 2,
+          "mean_steps": 138.625,
+          "success": 12
+        },
+        "rgb_local_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 119.4375,
+          "success": 14
+        },
+        "rgb_local_goal_0": {
+          "gained": 0,
+          "late": 3,
+          "lost": 2,
+          "mean_steps": 137.4375,
+          "success": 12
+        },
+        "rgb_whole_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 119.4375,
+          "success": 14
+        },
+        "stop": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 119.4375,
+          "success": 14
+        },
+        "task_rule": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 119.4375,
+          "success": 14
+        },
+        "wait": {
+          "gained": 0,
+          "late": 16,
+          "lost": 10,
+          "mean_steps": 200.0625,
+          "success": 4
+        }
+      },
+      "delayed_overlap_only": {
+        "dino_local_10": {
+          "both_bad": 0,
+          "both_good": 3,
+          "harmed": 3,
+          "helped": 0
+        },
+        "joint_all_10": {
+          "both_bad": 0,
+          "both_good": 3,
+          "harmed": 3,
+          "helped": 0
+        },
+        "known_balanced_combined_10": {
+          "both_bad": 1,
+          "both_good": 1,
+          "harmed": 2,
+          "helped": 0
+        },
+        "known_balanced_motion_fit_5": {
+          "both_bad": 1,
+          "both_good": 0,
+          "harmed": 0,
+          "helped": 0
+        },
+        "known_retain95_combined_10": {
+          "both_bad": 1,
+          "both_good": 0,
+          "harmed": 0,
+          "helped": 0
+        },
+        "known_retain95_motion_fit_5": {
+          "both_bad": 1,
+          "both_good": 0,
+          "harmed": 0,
+          "helped": 0
+        },
+        "motion_all": {
+          "both_bad": 0,
+          "both_good": 0,
+          "harmed": 1,
+          "helped": 0
+        },
+        "omitted_balanced_combined_10": {
+          "both_bad": 1,
+          "both_good": 0,
+          "harmed": 0,
+          "helped": 0
+        },
+        "omitted_balanced_motion_fit_5": {
+          "both_bad": 1,
+          "both_good": 0,
+          "harmed": 0,
+          "helped": 0
+        },
+        "omitted_retain95_combined_10": {
+          "both_bad": 0,
+          "both_good": 0,
+          "harmed": 0,
+          "helped": 0
+        },
+        "omitted_retain95_motion_fit_5": {
+          "both_bad": 1,
+          "both_good": 0,
+          "harmed": 0,
+          "helped": 0
+        }
+      },
+      "historical_guard_or_timer": {
+        "gained": 0,
+        "lost": 0,
+        "mean_steps": 119.4375,
+        "success": 14
+      },
+      "n": 16,
+      "oracle": 14,
+      "outcomes": {
+        "both_bad": 2,
+        "both_good": 4,
+        "harmed": 10,
+        "helped": 0
+      }
+    },
+    "StackSingleBookShelf": {
+      "at_event": {
+        "dino_goal_0": {
+          "gained": 0,
+          "late": 1,
+          "lost": 0,
+          "mean_steps": 154.25,
+          "success": 16
+        },
+        "dino_local_0": {
+          "gained": 0,
+          "late": 4,
+          "lost": 0,
+          "mean_steps": 188.5,
+          "success": 16
+        },
+        "dino_local_goal_0": {
+          "gained": 0,
+          "late": 2,
+          "lost": 0,
+          "mean_steps": 166.0625,
+          "success": 16
+        },
+        "dino_whole_0": {
+          "gained": 0,
+          "late": 3,
+          "lost": 0,
+          "mean_steps": 184.375,
+          "success": 16
+        },
+        "known_advantage": {
+          "gained": 0,
+          "late": 2,
+          "lost": 0,
+          "mean_steps": 173.0,
+          "success": 16
+        },
+        "known_balanced_latest_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 150.125,
+          "success": 16
+        },
+        "known_balanced_rbm_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 150.125,
+          "success": 16
+        },
+        "known_fail": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 150.125,
+          "success": 16
+        },
+        "known_motor": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 150.125,
+          "success": 16
+        },
+        "known_retain95_latest_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 150.125,
+          "success": 16
+        },
+        "known_retain95_rbm_0": {
+          "gained": 0,
+          "late": 2,
+          "lost": 0,
+          "mean_steps": 168.5,
+          "success": 16
+        },
+        "known_sign": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 150.125,
+          "success": 16
+        },
+        "omitted_advantage": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 150.125,
+          "success": 16
+        },
+        "omitted_balanced_latest_0": {
+          "gained": 0,
+          "late": 11,
+          "lost": 0,
+          "mean_steps": 276.6875,
+          "success": 16
+        },
+        "omitted_balanced_rbm_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 150.125,
+          "success": 16
+        },
+        "omitted_fail": {
+          "gained": 0,
+          "late": 7,
+          "lost": 0,
+          "mean_steps": 231.125,
+          "success": 16
+        },
+        "omitted_motor": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 150.125,
+          "success": 16
+        },
+        "omitted_retain95_latest_0": {
+          "gained": 0,
+          "late": 11,
+          "lost": 0,
+          "mean_steps": 276.6875,
+          "success": 16
+        },
+        "omitted_retain95_rbm_0": {
+          "gained": 0,
+          "late": 2,
+          "lost": 0,
+          "mean_steps": 168.5,
+          "success": 16
+        },
+        "omitted_sign": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 150.125,
+          "success": 16
+        },
+        "rgb_goal_0": {
+          "gained": 0,
+          "late": 2,
+          "lost": 0,
+          "mean_steps": 165.9375,
+          "success": 16
+        },
+        "rgb_local_0": {
+          "gained": 0,
+          "late": 4,
+          "lost": 0,
+          "mean_steps": 195.6875,
+          "success": 16
+        },
+        "rgb_local_goal_0": {
+          "gained": 0,
+          "late": 1,
+          "lost": 0,
+          "mean_steps": 161.4375,
+          "success": 16
+        },
+        "rgb_whole_0": {
+          "gained": 0,
+          "late": 5,
+          "lost": 0,
+          "mean_steps": 206.875,
+          "success": 16
+        },
+        "stop": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 150.125,
+          "success": 16
+        },
+        "task_rule": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 150.125,
+          "success": 16
+        },
+        "wait": {
+          "gained": 0,
+          "late": 16,
+          "lost": 0,
+          "mean_steps": 320.0,
+          "success": 16
+        }
+      },
+      "delayed_overlap_only": {
+        "dino_local_10": {
+          "both_bad": 0,
+          "both_good": 5,
+          "harmed": 0,
+          "helped": 0
+        },
+        "joint_all_10": {
+          "both_bad": 0,
+          "both_good": 6,
+          "harmed": 0,
+          "helped": 0
+        },
+        "known_balanced_combined_10": {
+          "both_bad": 0,
+          "both_good": 4,
+          "harmed": 0,
+          "helped": 0
+        },
+        "known_balanced_motion_fit_5": {
+          "both_bad": 0,
+          "both_good": 0,
+          "harmed": 0,
+          "helped": 0
+        },
+        "known_retain95_combined_10": {
+          "both_bad": 0,
+          "both_good": 0,
+          "harmed": 0,
+          "helped": 0
+        },
+        "known_retain95_motion_fit_5": {
+          "both_bad": 0,
+          "both_good": 0,
+          "harmed": 0,
+          "helped": 0
+        },
+        "motion_all": {
+          "both_bad": 0,
+          "both_good": 1,
+          "harmed": 0,
+          "helped": 0
+        },
+        "omitted_balanced_combined_10": {
+          "both_bad": 0,
+          "both_good": 12,
+          "harmed": 0,
+          "helped": 0
+        },
+        "omitted_balanced_motion_fit_5": {
+          "both_bad": 0,
+          "both_good": 5,
+          "harmed": 0,
+          "helped": 0
+        },
+        "omitted_retain95_combined_10": {
+          "both_bad": 0,
+          "both_good": 8,
+          "harmed": 0,
+          "helped": 0
+        },
+        "omitted_retain95_motion_fit_5": {
+          "both_bad": 0,
+          "both_good": 2,
+          "harmed": 0,
+          "helped": 0
+        }
+      },
+      "historical_guard_or_timer": {
+        "gained": 0,
+        "lost": 0,
+        "mean_steps": 150.125,
+        "success": 16
+      },
+      "n": 16,
+      "oracle": 16,
+      "outcomes": {
+        "both_bad": 0,
+        "both_good": 16,
+        "harmed": 0,
+        "helped": 0
+      }
+    },
+    "StackTwoBlocks": {
+      "at_event": {
+        "dino_goal_0": {
+          "gained": 0,
+          "late": 1,
+          "lost": 0,
+          "mean_steps": 75.4375,
+          "success": 11
+        },
+        "dino_local_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 68.75,
+          "success": 11
+        },
+        "dino_local_goal_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 68.75,
+          "success": 11
+        },
+        "dino_whole_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 68.75,
+          "success": 11
+        },
+        "known_advantage": {
+          "gained": 1,
+          "late": 3,
+          "lost": 1,
+          "mean_steps": 84.6875,
+          "success": 11
+        },
+        "known_balanced_latest_0": {
+          "gained": 2,
+          "late": 8,
+          "lost": 4,
+          "mean_steps": 111.3125,
+          "success": 9
+        },
+        "known_balanced_rbm_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 68.75,
+          "success": 11
+        },
+        "known_fail": {
+          "gained": 2,
+          "late": 8,
+          "lost": 4,
+          "mean_steps": 111.3125,
+          "success": 9
+        },
+        "known_motor": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 68.75,
+          "success": 11
+        },
+        "known_retain95_latest_0": {
+          "gained": 2,
+          "late": 10,
+          "lost": 5,
+          "mean_steps": 124.0625,
+          "success": 8
+        },
+        "known_retain95_rbm_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 68.75,
+          "success": 11
+        },
+        "known_sign": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 68.75,
+          "success": 11
+        },
+        "omitted_advantage": {
+          "gained": 3,
+          "late": 16,
+          "lost": 7,
+          "mean_steps": 160.0,
+          "success": 7
+        },
+        "omitted_balanced_latest_0": {
+          "gained": 3,
+          "late": 16,
+          "lost": 7,
+          "mean_steps": 160.0,
+          "success": 7
+        },
+        "omitted_balanced_rbm_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 68.75,
+          "success": 11
+        },
+        "omitted_fail": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 68.75,
+          "success": 11
+        },
+        "omitted_motor": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 68.75,
+          "success": 11
+        },
+        "omitted_retain95_latest_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 68.75,
+          "success": 11
+        },
+        "omitted_retain95_rbm_0": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 68.75,
+          "success": 11
+        },
+        "omitted_sign": {
+          "gained": 1,
+          "late": 7,
+          "lost": 3,
+          "mean_steps": 104.5625,
+          "success": 9
+        },
+        "rgb_goal_0": {
+          "gained": 1,
+          "late": 3,
+          "lost": 0,
+          "mean_steps": 87.5,
+          "success": 12
+        },
+        "rgb_local_0": {
+          "gained": 1,
+          "late": 2,
+          "lost": 0,
+          "mean_steps": 80.3125,
+          "success": 12
+        },
+        "rgb_local_goal_0": {
+          "gained": 1,
+          "late": 4,
+          "lost": 1,
+          "mean_steps": 91.5625,
+          "success": 11
+        },
+        "rgb_whole_0": {
+          "gained": 0,
+          "late": 1,
+          "lost": 0,
+          "mean_steps": 74.625,
+          "success": 11
+        },
+        "stop": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 68.75,
+          "success": 11
+        },
+        "task_rule": {
+          "gained": 0,
+          "late": 0,
+          "lost": 0,
+          "mean_steps": 68.75,
+          "success": 11
+        },
+        "wait": {
+          "gained": 3,
+          "late": 16,
+          "lost": 7,
+          "mean_steps": 160.0,
+          "success": 7
+        }
+      },
+      "delayed_overlap_only": {
+        "dino_local_10": {
+          "both_bad": 0,
+          "both_good": 0,
+          "harmed": 0,
+          "helped": 0
+        },
+        "joint_all_10": {
+          "both_bad": 2,
+          "both_good": 0,
+          "harmed": 1,
+          "helped": 3
+        },
+        "known_balanced_combined_10": {
+          "both_bad": 2,
+          "both_good": 2,
+          "harmed": 6,
+          "helped": 3
+        },
+        "known_balanced_motion_fit_5": {
+          "both_bad": 2,
+          "both_good": 2,
+          "harmed": 4,
+          "helped": 3
+        },
+        "known_retain95_combined_10": {
+          "both_bad": 2,
+          "both_good": 1,
+          "harmed": 4,
+          "helped": 3
+        },
+        "known_retain95_motion_fit_5": {
+          "both_bad": 2,
+          "both_good": 2,
+          "harmed": 4,
+          "helped": 3
+        },
+        "motion_all": {
+          "both_bad": 2,
+          "both_good": 0,
+          "harmed": 1,
+          "helped": 3
+        },
+        "omitted_balanced_combined_10": {
+          "both_bad": 0,
+          "both_good": 1,
+          "harmed": 0,
+          "helped": 1
+        },
+        "omitted_balanced_motion_fit_5": {
+          "both_bad": 2,
+          "both_good": 4,
+          "harmed": 5,
+          "helped": 3
+        },
+        "omitted_retain95_combined_10": {
+          "both_bad": 0,
+          "both_good": 0,
+          "harmed": 0,
+          "helped": 0
+        },
+        "omitted_retain95_motion_fit_5": {
+          "both_bad": 1,
+          "both_good": 0,
+          "harmed": 0,
+          "helped": 1
+        }
+      },
+      "historical_guard_or_timer": {
+        "gained": 0,
+        "lost": 0,
+        "mean_steps": 68.1875,
+        "success": 11
+      },
+      "n": 16,
+      "oracle": 14,
+      "outcomes": {
+        "both_bad": 2,
+        "both_good": 4,
+        "harmed": 7,
+        "helped": 3
+      }
+    }
+  },
+  "trials": [
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": true,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": true,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        400
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": true,
+        "dino_whole_0": true,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600000_r0",
+      "task": "PackBox"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": true,
+        "joint_all_10": true,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        400
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": true,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": true,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": true,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600001_r0",
+      "task": "PackBox"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        400
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": true,
+        "dino_whole_0": true,
+        "known_advantage": true,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": true,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600002_r0",
+      "task": "PackBox"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        400
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": true,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600003_r0",
+      "task": "PackBox"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        400
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": true,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600004_r0",
+      "task": "PackBox"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        400
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": true,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": true,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600005_r0",
+      "task": "PackBox"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": true,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        400
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": true,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600006_r0",
+      "task": "PackBox"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        400
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600007_r0",
+      "task": "PackBox"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        400
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600008_r0",
+      "task": "PackBox"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        400
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600009_r0",
+      "task": "PackBox"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        400
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600010_r0",
+      "task": "PackBox"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        400
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600011_r0",
+      "task": "PackBox"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        400
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": true,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": true,
+        "rgb_local_goal_0": true,
+        "rgb_whole_0": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600012_r0",
+      "task": "PackBox"
+    },
+    {
+      "at_stop": false,
+      "delayed_alarms": {
+        "dino_local_10": true,
+        "joint_all_10": true,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        false,
+        true
+      ],
+      "historical": [
+        true,
+        400
+      ],
+      "outcome": "helped",
+      "route_late": {
+        "dino_goal_0": true,
+        "dino_local_0": true,
+        "dino_local_goal_0": true,
+        "dino_whole_0": true,
+        "known_advantage": true,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": true,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": true,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": true,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": true,
+        "omitted_retain95_rbm_0": true,
+        "omitted_sign": false,
+        "rgb_goal_0": true,
+        "rgb_local_0": true,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600013_r0",
+      "task": "PackBox"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        400
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600014_r0",
+      "task": "PackBox"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        400
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        160,
+        400
+      ],
+      "tag": "PackBox_8600015_r0",
+      "task": "PackBox"
+    },
+    {
+      "at_stop": false,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": true,
+        "known_retain95_combined_10": true,
+        "known_retain95_motion_fit_5": true,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": true,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": true
+      },
+      "end": [
+        false,
+        false
+      ],
+      "historical": [
+        false,
+        112
+      ],
+      "outcome": "both_bad",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": true,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        112,
+        120
+      ],
+      "tag": "PickSingleBookFromTable_8600000_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        120
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": true,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        300
+      ],
+      "tag": "PickSingleBookFromTable_8600001_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        false
+      ],
+      "historical": [
+        true,
+        120
+      ],
+      "outcome": "harmed",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        165
+      ],
+      "tag": "PickSingleBookFromTable_8600002_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": true,
+        "joint_all_10": true,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        120
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": true,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": true,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        300
+      ],
+      "tag": "PickSingleBookFromTable_8600003_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": true,
+        "joint_all_10": true,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        120
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": true,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": true,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        300
+      ],
+      "tag": "PickSingleBookFromTable_8600004_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        false
+      ],
+      "historical": [
+        true,
+        120
+      ],
+      "outcome": "harmed",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        161
+      ],
+      "tag": "PickSingleBookFromTable_8600005_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        false
+      ],
+      "historical": [
+        true,
+        120
+      ],
+      "outcome": "harmed",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        151
+      ],
+      "tag": "PickSingleBookFromTable_8600006_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": true,
+        "joint_all_10": true,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        false
+      ],
+      "historical": [
+        true,
+        120
+      ],
+      "outcome": "harmed",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": true,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": true,
+        "rgb_goal_0": true,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": true,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        186
+      ],
+      "tag": "PickSingleBookFromTable_8600007_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": true,
+        "joint_all_10": true,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        120
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": true,
+        "dino_local_goal_0": false,
+        "dino_whole_0": true,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": true,
+        "rgb_goal_0": true,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": true,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        300
+      ],
+      "tag": "PickSingleBookFromTable_8600008_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        false
+      ],
+      "historical": [
+        true,
+        120
+      ],
+      "outcome": "harmed",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": true,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        161
+      ],
+      "tag": "PickSingleBookFromTable_8600009_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        false
+      ],
+      "historical": [
+        true,
+        120
+      ],
+      "outcome": "harmed",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        164
+      ],
+      "tag": "PickSingleBookFromTable_8600010_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": true,
+        "joint_all_10": true,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        false
+      ],
+      "historical": [
+        true,
+        120
+      ],
+      "outcome": "harmed",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": true,
+        "dino_local_goal_0": false,
+        "dino_whole_0": true,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": true,
+        "rgb_goal_0": true,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        181
+      ],
+      "tag": "PickSingleBookFromTable_8600011_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        false
+      ],
+      "historical": [
+        true,
+        120
+      ],
+      "outcome": "harmed",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        166
+      ],
+      "tag": "PickSingleBookFromTable_8600012_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": true,
+        "joint_all_10": true,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": true,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        false
+      ],
+      "historical": [
+        true,
+        120
+      ],
+      "outcome": "harmed",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": true,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": true,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": true,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        264
+      ],
+      "tag": "PickSingleBookFromTable_8600013_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        false
+      ],
+      "historical": [
+        true,
+        120
+      ],
+      "outcome": "harmed",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": true,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": true,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": true,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        120,
+        162
+      ],
+      "tag": "PickSingleBookFromTable_8600014_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "at_stop": false,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        false,
+        false
+      ],
+      "historical": [
+        false,
+        119
+      ],
+      "outcome": "both_bad",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        119,
+        120
+      ],
+      "tag": "PickSingleBookFromTable_8600015_r0",
+      "task": "PickSingleBookFromTable"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        151
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        151,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600000_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "at_stop": false,
+      "delayed_alarms": {
+        "dino_local_10": true,
+        "joint_all_10": true,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        254
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": true,
+        "dino_local_0": true,
+        "dino_local_goal_0": true,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": true,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        254,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600001_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": true,
+        "joint_all_10": true,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        133
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": true,
+        "dino_local_goal_0": false,
+        "dino_whole_0": true,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": true,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": true,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        133,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600002_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "at_stop": false,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": true,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        132
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": true,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": true,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        132,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600003_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "at_stop": false,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": true,
+        "omitted_retain95_combined_10": true,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        135
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": true,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": true,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        135,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600004_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        149
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        149,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600005_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        139
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": true,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": true,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        139,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600006_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "at_stop": false,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": true,
+        "omitted_retain95_combined_10": true,
+        "omitted_retain95_motion_fit_5": true
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        131
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": true,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": true,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": true,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        131,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600007_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "at_stop": false,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": true,
+        "omitted_retain95_combined_10": true,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        139
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": true,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": true,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": true,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        139,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600008_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": true,
+        "joint_all_10": true,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        140
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": true,
+        "dino_local_goal_0": false,
+        "dino_whole_0": true,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": true,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": true,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        140,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600009_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "at_stop": false,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        148
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        148,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600010_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": true,
+        "joint_all_10": true,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": true,
+        "omitted_retain95_combined_10": true,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        141
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": true,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": true,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": true,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": true,
+        "omitted_retain95_rbm_0": true,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        141,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600011_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "at_stop": false,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": true,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        133
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": true,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": true,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": true,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        133,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600012_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": true,
+        "joint_all_10": true,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": true,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        139
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": true,
+        "dino_local_goal_0": false,
+        "dino_whole_0": true,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": true,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": true,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        139,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600013_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        205
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": true,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": false,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": true,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        205,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600014_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "at_stop": false,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": true,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": true,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": true,
+        "omitted_retain95_combined_10": true,
+        "omitted_retain95_motion_fit_5": true
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        133
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": true,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": false,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": true,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": true,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        133,
+        320
+      ],
+      "tag": "StackSingleBookShelf_8600015_r0",
+      "task": "StackSingleBookShelf"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": true,
+        "known_retain95_combined_10": true,
+        "known_retain95_motion_fit_5": true,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": true,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        66
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": true,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": true,
+        "rgb_local_0": true,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": true,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        66,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600000_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": true,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": true,
+        "known_retain95_combined_10": true,
+        "known_retain95_motion_fit_5": true,
+        "motion_all": true,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": true,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": true
+      },
+      "end": [
+        false,
+        false
+      ],
+      "historical": [
+        false,
+        79
+      ],
+      "outcome": "both_bad",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": true,
+        "known_balanced_latest_0": true,
+        "known_balanced_rbm_0": false,
+        "known_fail": true,
+        "known_motor": false,
+        "known_retain95_latest_0": true,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": true,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        79,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600001_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        false
+      ],
+      "historical": [
+        true,
+        48
+      ],
+      "outcome": "harmed",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        48,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600002_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": true,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": true,
+        "known_retain95_combined_10": true,
+        "known_retain95_motion_fit_5": true,
+        "motion_all": true,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": true,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        false,
+        true
+      ],
+      "historical": [
+        false,
+        72
+      ],
+      "outcome": "helped",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": true,
+        "known_balanced_rbm_0": false,
+        "known_fail": true,
+        "known_motor": false,
+        "known_retain95_latest_0": true,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        72,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600003_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": false,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        false
+      ],
+      "historical": [
+        true,
+        50
+      ],
+      "outcome": "harmed",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": true,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        50,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600004_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": true,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": true,
+        "known_retain95_combined_10": true,
+        "known_retain95_motion_fit_5": true,
+        "motion_all": true,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": true,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        false
+      ],
+      "historical": [
+        true,
+        62
+      ],
+      "outcome": "harmed",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": true,
+        "known_balanced_rbm_0": false,
+        "known_fail": true,
+        "known_motor": false,
+        "known_retain95_latest_0": true,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": true,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        62,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600005_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": true,
+        "known_retain95_combined_10": true,
+        "known_retain95_motion_fit_5": true,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": true,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        false
+      ],
+      "historical": [
+        true,
+        77
+      ],
+      "outcome": "harmed",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": true,
+        "known_balanced_latest_0": true,
+        "known_balanced_rbm_0": false,
+        "known_fail": true,
+        "known_motor": false,
+        "known_retain95_latest_0": true,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": true,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        77,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600006_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": true,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": true,
+        "known_retain95_combined_10": true,
+        "known_retain95_motion_fit_5": true,
+        "motion_all": true,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": true,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": true
+      },
+      "end": [
+        false,
+        true
+      ],
+      "historical": [
+        false,
+        61
+      ],
+      "outcome": "helped",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": true,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": true,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        61,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600007_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": true,
+        "known_retain95_combined_10": true,
+        "known_retain95_motion_fit_5": true,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": true,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        false
+      ],
+      "historical": [
+        true,
+        78
+      ],
+      "outcome": "harmed",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": true,
+        "known_balanced_rbm_0": false,
+        "known_fail": true,
+        "known_motor": false,
+        "known_retain95_latest_0": true,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": true,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        78,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600008_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": true,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        67
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        67,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600009_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": true,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": true,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": true,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        53
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": true,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": true,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": true,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        53,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600010_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": true,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        false
+      ],
+      "historical": [
+        true,
+        74
+      ],
+      "outcome": "harmed",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": false,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        74,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600011_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": true,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": true,
+        "known_retain95_combined_10": true,
+        "known_retain95_motion_fit_5": true,
+        "motion_all": true,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": true,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        false,
+        true
+      ],
+      "historical": [
+        false,
+        69
+      ],
+      "outcome": "helped",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": true,
+        "known_balanced_latest_0": true,
+        "known_balanced_rbm_0": false,
+        "known_fail": true,
+        "known_motor": false,
+        "known_retain95_latest_0": true,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": true,
+        "rgb_goal_0": false,
+        "rgb_local_0": true,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        69,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600012_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": true,
+        "known_retain95_combined_10": true,
+        "known_retain95_motion_fit_5": true,
+        "motion_all": false,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": true,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        false
+      ],
+      "historical": [
+        true,
+        63
+      ],
+      "outcome": "harmed",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": true,
+        "known_balanced_rbm_0": false,
+        "known_fail": true,
+        "known_motor": false,
+        "known_retain95_latest_0": true,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": true,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        63,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600013_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": false,
+        "known_balanced_combined_10": false,
+        "known_balanced_motion_fit_5": false,
+        "known_retain95_combined_10": false,
+        "known_retain95_motion_fit_5": false,
+        "motion_all": false,
+        "omitted_balanced_combined_10": true,
+        "omitted_balanced_motion_fit_5": true,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        true,
+        true
+      ],
+      "historical": [
+        true,
+        82
+      ],
+      "outcome": "both_good",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": false,
+        "known_balanced_rbm_0": false,
+        "known_fail": false,
+        "known_motor": false,
+        "known_retain95_latest_0": false,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": true,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": false,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        82,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600014_r0",
+      "task": "StackTwoBlocks"
+    },
+    {
+      "at_stop": true,
+      "delayed_alarms": {
+        "dino_local_10": false,
+        "joint_all_10": true,
+        "known_balanced_combined_10": true,
+        "known_balanced_motion_fit_5": true,
+        "known_retain95_combined_10": true,
+        "known_retain95_motion_fit_5": true,
+        "motion_all": true,
+        "omitted_balanced_combined_10": false,
+        "omitted_balanced_motion_fit_5": true,
+        "omitted_retain95_combined_10": false,
+        "omitted_retain95_motion_fit_5": false
+      },
+      "end": [
+        false,
+        false
+      ],
+      "historical": [
+        false,
+        90
+      ],
+      "outcome": "both_bad",
+      "route_late": {
+        "dino_goal_0": false,
+        "dino_local_0": false,
+        "dino_local_goal_0": false,
+        "dino_whole_0": false,
+        "known_advantage": false,
+        "known_balanced_latest_0": true,
+        "known_balanced_rbm_0": false,
+        "known_fail": true,
+        "known_motor": false,
+        "known_retain95_latest_0": true,
+        "known_retain95_rbm_0": false,
+        "known_sign": false,
+        "omitted_advantage": true,
+        "omitted_balanced_latest_0": true,
+        "omitted_balanced_rbm_0": false,
+        "omitted_fail": false,
+        "omitted_motor": false,
+        "omitted_retain95_latest_0": false,
+        "omitted_retain95_rbm_0": false,
+        "omitted_sign": true,
+        "rgb_goal_0": false,
+        "rgb_local_0": false,
+        "rgb_local_goal_0": true,
+        "rgb_whole_0": false,
+        "stop": false,
+        "task_rule": false,
+        "wait": true
+      },
+      "steps": [
+        99,
+        160
+      ],
+      "tag": "StackTwoBlocks_8600015_r0",
+      "task": "StackTwoBlocks"
+    }
+  ]
+}

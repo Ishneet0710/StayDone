@@ -1,0 +1,427 @@
+{
+  "first": {
+    "CubeHandover": 16,
+    "LiftTray": 16,
+    "PickSingleBookFromTable": 16,
+    "StackTwoBlocks": 16
+  },
+  "fixed_minus_deadline": {
+    "gain_pp": 0.0,
+    "interval_pp": [
+      0.0,
+      0.0
+    ],
+    "losses": 0,
+    "sign_test": 1.0,
+    "wins": 0
+  },
+  "fixed_minus_timer": {
+    "gain_pp": 9.375,
+    "interval_pp": [
+      3.125,
+      15.625
+    ],
+    "losses": 0,
+    "sign_test": 0.03125,
+    "wins": 6
+  },
+  "hold_trace_comparisons": 221,
+  "hold_trace_differences": [],
+  "tables": {
+    "deadline": {
+      "CubeHandover": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 0,
+        "forced": 0,
+        "mean_steps": 400.0,
+        "n": 16,
+        "success": 16
+      },
+      "LiftTray": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 0,
+        "forced": 0,
+        "mean_steps": 200.0,
+        "n": 16,
+        "success": 16
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 0,
+        "forced": 0,
+        "mean_steps": 300.0,
+        "n": 16,
+        "success": 16
+      },
+      "StackTwoBlocks": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 0,
+        "forced": 0,
+        "mean_steps": 400.0,
+        "n": 16,
+        "success": 16
+      },
+      "all": {
+        "all_hold": 64,
+        "before_first": 0,
+        "early": 0,
+        "forced": 0,
+        "mean_steps": 325.0,
+        "n": 64,
+        "success": 64
+      }
+    },
+    "fixed": {
+      "CubeHandover": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 88.56,
+        "n": 16,
+        "success": 16
+      },
+      "LiftTray": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 170.0,
+        "n": 16,
+        "success": 16
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 120.0,
+        "n": 16,
+        "success": 16
+      },
+      "StackTwoBlocks": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 77.5,
+        "n": 16,
+        "success": 16
+      },
+      "all": {
+        "all_hold": 64,
+        "before_first": 0,
+        "early": 64,
+        "forced": 0,
+        "mean_steps": 114.02,
+        "n": 64,
+        "success": 64
+      }
+    },
+    "guarded": {
+      "CubeHandover": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 88.56,
+        "n": 16,
+        "success": 16
+      },
+      "LiftTray": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 0,
+        "forced": 0,
+        "mean_steps": 200.0,
+        "n": 16,
+        "success": 16
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 0,
+        "forced": 0,
+        "mean_steps": 300.0,
+        "n": 16,
+        "success": 16
+      },
+      "StackTwoBlocks": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 77.5,
+        "n": 16,
+        "success": 16
+      },
+      "all": {
+        "all_hold": 64,
+        "before_first": 0,
+        "early": 32,
+        "forced": 0,
+        "mean_steps": 166.52,
+        "n": 64,
+        "success": 64
+      }
+    },
+    "indexed_held": {
+      "CubeHandover": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 2,
+        "forced": 0,
+        "mean_steps": 363.12,
+        "n": 16,
+        "success": 16
+      },
+      "LiftTray": {
+        "all_hold": 14,
+        "before_first": 2,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 75.0,
+        "n": 16,
+        "success": 16
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 16,
+        "before_first": 1,
+        "early": 10,
+        "forced": 0,
+        "mean_steps": 183.75,
+        "n": 16,
+        "success": 16
+      },
+      "StackTwoBlocks": {
+        "all_hold": 13,
+        "before_first": 3,
+        "early": 12,
+        "forced": 0,
+        "mean_steps": 165.0,
+        "n": 16,
+        "success": 13
+      },
+      "all": {
+        "all_hold": 59,
+        "before_first": 6,
+        "early": 40,
+        "forced": 0,
+        "mean_steps": 196.72,
+        "n": 64,
+        "success": 61
+      }
+    },
+    "indexed_now": {
+      "CubeHandover": {
+        "all_hold": 14,
+        "before_first": 2,
+        "early": 4,
+        "forced": 0,
+        "mean_steps": 322.5,
+        "n": 16,
+        "success": 14
+      },
+      "LiftTray": {
+        "all_hold": 14,
+        "before_first": 2,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 75.0,
+        "n": 16,
+        "success": 16
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 14,
+        "before_first": 3,
+        "early": 13,
+        "forced": 0,
+        "mean_steps": 144.38,
+        "n": 16,
+        "success": 14
+      },
+      "StackTwoBlocks": {
+        "all_hold": 11,
+        "before_first": 5,
+        "early": 14,
+        "forced": 0,
+        "mean_steps": 121.25,
+        "n": 16,
+        "success": 11
+      },
+      "all": {
+        "all_hold": 53,
+        "before_first": 12,
+        "early": 47,
+        "forced": 0,
+        "mean_steps": 165.78,
+        "n": 64,
+        "success": 55
+      }
+    },
+    "shared_held": {
+      "CubeHandover": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 5,
+        "forced": 0,
+        "mean_steps": 315.0,
+        "n": 16,
+        "success": 16
+      },
+      "LiftTray": {
+        "all_hold": 14,
+        "before_first": 2,
+        "early": 14,
+        "forced": 0,
+        "mean_steps": 108.75,
+        "n": 16,
+        "success": 16
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 0,
+        "forced": 0,
+        "mean_steps": 300.0,
+        "n": 16,
+        "success": 16
+      },
+      "StackTwoBlocks": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 1,
+        "forced": 0,
+        "mean_steps": 380.0,
+        "n": 16,
+        "success": 16
+      },
+      "all": {
+        "all_hold": 62,
+        "before_first": 2,
+        "early": 20,
+        "forced": 0,
+        "mean_steps": 275.94,
+        "n": 64,
+        "success": 64
+      }
+    },
+    "shared_now": {
+      "CubeHandover": {
+        "all_hold": 15,
+        "before_first": 1,
+        "early": 9,
+        "forced": 0,
+        "mean_steps": 236.88,
+        "n": 16,
+        "success": 15
+      },
+      "LiftTray": {
+        "all_hold": 14,
+        "before_first": 2,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 80.0,
+        "n": 16,
+        "success": 16
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 5,
+        "forced": 0,
+        "mean_steps": 245.62,
+        "n": 16,
+        "success": 16
+      },
+      "StackTwoBlocks": {
+        "all_hold": 12,
+        "before_first": 4,
+        "early": 15,
+        "forced": 0,
+        "mean_steps": 105.0,
+        "n": 16,
+        "success": 12
+      },
+      "all": {
+        "all_hold": 57,
+        "before_first": 7,
+        "early": 45,
+        "forced": 0,
+        "mean_steps": 166.88,
+        "n": 64,
+        "success": 59
+      }
+    },
+    "timer": {
+      "CubeHandover": {
+        "all_hold": 10,
+        "before_first": 6,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 90.0,
+        "n": 16,
+        "success": 10
+      },
+      "LiftTray": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 170.0,
+        "n": 16,
+        "success": 16
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 120.0,
+        "n": 16,
+        "success": 16
+      },
+      "StackTwoBlocks": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 90.0,
+        "n": 16,
+        "success": 16
+      },
+      "all": {
+        "all_hold": 58,
+        "before_first": 6,
+        "early": 64,
+        "forced": 0,
+        "mean_steps": 117.5,
+        "n": 64,
+        "success": 58
+      }
+    }
+  },
+  "tray_diagnostic": {
+    "live": {
+      "mismatched_actions": [],
+      "mismatched_truth": []
+    },
+    "live_rendered": {
+      "mismatched_actions": [],
+      "mismatched_truth": []
+    },
+    "recorded": {
+      "mismatched_actions": [],
+      "mismatched_truth": [
+        69,
+        70,
+        71
+      ]
+    }
+  },
+  "verified": 221
+}

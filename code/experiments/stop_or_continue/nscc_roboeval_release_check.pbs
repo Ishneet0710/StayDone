@@ -1,0 +1,26 @@
+#!/bin/bash
+#PBS -N staydone_recheck
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:15:00
+#PBS -j oe
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+repo="$PWD/inputs/roboeval-winner/RoboEvalSolution"
+stage="$PWD/jobs/stop_or_continue"
+out="$PWD/runs/roboeval-release-check-$PBS_JOBID"
+mkdir "$out"
+exec > "$out/driver.log" 2>&1
+export PYTHONPATH="$repo/src:$PWD/jobs/roboeval_winner:$stage"
+export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl MUJOCO_EGL_DEVICE_ID=0
+export __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+export LIBGL_ALWAYS_SOFTWARE=1
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 LP_NUM_THREADS=2
+sha256sum "$stage"/roboeval_release{,_check}.py
+pids=()
+for family in CubeHandover StackTwoBlocks StackSingleBookShelf PackBox LiftTray; do
+    "$repo/.venv-sim/bin/python" "$stage/roboeval_release_check.py" --folder "$out" --family "$family" &
+    pids+=("$!")
+done
+for pid in "${pids[@]}"; do wait "$pid"; done

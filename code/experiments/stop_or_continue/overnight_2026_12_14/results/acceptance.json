@@ -1,0 +1,700 @@
+{
+  "cal_success": 22,
+  "eval_success": 58,
+  "methods": {
+    "indexed_held": {
+      "0": {
+        "accepted": 45,
+        "auc": 0.9166666666666666,
+        "coverage": 0.703125,
+        "hindsight_max_good_zero_wrong": 49,
+        "rejected_successes": 13,
+        "threshold": -0.664643906056881,
+        "wrong_keeps": 0
+      },
+      "100": {
+        "accepted": 49,
+        "auc": 0.882183908045977,
+        "coverage": 0.765625,
+        "hindsight_max_good_zero_wrong": 36,
+        "rejected_successes": 11,
+        "threshold": -0.37718741595745087,
+        "wrong_keeps": 2
+      },
+      "20": {
+        "accepted": 47,
+        "auc": 0.8735632183908046,
+        "coverage": 0.734375,
+        "hindsight_max_good_zero_wrong": 35,
+        "rejected_successes": 13,
+        "threshold": -0.43566609422365826,
+        "wrong_keeps": 2
+      },
+      "5": {
+        "accepted": 55,
+        "auc": 0.8764367816091954,
+        "coverage": 0.859375,
+        "hindsight_max_good_zero_wrong": 36,
+        "rejected_successes": 5,
+        "threshold": -1.7968161900838215,
+        "wrong_keeps": 2
+      }
+    },
+    "indexed_now": {
+      "0": {
+        "accepted": 48,
+        "auc": 0.8189655172413793,
+        "coverage": 0.75,
+        "hindsight_max_good_zero_wrong": 35,
+        "rejected_successes": 12,
+        "threshold": -0.5992412666479746,
+        "wrong_keeps": 2
+      },
+      "100": {
+        "accepted": 51,
+        "auc": 0.8419540229885057,
+        "coverage": 0.796875,
+        "hindsight_max_good_zero_wrong": 33,
+        "rejected_successes": 9,
+        "threshold": -0.40966364244620007,
+        "wrong_keeps": 2
+      },
+      "20": {
+        "accepted": 49,
+        "auc": 0.8247126436781609,
+        "coverage": 0.765625,
+        "hindsight_max_good_zero_wrong": 33,
+        "rejected_successes": 11,
+        "threshold": -0.4146055231491725,
+        "wrong_keeps": 2
+      },
+      "5": {
+        "accepted": 58,
+        "auc": 0.8247126436781609,
+        "coverage": 0.90625,
+        "hindsight_max_good_zero_wrong": 37,
+        "rejected_successes": 4,
+        "threshold": -1.6852031548817952,
+        "wrong_keeps": 4
+      }
+    }
+  },
+  "transfer": {
+    "heldout_fraction": {
+      "0": {
+        "rejected_successes": 27,
+        "tasks": {
+          "CubeHandover": {
+            "cal_failures": 1,
+            "rejected_successes": 16,
+            "threshold": 0.4,
+            "wrong_keeps": 0
+          },
+          "LiftTray": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": 0.2075,
+            "wrong_keeps": 0
+          },
+          "PickSingleBookFromTable": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": 0.2075,
+            "wrong_keeps": 2
+          },
+          "StackTwoBlocks": {
+            "cal_failures": 1,
+            "rejected_successes": 11,
+            "threshold": 0.2075,
+            "wrong_keeps": 0
+          }
+        },
+        "wrong_keeps": 2
+      }
+    },
+    "heldout_shared_held": {
+      "0": {
+        "rejected_successes": 17,
+        "tasks": {
+          "CubeHandover": {
+            "cal_failures": 1,
+            "rejected_successes": 1,
+            "threshold": -2.145544325311979,
+            "wrong_keeps": 0
+          },
+          "LiftTray": {
+            "cal_failures": 2,
+            "rejected_successes": 14,
+            "threshold": -0.38907021284103394,
+            "wrong_keeps": 0
+          },
+          "PickSingleBookFromTable": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -1.8776552279790242,
+            "wrong_keeps": 2
+          },
+          "StackTwoBlocks": {
+            "cal_failures": 1,
+            "rejected_successes": 2,
+            "threshold": -0.47049272060394287,
+            "wrong_keeps": 4
+          }
+        },
+        "wrong_keeps": 6
+      },
+      "100": {
+        "rejected_successes": 11,
+        "tasks": {
+          "CubeHandover": {
+            "cal_failures": 1,
+            "rejected_successes": 0,
+            "threshold": -1.6530382968485355,
+            "wrong_keeps": 0
+          },
+          "LiftTray": {
+            "cal_failures": 2,
+            "rejected_successes": 10,
+            "threshold": -1.5681029533346493,
+            "wrong_keeps": 0
+          },
+          "PickSingleBookFromTable": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -1.9642182191212971,
+            "wrong_keeps": 2
+          },
+          "StackTwoBlocks": {
+            "cal_failures": 1,
+            "rejected_successes": 1,
+            "threshold": -0.7573365140706301,
+            "wrong_keeps": 4
+          }
+        },
+        "wrong_keeps": 6
+      },
+      "20": {
+        "rejected_successes": 12,
+        "tasks": {
+          "CubeHandover": {
+            "cal_failures": 1,
+            "rejected_successes": 0,
+            "threshold": -1.4515811204910278,
+            "wrong_keeps": 0
+          },
+          "LiftTray": {
+            "cal_failures": 2,
+            "rejected_successes": 11,
+            "threshold": -1.8226084187626839,
+            "wrong_keeps": 0
+          },
+          "PickSingleBookFromTable": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -0.7903525878985723,
+            "wrong_keeps": 2
+          },
+          "StackTwoBlocks": {
+            "cal_failures": 1,
+            "rejected_successes": 1,
+            "threshold": -0.7197386821111044,
+            "wrong_keeps": 4
+          }
+        },
+        "wrong_keeps": 6
+      },
+      "5": {
+        "rejected_successes": 15,
+        "tasks": {
+          "CubeHandover": {
+            "cal_failures": 1,
+            "rejected_successes": 0,
+            "threshold": -0.9294992809494337,
+            "wrong_keeps": 0
+          },
+          "LiftTray": {
+            "cal_failures": 2,
+            "rejected_successes": 14,
+            "threshold": -1.113156537214915,
+            "wrong_keeps": 0
+          },
+          "PickSingleBookFromTable": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -0.9056490063667297,
+            "wrong_keeps": 2
+          },
+          "StackTwoBlocks": {
+            "cal_failures": 1,
+            "rejected_successes": 1,
+            "threshold": -0.379072109858195,
+            "wrong_keeps": 4
+          }
+        },
+        "wrong_keeps": 6
+      }
+    },
+    "heldout_shared_now": {
+      "0": {
+        "rejected_successes": 21,
+        "tasks": {
+          "CubeHandover": {
+            "cal_failures": 1,
+            "rejected_successes": 1,
+            "threshold": -0.28430393524467945,
+            "wrong_keeps": 0
+          },
+          "LiftTray": {
+            "cal_failures": 2,
+            "rejected_successes": 16,
+            "threshold": 0.46098759522040683,
+            "wrong_keeps": 0
+          },
+          "PickSingleBookFromTable": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -0.1309169710924228,
+            "wrong_keeps": 2
+          },
+          "StackTwoBlocks": {
+            "cal_failures": 1,
+            "rejected_successes": 4,
+            "threshold": -1.156949241956075,
+            "wrong_keeps": 4
+          }
+        },
+        "wrong_keeps": 6
+      },
+      "100": {
+        "rejected_successes": 14,
+        "tasks": {
+          "CubeHandover": {
+            "cal_failures": 1,
+            "rejected_successes": 0,
+            "threshold": -0.22767454385757446,
+            "wrong_keeps": 0
+          },
+          "LiftTray": {
+            "cal_failures": 2,
+            "rejected_successes": 14,
+            "threshold": 0.02199530601501465,
+            "wrong_keeps": 0
+          },
+          "PickSingleBookFromTable": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -0.6695997714996338,
+            "wrong_keeps": 2
+          },
+          "StackTwoBlocks": {
+            "cal_failures": 1,
+            "rejected_successes": 0,
+            "threshold": -2.5696581999460855,
+            "wrong_keeps": 4
+          }
+        },
+        "wrong_keeps": 6
+      },
+      "20": {
+        "rejected_successes": 19,
+        "tasks": {
+          "CubeHandover": {
+            "cal_failures": 1,
+            "rejected_successes": 2,
+            "threshold": 0.6431397298971812,
+            "wrong_keeps": 0
+          },
+          "LiftTray": {
+            "cal_failures": 2,
+            "rejected_successes": 16,
+            "threshold": 0.0016143520673116047,
+            "wrong_keeps": 0
+          },
+          "PickSingleBookFromTable": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": 0.472920556863149,
+            "wrong_keeps": 2
+          },
+          "StackTwoBlocks": {
+            "cal_failures": 1,
+            "rejected_successes": 1,
+            "threshold": -1.4387034177780151,
+            "wrong_keeps": 4
+          }
+        },
+        "wrong_keeps": 6
+      },
+      "5": {
+        "rejected_successes": 24,
+        "tasks": {
+          "CubeHandover": {
+            "cal_failures": 1,
+            "rejected_successes": 3,
+            "threshold": 0.09237597386042277,
+            "wrong_keeps": 0
+          },
+          "LiftTray": {
+            "cal_failures": 2,
+            "rejected_successes": 16,
+            "threshold": 0.05727598567803701,
+            "wrong_keeps": 0
+          },
+          "PickSingleBookFromTable": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -1.0422916958729427,
+            "wrong_keeps": 2
+          },
+          "StackTwoBlocks": {
+            "cal_failures": 1,
+            "rejected_successes": 5,
+            "threshold": -0.21381735801696777,
+            "wrong_keeps": 4
+          }
+        },
+        "wrong_keeps": 6
+      }
+    },
+    "heldout_steps": {
+      "0": {
+        "rejected_successes": 27,
+        "tasks": {
+          "CubeHandover": {
+            "cal_failures": 1,
+            "rejected_successes": 16,
+            "threshold": 120.0,
+            "wrong_keeps": 0
+          },
+          "LiftTray": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": 83.0,
+            "wrong_keeps": 0
+          },
+          "PickSingleBookFromTable": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": 83.0,
+            "wrong_keeps": 2
+          },
+          "StackTwoBlocks": {
+            "cal_failures": 1,
+            "rejected_successes": 11,
+            "threshold": 83.0,
+            "wrong_keeps": 0
+          }
+        },
+        "wrong_keeps": 2
+      }
+    },
+    "seen_fraction": {
+      "0": {
+        "rejected_successes": 21,
+        "tasks": {
+          "CubeHandover": {
+            "cal_failures": 2,
+            "rejected_successes": 10,
+            "threshold": 0.2075,
+            "wrong_keeps": 0
+          },
+          "LiftTray": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": 0.2075,
+            "wrong_keeps": 0
+          },
+          "PickSingleBookFromTable": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": 0.2075,
+            "wrong_keeps": 2
+          },
+          "StackTwoBlocks": {
+            "cal_failures": 2,
+            "rejected_successes": 11,
+            "threshold": 0.2075,
+            "wrong_keeps": 0
+          }
+        },
+        "wrong_keeps": 2
+      }
+    },
+    "seen_shared_held": {
+      "0": {
+        "rejected_successes": 7,
+        "tasks": {
+          "CubeHandover": {
+            "cal_failures": 2,
+            "rejected_successes": 3,
+            "threshold": -2.61516273021698,
+            "wrong_keeps": 0
+          },
+          "LiftTray": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -2.61516273021698,
+            "wrong_keeps": 0
+          },
+          "PickSingleBookFromTable": {
+            "cal_failures": 2,
+            "rejected_successes": 2,
+            "threshold": -2.61516273021698,
+            "wrong_keeps": 2
+          },
+          "StackTwoBlocks": {
+            "cal_failures": 2,
+            "rejected_successes": 2,
+            "threshold": -2.61516273021698,
+            "wrong_keeps": 2
+          }
+        },
+        "wrong_keeps": 4
+      },
+      "100": {
+        "rejected_successes": 2,
+        "tasks": {
+          "CubeHandover": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -2.6455543438593545,
+            "wrong_keeps": 0
+          },
+          "LiftTray": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -2.6455543438593545,
+            "wrong_keeps": 0
+          },
+          "PickSingleBookFromTable": {
+            "cal_failures": 2,
+            "rejected_successes": 2,
+            "threshold": -2.6455543438593545,
+            "wrong_keeps": 2
+          },
+          "StackTwoBlocks": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -2.6455543438593545,
+            "wrong_keeps": 3
+          }
+        },
+        "wrong_keeps": 5
+      },
+      "20": {
+        "rejected_successes": 2,
+        "tasks": {
+          "CubeHandover": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -3.3630396922429404,
+            "wrong_keeps": 0
+          },
+          "LiftTray": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -3.3630396922429404,
+            "wrong_keeps": 0
+          },
+          "PickSingleBookFromTable": {
+            "cal_failures": 2,
+            "rejected_successes": 2,
+            "threshold": -3.3630396922429404,
+            "wrong_keeps": 2
+          },
+          "StackTwoBlocks": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -3.3630396922429404,
+            "wrong_keeps": 3
+          }
+        },
+        "wrong_keeps": 5
+      },
+      "5": {
+        "rejected_successes": 2,
+        "tasks": {
+          "CubeHandover": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -3.0916665395100913,
+            "wrong_keeps": 0
+          },
+          "LiftTray": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -3.0916665395100913,
+            "wrong_keeps": 0
+          },
+          "PickSingleBookFromTable": {
+            "cal_failures": 2,
+            "rejected_successes": 2,
+            "threshold": -3.0916665395100913,
+            "wrong_keeps": 2
+          },
+          "StackTwoBlocks": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -3.0916665395100913,
+            "wrong_keeps": 3
+          }
+        },
+        "wrong_keeps": 5
+      }
+    },
+    "seen_shared_now": {
+      "0": {
+        "rejected_successes": 14,
+        "tasks": {
+          "CubeHandover": {
+            "cal_failures": 2,
+            "rejected_successes": 8,
+            "threshold": -0.6172705491383871,
+            "wrong_keeps": 0
+          },
+          "LiftTray": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -0.6172705491383871,
+            "wrong_keeps": 0
+          },
+          "PickSingleBookFromTable": {
+            "cal_failures": 2,
+            "rejected_successes": 3,
+            "threshold": -0.6172705491383871,
+            "wrong_keeps": 2
+          },
+          "StackTwoBlocks": {
+            "cal_failures": 2,
+            "rejected_successes": 3,
+            "threshold": -0.6172705491383871,
+            "wrong_keeps": 3
+          }
+        },
+        "wrong_keeps": 5
+      },
+      "100": {
+        "rejected_successes": 2,
+        "tasks": {
+          "CubeHandover": {
+            "cal_failures": 2,
+            "rejected_successes": 1,
+            "threshold": -2.328644951184591,
+            "wrong_keeps": 0
+          },
+          "LiftTray": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -2.328644951184591,
+            "wrong_keeps": 0
+          },
+          "PickSingleBookFromTable": {
+            "cal_failures": 2,
+            "rejected_successes": 1,
+            "threshold": -2.328644951184591,
+            "wrong_keeps": 2
+          },
+          "StackTwoBlocks": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -2.328644951184591,
+            "wrong_keeps": 3
+          }
+        },
+        "wrong_keeps": 5
+      },
+      "20": {
+        "rejected_successes": 2,
+        "tasks": {
+          "CubeHandover": {
+            "cal_failures": 2,
+            "rejected_successes": 1,
+            "threshold": -3.239091157913208,
+            "wrong_keeps": 0
+          },
+          "LiftTray": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -3.239091157913208,
+            "wrong_keeps": 0
+          },
+          "PickSingleBookFromTable": {
+            "cal_failures": 2,
+            "rejected_successes": 1,
+            "threshold": -3.239091157913208,
+            "wrong_keeps": 2
+          },
+          "StackTwoBlocks": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -3.239091157913208,
+            "wrong_keeps": 3
+          }
+        },
+        "wrong_keeps": 5
+      },
+      "5": {
+        "rejected_successes": 5,
+        "tasks": {
+          "CubeHandover": {
+            "cal_failures": 2,
+            "rejected_successes": 3,
+            "threshold": -1.817310134569804,
+            "wrong_keeps": 0
+          },
+          "LiftTray": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -1.817310134569804,
+            "wrong_keeps": 0
+          },
+          "PickSingleBookFromTable": {
+            "cal_failures": 2,
+            "rejected_successes": 2,
+            "threshold": -1.817310134569804,
+            "wrong_keeps": 2
+          },
+          "StackTwoBlocks": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": -1.817310134569804,
+            "wrong_keeps": 4
+          }
+        },
+        "wrong_keeps": 6
+      }
+    },
+    "seen_steps": {
+      "0": {
+        "rejected_successes": 21,
+        "tasks": {
+          "CubeHandover": {
+            "cal_failures": 2,
+            "rejected_successes": 10,
+            "threshold": 83.0,
+            "wrong_keeps": 0
+          },
+          "LiftTray": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": 83.0,
+            "wrong_keeps": 0
+          },
+          "PickSingleBookFromTable": {
+            "cal_failures": 2,
+            "rejected_successes": 0,
+            "threshold": 83.0,
+            "wrong_keeps": 2
+          },
+          "StackTwoBlocks": {
+            "cal_failures": 2,
+            "rejected_successes": 11,
+            "threshold": 83.0,
+            "wrong_keeps": 0
+          }
+        },
+        "wrong_keeps": 2
+      }
+    }
+  }
+}

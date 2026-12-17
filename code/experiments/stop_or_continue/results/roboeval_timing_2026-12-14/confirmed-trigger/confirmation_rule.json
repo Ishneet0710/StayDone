@@ -1,0 +1,9 @@
+{
+  "first_allowed_deadline_fraction": 0.4,
+  "rule": "Two consecutive Robometer readings reach the same frozen threshold",
+  "source_manifest_sha256": "fd7e0d55e92480dd6885f3f56c00268f9e170b0e4a9024b3b60f4c57cb8e520a",
+  "split": "development sensitivity on the existing readout; calibration uses only source calibration starts",
+  "wall_clock": "scoring begins one interval before the first eligible boundary",
+  "replay_job": "96106.pbs201",
+  "confirmation_code_sha256": "91c005eeb3080e2b42347ad18d11fcd197b32556992d3f70f74e7c4922fedc04"
+}

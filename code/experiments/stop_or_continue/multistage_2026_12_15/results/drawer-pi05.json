@@ -1,0 +1,352 @@
+[
+  {
+    "command_samples": 1464,
+    "cue": 887,
+    "frames": 1485,
+    "human_outcome": "success",
+    "id": "drawer-pi05-001",
+    "second": 1092,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 973,
+    "cue": 490,
+    "frames": 991,
+    "human_outcome": "partial",
+    "id": "drawer-pi05-002",
+    "second": 726,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 885,
+    "cue": 555,
+    "frames": 902,
+    "human_outcome": "success",
+    "id": "drawer-pi05-003",
+    "second": 779,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 1025,
+    "cue": 489,
+    "frames": 1044,
+    "human_outcome": "success",
+    "id": "drawer-pi05-004",
+    "second": 702,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 946,
+    "cue": 516,
+    "frames": 964,
+    "human_outcome": "success",
+    "id": "drawer-pi05-005",
+    "second": 723,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 941,
+    "cue": 509,
+    "frames": 959,
+    "human_outcome": "success",
+    "id": "drawer-pi05-006",
+    "second": 742,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 949,
+    "cue": 573,
+    "frames": 967,
+    "human_outcome": "success",
+    "id": "drawer-pi05-007",
+    "second": 802,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 804,
+    "cue": 518,
+    "frames": 819,
+    "human_outcome": "success",
+    "id": "drawer-pi05-008",
+    "second": 738,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 840,
+    "cue": 558,
+    "frames": 856,
+    "human_outcome": "success",
+    "id": "drawer-pi05-009",
+    "second": 768,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 807,
+    "cue": 529,
+    "frames": 822,
+    "human_outcome": "success",
+    "id": "drawer-pi05-010",
+    "second": 726,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 833,
+    "cue": 519,
+    "frames": 849,
+    "human_outcome": "success",
+    "id": "drawer-pi05-011",
+    "second": 728,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 917,
+    "cue": 528,
+    "frames": 934,
+    "human_outcome": "success",
+    "id": "drawer-pi05-012",
+    "second": 750,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 901,
+    "cue": 508,
+    "frames": 918,
+    "human_outcome": "success",
+    "id": "drawer-pi05-013",
+    "second": 752,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 927,
+    "cue": 535,
+    "frames": 944,
+    "human_outcome": "success",
+    "id": "drawer-pi05-014",
+    "second": 754,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 892,
+    "cue": 526,
+    "frames": 909,
+    "human_outcome": "success",
+    "id": "drawer-pi05-015",
+    "second": 758,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 890,
+    "cue": 508,
+    "frames": 907,
+    "human_outcome": "success",
+    "id": "drawer-pi05-016",
+    "second": 725,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 832,
+    "cue": 502,
+    "frames": 848,
+    "human_outcome": "success",
+    "id": "drawer-pi05-017",
+    "second": 697,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 775,
+    "cue": 513,
+    "frames": 790,
+    "human_outcome": "success",
+    "id": "drawer-pi05-018",
+    "second": 725,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 743,
+    "cue": 529,
+    "frames": 757,
+    "human_outcome": "success",
+    "id": "drawer-pi05-019",
+    "second": 725,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 851,
+    "cue": 579,
+    "frames": 867,
+    "human_outcome": "success",
+    "id": "drawer-pi05-020",
+    "second": 824,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 861,
+    "cue": 548,
+    "frames": 877,
+    "human_outcome": "success",
+    "id": "drawer-pi05-021",
+    "second": 753,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 770,
+    "cue": 506,
+    "frames": 784,
+    "human_outcome": "success",
+    "id": "drawer-pi05-022",
+    "second": 715,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 814,
+    "cue": 519,
+    "frames": 829,
+    "human_outcome": "success",
+    "id": "drawer-pi05-023",
+    "second": 739,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 808,
+    "cue": 559,
+    "frames": 823,
+    "human_outcome": "success",
+    "id": "drawer-pi05-024",
+    "second": 787,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 1182,
+    "cue": 900,
+    "frames": 1197,
+    "human_outcome": "success",
+    "id": "drawer-pi05-025",
+    "second": 1110,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  }
+]

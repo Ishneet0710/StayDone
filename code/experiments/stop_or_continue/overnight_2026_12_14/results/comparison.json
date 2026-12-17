@@ -1,0 +1,3966 @@
+{
+  "paired": {
+    "fixed minus deadline": {
+      "gain_pp": 59.375,
+      "interval_pp": [
+        50.0,
+        68.75
+      ],
+      "losses": 0,
+      "sign_test": 7.275957614183426e-12,
+      "wins": 38
+    },
+    "fixed minus guarded": {
+      "gain_pp": 18.75,
+      "interval_pp": [
+        12.5,
+        25.0
+      ],
+      "losses": 0,
+      "sign_test": 0.00048828125,
+      "wins": 12
+    },
+    "fixed minus timer": {
+      "gain_pp": 15.625,
+      "interval_pp": [
+        6.25,
+        25.0
+      ],
+      "losses": 1,
+      "sign_test": 0.00634765625,
+      "wins": 11
+    },
+    "heldout_plus_held minus heldout_shared_held": {
+      "gain_pp": -4.6875,
+      "interval_pp": [
+        -12.5,
+        3.125
+      ],
+      "losses": 7,
+      "sign_test": 0.548828125,
+      "wins": 4
+    },
+    "heldout_shared_held minus fixed": {
+      "gain_pp": -43.75,
+      "interval_pp": [
+        -53.125,
+        -34.375
+      ],
+      "losses": 28,
+      "sign_test": 7.450580596923828e-09,
+      "wins": 0
+    },
+    "heldout_shared_held minus heldout_motor": {
+      "gain_pp": 15.625,
+      "interval_pp": [
+        3.125,
+        28.125
+      ],
+      "losses": 6,
+      "sign_test": 0.052478790283203125,
+      "wins": 16
+    },
+    "heldout_shared_held minus heldout_shared_now": {
+      "gain_pp": 1.5625,
+      "interval_pp": [
+        -6.25,
+        9.375
+      ],
+      "losses": 3,
+      "sign_test": 1.0,
+      "wins": 4
+    },
+    "seen_plus_held minus seen_shared_held": {
+      "gain_pp": 10.9375,
+      "interval_pp": [
+        4.6875,
+        18.75
+      ],
+      "losses": 0,
+      "sign_test": 0.015625,
+      "wins": 7
+    },
+    "seen_shared_held minus fixed": {
+      "gain_pp": -46.875,
+      "interval_pp": [
+        -56.25,
+        -37.5
+      ],
+      "losses": 30,
+      "sign_test": 1.862645149230957e-09,
+      "wins": 0
+    },
+    "seen_shared_held minus seen_motor": {
+      "gain_pp": 6.25,
+      "interval_pp": [
+        -4.6875,
+        17.1875
+      ],
+      "losses": 5,
+      "sign_test": 0.4239501953125,
+      "wins": 9
+    },
+    "seen_shared_held minus seen_shared_now": {
+      "gain_pp": -18.75,
+      "interval_pp": [
+        -28.125,
+        -10.9375
+      ],
+      "losses": 12,
+      "sign_test": 0.00048828125,
+      "wins": 0
+    }
+  },
+  "tables": {
+    "deadline": {
+      "CubeHandover": {
+        "all_hold": 2,
+        "before_first": 0,
+        "early": 0,
+        "forced": 0,
+        "mean_steps": 400.0,
+        "n": 16,
+        "success": 2
+      },
+      "LiftTray": {
+        "all_hold": 14,
+        "before_first": 1,
+        "early": 0,
+        "forced": 0,
+        "mean_steps": 200.0,
+        "n": 16,
+        "success": 15
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 3,
+        "before_first": 0,
+        "early": 0,
+        "forced": 5,
+        "mean_steps": 263.88,
+        "n": 16,
+        "success": 3
+      },
+      "StackTwoBlocks": {
+        "all_hold": 0,
+        "before_first": 0,
+        "early": 0,
+        "forced": 0,
+        "mean_steps": 400.0,
+        "n": 16,
+        "success": 0
+      },
+      "all": {
+        "all_hold": 19,
+        "before_first": 1,
+        "early": 0,
+        "forced": 5,
+        "mean_steps": 315.97,
+        "n": 64,
+        "success": 20
+      }
+    },
+    "fixed": {
+      "CubeHandover": {
+        "all_hold": 16,
+        "before_first": 1,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 82.38,
+        "n": 16,
+        "success": 16
+      },
+      "LiftTray": {
+        "all_hold": 15,
+        "before_first": 1,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 170.0,
+        "n": 16,
+        "success": 16
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 14,
+        "before_first": 0,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 120.0,
+        "n": 16,
+        "success": 14
+      },
+      "StackTwoBlocks": {
+        "all_hold": 10,
+        "before_first": 3,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 64.94,
+        "n": 16,
+        "success": 12
+      },
+      "all": {
+        "all_hold": 55,
+        "before_first": 5,
+        "early": 64,
+        "forced": 0,
+        "mean_steps": 109.33,
+        "n": 64,
+        "success": 58
+      }
+    },
+    "grid_oracle": {
+      "CubeHandover": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 90.0,
+        "n": 16,
+        "success": 16
+      },
+      "LiftTray": {
+        "all_hold": 9,
+        "before_first": 5,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 77.5,
+        "n": 16,
+        "success": 16
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 14,
+        "before_first": 0,
+        "early": 14,
+        "forced": 2,
+        "mean_steps": 120.31,
+        "n": 16,
+        "success": 14
+      },
+      "StackTwoBlocks": {
+        "all_hold": 12,
+        "before_first": 0,
+        "early": 12,
+        "forced": 0,
+        "mean_steps": 167.5,
+        "n": 16,
+        "success": 12
+      },
+      "all": {
+        "all_hold": 51,
+        "before_first": 5,
+        "early": 58,
+        "forced": 2,
+        "mean_steps": 113.83,
+        "n": 64,
+        "success": 58
+      }
+    },
+    "guarded": {
+      "CubeHandover": {
+        "all_hold": 16,
+        "before_first": 1,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 82.38,
+        "n": 16,
+        "success": 16
+      },
+      "LiftTray": {
+        "all_hold": 14,
+        "before_first": 1,
+        "early": 0,
+        "forced": 0,
+        "mean_steps": 200.0,
+        "n": 16,
+        "success": 15
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 3,
+        "before_first": 0,
+        "early": 12,
+        "forced": 0,
+        "mean_steps": 215.5,
+        "n": 16,
+        "success": 3
+      },
+      "StackTwoBlocks": {
+        "all_hold": 10,
+        "before_first": 3,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 64.94,
+        "n": 16,
+        "success": 12
+      },
+      "all": {
+        "all_hold": 43,
+        "before_first": 5,
+        "early": 44,
+        "forced": 0,
+        "mean_steps": 140.7,
+        "n": 64,
+        "success": 46
+      }
+    },
+    "heldout_fit_robometer": {
+      "CubeHandover": {
+        "all_hold": 3,
+        "before_first": 0,
+        "early": 1,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 382.5,
+        "n": 16,
+        "success": 3,
+        "timer": {
+          "accepted": 2,
+          "rejected_successes": 8,
+          "successes": 9,
+          "wrong_keeps": 1
+        }
+      },
+      "LiftTray": {
+        "all_hold": 13,
+        "before_first": 1,
+        "early": 9,
+        "fixed": {
+          "accepted": 11,
+          "rejected_successes": 5,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 12,
+          "rejected_successes": 4,
+          "successes": 15,
+          "wrong_keeps": 1
+        },
+        "mean_steps": 143.75,
+        "n": 16,
+        "success": 15,
+        "timer": {
+          "accepted": 11,
+          "rejected_successes": 5,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 3,
+        "before_first": 0,
+        "early": 2,
+        "fixed": {
+          "accepted": 13,
+          "rejected_successes": 3,
+          "successes": 14,
+          "wrong_keeps": 2
+        },
+        "forced": 5,
+        "guarded": {
+          "accepted": 14,
+          "rejected_successes": 0,
+          "successes": 3,
+          "wrong_keeps": 11
+        },
+        "mean_steps": 257.0,
+        "n": 16,
+        "success": 3,
+        "timer": {
+          "accepted": 13,
+          "rejected_successes": 3,
+          "successes": 14,
+          "wrong_keeps": 2
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 0,
+        "before_first": 0,
+        "early": 0,
+        "fixed": {
+          "accepted": 6,
+          "rejected_successes": 6,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 6,
+          "rejected_successes": 6,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 400.0,
+        "n": 16,
+        "success": 0,
+        "timer": {
+          "accepted": 1,
+          "rejected_successes": 9,
+          "successes": 9,
+          "wrong_keeps": 1
+        }
+      },
+      "all": {
+        "all_hold": 19,
+        "before_first": 1,
+        "early": 12,
+        "fixed": {
+          "accepted": 30,
+          "rejected_successes": 30,
+          "successes": 58,
+          "wrong_keeps": 2
+        },
+        "forced": 5,
+        "guarded": {
+          "accepted": 32,
+          "rejected_successes": 26,
+          "successes": 46,
+          "wrong_keeps": 12
+        },
+        "mean_steps": 295.81,
+        "n": 64,
+        "success": 21,
+        "timer": {
+          "accepted": 27,
+          "rejected_successes": 25,
+          "successes": 48,
+          "wrong_keeps": 4
+        }
+      }
+    },
+    "heldout_fit_topreward": {
+      "CubeHandover": {
+        "all_hold": 2,
+        "before_first": 0,
+        "early": 0,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 400.0,
+        "n": 16,
+        "success": 2,
+        "timer": {
+          "accepted": 1,
+          "rejected_successes": 8,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "LiftTray": {
+        "all_hold": 10,
+        "before_first": 4,
+        "early": 16,
+        "fixed": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 14,
+          "rejected_successes": 2,
+          "successes": 15,
+          "wrong_keeps": 1
+        },
+        "mean_steps": 75.0,
+        "n": 16,
+        "success": 13,
+        "timer": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 6,
+        "before_first": 0,
+        "early": 8,
+        "fixed": {
+          "accepted": 12,
+          "rejected_successes": 3,
+          "successes": 14,
+          "wrong_keeps": 1
+        },
+        "forced": 2,
+        "guarded": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 3,
+          "wrong_keeps": 13
+        },
+        "mean_steps": 229.69,
+        "n": 16,
+        "success": 6,
+        "timer": {
+          "accepted": 12,
+          "rejected_successes": 3,
+          "successes": 14,
+          "wrong_keeps": 1
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 0,
+        "before_first": 0,
+        "early": 0,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 12,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 0,
+          "rejected_successes": 12,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 400.0,
+        "n": 16,
+        "success": 0,
+        "timer": {
+          "accepted": 0,
+          "rejected_successes": 9,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "all": {
+        "all_hold": 18,
+        "before_first": 4,
+        "early": 24,
+        "fixed": {
+          "accepted": 28,
+          "rejected_successes": 31,
+          "successes": 58,
+          "wrong_keeps": 1
+        },
+        "forced": 2,
+        "guarded": {
+          "accepted": 30,
+          "rejected_successes": 30,
+          "successes": 46,
+          "wrong_keeps": 14
+        },
+        "mean_steps": 276.17,
+        "n": 64,
+        "success": 21,
+        "timer": {
+          "accepted": 29,
+          "rejected_successes": 20,
+          "successes": 48,
+          "wrong_keeps": 1
+        }
+      }
+    },
+    "heldout_fraction": {
+      "CubeHandover": {
+        "all_hold": 10,
+        "before_first": 0,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 160.0,
+        "n": 16,
+        "success": 11
+      },
+      "LiftTray": {
+        "all_hold": 13,
+        "before_first": 2,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 80.0,
+        "n": 16,
+        "success": 13
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 10,
+        "before_first": 0,
+        "early": 14,
+        "forced": 2,
+        "mean_steps": 172.81,
+        "n": 16,
+        "success": 10
+      },
+      "StackTwoBlocks": {
+        "all_hold": 5,
+        "before_first": 0,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 200.0,
+        "n": 16,
+        "success": 5
+      },
+      "all": {
+        "all_hold": 38,
+        "before_first": 2,
+        "early": 62,
+        "forced": 2,
+        "mean_steps": 153.2,
+        "n": 64,
+        "success": 39
+      }
+    },
+    "heldout_motor": {
+      "CubeHandover": {
+        "all_hold": 2,
+        "before_first": 0,
+        "early": 0,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 400.0,
+        "n": 16,
+        "success": 2,
+        "timer": {
+          "accepted": 2,
+          "rejected_successes": 8,
+          "successes": 9,
+          "wrong_keeps": 1
+        }
+      },
+      "LiftTray": {
+        "all_hold": 14,
+        "before_first": 1,
+        "early": 16,
+        "fixed": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 15,
+          "wrong_keeps": 1
+        },
+        "mean_steps": 90.0,
+        "n": 16,
+        "success": 15,
+        "timer": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 3,
+        "before_first": 0,
+        "early": 0,
+        "fixed": {
+          "accepted": 9,
+          "rejected_successes": 7,
+          "successes": 14,
+          "wrong_keeps": 2
+        },
+        "forced": 5,
+        "guarded": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 3,
+          "wrong_keeps": 13
+        },
+        "mean_steps": 263.88,
+        "n": 16,
+        "success": 3,
+        "timer": {
+          "accepted": 9,
+          "rejected_successes": 7,
+          "successes": 14,
+          "wrong_keeps": 2
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 0,
+        "before_first": 0,
+        "early": 0,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 12,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 0,
+          "rejected_successes": 12,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 400.0,
+        "n": 16,
+        "success": 0,
+        "timer": {
+          "accepted": 0,
+          "rejected_successes": 9,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "all": {
+        "all_hold": 19,
+        "before_first": 1,
+        "early": 16,
+        "fixed": {
+          "accepted": 25,
+          "rejected_successes": 35,
+          "successes": 58,
+          "wrong_keeps": 2
+        },
+        "forced": 5,
+        "guarded": {
+          "accepted": 32,
+          "rejected_successes": 28,
+          "successes": 46,
+          "wrong_keeps": 14
+        },
+        "mean_steps": 288.47,
+        "n": 64,
+        "success": 20,
+        "timer": {
+          "accepted": 27,
+          "rejected_successes": 24,
+          "successes": 48,
+          "wrong_keeps": 3
+        }
+      }
+    },
+    "heldout_plus_held": {
+      "CubeHandover": {
+        "all_hold": 11,
+        "before_first": 1,
+        "early": 16,
+        "fixed": {
+          "accepted": 11,
+          "rejected_successes": 5,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 11,
+          "rejected_successes": 5,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 123.12,
+        "n": 16,
+        "success": 11,
+        "timer": {
+          "accepted": 11,
+          "rejected_successes": 4,
+          "successes": 9,
+          "wrong_keeps": 6
+        }
+      },
+      "LiftTray": {
+        "all_hold": 14,
+        "before_first": 1,
+        "early": 0,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 0,
+          "rejected_successes": 15,
+          "successes": 15,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 200.0,
+        "n": 16,
+        "success": 15,
+        "timer": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 0,
+        "before_first": 16,
+        "early": 16,
+        "fixed": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 14,
+          "wrong_keeps": 2
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 3,
+          "wrong_keeps": 13
+        },
+        "mean_steps": 63.75,
+        "n": 16,
+        "success": 0,
+        "timer": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 14,
+          "wrong_keeps": 2
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 1,
+        "before_first": 0,
+        "early": 7,
+        "fixed": {
+          "accepted": 9,
+          "rejected_successes": 6,
+          "successes": 12,
+          "wrong_keeps": 3
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 9,
+          "rejected_successes": 6,
+          "successes": 12,
+          "wrong_keeps": 3
+        },
+        "mean_steps": 279.38,
+        "n": 16,
+        "success": 1,
+        "timer": {
+          "accepted": 14,
+          "rejected_successes": 1,
+          "successes": 9,
+          "wrong_keeps": 6
+        }
+      },
+      "all": {
+        "all_hold": 26,
+        "before_first": 18,
+        "early": 39,
+        "fixed": {
+          "accepted": 36,
+          "rejected_successes": 27,
+          "successes": 58,
+          "wrong_keeps": 5
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 36,
+          "rejected_successes": 26,
+          "successes": 46,
+          "wrong_keeps": 16
+        },
+        "mean_steps": 166.56,
+        "n": 64,
+        "success": 27,
+        "timer": {
+          "accepted": 41,
+          "rejected_successes": 21,
+          "successes": 48,
+          "wrong_keeps": 14
+        }
+      }
+    },
+    "heldout_plus_now": {
+      "CubeHandover": {
+        "all_hold": 7,
+        "before_first": 3,
+        "early": 16,
+        "fixed": {
+          "accepted": 10,
+          "rejected_successes": 6,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 10,
+          "rejected_successes": 6,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 132.5,
+        "n": 16,
+        "success": 7,
+        "timer": {
+          "accepted": 12,
+          "rejected_successes": 3,
+          "successes": 9,
+          "wrong_keeps": 6
+        }
+      },
+      "LiftTray": {
+        "all_hold": 15,
+        "before_first": 1,
+        "early": 3,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 0,
+          "rejected_successes": 15,
+          "successes": 15,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 186.25,
+        "n": 16,
+        "success": 16,
+        "timer": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 0,
+        "before_first": 16,
+        "early": 16,
+        "fixed": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 14,
+          "wrong_keeps": 2
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 3,
+          "wrong_keeps": 13
+        },
+        "mean_steps": 61.88,
+        "n": 16,
+        "success": 0,
+        "timer": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 14,
+          "wrong_keeps": 2
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 6,
+        "before_first": 1,
+        "early": 15,
+        "fixed": {
+          "accepted": 5,
+          "rejected_successes": 9,
+          "successes": 12,
+          "wrong_keeps": 2
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 5,
+          "rejected_successes": 9,
+          "successes": 12,
+          "wrong_keeps": 2
+        },
+        "mean_steps": 119.38,
+        "n": 16,
+        "success": 6,
+        "timer": {
+          "accepted": 9,
+          "rejected_successes": 4,
+          "successes": 9,
+          "wrong_keeps": 4
+        }
+      },
+      "all": {
+        "all_hold": 28,
+        "before_first": 21,
+        "early": 50,
+        "fixed": {
+          "accepted": 31,
+          "rejected_successes": 31,
+          "successes": 58,
+          "wrong_keeps": 4
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 31,
+          "rejected_successes": 30,
+          "successes": 46,
+          "wrong_keeps": 15
+        },
+        "mean_steps": 125.0,
+        "n": 64,
+        "success": 29,
+        "timer": {
+          "accepted": 37,
+          "rejected_successes": 23,
+          "successes": 48,
+          "wrong_keeps": 12
+        }
+      }
+    },
+    "heldout_robometer": {
+      "CubeHandover": {
+        "all_hold": 2,
+        "before_first": 9,
+        "early": 13,
+        "fixed": {
+          "accepted": 14,
+          "rejected_successes": 2,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 14,
+          "rejected_successes": 2,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 153.12,
+        "n": 16,
+        "success": 2,
+        "timer": {
+          "accepted": 11,
+          "rejected_successes": 4,
+          "successes": 9,
+          "wrong_keeps": 6
+        }
+      },
+      "LiftTray": {
+        "all_hold": 12,
+        "before_first": 2,
+        "early": 10,
+        "fixed": {
+          "accepted": 6,
+          "rejected_successes": 10,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 8,
+          "rejected_successes": 8,
+          "successes": 15,
+          "wrong_keeps": 1
+        },
+        "mean_steps": 135.0,
+        "n": 16,
+        "success": 15,
+        "timer": {
+          "accepted": 6,
+          "rejected_successes": 10,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 6,
+        "before_first": 9,
+        "early": 14,
+        "fixed": {
+          "accepted": 10,
+          "rejected_successes": 5,
+          "successes": 14,
+          "wrong_keeps": 1
+        },
+        "forced": 1,
+        "guarded": {
+          "accepted": 8,
+          "rejected_successes": 1,
+          "successes": 3,
+          "wrong_keeps": 6
+        },
+        "mean_steps": 108.81,
+        "n": 16,
+        "success": 6,
+        "timer": {
+          "accepted": 10,
+          "rejected_successes": 5,
+          "successes": 14,
+          "wrong_keeps": 1
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 7,
+        "before_first": 1,
+        "early": 16,
+        "fixed": {
+          "accepted": 12,
+          "rejected_successes": 2,
+          "successes": 12,
+          "wrong_keeps": 2
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 12,
+          "rejected_successes": 2,
+          "successes": 12,
+          "wrong_keeps": 2
+        },
+        "mean_steps": 81.25,
+        "n": 16,
+        "success": 7,
+        "timer": {
+          "accepted": 11,
+          "rejected_successes": 3,
+          "successes": 9,
+          "wrong_keeps": 5
+        }
+      },
+      "all": {
+        "all_hold": 27,
+        "before_first": 21,
+        "early": 53,
+        "fixed": {
+          "accepted": 42,
+          "rejected_successes": 19,
+          "successes": 58,
+          "wrong_keeps": 3
+        },
+        "forced": 1,
+        "guarded": {
+          "accepted": 42,
+          "rejected_successes": 13,
+          "successes": 46,
+          "wrong_keeps": 9
+        },
+        "mean_steps": 119.55,
+        "n": 64,
+        "success": 30,
+        "timer": {
+          "accepted": 38,
+          "rejected_successes": 22,
+          "successes": 48,
+          "wrong_keeps": 12
+        }
+      }
+    },
+    "heldout_shared_held": {
+      "CubeHandover": {
+        "all_hold": 7,
+        "before_first": 7,
+        "early": 16,
+        "fixed": {
+          "accepted": 13,
+          "rejected_successes": 3,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 13,
+          "rejected_successes": 3,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 87.5,
+        "n": 16,
+        "success": 7,
+        "timer": {
+          "accepted": 13,
+          "rejected_successes": 2,
+          "successes": 9,
+          "wrong_keeps": 6
+        }
+      },
+      "LiftTray": {
+        "all_hold": 14,
+        "before_first": 1,
+        "early": 0,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 0,
+          "rejected_successes": 15,
+          "successes": 15,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 200.0,
+        "n": 16,
+        "success": 15,
+        "timer": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 0,
+        "before_first": 16,
+        "early": 16,
+        "fixed": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 14,
+          "wrong_keeps": 2
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 3,
+          "wrong_keeps": 13
+        },
+        "mean_steps": 63.75,
+        "n": 16,
+        "success": 0,
+        "timer": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 14,
+          "wrong_keeps": 2
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 8,
+        "before_first": 2,
+        "early": 16,
+        "fixed": {
+          "accepted": 9,
+          "rejected_successes": 6,
+          "successes": 12,
+          "wrong_keeps": 3
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 9,
+          "rejected_successes": 6,
+          "successes": 12,
+          "wrong_keeps": 3
+        },
+        "mean_steps": 75.0,
+        "n": 16,
+        "success": 8,
+        "timer": {
+          "accepted": 13,
+          "rejected_successes": 1,
+          "successes": 9,
+          "wrong_keeps": 5
+        }
+      },
+      "all": {
+        "all_hold": 29,
+        "before_first": 26,
+        "early": 48,
+        "fixed": {
+          "accepted": 38,
+          "rejected_successes": 25,
+          "successes": 58,
+          "wrong_keeps": 5
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 38,
+          "rejected_successes": 24,
+          "successes": 46,
+          "wrong_keeps": 16
+        },
+        "mean_steps": 106.56,
+        "n": 64,
+        "success": 30,
+        "timer": {
+          "accepted": 42,
+          "rejected_successes": 19,
+          "successes": 48,
+          "wrong_keeps": 13
+        }
+      }
+    },
+    "heldout_shared_now": {
+      "CubeHandover": {
+        "all_hold": 9,
+        "before_first": 3,
+        "early": 16,
+        "fixed": {
+          "accepted": 8,
+          "rejected_successes": 8,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 8,
+          "rejected_successes": 8,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 122.5,
+        "n": 16,
+        "success": 9,
+        "timer": {
+          "accepted": 10,
+          "rejected_successes": 4,
+          "successes": 9,
+          "wrong_keeps": 5
+        }
+      },
+      "LiftTray": {
+        "all_hold": 14,
+        "before_first": 1,
+        "early": 2,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 0,
+          "rejected_successes": 15,
+          "successes": 15,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 191.25,
+        "n": 16,
+        "success": 15,
+        "timer": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 0,
+        "before_first": 16,
+        "early": 16,
+        "fixed": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 14,
+          "wrong_keeps": 2
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 3,
+          "wrong_keeps": 13
+        },
+        "mean_steps": 61.88,
+        "n": 16,
+        "success": 0,
+        "timer": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 14,
+          "wrong_keeps": 2
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 5,
+        "before_first": 0,
+        "early": 14,
+        "fixed": {
+          "accepted": 6,
+          "rejected_successes": 9,
+          "successes": 12,
+          "wrong_keeps": 3
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 6,
+          "rejected_successes": 9,
+          "successes": 12,
+          "wrong_keeps": 3
+        },
+        "mean_steps": 141.25,
+        "n": 16,
+        "success": 5,
+        "timer": {
+          "accepted": 10,
+          "rejected_successes": 3,
+          "successes": 9,
+          "wrong_keeps": 4
+        }
+      },
+      "all": {
+        "all_hold": 28,
+        "before_first": 20,
+        "early": 48,
+        "fixed": {
+          "accepted": 30,
+          "rejected_successes": 33,
+          "successes": 58,
+          "wrong_keeps": 5
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 30,
+          "rejected_successes": 32,
+          "successes": 46,
+          "wrong_keeps": 16
+        },
+        "mean_steps": 129.22,
+        "n": 64,
+        "success": 29,
+        "timer": {
+          "accepted": 36,
+          "rejected_successes": 23,
+          "successes": 48,
+          "wrong_keeps": 11
+        }
+      }
+    },
+    "heldout_time": {
+      "CubeHandover": {
+        "all_hold": 10,
+        "before_first": 0,
+        "early": 16,
+        "fixed": {
+          "accepted": 1,
+          "rejected_successes": 15,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 1,
+          "rejected_successes": 15,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 160.0,
+        "n": 16,
+        "success": 11,
+        "timer": {
+          "accepted": 0,
+          "rejected_successes": 9,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "LiftTray": {
+        "all_hold": 14,
+        "before_first": 1,
+        "early": 0,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 0,
+          "rejected_successes": 15,
+          "successes": 15,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 200.0,
+        "n": 16,
+        "success": 15,
+        "timer": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 13,
+        "before_first": 0,
+        "early": 14,
+        "fixed": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 14,
+          "wrong_keeps": 2
+        },
+        "forced": 2,
+        "guarded": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 3,
+          "wrong_keeps": 13
+        },
+        "mean_steps": 146.56,
+        "n": 16,
+        "success": 13,
+        "timer": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 14,
+          "wrong_keeps": 2
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 5,
+        "before_first": 0,
+        "early": 16,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 12,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 0,
+          "rejected_successes": 12,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 200.0,
+        "n": 16,
+        "success": 5,
+        "timer": {
+          "accepted": 0,
+          "rejected_successes": 9,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "all": {
+        "all_hold": 42,
+        "before_first": 1,
+        "early": 46,
+        "fixed": {
+          "accepted": 17,
+          "rejected_successes": 43,
+          "successes": 58,
+          "wrong_keeps": 2
+        },
+        "forced": 2,
+        "guarded": {
+          "accepted": 17,
+          "rejected_successes": 42,
+          "successes": 46,
+          "wrong_keeps": 13
+        },
+        "mean_steps": 176.64,
+        "n": 64,
+        "success": 44,
+        "timer": {
+          "accepted": 16,
+          "rejected_successes": 34,
+          "successes": 48,
+          "wrong_keeps": 2
+        }
+      }
+    },
+    "heldout_topreward": {
+      "CubeHandover": {
+        "all_hold": 6,
+        "before_first": 0,
+        "early": 7,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 304.38,
+        "n": 16,
+        "success": 6,
+        "timer": {
+          "accepted": 0,
+          "rejected_successes": 9,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "LiftTray": {
+        "all_hold": 13,
+        "before_first": 2,
+        "early": 16,
+        "fixed": {
+          "accepted": 9,
+          "rejected_successes": 7,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 6,
+          "rejected_successes": 10,
+          "successes": 15,
+          "wrong_keeps": 1
+        },
+        "mean_steps": 82.5,
+        "n": 16,
+        "success": 13,
+        "timer": {
+          "accepted": 9,
+          "rejected_successes": 7,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 6,
+        "before_first": 1,
+        "early": 11,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 14,
+          "successes": 14,
+          "wrong_keeps": 0
+        },
+        "forced": 1,
+        "guarded": {
+          "accepted": 2,
+          "rejected_successes": 2,
+          "successes": 3,
+          "wrong_keeps": 1
+        },
+        "mean_steps": 200.69,
+        "n": 16,
+        "success": 6,
+        "timer": {
+          "accepted": 0,
+          "rejected_successes": 14,
+          "successes": 14,
+          "wrong_keeps": 0
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 4,
+        "before_first": 0,
+        "early": 12,
+        "fixed": {
+          "accepted": 3,
+          "rejected_successes": 10,
+          "successes": 12,
+          "wrong_keeps": 1
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 3,
+          "rejected_successes": 10,
+          "successes": 12,
+          "wrong_keeps": 1
+        },
+        "mean_steps": 208.75,
+        "n": 16,
+        "success": 4,
+        "timer": {
+          "accepted": 6,
+          "rejected_successes": 4,
+          "successes": 9,
+          "wrong_keeps": 1
+        }
+      },
+      "all": {
+        "all_hold": 29,
+        "before_first": 3,
+        "early": 46,
+        "fixed": {
+          "accepted": 12,
+          "rejected_successes": 47,
+          "successes": 58,
+          "wrong_keeps": 1
+        },
+        "forced": 1,
+        "guarded": {
+          "accepted": 11,
+          "rejected_successes": 38,
+          "successes": 46,
+          "wrong_keeps": 3
+        },
+        "mean_steps": 199.08,
+        "n": 64,
+        "success": 29,
+        "timer": {
+          "accepted": 15,
+          "rejected_successes": 34,
+          "successes": 48,
+          "wrong_keeps": 1
+        }
+      }
+    },
+    "immediate": {
+      "CubeHandover": {
+        "all_hold": 16,
+        "before_first": 1,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 82.38,
+        "n": 16,
+        "success": 16
+      },
+      "LiftTray": {
+        "all_hold": 14,
+        "before_first": 1,
+        "early": 0,
+        "forced": 0,
+        "mean_steps": 200.0,
+        "n": 16,
+        "success": 15
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 0,
+        "before_first": 16,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 49.56,
+        "n": 16,
+        "success": 0
+      },
+      "StackTwoBlocks": {
+        "all_hold": 10,
+        "before_first": 3,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 64.94,
+        "n": 16,
+        "success": 12
+      },
+      "all": {
+        "all_hold": 40,
+        "before_first": 21,
+        "early": 48,
+        "forced": 0,
+        "mean_steps": 99.22,
+        "n": 64,
+        "success": 43
+      }
+    },
+    "initial_guard": {
+      "CubeHandover": {
+        "all_hold": 16,
+        "before_first": 1,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 82.38,
+        "n": 16,
+        "success": 16
+      },
+      "LiftTray": {
+        "all_hold": 14,
+        "before_first": 1,
+        "early": 0,
+        "forced": 0,
+        "mean_steps": 200.0,
+        "n": 16,
+        "success": 15
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 3,
+        "before_first": 0,
+        "early": 0,
+        "forced": 5,
+        "mean_steps": 263.88,
+        "n": 16,
+        "success": 3
+      },
+      "StackTwoBlocks": {
+        "all_hold": 10,
+        "before_first": 3,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 64.94,
+        "n": 16,
+        "success": 12
+      },
+      "all": {
+        "all_hold": 43,
+        "before_first": 5,
+        "early": 32,
+        "forced": 5,
+        "mean_steps": 152.8,
+        "n": 64,
+        "success": 46
+      }
+    },
+    "plus_five": {
+      "CubeHandover": {
+        "all_hold": 14,
+        "before_first": 0,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 87.38,
+        "n": 16,
+        "success": 14
+      },
+      "LiftTray": {
+        "all_hold": 14,
+        "before_first": 1,
+        "early": 0,
+        "forced": 0,
+        "mean_steps": 200.0,
+        "n": 16,
+        "success": 15
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 3,
+        "before_first": 0,
+        "early": 12,
+        "forced": 0,
+        "mean_steps": 219.25,
+        "n": 16,
+        "success": 3
+      },
+      "StackTwoBlocks": {
+        "all_hold": 9,
+        "before_first": 1,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 69.94,
+        "n": 16,
+        "success": 9
+      },
+      "all": {
+        "all_hold": 40,
+        "before_first": 2,
+        "early": 44,
+        "forced": 0,
+        "mean_steps": 144.14,
+        "n": 64,
+        "success": 41
+      }
+    },
+    "plus_one": {
+      "CubeHandover": {
+        "all_hold": 16,
+        "before_first": 0,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 83.38,
+        "n": 16,
+        "success": 16
+      },
+      "LiftTray": {
+        "all_hold": 14,
+        "before_first": 1,
+        "early": 0,
+        "forced": 0,
+        "mean_steps": 200.0,
+        "n": 16,
+        "success": 15
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 3,
+        "before_first": 0,
+        "early": 12,
+        "forced": 0,
+        "mean_steps": 216.25,
+        "n": 16,
+        "success": 3
+      },
+      "StackTwoBlocks": {
+        "all_hold": 10,
+        "before_first": 2,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 65.94,
+        "n": 16,
+        "success": 10
+      },
+      "all": {
+        "all_hold": 43,
+        "before_first": 3,
+        "early": 44,
+        "forced": 0,
+        "mean_steps": 141.39,
+        "n": 64,
+        "success": 44
+      }
+    },
+    "plus_three": {
+      "CubeHandover": {
+        "all_hold": 14,
+        "before_first": 0,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 85.38,
+        "n": 16,
+        "success": 14
+      },
+      "LiftTray": {
+        "all_hold": 14,
+        "before_first": 1,
+        "early": 0,
+        "forced": 0,
+        "mean_steps": 200.0,
+        "n": 16,
+        "success": 15
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 3,
+        "before_first": 0,
+        "early": 12,
+        "forced": 0,
+        "mean_steps": 217.75,
+        "n": 16,
+        "success": 3
+      },
+      "StackTwoBlocks": {
+        "all_hold": 9,
+        "before_first": 1,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 67.94,
+        "n": 16,
+        "success": 9
+      },
+      "all": {
+        "all_hold": 40,
+        "before_first": 2,
+        "early": 44,
+        "forced": 0,
+        "mean_steps": 142.77,
+        "n": 64,
+        "success": 41
+      }
+    },
+    "seen_fit_robometer": {
+      "CubeHandover": {
+        "all_hold": 2,
+        "before_first": 0,
+        "early": 0,
+        "fixed": {
+          "accepted": 1,
+          "rejected_successes": 15,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 1,
+          "rejected_successes": 15,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 400.0,
+        "n": 16,
+        "success": 2,
+        "timer": {
+          "accepted": 1,
+          "rejected_successes": 9,
+          "successes": 9,
+          "wrong_keeps": 1
+        }
+      },
+      "LiftTray": {
+        "all_hold": 11,
+        "before_first": 1,
+        "early": 14,
+        "fixed": {
+          "accepted": 15,
+          "rejected_successes": 1,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 15,
+          "wrong_keeps": 1
+        },
+        "mean_steps": 112.5,
+        "n": 16,
+        "success": 15,
+        "timer": {
+          "accepted": 15,
+          "rejected_successes": 1,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 7,
+        "before_first": 0,
+        "early": 6,
+        "fixed": {
+          "accepted": 7,
+          "rejected_successes": 7,
+          "successes": 14,
+          "wrong_keeps": 0
+        },
+        "forced": 3,
+        "guarded": {
+          "accepted": 10,
+          "rejected_successes": 0,
+          "successes": 3,
+          "wrong_keeps": 7
+        },
+        "mean_steps": 211.12,
+        "n": 16,
+        "success": 7,
+        "timer": {
+          "accepted": 7,
+          "rejected_successes": 7,
+          "successes": 14,
+          "wrong_keeps": 0
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 0,
+        "before_first": 0,
+        "early": 0,
+        "fixed": {
+          "accepted": 6,
+          "rejected_successes": 6,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 6,
+          "rejected_successes": 6,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 400.0,
+        "n": 16,
+        "success": 0,
+        "timer": {
+          "accepted": 1,
+          "rejected_successes": 9,
+          "successes": 9,
+          "wrong_keeps": 1
+        }
+      },
+      "all": {
+        "all_hold": 20,
+        "before_first": 1,
+        "early": 20,
+        "fixed": {
+          "accepted": 29,
+          "rejected_successes": 29,
+          "successes": 58,
+          "wrong_keeps": 0
+        },
+        "forced": 3,
+        "guarded": {
+          "accepted": 33,
+          "rejected_successes": 21,
+          "successes": 46,
+          "wrong_keeps": 8
+        },
+        "mean_steps": 280.91,
+        "n": 64,
+        "success": 24,
+        "timer": {
+          "accepted": 24,
+          "rejected_successes": 26,
+          "successes": 48,
+          "wrong_keeps": 2
+        }
+      }
+    },
+    "seen_fit_topreward": {
+      "CubeHandover": {
+        "all_hold": 2,
+        "before_first": 0,
+        "early": 0,
+        "fixed": {
+          "accepted": 1,
+          "rejected_successes": 15,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 1,
+          "rejected_successes": 15,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 400.0,
+        "n": 16,
+        "success": 2,
+        "timer": {
+          "accepted": 0,
+          "rejected_successes": 9,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "LiftTray": {
+        "all_hold": 14,
+        "before_first": 1,
+        "early": 16,
+        "fixed": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 15,
+          "wrong_keeps": 1
+        },
+        "mean_steps": 97.5,
+        "n": 16,
+        "success": 15,
+        "timer": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 7,
+        "before_first": 0,
+        "early": 7,
+        "fixed": {
+          "accepted": 7,
+          "rejected_successes": 8,
+          "successes": 14,
+          "wrong_keeps": 1
+        },
+        "forced": 3,
+        "guarded": {
+          "accepted": 13,
+          "rejected_successes": 0,
+          "successes": 3,
+          "wrong_keeps": 10
+        },
+        "mean_steps": 201.75,
+        "n": 16,
+        "success": 7,
+        "timer": {
+          "accepted": 7,
+          "rejected_successes": 8,
+          "successes": 14,
+          "wrong_keeps": 1
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 0,
+        "before_first": 0,
+        "early": 0,
+        "fixed": {
+          "accepted": 6,
+          "rejected_successes": 7,
+          "successes": 12,
+          "wrong_keeps": 1
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 6,
+          "rejected_successes": 7,
+          "successes": 12,
+          "wrong_keeps": 1
+        },
+        "mean_steps": 400.0,
+        "n": 16,
+        "success": 0,
+        "timer": {
+          "accepted": 2,
+          "rejected_successes": 8,
+          "successes": 9,
+          "wrong_keeps": 1
+        }
+      },
+      "all": {
+        "all_hold": 23,
+        "before_first": 1,
+        "early": 23,
+        "fixed": {
+          "accepted": 30,
+          "rejected_successes": 30,
+          "successes": 58,
+          "wrong_keeps": 2
+        },
+        "forced": 3,
+        "guarded": {
+          "accepted": 36,
+          "rejected_successes": 22,
+          "successes": 46,
+          "wrong_keeps": 12
+        },
+        "mean_steps": 274.81,
+        "n": 64,
+        "success": 24,
+        "timer": {
+          "accepted": 25,
+          "rejected_successes": 25,
+          "successes": 48,
+          "wrong_keeps": 2
+        }
+      }
+    },
+    "seen_fraction": {
+      "CubeHandover": {
+        "all_hold": 10,
+        "before_first": 0,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 160.0,
+        "n": 16,
+        "success": 11
+      },
+      "LiftTray": {
+        "all_hold": 13,
+        "before_first": 2,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 80.0,
+        "n": 16,
+        "success": 13
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 14,
+        "before_first": 0,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 120.0,
+        "n": 16,
+        "success": 14
+      },
+      "StackTwoBlocks": {
+        "all_hold": 6,
+        "before_first": 0,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 160.0,
+        "n": 16,
+        "success": 6
+      },
+      "all": {
+        "all_hold": 43,
+        "before_first": 2,
+        "early": 64,
+        "forced": 0,
+        "mean_steps": 130.0,
+        "n": 64,
+        "success": 44
+      }
+    },
+    "seen_indexed_held": {
+      "CubeHandover": {
+        "all_hold": 10,
+        "before_first": 1,
+        "early": 12,
+        "fixed": {
+          "accepted": 1,
+          "rejected_successes": 15,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 1,
+          "rejected_successes": 15,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 209.38,
+        "n": 16,
+        "success": 10,
+        "timer": {
+          "accepted": 0,
+          "rejected_successes": 9,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "LiftTray": {
+        "all_hold": 10,
+        "before_first": 4,
+        "early": 16,
+        "fixed": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 15,
+          "rejected_successes": 0,
+          "successes": 15,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 75.0,
+        "n": 16,
+        "success": 13,
+        "timer": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 12,
+        "before_first": 0,
+        "early": 11,
+        "fixed": {
+          "accepted": 9,
+          "rejected_successes": 5,
+          "successes": 14,
+          "wrong_keeps": 0
+        },
+        "forced": 3,
+        "guarded": {
+          "accepted": 3,
+          "rejected_successes": 2,
+          "successes": 3,
+          "wrong_keeps": 2
+        },
+        "mean_steps": 151.44,
+        "n": 16,
+        "success": 12,
+        "timer": {
+          "accepted": 9,
+          "rejected_successes": 5,
+          "successes": 14,
+          "wrong_keeps": 0
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 7,
+        "before_first": 0,
+        "early": 8,
+        "fixed": {
+          "accepted": 1,
+          "rejected_successes": 11,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 1,
+          "rejected_successes": 11,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 247.5,
+        "n": 16,
+        "success": 7,
+        "timer": {
+          "accepted": 3,
+          "rejected_successes": 6,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "all": {
+        "all_hold": 39,
+        "before_first": 5,
+        "early": 47,
+        "fixed": {
+          "accepted": 27,
+          "rejected_successes": 31,
+          "successes": 58,
+          "wrong_keeps": 0
+        },
+        "forced": 3,
+        "guarded": {
+          "accepted": 20,
+          "rejected_successes": 28,
+          "successes": 46,
+          "wrong_keeps": 2
+        },
+        "mean_steps": 170.83,
+        "n": 64,
+        "success": 42,
+        "timer": {
+          "accepted": 28,
+          "rejected_successes": 20,
+          "successes": 48,
+          "wrong_keeps": 0
+        }
+      }
+    },
+    "seen_indexed_now": {
+      "CubeHandover": {
+        "all_hold": 10,
+        "before_first": 2,
+        "early": 14,
+        "fixed": {
+          "accepted": 4,
+          "rejected_successes": 12,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 4,
+          "rejected_successes": 12,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 153.75,
+        "n": 16,
+        "success": 10,
+        "timer": {
+          "accepted": 4,
+          "rejected_successes": 7,
+          "successes": 9,
+          "wrong_keeps": 2
+        }
+      },
+      "LiftTray": {
+        "all_hold": 9,
+        "before_first": 4,
+        "early": 16,
+        "fixed": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 15,
+          "rejected_successes": 0,
+          "successes": 15,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 75.0,
+        "n": 16,
+        "success": 12,
+        "timer": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 12,
+        "before_first": 1,
+        "early": 12,
+        "fixed": {
+          "accepted": 12,
+          "rejected_successes": 3,
+          "successes": 14,
+          "wrong_keeps": 1
+        },
+        "forced": 2,
+        "guarded": {
+          "accepted": 5,
+          "rejected_successes": 2,
+          "successes": 3,
+          "wrong_keeps": 4
+        },
+        "mean_steps": 147.62,
+        "n": 16,
+        "success": 12,
+        "timer": {
+          "accepted": 12,
+          "rejected_successes": 3,
+          "successes": 14,
+          "wrong_keeps": 1
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 7,
+        "before_first": 0,
+        "early": 11,
+        "fixed": {
+          "accepted": 6,
+          "rejected_successes": 6,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 6,
+          "rejected_successes": 6,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 200.62,
+        "n": 16,
+        "success": 7,
+        "timer": {
+          "accepted": 5,
+          "rejected_successes": 4,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "all": {
+        "all_hold": 38,
+        "before_first": 7,
+        "early": 53,
+        "fixed": {
+          "accepted": 38,
+          "rejected_successes": 21,
+          "successes": 58,
+          "wrong_keeps": 1
+        },
+        "forced": 2,
+        "guarded": {
+          "accepted": 30,
+          "rejected_successes": 20,
+          "successes": 46,
+          "wrong_keeps": 4
+        },
+        "mean_steps": 144.25,
+        "n": 64,
+        "success": 41,
+        "timer": {
+          "accepted": 37,
+          "rejected_successes": 14,
+          "successes": 48,
+          "wrong_keeps": 3
+        }
+      }
+    },
+    "seen_motor": {
+      "CubeHandover": {
+        "all_hold": 2,
+        "before_first": 0,
+        "early": 0,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 400.0,
+        "n": 16,
+        "success": 2,
+        "timer": {
+          "accepted": 0,
+          "rejected_successes": 9,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "LiftTray": {
+        "all_hold": 13,
+        "before_first": 1,
+        "early": 16,
+        "fixed": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 15,
+          "wrong_keeps": 1
+        },
+        "mean_steps": 110.0,
+        "n": 16,
+        "success": 15,
+        "timer": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 7,
+        "before_first": 0,
+        "early": 7,
+        "fixed": {
+          "accepted": 7,
+          "rejected_successes": 7,
+          "successes": 14,
+          "wrong_keeps": 0
+        },
+        "forced": 3,
+        "guarded": {
+          "accepted": 7,
+          "rejected_successes": 0,
+          "successes": 3,
+          "wrong_keeps": 4
+        },
+        "mean_steps": 209.25,
+        "n": 16,
+        "success": 7,
+        "timer": {
+          "accepted": 7,
+          "rejected_successes": 7,
+          "successes": 14,
+          "wrong_keeps": 0
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 0,
+        "before_first": 0,
+        "early": 0,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 12,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 0,
+          "rejected_successes": 12,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 400.0,
+        "n": 16,
+        "success": 0,
+        "timer": {
+          "accepted": 1,
+          "rejected_successes": 9,
+          "successes": 9,
+          "wrong_keeps": 1
+        }
+      },
+      "all": {
+        "all_hold": 22,
+        "before_first": 1,
+        "early": 23,
+        "fixed": {
+          "accepted": 23,
+          "rejected_successes": 35,
+          "successes": 58,
+          "wrong_keeps": 0
+        },
+        "forced": 3,
+        "guarded": {
+          "accepted": 23,
+          "rejected_successes": 28,
+          "successes": 46,
+          "wrong_keeps": 5
+        },
+        "mean_steps": 279.81,
+        "n": 64,
+        "success": 24,
+        "timer": {
+          "accepted": 24,
+          "rejected_successes": 25,
+          "successes": 48,
+          "wrong_keeps": 1
+        }
+      }
+    },
+    "seen_plus_held": {
+      "CubeHandover": {
+        "all_hold": 7,
+        "before_first": 0,
+        "early": 7,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 323.75,
+        "n": 16,
+        "success": 7,
+        "timer": {
+          "accepted": 1,
+          "rejected_successes": 8,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "LiftTray": {
+        "all_hold": 11,
+        "before_first": 3,
+        "early": 16,
+        "fixed": {
+          "accepted": 15,
+          "rejected_successes": 1,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 14,
+          "rejected_successes": 1,
+          "successes": 15,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 78.75,
+        "n": 16,
+        "success": 13,
+        "timer": {
+          "accepted": 15,
+          "rejected_successes": 1,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 12,
+        "before_first": 0,
+        "early": 12,
+        "fixed": {
+          "accepted": 13,
+          "rejected_successes": 3,
+          "successes": 14,
+          "wrong_keeps": 2
+        },
+        "forced": 4,
+        "guarded": {
+          "accepted": 9,
+          "rejected_successes": 1,
+          "successes": 3,
+          "wrong_keeps": 7
+        },
+        "mean_steps": 141.19,
+        "n": 16,
+        "success": 12,
+        "timer": {
+          "accepted": 13,
+          "rejected_successes": 3,
+          "successes": 14,
+          "wrong_keeps": 2
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 3,
+        "before_first": 0,
+        "early": 3,
+        "fixed": {
+          "accepted": 3,
+          "rejected_successes": 9,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 3,
+          "rejected_successes": 9,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 349.38,
+        "n": 16,
+        "success": 3,
+        "timer": {
+          "accepted": 3,
+          "rejected_successes": 6,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "all": {
+        "all_hold": 33,
+        "before_first": 3,
+        "early": 38,
+        "fixed": {
+          "accepted": 31,
+          "rejected_successes": 29,
+          "successes": 58,
+          "wrong_keeps": 2
+        },
+        "forced": 4,
+        "guarded": {
+          "accepted": 26,
+          "rejected_successes": 27,
+          "successes": 46,
+          "wrong_keeps": 7
+        },
+        "mean_steps": 223.27,
+        "n": 64,
+        "success": 35,
+        "timer": {
+          "accepted": 32,
+          "rejected_successes": 18,
+          "successes": 48,
+          "wrong_keeps": 2
+        }
+      }
+    },
+    "seen_plus_now": {
+      "CubeHandover": {
+        "all_hold": 10,
+        "before_first": 0,
+        "early": 10,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 258.12,
+        "n": 16,
+        "success": 10,
+        "timer": {
+          "accepted": 0,
+          "rejected_successes": 9,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "LiftTray": {
+        "all_hold": 11,
+        "before_first": 3,
+        "early": 16,
+        "fixed": {
+          "accepted": 15,
+          "rejected_successes": 1,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 15,
+          "rejected_successes": 0,
+          "successes": 15,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 78.75,
+        "n": 16,
+        "success": 13,
+        "timer": {
+          "accepted": 15,
+          "rejected_successes": 1,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 13,
+        "before_first": 0,
+        "early": 14,
+        "fixed": {
+          "accepted": 12,
+          "rejected_successes": 3,
+          "successes": 14,
+          "wrong_keeps": 1
+        },
+        "forced": 1,
+        "guarded": {
+          "accepted": 8,
+          "rejected_successes": 1,
+          "successes": 3,
+          "wrong_keeps": 6
+        },
+        "mean_steps": 139.62,
+        "n": 16,
+        "success": 13,
+        "timer": {
+          "accepted": 12,
+          "rejected_successes": 3,
+          "successes": 14,
+          "wrong_keeps": 1
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 4,
+        "before_first": 0,
+        "early": 7,
+        "fixed": {
+          "accepted": 4,
+          "rejected_successes": 9,
+          "successes": 12,
+          "wrong_keeps": 1
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 4,
+          "rejected_successes": 9,
+          "successes": 12,
+          "wrong_keeps": 1
+        },
+        "mean_steps": 258.75,
+        "n": 16,
+        "success": 4,
+        "timer": {
+          "accepted": 4,
+          "rejected_successes": 5,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "all": {
+        "all_hold": 38,
+        "before_first": 3,
+        "early": 47,
+        "fixed": {
+          "accepted": 31,
+          "rejected_successes": 29,
+          "successes": 58,
+          "wrong_keeps": 2
+        },
+        "forced": 1,
+        "guarded": {
+          "accepted": 27,
+          "rejected_successes": 26,
+          "successes": 46,
+          "wrong_keeps": 7
+        },
+        "mean_steps": 183.81,
+        "n": 64,
+        "success": 40,
+        "timer": {
+          "accepted": 31,
+          "rejected_successes": 18,
+          "successes": 48,
+          "wrong_keeps": 1
+        }
+      }
+    },
+    "seen_robometer": {
+      "CubeHandover": {
+        "all_hold": 2,
+        "before_first": 9,
+        "early": 13,
+        "fixed": {
+          "accepted": 11,
+          "rejected_successes": 5,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 11,
+          "rejected_successes": 5,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 153.12,
+        "n": 16,
+        "success": 2,
+        "timer": {
+          "accepted": 11,
+          "rejected_successes": 4,
+          "successes": 9,
+          "wrong_keeps": 6
+        }
+      },
+      "LiftTray": {
+        "all_hold": 12,
+        "before_first": 2,
+        "early": 10,
+        "fixed": {
+          "accepted": 6,
+          "rejected_successes": 10,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 8,
+          "rejected_successes": 8,
+          "successes": 15,
+          "wrong_keeps": 1
+        },
+        "mean_steps": 135.0,
+        "n": 16,
+        "success": 15,
+        "timer": {
+          "accepted": 6,
+          "rejected_successes": 10,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 6,
+        "before_first": 9,
+        "early": 14,
+        "fixed": {
+          "accepted": 11,
+          "rejected_successes": 4,
+          "successes": 14,
+          "wrong_keeps": 1
+        },
+        "forced": 1,
+        "guarded": {
+          "accepted": 8,
+          "rejected_successes": 1,
+          "successes": 3,
+          "wrong_keeps": 6
+        },
+        "mean_steps": 108.81,
+        "n": 16,
+        "success": 6,
+        "timer": {
+          "accepted": 11,
+          "rejected_successes": 4,
+          "successes": 14,
+          "wrong_keeps": 1
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 7,
+        "before_first": 1,
+        "early": 16,
+        "fixed": {
+          "accepted": 12,
+          "rejected_successes": 2,
+          "successes": 12,
+          "wrong_keeps": 2
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 12,
+          "rejected_successes": 2,
+          "successes": 12,
+          "wrong_keeps": 2
+        },
+        "mean_steps": 81.25,
+        "n": 16,
+        "success": 7,
+        "timer": {
+          "accepted": 11,
+          "rejected_successes": 3,
+          "successes": 9,
+          "wrong_keeps": 5
+        }
+      },
+      "all": {
+        "all_hold": 27,
+        "before_first": 21,
+        "early": 53,
+        "fixed": {
+          "accepted": 40,
+          "rejected_successes": 21,
+          "successes": 58,
+          "wrong_keeps": 3
+        },
+        "forced": 1,
+        "guarded": {
+          "accepted": 39,
+          "rejected_successes": 16,
+          "successes": 46,
+          "wrong_keeps": 9
+        },
+        "mean_steps": 119.55,
+        "n": 64,
+        "success": 30,
+        "timer": {
+          "accepted": 39,
+          "rejected_successes": 21,
+          "successes": 48,
+          "wrong_keeps": 12
+        }
+      }
+    },
+    "seen_shared_held": {
+      "CubeHandover": {
+        "all_hold": 2,
+        "before_first": 0,
+        "early": 0,
+        "fixed": {
+          "accepted": 2,
+          "rejected_successes": 14,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 2,
+          "rejected_successes": 14,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 400.0,
+        "n": 16,
+        "success": 2,
+        "timer": {
+          "accepted": 2,
+          "rejected_successes": 8,
+          "successes": 9,
+          "wrong_keeps": 1
+        }
+      },
+      "LiftTray": {
+        "all_hold": 10,
+        "before_first": 3,
+        "early": 14,
+        "fixed": {
+          "accepted": 15,
+          "rejected_successes": 1,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 15,
+          "rejected_successes": 0,
+          "successes": 15,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 90.0,
+        "n": 16,
+        "success": 12,
+        "timer": {
+          "accepted": 15,
+          "rejected_successes": 1,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 12,
+        "before_first": 0,
+        "early": 11,
+        "fixed": {
+          "accepted": 14,
+          "rejected_successes": 2,
+          "successes": 14,
+          "wrong_keeps": 2
+        },
+        "forced": 4,
+        "guarded": {
+          "accepted": 9,
+          "rejected_successes": 1,
+          "successes": 3,
+          "wrong_keeps": 7
+        },
+        "mean_steps": 152.44,
+        "n": 16,
+        "success": 12,
+        "timer": {
+          "accepted": 14,
+          "rejected_successes": 2,
+          "successes": 14,
+          "wrong_keeps": 2
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 2,
+        "before_first": 0,
+        "early": 2,
+        "fixed": {
+          "accepted": 3,
+          "rejected_successes": 9,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 3,
+          "rejected_successes": 9,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 366.88,
+        "n": 16,
+        "success": 2,
+        "timer": {
+          "accepted": 4,
+          "rejected_successes": 5,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "all": {
+        "all_hold": 26,
+        "before_first": 3,
+        "early": 27,
+        "fixed": {
+          "accepted": 34,
+          "rejected_successes": 26,
+          "successes": 58,
+          "wrong_keeps": 2
+        },
+        "forced": 4,
+        "guarded": {
+          "accepted": 29,
+          "rejected_successes": 24,
+          "successes": 46,
+          "wrong_keeps": 7
+        },
+        "mean_steps": 252.33,
+        "n": 64,
+        "success": 28,
+        "timer": {
+          "accepted": 35,
+          "rejected_successes": 16,
+          "successes": 48,
+          "wrong_keeps": 3
+        }
+      }
+    },
+    "seen_shared_now": {
+      "CubeHandover": {
+        "all_hold": 9,
+        "before_first": 1,
+        "early": 12,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 230.62,
+        "n": 16,
+        "success": 9,
+        "timer": {
+          "accepted": 0,
+          "rejected_successes": 9,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "LiftTray": {
+        "all_hold": 11,
+        "before_first": 3,
+        "early": 16,
+        "fixed": {
+          "accepted": 15,
+          "rejected_successes": 1,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 15,
+          "rejected_successes": 0,
+          "successes": 15,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 77.5,
+        "n": 16,
+        "success": 13,
+        "timer": {
+          "accepted": 15,
+          "rejected_successes": 1,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 13,
+        "before_first": 0,
+        "early": 15,
+        "fixed": {
+          "accepted": 13,
+          "rejected_successes": 3,
+          "successes": 14,
+          "wrong_keeps": 2
+        },
+        "forced": 1,
+        "guarded": {
+          "accepted": 9,
+          "rejected_successes": 1,
+          "successes": 3,
+          "wrong_keeps": 7
+        },
+        "mean_steps": 130.25,
+        "n": 16,
+        "success": 13,
+        "timer": {
+          "accepted": 13,
+          "rejected_successes": 3,
+          "successes": 14,
+          "wrong_keeps": 2
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 5,
+        "before_first": 1,
+        "early": 9,
+        "fixed": {
+          "accepted": 4,
+          "rejected_successes": 9,
+          "successes": 12,
+          "wrong_keeps": 1
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 4,
+          "rejected_successes": 9,
+          "successes": 12,
+          "wrong_keeps": 1
+        },
+        "mean_steps": 223.12,
+        "n": 16,
+        "success": 5,
+        "timer": {
+          "accepted": 4,
+          "rejected_successes": 5,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "all": {
+        "all_hold": 38,
+        "before_first": 5,
+        "early": 52,
+        "fixed": {
+          "accepted": 32,
+          "rejected_successes": 29,
+          "successes": 58,
+          "wrong_keeps": 3
+        },
+        "forced": 1,
+        "guarded": {
+          "accepted": 28,
+          "rejected_successes": 26,
+          "successes": 46,
+          "wrong_keeps": 8
+        },
+        "mean_steps": 165.38,
+        "n": 64,
+        "success": 40,
+        "timer": {
+          "accepted": 32,
+          "rejected_successes": 18,
+          "successes": 48,
+          "wrong_keeps": 2
+        }
+      }
+    },
+    "seen_time": {
+      "CubeHandover": {
+        "all_hold": 10,
+        "before_first": 0,
+        "early": 16,
+        "fixed": {
+          "accepted": 1,
+          "rejected_successes": 15,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 1,
+          "rejected_successes": 15,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 160.0,
+        "n": 16,
+        "success": 11,
+        "timer": {
+          "accepted": 0,
+          "rejected_successes": 9,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "LiftTray": {
+        "all_hold": 12,
+        "before_first": 1,
+        "early": 16,
+        "fixed": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 15,
+          "wrong_keeps": 1
+        },
+        "mean_steps": 120.0,
+        "n": 16,
+        "success": 15,
+        "timer": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 14,
+        "before_first": 0,
+        "early": 16,
+        "fixed": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 14,
+          "wrong_keeps": 2
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 3,
+          "wrong_keeps": 13
+        },
+        "mean_steps": 120.0,
+        "n": 16,
+        "success": 14,
+        "timer": {
+          "accepted": 16,
+          "rejected_successes": 0,
+          "successes": 14,
+          "wrong_keeps": 2
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 6,
+        "before_first": 0,
+        "early": 16,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 12,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 0,
+          "rejected_successes": 12,
+          "successes": 12,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 160.0,
+        "n": 16,
+        "success": 6,
+        "timer": {
+          "accepted": 0,
+          "rejected_successes": 9,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "all": {
+        "all_hold": 42,
+        "before_first": 1,
+        "early": 64,
+        "fixed": {
+          "accepted": 33,
+          "rejected_successes": 27,
+          "successes": 58,
+          "wrong_keeps": 2
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 33,
+          "rejected_successes": 27,
+          "successes": 46,
+          "wrong_keeps": 14
+        },
+        "mean_steps": 140.0,
+        "n": 64,
+        "success": 46,
+        "timer": {
+          "accepted": 32,
+          "rejected_successes": 18,
+          "successes": 48,
+          "wrong_keeps": 2
+        }
+      }
+    },
+    "seen_topreward": {
+      "CubeHandover": {
+        "all_hold": 6,
+        "before_first": 0,
+        "early": 7,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 0,
+          "rejected_successes": 16,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "mean_steps": 304.38,
+        "n": 16,
+        "success": 6,
+        "timer": {
+          "accepted": 0,
+          "rejected_successes": 9,
+          "successes": 9,
+          "wrong_keeps": 0
+        }
+      },
+      "LiftTray": {
+        "all_hold": 14,
+        "before_first": 1,
+        "early": 15,
+        "fixed": {
+          "accepted": 13,
+          "rejected_successes": 3,
+          "successes": 16,
+          "wrong_keeps": 0
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 9,
+          "rejected_successes": 7,
+          "successes": 15,
+          "wrong_keeps": 1
+        },
+        "mean_steps": 95.0,
+        "n": 16,
+        "success": 14,
+        "timer": {
+          "accepted": 13,
+          "rejected_successes": 3,
+          "successes": 16,
+          "wrong_keeps": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 7,
+        "before_first": 1,
+        "early": 12,
+        "fixed": {
+          "accepted": 0,
+          "rejected_successes": 14,
+          "successes": 14,
+          "wrong_keeps": 0
+        },
+        "forced": 1,
+        "guarded": {
+          "accepted": 2,
+          "rejected_successes": 2,
+          "successes": 3,
+          "wrong_keeps": 1
+        },
+        "mean_steps": 195.69,
+        "n": 16,
+        "success": 7,
+        "timer": {
+          "accepted": 0,
+          "rejected_successes": 14,
+          "successes": 14,
+          "wrong_keeps": 0
+        }
+      },
+      "StackTwoBlocks": {
+        "all_hold": 4,
+        "before_first": 0,
+        "early": 12,
+        "fixed": {
+          "accepted": 1,
+          "rejected_successes": 12,
+          "successes": 12,
+          "wrong_keeps": 1
+        },
+        "forced": 0,
+        "guarded": {
+          "accepted": 1,
+          "rejected_successes": 12,
+          "successes": 12,
+          "wrong_keeps": 1
+        },
+        "mean_steps": 208.75,
+        "n": 16,
+        "success": 4,
+        "timer": {
+          "accepted": 4,
+          "rejected_successes": 6,
+          "successes": 9,
+          "wrong_keeps": 1
+        }
+      },
+      "all": {
+        "all_hold": 31,
+        "before_first": 2,
+        "early": 46,
+        "fixed": {
+          "accepted": 14,
+          "rejected_successes": 45,
+          "successes": 58,
+          "wrong_keeps": 1
+        },
+        "forced": 1,
+        "guarded": {
+          "accepted": 12,
+          "rejected_successes": 37,
+          "successes": 46,
+          "wrong_keeps": 3
+        },
+        "mean_steps": 200.95,
+        "n": 64,
+        "success": 31,
+        "timer": {
+          "accepted": 17,
+          "rejected_successes": 32,
+          "successes": 48,
+          "wrong_keeps": 1
+        }
+      }
+    },
+    "timer": {
+      "CubeHandover": {
+        "all_hold": 9,
+        "before_first": 5,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 90.0,
+        "n": 16,
+        "success": 9
+      },
+      "LiftTray": {
+        "all_hold": 15,
+        "before_first": 1,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 170.0,
+        "n": 16,
+        "success": 16
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 14,
+        "before_first": 0,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 120.0,
+        "n": 16,
+        "success": 14
+      },
+      "StackTwoBlocks": {
+        "all_hold": 9,
+        "before_first": 2,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 90.0,
+        "n": 16,
+        "success": 9
+      },
+      "all": {
+        "all_hold": 47,
+        "before_first": 8,
+        "early": 64,
+        "forced": 0,
+        "mean_steps": 117.5,
+        "n": 64,
+        "success": 48
+      }
+    },
+    "transition_only": {
+      "CubeHandover": {
+        "all_hold": 16,
+        "before_first": 1,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 82.38,
+        "n": 16,
+        "success": 16
+      },
+      "LiftTray": {
+        "all_hold": 14,
+        "before_first": 1,
+        "early": 0,
+        "forced": 0,
+        "mean_steps": 200.0,
+        "n": 16,
+        "success": 15
+      },
+      "PickSingleBookFromTable": {
+        "all_hold": 3,
+        "before_first": 0,
+        "early": 12,
+        "forced": 0,
+        "mean_steps": 215.5,
+        "n": 16,
+        "success": 3
+      },
+      "StackTwoBlocks": {
+        "all_hold": 0,
+        "before_first": 16,
+        "early": 16,
+        "forced": 0,
+        "mean_steps": 37.62,
+        "n": 16,
+        "success": 0
+      },
+      "all": {
+        "all_hold": 33,
+        "before_first": 18,
+        "early": 44,
+        "forced": 0,
+        "mean_steps": 133.88,
+        "n": 64,
+        "success": 34
+      }
+    }
+  },
+  "thresholds": {
+    "CubeHandover": {
+      "fit_robometer": {
+        "accept": 1.0575184258757193,
+        "stop": 2.071921277856108
+      },
+      "fit_topreward": {
+        "accept": 0.8935361667212667,
+        "stop": 2.2081012323301636
+      },
+      "fraction": 0.4,
+      "motor": {
+        "accept": 1.068974700456681,
+        "stop": 2.055456629833316
+      },
+      "plus_held": {
+        "accept": 2.321794549624125,
+        "stop": 3.2243664264678955
+      },
+      "plus_now": {
+        "accept": 2.206285079320272,
+        "stop": 3.521476984024048
+      },
+      "robometer": {
+        "accept": 0.73828125,
+        "stop": 0.78125
+      },
+      "shared_held": {
+        "accept": 1.2704708948731422,
+        "stop": 1.2704708948731422
+      },
+      "shared_now": {
+        "accept": 3.13080566128095,
+        "stop": 3.2777695655822754
+      },
+      "time": {
+        "accept": 0.46327990225898513,
+        "stop": 0.7250123054288166
+      },
+      "topreward": {
+        "accept": 2.125,
+        "stop": 1.2500001192092896
+      }
+    },
+    "LiftTray": {
+      "fit_robometer": {
+        "accept": 1.557348823259746,
+        "stop": 2.156363586547658
+      },
+      "fit_topreward": {
+        "accept": 1.0244995330004514,
+        "stop": 1.613303041908075
+      },
+      "fraction": 0.4,
+      "motor": {
+        "accept": 1.1393687793556797,
+        "stop": 1.7020457563171716
+      },
+      "plus_held": {
+        "accept": 1.2909412384033203,
+        "stop": 3.0437103112538657
+      },
+      "plus_now": {
+        "accept": 1.4902210583289464,
+        "stop": 0.6618375778198242
+      },
+      "robometer": {
+        "accept": 0.76171875,
+        "stop": 0.78125
+      },
+      "shared_held": {
+        "accept": 1.7185901800791423,
+        "stop": 3.0229556560516357
+      },
+      "shared_now": {
+        "accept": 1.6458954711755116,
+        "stop": 0.7394574483235677
+      },
+      "time": {
+        "accept": 0.6700242790384138,
+        "stop": 0.3655038785976709
+      },
+      "topreward": {
+        "accept": 2.5,
+        "stop": 1.0
+      }
+    },
+    "PickSingleBookFromTable": {
+      "fit_robometer": {
+        "accept": 1.1611701881280638,
+        "stop": 4.09849963136364
+      },
+      "fit_topreward": {
+        "accept": 0.9344552868806981,
+        "stop": 3.8841742956080205
+      },
+      "fraction": 0.6,
+      "motor": {
+        "accept": 1.0920652520373497,
+        "stop": 4.137683271003575
+      },
+      "plus_held": {
+        "accept": 2.909436345100403,
+        "stop": 2.8040406703948975
+      },
+      "plus_now": {
+        "accept": 0.6408970952033997,
+        "stop": 2.5575034817059836
+      },
+      "robometer": {
+        "accept": 0.78515625,
+        "stop": 0.78125
+      },
+      "shared_held": {
+        "accept": 2.301552891731262,
+        "stop": 1.891081949075063
+      },
+      "shared_now": {
+        "accept": 0.9034610986709595,
+        "stop": 2.903446594874064
+      },
+      "time": {
+        "accept": 0.49354273515784847,
+        "stop": 0.7417740445773792
+      },
+      "topreward": {
+        "accept": 2.125,
+        "stop": 1.5
+      }
+    },
+    "StackTwoBlocks": {
+      "fit_robometer": {
+        "accept": 1.0107572941562206,
+        "stop": 2.108604008943851
+      },
+      "fit_topreward": {
+        "accept": 1.2822342557703688,
+        "stop": 2.560940980968177
+      },
+      "fraction": 0.5,
+      "motor": {
+        "accept": 1.1607833167404036,
+        "stop": 1.9359274514063733
+      },
+      "plus_held": {
+        "accept": 1.0858763456344604,
+        "stop": 5.629510164260864
+      },
+      "plus_now": {
+        "accept": 1.2307292222976685,
+        "stop": 1.3404700756072998
+      },
+      "robometer": {
+        "accept": 0.76953125,
+        "stop": 0.78125
+      },
+      "shared_held": {
+        "accept": 1.1523338854312897,
+        "stop": 1.2432573239008586
+      },
+      "shared_now": {
+        "accept": 0.9174308677514394,
+        "stop": 1.513983964920044
+      },
+      "time": {
+        "accept": 0.47940085961975853,
+        "stop": 0.8352986396108397
+      },
+      "topreward": {
+        "accept": 1.5,
+        "stop": 1.2500001192092896
+      }
+    },
+    "all": {
+      "fit_robometer": {
+        "accept": 1.0630079527979246,
+        "stop": 2.113517237425549
+      },
+      "fit_topreward": {
+        "accept": 0.8140205663072791,
+        "stop": 2.026983885856271
+      },
+      "fraction": 0.4,
+      "indexed_held": {
+        "accept": 2.0571133693059287,
+        "stop": 1.2035420934359233
+      },
+      "indexed_now": {
+        "accept": 0.6522541816035906,
+        "stop": -0.025760094324747723
+      },
+      "motor": {
+        "accept": 1.111864912029189,
+        "stop": 1.8786697745225573
+      },
+      "plus_held": {
+        "accept": 2.1250891586144767,
+        "stop": 4.139690160751343
+      },
+      "plus_now": {
+        "accept": 2.5671720852454505,
+        "stop": 2.5412582556406655
+      },
+      "robometer": {
+        "accept": 0.76171875,
+        "stop": 0.78125
+      },
+      "shared_held": {
+        "accept": 1.3215726017951965,
+        "stop": 4.262849887212117
+      },
+      "shared_now": {
+        "accept": 1.790201226870219,
+        "stop": 2.2925604979197183
+      },
+      "time": {
+        "accept": 0.3669624865784757,
+        "stop": 0.4860112479938269
+      },
+      "topreward": {
+        "accept": 2.125,
+        "stop": 1.2500001192092896
+      }
+    }
+  }
+}

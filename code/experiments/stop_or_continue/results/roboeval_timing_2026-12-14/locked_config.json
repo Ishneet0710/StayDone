@@ -1,0 +1,30 @@
+{
+  "calibration_mean_deadline_fraction": 0.6152777777777778,
+  "calibration_tags": [
+    "CubeHandover_9000000_r0",
+    "CubeHandover_9000001_r0",
+    "CubeHandover_9000002_r0",
+    "CubeHandover_9000003_r0",
+    "CubeHandover_9000004_r0",
+    "CubeHandover_9000005_r0",
+    "StackTwoBlocks_9000000_r0",
+    "StackTwoBlocks_9000001_r0",
+    "StackTwoBlocks_9000002_r0",
+    "StackTwoBlocks_9000003_r0",
+    "StackTwoBlocks_9000004_r0",
+    "StackTwoBlocks_9000005_r0",
+    "LiftTray_9000000_r0",
+    "LiftTray_9000001_r0",
+    "LiftTray_9000002_r0",
+    "LiftTray_9000003_r0",
+    "LiftTray_9000004_r0",
+    "LiftTray_9000005_r0"
+  ],
+  "hold_steps": 100,
+  "interval_steps": 10,
+  "steps_per_second": 20,
+  "study": "logged ten-step delay diagnostic",
+  "target_mean_deadline_fraction": 0.6,
+  "threshold": 0.8671875,
+  "timing_clock": "simulation steps"
+}

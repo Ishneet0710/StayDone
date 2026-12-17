@@ -1,0 +1,43 @@
+{
+  "clip": "Eight samples from the ten-step observation history before t and the pre-execution view at t.",
+  "consecutive_readings": 2,
+  "fallback": "Hold at the normal deadline.",
+  "families": [
+    "CubeHandover",
+    "StackTwoBlocks"
+  ],
+  "frozen_before_scoring": true,
+  "minimum_deadline_fraction": 0.4,
+  "seeds_per_family": [
+    8200000,
+    8200001,
+    8200002,
+    8200003,
+    8200004,
+    8200005,
+    8200006,
+    8200007
+  ],
+  "source_calibration_tags": [
+    "CubeHandover_9000000_r0",
+    "CubeHandover_9000001_r0",
+    "CubeHandover_9000002_r0",
+    "CubeHandover_9000003_r0",
+    "CubeHandover_9000004_r0",
+    "CubeHandover_9000005_r0",
+    "StackTwoBlocks_9000000_r0",
+    "StackTwoBlocks_9000001_r0",
+    "StackTwoBlocks_9000002_r0",
+    "StackTwoBlocks_9000003_r0",
+    "StackTwoBlocks_9000004_r0",
+    "StackTwoBlocks_9000005_r0",
+    "LiftTray_9000000_r0",
+    "LiftTray_9000001_r0",
+    "LiftTray_9000002_r0",
+    "LiftTray_9000003_r0",
+    "LiftTray_9000004_r0",
+    "LiftTray_9000005_r0"
+  ],
+  "source_sha256": "ed1ebf9b2f4d8b112bfb9aaaa66625b91368752260a8eae64d248a334994b7d8",
+  "threshold": 0.75390625
+}

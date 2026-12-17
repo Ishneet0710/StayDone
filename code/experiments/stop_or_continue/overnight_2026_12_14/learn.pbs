@@ -1,0 +1,18 @@
+#!/bin/bash
+#PBS -N sd850_learn
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:25:00
+#PBS -j oe
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+stage="$PWD/jobs/stop_or_continue"
+study="$stage/overnight_2026_12_14"
+out="$PWD/runs/sd850-learn-$PBS_JOBID"
+mkdir "$out"
+exec > "$out/driver.log" 2>&1
+export HF_HUB_OFFLINE=1 PYTHONUNBUFFERED=1 PYTHONPATH="$stage:$PWD/jobs/roboeval_winner"
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2
+sha256sum "$study"/{learn.py,study.py,holds.py,frozen_inputs/analysis.txt,protocol.json} jobs/roboeval_winner/verifier_head.py
+inputs/roboeval-winner/RoboEvalSolution/.venv/bin/python "$study/learn.py" "$out"

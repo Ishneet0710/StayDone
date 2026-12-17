@@ -1,0 +1,22 @@
+#!/bin/bash
+#PBS -N sd860_rescore
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:20:00
+#PBS -j oe
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+stage="$PWD/jobs/stop_or_continue"
+study="$stage/multistage_2026_12_15"
+out="$PWD/runs/sd860-rescore-$PBS_JOBID"
+mkdir "$out"
+mkdir "$out/visual"
+exec > "$out/driver.log" 2>&1
+base="$PWD/runs/sd860-script-$(cat "$study/script.id")"
+ln -s "$base/frames" "$base/branches" "$out/"
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 PYTHONUNBUFFERED=1 HF_HOME="$out/hf"
+export PYTHONPATH="$stage:$PWD/jobs/reward_panel:$PWD/inputs/upstream/robometer"
+model="$PWD/runs/roboeval-pending-plan-replication-97222.pbs201/native-97265.pbs201"
+sha256sum "$study/second_controller.py"
+inputs/robometer-env/bin/python "$study/second_controller.py" score "$out" "$model"

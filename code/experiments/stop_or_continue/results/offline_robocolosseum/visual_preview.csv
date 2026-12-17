@@ -1,0 +1,9 @@
+trial,official_outcome,sample_interval_s,clear_incomplete_through_s,first_clear_completion_s,last_frame_s,seconds_recorded_after_first_clear_completion,visible_loss,notes
+cups-pi05-001,partial,1,4,,11.667,,unavailable,One cup fell sideways before the full stack was visible.
+cups-pi05-002,partial,1,4,,15.233,,unavailable,Cups fell during placement before the full stack was visible.
+cups-pi05-003,success,1,8,12,12.733,0.733,not_seen,A human hand appears around seven seconds. The final clear sample shows both grippers away from the stack.
+cups-pi05-005,success,1,8,11,11.900,0.900,not_seen,The last clearly completed sample shows both grippers away from the stack.
+drawer-pi05-001,success,2,26,38,49.467,11.467,not_seen,The wrist view shows placement before closing and retraction. The interior is occluded after closure.
+drawer-pi05-002,partial,2,14,,33.000,,unavailable,The wrist view shows the bowl in the drawer and a remaining gap during closing.
+drawer-pi05-003,success,2,14,26,30.033,4.033,not_seen,The wrist view shows placement before closing. The interior is occluded after closure.
+drawer-pi05-004,success,2,14,26,34.767,8.767,not_seen,Placement is visible in the wrist view. The drawer appears closed in the sampled view at 26 seconds.

@@ -1,0 +1,20 @@
+#!/bin/bash
+#PBS -N sd850_eventx
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:04:00
+#PBS -j oe
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+stage="$PWD/jobs/stop_or_continue"
+study="$stage/overnight_2026_12_14"
+repo="$PWD/inputs/roboeval-winner/RoboEvalSolution"
+out="$PWD/runs/sd850-eventx-$PBS_JOBID"
+mkdir "$out"
+exec > "$out/driver.log" 2>&1
+export HF_HUB_OFFLINE=1 PYTHONUNBUFFERED=1
+export PYTHONPATH="$repo/src:$PWD/jobs/roboeval_winner:$stage"
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2
+sha256sum "$study"/{transfer_events.py,event_calibration.py,learn.py}
+"$repo/.venv/bin/python" "$study/transfer_events.py" "$out"

@@ -1,0 +1,7 @@
+# Exploratory follow-up after seeing the 64 winner outcomes
+
+The original model could reach at most 54/64 even with perfect knowledge. The 40% cap retained 56/64. Three of its five stacking failures could be saved at step 160. One box could be saved at deadline. We used these observations to choose this experiment. These starts cannot confirm it independently.
+
+Use the earlier of guarded release and 40% of the task budget as the first choice. If release came first, offer the 40% timer instead. If the timer came first, offer guarded release with the normal deadline fallback. Always waiting therefore takes the later event. Evaluate only this shared pair. No branch pauses and then resumes.
+
+Fit the same regularized regression to the change in held outcome, a failure-only model, and cheap time and gripper features alone. Use three DINOv2 camera views at the exact event and five steps earlier, plus motor features. Calibrate on separate starts to maximize retained success, breaking ties by shorter execution. Report both task omission and familiar tasks. Include thresholds of zero for the signed estimate, never override, always override, a task-level rule, and the two-choice hindsight bound. Any candidate improvement needs independent replication.

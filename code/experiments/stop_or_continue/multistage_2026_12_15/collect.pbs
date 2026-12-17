@@ -1,0 +1,111 @@
+#!/bin/bash
+#PBS -N sd860_collect
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=01:00:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+root=$PWD
+stage="$root/jobs/stop_or_continue"
+helpers="$root/jobs/roboeval_winner"
+inputs="$root/inputs/roboeval-winner"
+repo="$inputs/RoboEvalSolution"
+sim_python="$repo/.venv-sim/bin/python"
+family=${STAYDONE_PLAN_FAMILY:?Select a pilot task}
+mode=study860
+case "$family" in
+    PackBox|StackSingleBookShelf|PickSingleBookFromTable|StackTwoBlocks) ;;
+    *) exit 2 ;;
+esac
+first_seed=8600000
+episodes=16
+workers=8
+horizon_multiplier=1.0
+protocol="$stage/multistage_2026_12_15/protocol.json"
+test "$(sha256sum "$protocol" | cut -d' ' -f1)" = 10caccc852a97352fe7ba844ac48140af1878e4f0cc260852f519ed8c1134255
+output="$root/runs/roboeval-pending-plan-$mode-$PBS_JOBID"
+mkdir "$output"
+exec > "$output/driver.log" 2>&1
+test -f "$inputs/source.complete"
+test -f "$inputs/weights.complete"
+test -f "$inputs/openpi-cache/big_vision/paligemma_tokenizer.model"
+export OPENPI_DATA_HOME="$inputs/openpi-cache"
+export HF_HUB_OFFLINE=1 PYTHONUNBUFFERED=1
+export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl MUJOCO_EGL_DEVICE_ID=0
+export __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+export LIBGL_ALWAYS_SOFTWARE=1
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 LP_NUM_THREADS=2
+export EXT_FRAC="$horizon_multiplier" CLAMP=1 HOLD_AFTER=0
+export PLAN_DIR="$output/plans" TRACE_DIR="$output/trace" FRAME_DIR="$output/frames"
+export PYTHONPATH="$repo/src:$helpers:$stage"
+job_number=${PBS_JOBID%%.*}
+port=$((17000 + 10#$job_number % 30000))
+cd "$repo"
+"$sim_python" "$helpers/make_glue2.py" --source scripts/rollout.py --output "$output/rollout_continued.py"
+"$sim_python" "$stage/roboeval_plan_log.py" --source "$output/rollout_continued.py" --output "$output/rollout_plans.py"
+if [[ "$mode" == study860 ]]; then
+    cp "$protocol" "$output/protocol.json"
+    sed -i 's/^from roboeval_plan_log import BoundaryLog$/from roboeval_replication_log import BoundaryLog/' "$output/rollout_plans.py"
+    grep -q '^from roboeval_replication_log import BoundaryLog$' "$output/rollout_plans.py"
+    sha256sum "$output/protocol.json" "$stage/roboeval_replication_log.py"
+fi
+"$sim_python" - "$output" "$family" "$first_seed" "$episodes" "$stage/roboeval_plan_log.py" "$mode" <<'PY'
+import hashlib
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+
+out, family, seed, episodes, recorder, mode = sys.argv[1:]
+manifest = {
+    "job": os.environ["PBS_JOBID"],
+    "family": family,
+    "split": "development",
+    "protocol": mode,
+    "collection_horizon_multiplier": float(os.environ["EXT_FRAC"]),
+    "policy_max_batch": 1,
+    "scenes": list(range(int(seed), int(seed) + int(episodes))),
+    "repeats": 1,
+    "roboeval_solution_git": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
+    "roboeval_policy_checkpoint": Path("../weights.complete").read_text().strip(),
+    "recorder_sha256": hashlib.sha256(Path(recorder).read_bytes()).hexdigest(),
+    "gpu": subprocess.check_output(["nvidia-smi", "--query-gpu=name,driver_version",
+                                     "--format=csv,noheader"], text=True).strip(),
+}
+(Path(out) / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
+PY
+
+"$repo/.venv/bin/python" scripts/serve_policy.py --config-name pi05_roboeval \
+    --checkpoint-dir "$inputs/checkpoint" --num-candidates 6 --max-batch 1 --buckets 1 \
+    --host 127.0.0.1 --port "$port" > "$output/server.log" 2>&1 &
+policy_pid=$!
+trap 'kill "$policy_pid" 2>/dev/null || true' EXIT
+printf 'Waiting for π0.5 policy startup on port %s\n' "$port"
+for attempt in {1..240}; do
+    if ! kill -0 "$policy_pid" 2>/dev/null; then
+        tail -60 "$output/server.log"
+        exit 1
+    fi
+    if "$sim_python" -c 'import socket,sys; socket.create_connection(("127.0.0.1", int(sys.argv[1])), timeout=1).close()' "$port" 2>/dev/null; then
+        break
+    fi
+    if (( attempt == 240 )); then
+        printf 'Policy startup did not reach the listening socket within 20 minutes\n' >&2
+        tail -60 "$output/server.log"
+        exit 1
+    fi
+    sleep 5
+done
+
+"$sim_python" "$output/rollout_plans.py" --server "ws://127.0.0.1:$port" \
+    --out "$output" --tasks "$family" --episodes-per-task "$episodes" --repeats-per-seed 1 \
+    --seed-start "$first_seed" --workers "$workers" --envs-per-worker 1 --gpus 0 --best configs/settings.json \
+    --record-cameras head left_wrist right_wrist
+if [[ "$mode" == study860 ]]; then
+    test "$(wc -l < "$output/episodes.jsonl")" -eq "$episodes"
+    exit 0
+fi

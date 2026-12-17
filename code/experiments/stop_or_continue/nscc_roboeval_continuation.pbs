@@ -1,0 +1,31 @@
+#!/bin/bash
+#PBS -N staydone_horizons
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:15:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+root=$PWD
+stage="$root/jobs/stop_or_continue"
+repo="$root/inputs/roboeval-winner/RoboEvalSolution"
+export PYTHONUNBUFFERED=1
+export PYTHONPATH="$repo/src:$root/jobs/roboeval_winner:$stage"
+export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl MUJOCO_EGL_DEVICE_ID=0
+export __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+export LIBGL_ALWAYS_SOFTWARE=1
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 LP_NUM_THREADS=2
+for pair in CubeHandover:96230 StackTwoBlocks:96231; do
+    run="$root/runs/roboeval-pending-plan-development-${pair#*:}.pbs201"
+    test -s "$run/genuine_metrics.json"
+    if [[ ! -s "$run/continuations.jsonl" ]]; then
+        "$repo/.venv-sim/bin/python" "$stage/roboeval_continuation.py" \
+            --run "$run" --family "${pair%:*}" > "$run/continuation-$PBS_JOBID.log" 2>&1
+    fi
+    if [[ "${STAYDONE_CONTROLS:-0}" == 1 && ! -s "$run/controls.jsonl" ]]; then
+        "$repo/.venv-sim/bin/python" "$stage/roboeval_continuation.py" --controls \
+            --run "$run" --family "${pair%:*}" > "$run/controls-$PBS_JOBID.log" 2>&1
+    fi
+done

@@ -1,0 +1,19 @@
+{
+  "study": "Fresh RoboEval development replication v1",
+  "first_seed": 8300000, "starts_per_task": 16, "repeats": 1, "deadline": 400,
+  "tasks": {"CubeHandover": 101, "StackTwoBlocks": 90},
+  "shared_timer": 90,
+  "primary": "Earlier Robometer plus two actual chunks minus the frozen task timer. Paired after-hold success, equal weight per task.",
+  "hold_steps": 100, "hz": 20,
+  "robometer_threshold": 0.75390625, "readings": 2,
+  "source_sha256": "ed1ebf9b2f4d8b112bfb9aaaa66625b91368752260a8eae64d248a334994b7d8",
+  "robometer": "Score each planning boundary starting with the initial frame. First consecutive qualifying pair with a full pending chunk before or at the deadline. Stop after 0, 1, 2 or 3 actual execution intervals. Additionally evaluate two chunks after the same rule with a 40 percent floor on the second reading.",
+  "late_fraction": 0.4,
+  "release": "First open command on either gripper immediately following at least three consecutive close commands on that gripper. Execute that command and five more control steps, then hold.",
+  "close_steps": 3, "settle_steps": 5,
+  "policy": "First two consecutive built-in completion_pred scores at least 0.5. Stop before executing the second plan. Report unavailable if the policy omits the head.",
+  "completion_threshold": 0.5,
+  "fallback": "Cap every stop at 400. Missing triggers use the deadline. Keep forced terminations as failures. No retries.",
+  "checks": "Require exact replay, matched pre-branch fingerprints, exact pending command prefixes, and one complete row per scene. Compare short waits at the three-chunk final time as a sensitivity.",
+  "analysis": "Report all rules, per-task and pooled. Primary paired percentile bootstrap within tasks, 10000 draws, seed 8300000. Show both disagreement directions and an exact two-sided sign test. Other comparisons are descriptive. Report action steps, model calls, policy request time including pending requests and scorer runtime separately. No retuning on this split."
+}

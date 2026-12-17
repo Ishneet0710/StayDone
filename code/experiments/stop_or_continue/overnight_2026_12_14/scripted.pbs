@@ -1,0 +1,41 @@
+#!/bin/bash
+#PBS -N sd850_scripted
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:30:00
+#PBS -j oe
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+stage="$PWD/jobs/stop_or_continue"
+study="$stage/overnight_2026_12_14"
+repo="$PWD/inputs/roboeval-winner/RoboEvalSolution"
+out="$PWD/runs/sd850-scripted-$PBS_JOBID"
+mkdir "$out"
+mkdir "$out"/{frames,meta,trace,pred,results}
+exec > "$out/driver.log" 2>&1
+export HF_HUB_OFFLINE=1 PYTHONUNBUFFERED=1 PYTHONPATH="$repo/src:$PWD/jobs/roboeval_winner:$stage"
+export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl MUJOCO_EGL_DEVICE_ID=0
+export __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+export LIBGL_ALWAYS_SOFTWARE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 LP_NUM_THREADS=2
+sha256sum "$study"/{scripted.py,thresholds.json} "$repo"/src/roboeval_solution/sim/scripted*.py
+run_sim() {
+    local phase=$1 task shard pid rc=0
+    local pids=()
+    for task in CubeHandover StackTwoBlocks PickSingleBookFromTable LiftTray; do
+        for shard in 0 1; do
+            "$repo/.venv-sim/bin/python" "$study/scripted.py" "$phase" "$out" --task "$task" --shard "$shard" > "$out/$phase-$task-$shard.log" 2>&1 &
+            pids+=("$!")
+        done
+    done
+    for pid in "${pids[@]}"; do wait "$pid" || rc=1; done
+    return "$rc"
+}
+run_sim collect
+[[ $(ls "$out"/meta/*.json|wc -l) == 64 ]]
+read -r _ revision < inputs/reward-manifests/dinov2-base.txt
+"$repo/.venv/bin/python" jobs/roboeval_winner/encode_roboeval_dino.py --frames "$out/frames" \
+ --output "$out/features" --checkpoint "inputs/reward-models/dinov2-base/$revision"
+"$repo/.venv/bin/python" "$study/scripted.py" infer "$out"
+run_sim replay
+[[ $(ls "$out"/results/*.json |wc -l) == 64 ]]

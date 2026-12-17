@@ -1,0 +1,320 @@
+{
+  "cups": {
+    "calibration": [
+      "cups-pi05-018",
+      "cups-pi05-016",
+      "cups-pi05-025",
+      "cups-pi05-006",
+      "cups-pi05-017",
+      "cups-pi05-020",
+      "cups-pi05-015",
+      "cups-pi05-022",
+      "cups-pi05-009"
+    ],
+    "groups": {
+      "gr00t": {
+        "dino": {
+          "accepted_bad": 0,
+          "auc": null,
+          "kept_good": 0,
+          "rejected_bad": 25,
+          "rejected_good": 0,
+          "success": 0,
+          "total": 25
+        },
+        "first": {
+          "accepted_bad": 13,
+          "auc": null,
+          "kept_good": 0,
+          "rejected_bad": 12,
+          "rejected_good": 0,
+          "success": 0,
+          "total": 25
+        },
+        "global_dino": {
+          "accepted_bad": 0,
+          "auc": null,
+          "kept_good": 0,
+          "rejected_bad": 25,
+          "rejected_good": 0,
+          "success": 0,
+          "total": 25
+        },
+        "motor": {
+          "accepted_bad": 13,
+          "auc": null,
+          "kept_good": 0,
+          "rejected_bad": 12,
+          "rejected_good": 0,
+          "success": 0,
+          "total": 25
+        },
+        "rbm": {
+          "accepted_bad": 2,
+          "auc": null,
+          "kept_good": 0,
+          "rejected_bad": 23,
+          "rejected_good": 0,
+          "success": 0,
+          "total": 25
+        },
+        "rgb": {
+          "accepted_bad": 0,
+          "auc": null,
+          "kept_good": 0,
+          "rejected_bad": 25,
+          "rejected_good": 0,
+          "success": 0,
+          "total": 25
+        },
+        "top": {
+          "accepted_bad": 20,
+          "auc": null,
+          "kept_good": 0,
+          "rejected_bad": 5,
+          "rejected_good": 0,
+          "success": 0,
+          "total": 25
+        }
+      },
+      "pi05": {
+        "dino": {
+          "accepted_bad": 3,
+          "auc": 0.9285714285714286,
+          "kept_good": 4,
+          "rejected_bad": 4,
+          "rejected_good": 0,
+          "success": 4,
+          "total": 11
+        },
+        "first": {
+          "accepted_bad": 7,
+          "auc": null,
+          "kept_good": 4,
+          "rejected_bad": 0,
+          "rejected_good": 0,
+          "success": 4,
+          "total": 11
+        },
+        "global_dino": {
+          "accepted_bad": 3,
+          "auc": 0.9285714285714286,
+          "kept_good": 4,
+          "rejected_bad": 4,
+          "rejected_good": 0,
+          "success": 4,
+          "total": 11
+        },
+        "motor": {
+          "accepted_bad": 7,
+          "auc": null,
+          "kept_good": 4,
+          "rejected_bad": 0,
+          "rejected_good": 0,
+          "success": 4,
+          "total": 11
+        },
+        "rbm": {
+          "accepted_bad": 1,
+          "auc": 0.9285714285714286,
+          "kept_good": 2,
+          "rejected_bad": 6,
+          "rejected_good": 2,
+          "success": 4,
+          "total": 11
+        },
+        "rgb": {
+          "accepted_bad": 2,
+          "auc": 1.0,
+          "kept_good": 4,
+          "rejected_bad": 5,
+          "rejected_good": 0,
+          "success": 4,
+          "total": 11
+        },
+        "top": {
+          "accepted_bad": 1,
+          "auc": 0.8571428571428571,
+          "kept_good": 4,
+          "rejected_bad": 6,
+          "rejected_good": 0,
+          "success": 4,
+          "total": 11
+        }
+      }
+    },
+    "references": [
+      "cups-pi05-012",
+      "cups-pi05-013",
+      "cups-pi05-011",
+      "cups-pi05-003",
+      "cups-pi05-005"
+    ],
+    "thresholds": {
+      "dino": 0.9297115266064561,
+      "global_dino": 0.8700146741311,
+      "rbm": 0.62890625,
+      "rgb": 0.9899532439034399,
+      "top": -4.625
+    }
+  },
+  "drawer": {
+    "calibration": [
+      "drawer-pi05-020",
+      "drawer-pi05-001",
+      "drawer-pi05-010",
+      "drawer-pi05-025",
+      "drawer-pi05-003",
+      "drawer-pi05-009",
+      "drawer-pi05-013",
+      "drawer-pi05-024",
+      "drawer-pi05-014"
+    ],
+    "groups": {
+      "gr00t": {
+        "dino": {
+          "accepted_bad": 16,
+          "auc": 0.9166666666666666,
+          "kept_good": 1,
+          "rejected_bad": 8,
+          "rejected_good": 0,
+          "success": 1,
+          "total": 25
+        },
+        "first": {
+          "accepted_bad": 24,
+          "auc": null,
+          "kept_good": 1,
+          "rejected_bad": 0,
+          "rejected_good": 0,
+          "success": 1,
+          "total": 25
+        },
+        "global_dino": {
+          "accepted_bad": 14,
+          "auc": 0.5,
+          "kept_good": 1,
+          "rejected_bad": 10,
+          "rejected_good": 0,
+          "success": 1,
+          "total": 25
+        },
+        "motor": {
+          "accepted_bad": 14,
+          "auc": null,
+          "kept_good": 1,
+          "rejected_bad": 10,
+          "rejected_good": 0,
+          "success": 1,
+          "total": 25
+        },
+        "rbm": {
+          "accepted_bad": 23,
+          "auc": 0.5,
+          "kept_good": 1,
+          "rejected_bad": 1,
+          "rejected_good": 0,
+          "success": 1,
+          "total": 25
+        },
+        "rgb": {
+          "accepted_bad": 21,
+          "auc": 0.875,
+          "kept_good": 1,
+          "rejected_bad": 3,
+          "rejected_good": 0,
+          "success": 1,
+          "total": 25
+        },
+        "top": {
+          "accepted_bad": 21,
+          "auc": 0.5625,
+          "kept_good": 1,
+          "rejected_bad": 3,
+          "rejected_good": 0,
+          "success": 1,
+          "total": 25
+        }
+      },
+      "pi05": {
+        "dino": {
+          "accepted_bad": 1,
+          "auc": 0.6,
+          "kept_good": 10,
+          "rejected_bad": 0,
+          "rejected_good": 0,
+          "success": 10,
+          "total": 11
+        },
+        "first": {
+          "accepted_bad": 1,
+          "auc": null,
+          "kept_good": 10,
+          "rejected_bad": 0,
+          "rejected_good": 0,
+          "success": 10,
+          "total": 11
+        },
+        "global_dino": {
+          "accepted_bad": 1,
+          "auc": 0.4,
+          "kept_good": 10,
+          "rejected_bad": 0,
+          "rejected_good": 0,
+          "success": 10,
+          "total": 11
+        },
+        "motor": {
+          "accepted_bad": 1,
+          "auc": null,
+          "kept_good": 10,
+          "rejected_bad": 0,
+          "rejected_good": 0,
+          "success": 10,
+          "total": 11
+        },
+        "rbm": {
+          "accepted_bad": 1,
+          "auc": 0.0,
+          "kept_good": 10,
+          "rejected_bad": 0,
+          "rejected_good": 0,
+          "success": 10,
+          "total": 11
+        },
+        "rgb": {
+          "accepted_bad": 1,
+          "auc": 0.6,
+          "kept_good": 10,
+          "rejected_bad": 0,
+          "rejected_good": 0,
+          "success": 10,
+          "total": 11
+        },
+        "top": {
+          "accepted_bad": 1,
+          "auc": 0.2,
+          "kept_good": 10,
+          "rejected_bad": 0,
+          "rejected_good": 0,
+          "success": 10,
+          "total": 11
+        }
+      }
+    },
+    "references": [
+      "drawer-pi05-019",
+      "drawer-pi05-016",
+      "drawer-pi05-017",
+      "drawer-pi05-012",
+      "drawer-pi05-008"
+    ],
+    "thresholds": {
+      "dino": 0.9226375580929211,
+      "global_dino": 0.8498993968649466,
+      "rbm": 0.044677734375,
+      "rgb": 0.9419648605867698,
+      "top": -3.500000089406967
+    }
+  }
+}

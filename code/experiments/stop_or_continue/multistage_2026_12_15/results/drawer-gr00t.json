@@ -1,0 +1,352 @@
+[
+  {
+    "command_samples": 1283,
+    "cue": 656,
+    "frames": 1342,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-001",
+    "second": null,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1058,
+    "cue": 658,
+    "frames": 1107,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-002",
+    "second": null,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1159,
+    "cue": 567,
+    "frames": 1213,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-003",
+    "second": 846,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1245,
+    "cue": 678,
+    "frames": 1303,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-004",
+    "second": null,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1085,
+    "cue": 600,
+    "frames": 1135,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-005",
+    "second": 845,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1789,
+    "cue": 618,
+    "frames": 1872,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-006",
+    "second": 881,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1533,
+    "cue": 586,
+    "frames": 1604,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-007",
+    "second": 821,
+    "subtasks": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1040,
+    "cue": 629,
+    "frames": 1088,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-008",
+    "second": null,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1339,
+    "cue": 772,
+    "frames": 1401,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-009",
+    "second": null,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1306,
+    "cue": 682,
+    "frames": 1366,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-010",
+    "second": null,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1523,
+    "cue": 609,
+    "frames": 1592,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-011",
+    "second": 792,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1433,
+    "cue": 672,
+    "frames": 1499,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-012",
+    "second": 869,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1074,
+    "cue": 710,
+    "frames": 1124,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-013",
+    "second": 920,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1145,
+    "cue": 731,
+    "frames": 1197,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-014",
+    "second": null,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1245,
+    "cue": 652,
+    "frames": 1303,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-015",
+    "second": 882,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1534,
+    "cue": 569,
+    "frames": 1606,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-016",
+    "second": 803,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1607,
+    "cue": 606,
+    "frames": 1681,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-017",
+    "second": 834,
+    "subtasks": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1502,
+    "cue": 559,
+    "frames": 1571,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-018",
+    "second": 760,
+    "subtasks": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1527,
+    "cue": 667,
+    "frames": 1598,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-019",
+    "second": 1418,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1778,
+    "cue": 617,
+    "frames": 1860,
+    "human_outcome": "success",
+    "id": "drawer-gr00t-020",
+    "second": 710,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    }
+  },
+  {
+    "command_samples": 1454,
+    "cue": 662,
+    "frames": 1520,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-021",
+    "second": 981,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1171,
+    "cue": 641,
+    "frames": 1225,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-022",
+    "second": null,
+    "subtasks": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1559,
+    "cue": 592,
+    "frames": 1632,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-023",
+    "second": null,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 2612,
+    "cue": 766,
+    "frames": 2731,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-024",
+    "second": 940,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  },
+  {
+    "command_samples": 1934,
+    "cue": 715,
+    "frames": 2023,
+    "human_outcome": "partial",
+    "id": "drawer-gr00t-025",
+    "second": null,
+    "subtasks": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    }
+  }
+]

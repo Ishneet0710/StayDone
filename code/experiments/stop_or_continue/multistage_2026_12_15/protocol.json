@@ -1,0 +1,52 @@
+{
+  "purpose": "Frozen fresh development study with real policy commands. Evaluate the final goal after holding. No reserved evaluation data.",
+  "seed": 8600000,
+  "n": 16,
+  "hz": 20,
+  "hold": 100,
+  "tasks": {
+    "PackBox": [
+      400,
+      400,
+      "close_box"
+    ],
+    "StackSingleBookShelf": [
+      800,
+      470,
+      "place_book"
+    ],
+    "PickSingleBookFromTable": [
+      300,
+      120,
+      "lift_book"
+    ],
+    "StackTwoBlocks": [
+      400,
+      90,
+      "stack"
+    ]
+  },
+  "primary": [
+    "PackBox",
+    "StackSingleBookShelf"
+  ],
+  "controls": [
+    "PickSingleBookFromTable",
+    "StackTwoBlocks"
+  ],
+  "rules": [
+    "deadline",
+    "historical_timer",
+    "step120",
+    "guarded",
+    "first_guard_or_120",
+    "first_guard_or_half",
+    "second_guard",
+    "first_guard_or_task_timer",
+    "source_fitted_rule",
+    "goal_conditioned"
+  ],
+  "endpoint": "end of 100-step hold with zero EE delta and retained gripper command, failures included. Report all-hold and steps.",
+  "analysis": "Primary descriptive comparisons on both multi-stage tasks and full set. Keep per-task direction and report speed separately. Fit on archived train / calibration only. Include a goal-aware cheap competitor with the same goal metadata. Do not infer task transfer from a known-task fit.",
+  "fresh_exclusion": "No threshold selection on these 64 starts. All later analyses using these outcomes are exploratory."
+}

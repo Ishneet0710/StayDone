@@ -1,0 +1,129 @@
+#!/bin/bash
+#PBS -N staydone_action_timing
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=02:00:00
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+root=$PWD
+stage="$root/jobs/stop_or_continue"
+script="$stage/roboeval_timing.py"
+output="$root/${STAYDONE_TIMING_OUTPUT:?Give the pilot output directory relative to the project root}"
+mode=${STAYDONE_TIMING_MODE:?Choose prepare-score, score, replay, or confirmed}
+shard=${STAYDONE_TIMING_SHARD:-0}
+shards=${STAYDONE_TIMING_SHARDS:-1}
+project_revision=${STAYDONE_TIMING_REVISION:?Give the StayDone source commit}
+sim="$root/inputs/roboeval-winner/RoboEvalSolution"
+
+mkdir -p "$output"
+exec > "$output/pbs-$PBS_JOBID.log" 2>&1
+export PYTHONUNBUFFERED=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 LP_NUM_THREADS=2
+
+if [[ "$mode" == prepare-score ]]; then
+    "$sim/.venv-sim/bin/python" "$script" split --runs "$root/runs" \
+        --jobs "$root/runs/roboeval_collection_2026-12-13.tsv" --output "$output"
+    "$sim/.venv-sim/bin/python" - "$output" "$sim" "$project_revision" <<'PY'
+import hashlib
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+
+output, sim, project_revision = sys.argv[1:]
+output, sim = Path(output), Path(sim)
+commands = {
+    "resume_score": "qsub -v STAYDONE_TIMING_MODE=score,STAYDONE_TIMING_OUTPUT="
+                    + str(output.relative_to(Path.cwd()))
+                    + ",STAYDONE_TIMING_REVISION=" + project_revision
+                    + ",STAYDONE_TIMING_SHARDS=" + os.getenv("STAYDONE_TIMING_SHARDS", "1")
+                    + ",STAYDONE_TIMING_SHARD=<index> jobs/stop_or_continue/nscc_roboeval_timing.pbs",
+    "replay": "qsub -v STAYDONE_TIMING_MODE=replay,STAYDONE_TIMING_OUTPUT="
+              + str(output.relative_to(Path.cwd()))
+              + ",STAYDONE_TIMING_REVISION=" + project_revision + " jobs/stop_or_continue/nscc_roboeval_timing.pbs",
+}
+lines = [json.loads(line) for line in (output / "split_ids.jsonl").read_text().splitlines()]
+versions = {
+    "staydone_base_commit": project_revision,
+    "roboeval_solution_git": subprocess.check_output(["git", "-C", str(sim), "rev-parse", "HEAD"], text=True).strip(),
+    "pilot_code_sha256": hashlib.sha256(Path("jobs/stop_or_continue/roboeval_timing.py").read_bytes()).hexdigest(),
+    "roboeval_policy_checkpoint": (sim.parent / "weights.complete").read_text().strip(),
+}
+for name in ("robometer", "robometer-base"):
+    versions[name] = Path(f"inputs/reward-manifests/{name}.txt").read_text().splitlines()[0]
+path = output / "manifest.json"
+if not path.exists():
+    path.write_text(json.dumps({"sources": versions, "sim_python": sys.version,
+                                "resources": {"initial_job": os.environ["PBS_JOBID"],
+                                              "gpu": subprocess.check_output(["nvidia-smi", "--query-gpu=name,memory.total,driver_version",
+                                                                              "--format=csv,noheader"], text=True).strip()},
+                                "input_directories": sorted({row["directory"] for row in lines}),
+                                "split_ids": "split_ids.jsonl", "commands": commands}, indent=2) + "\n")
+PY
+fi
+
+"$sim/.venv-sim/bin/python" - "$output" "$script" "$project_revision" <<'PY'
+import hashlib
+import json
+from pathlib import Path
+import sys
+
+output, code, revision = sys.argv[1:]
+sources = json.loads((Path(output) / "manifest.json").read_text())["sources"]
+if (sources["staydone_base_commit"] != revision
+        or sources["pilot_code_sha256"] != hashlib.sha256(Path(code).read_bytes()).hexdigest()):
+    raise RuntimeError("Cached pilot files were produced by a different source revision")
+for model in ("robometer", "robometer-base"):
+    if sources[model] != Path(f"inputs/reward-manifests/{model}.txt").read_text().splitlines()[0]:
+        raise RuntimeError(f"Cached pilot files use a different revision of {model}")
+PY
+
+if [[ "$mode" == replay || "$mode" == confirmed ]]; then
+    export PYTHONPATH="$sim/src:$root/jobs/roboeval_winner"
+    export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl MUJOCO_EGL_DEVICE_ID=0
+    export __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+    export LIBGL_ALWAYS_SOFTWARE=1
+    if [[ "$mode" == confirmed ]]; then
+        "$sim/.venv-sim/bin/python" "$stage/roboeval_confirmed_trigger.py" \
+            --source "$output" --output "$output/confirmed-trigger"
+        output="$output/confirmed-trigger"
+    fi
+    for phase in calibrate replay report; do
+        "$sim/.venv-sim/bin/python" "$script" "$phase" --output "$output"
+    done
+    exit 0
+fi
+
+if [[ "$mode" != prepare-score && "$mode" != score ]]; then
+    printf 'Unknown timing stage %s\n' "$mode" >&2
+    exit 2
+fi
+
+read -r _ revision < inputs/reward-manifests/robometer.txt
+read -r _ base_revision < inputs/reward-manifests/robometer-base.txt
+checkpoint="$root/inputs/reward-models/robometer/$revision"
+base="$root/inputs/reward-models/robometer-base/$base_revision"
+test -f "$checkpoint/.complete"
+test -f "$base/.complete"
+test -f "$root/inputs/robometer-env/.complete"
+native="$output/native-$PBS_JOBID"
+mkdir -p "$native"
+ln -s "$base" "$native/Qwen3-VL-4B-Instruct"
+for file in "$checkpoint"/*; do
+    name=${file##*/}
+    if [[ "$name" == config.yaml ]]; then
+        sed -e 's/use_unsloth: true/use_unsloth: false/' \
+            -e "s|base_model_id: Qwen/Qwen3-VL-4B-Instruct|base_model_id: $native/Qwen3-VL-4B-Instruct|" \
+            "$file" > "$native/$name"
+    else
+        ln -s "$file" "$native/$name"
+    fi
+done
+export PYTHONPATH="$root/inputs/upstream/robometer:$stage"
+export HF_HOME="$output/hf"
+"$root/inputs/robometer-env/bin/python" "$script" score --output "$output" \
+    --checkpoint "$native" --shard-id "$shard" --shards "$shards"

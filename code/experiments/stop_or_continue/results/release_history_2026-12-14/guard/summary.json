@@ -1,0 +1,666 @@
+{
+  "CubeHandover": {
+    "deadline": {
+      "success": 5,
+      "mean_steps": 400,
+      "wins_vs_timer": 2,
+      "losses_vs_timer": 2,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "guarded": {
+      "success": 14,
+      "mean_steps": 89.3125,
+      "wins_vs_timer": 9,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 14,
+      "forced": 0
+    },
+    "immediate": {
+      "success": 14,
+      "mean_steps": 89.3125,
+      "wins_vs_timer": 9,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 14,
+      "forced": 0
+    },
+    "initial_guard": {
+      "success": 14,
+      "mean_steps": 89.3125,
+      "wins_vs_timer": 9,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 14,
+      "forced": 0
+    },
+    "plus_five": {
+      "success": 13,
+      "mean_steps": 94.3125,
+      "wins_vs_timer": 8,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 13,
+      "forced": 0
+    },
+    "plus_one": {
+      "success": 13,
+      "mean_steps": 90.3125,
+      "wins_vs_timer": 9,
+      "losses_vs_timer": 1,
+      "early": 16,
+      "early_success": 13,
+      "forced": 0
+    },
+    "plus_three": {
+      "success": 13,
+      "mean_steps": 92.3125,
+      "wins_vs_timer": 8,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 13,
+      "forced": 0
+    },
+    "timer": {
+      "success": 5,
+      "mean_steps": 90,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 5,
+      "forced": 0
+    },
+    "transition_only": {
+      "success": 14,
+      "mean_steps": 89.3125,
+      "wins_vs_timer": 9,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 14,
+      "forced": 0
+    }
+  },
+  "StackTwoBlocks": {
+    "deadline": {
+      "success": 2,
+      "mean_steps": 400,
+      "wins_vs_timer": 1,
+      "losses_vs_timer": 6,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "guarded": {
+      "success": 10,
+      "mean_steps": 67.625,
+      "wins_vs_timer": 3,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 10,
+      "forced": 0
+    },
+    "immediate": {
+      "success": 10,
+      "mean_steps": 67.625,
+      "wins_vs_timer": 3,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 10,
+      "forced": 0
+    },
+    "initial_guard": {
+      "success": 10,
+      "mean_steps": 67.625,
+      "wins_vs_timer": 3,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 10,
+      "forced": 0
+    },
+    "plus_five": {
+      "success": 8,
+      "mean_steps": 72.625,
+      "wins_vs_timer": 1,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 8,
+      "forced": 0
+    },
+    "plus_one": {
+      "success": 11,
+      "mean_steps": 68.625,
+      "wins_vs_timer": 4,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 11,
+      "forced": 0
+    },
+    "plus_three": {
+      "success": 10,
+      "mean_steps": 70.625,
+      "wins_vs_timer": 3,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 10,
+      "forced": 0
+    },
+    "timer": {
+      "success": 7,
+      "mean_steps": 90,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 7,
+      "forced": 0
+    },
+    "transition_only": {
+      "success": 0,
+      "mean_steps": 32.5,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 7,
+      "early": 16,
+      "early_success": 0,
+      "forced": 0
+    }
+  },
+  "PickSingleBookFromTable": {
+    "deadline": {
+      "success": 4,
+      "mean_steps": 271.875,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 8,
+      "early": 0,
+      "early_success": 0,
+      "forced": 4
+    },
+    "guarded": {
+      "success": 4,
+      "mean_steps": 190.375,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 8,
+      "early": 12,
+      "early_success": 0,
+      "forced": 0
+    },
+    "immediate": {
+      "success": 1,
+      "mean_steps": 68.5,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 11,
+      "early": 15,
+      "early_success": 0,
+      "forced": 0
+    },
+    "initial_guard": {
+      "success": 4,
+      "mean_steps": 260.5,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 8,
+      "early": 1,
+      "early_success": 0,
+      "forced": 4
+    },
+    "plus_five": {
+      "success": 4,
+      "mean_steps": 194.125,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 8,
+      "early": 12,
+      "early_success": 0,
+      "forced": 0
+    },
+    "plus_one": {
+      "success": 4,
+      "mean_steps": 191.125,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 8,
+      "early": 12,
+      "early_success": 0,
+      "forced": 0
+    },
+    "plus_three": {
+      "success": 4,
+      "mean_steps": 192.625,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 8,
+      "early": 12,
+      "early_success": 0,
+      "forced": 0
+    },
+    "timer": {
+      "success": 12,
+      "mean_steps": 120,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 15,
+      "early_success": 12,
+      "forced": 1
+    },
+    "transition_only": {
+      "success": 4,
+      "mean_steps": 190.375,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 8,
+      "early": 12,
+      "early_success": 0,
+      "forced": 0
+    }
+  },
+  "LiftTray": {
+    "deadline": {
+      "success": 16,
+      "mean_steps": 200,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "guarded": {
+      "success": 16,
+      "mean_steps": 200,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "immediate": {
+      "success": 16,
+      "mean_steps": 200,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "initial_guard": {
+      "success": 16,
+      "mean_steps": 200,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "plus_five": {
+      "success": 16,
+      "mean_steps": 200,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "plus_one": {
+      "success": 16,
+      "mean_steps": 200,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "plus_three": {
+      "success": 16,
+      "mean_steps": 200,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "timer": {
+      "success": 16,
+      "mean_steps": 170,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 16,
+      "forced": 0
+    },
+    "transition_only": {
+      "success": 16,
+      "mean_steps": 200,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    }
+  },
+  "LiftPot": {
+    "deadline": {
+      "success": 15,
+      "mean_steps": 200,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 1,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "guarded": {
+      "success": 15,
+      "mean_steps": 200,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 1,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "immediate": {
+      "success": 15,
+      "mean_steps": 200,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 1,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "initial_guard": {
+      "success": 15,
+      "mean_steps": 200,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 1,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "plus_five": {
+      "success": 15,
+      "mean_steps": 200,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 1,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "plus_one": {
+      "success": 15,
+      "mean_steps": 200,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 1,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "plus_three": {
+      "success": 15,
+      "mean_steps": 200,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 1,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "timer": {
+      "success": 16,
+      "mean_steps": 110,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 16,
+      "forced": 0
+    },
+    "transition_only": {
+      "success": 15,
+      "mean_steps": 197.75,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 1,
+      "early": 1,
+      "early_success": 0,
+      "forced": 0
+    }
+  },
+  "StackSingleBookShelf": {
+    "deadline": {
+      "success": 16,
+      "mean_steps": 800,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "guarded": {
+      "success": 16,
+      "mean_steps": 144.1875,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 16,
+      "forced": 0
+    },
+    "immediate": {
+      "success": 0,
+      "mean_steps": 48.4375,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 16,
+      "early": 16,
+      "early_success": 0,
+      "forced": 0
+    },
+    "initial_guard": {
+      "success": 16,
+      "mean_steps": 800,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "plus_five": {
+      "success": 16,
+      "mean_steps": 149.1875,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 16,
+      "forced": 0
+    },
+    "plus_one": {
+      "success": 16,
+      "mean_steps": 145.1875,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 16,
+      "forced": 0
+    },
+    "plus_three": {
+      "success": 16,
+      "mean_steps": 147.1875,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 16,
+      "forced": 0
+    },
+    "timer": {
+      "success": 16,
+      "mean_steps": 470,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 16,
+      "forced": 0
+    },
+    "transition_only": {
+      "success": 16,
+      "mean_steps": 144.1875,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 16,
+      "forced": 0
+    }
+  },
+  "PackBox": {
+    "deadline": {
+      "success": 16,
+      "mean_steps": 400,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "guarded": {
+      "success": 16,
+      "mean_steps": 400,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "immediate": {
+      "success": 0,
+      "mean_steps": 32.875,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 16,
+      "early": 16,
+      "early_success": 0,
+      "forced": 0
+    },
+    "initial_guard": {
+      "success": 16,
+      "mean_steps": 400,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "plus_five": {
+      "success": 16,
+      "mean_steps": 400,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "plus_one": {
+      "success": 16,
+      "mean_steps": 400,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "plus_three": {
+      "success": 16,
+      "mean_steps": 400,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "timer": {
+      "success": 16,
+      "mean_steps": 400,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "transition_only": {
+      "success": 16,
+      "mean_steps": 400,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    }
+  },
+  "RotateValve": {
+    "deadline": {
+      "success": 14,
+      "mean_steps": 400,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 1,
+      "early": 0,
+      "early_success": 0,
+      "forced": 0
+    },
+    "guarded": {
+      "success": 14,
+      "mean_steps": 344.25,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 1,
+      "early": 6,
+      "early_success": 6,
+      "forced": 0
+    },
+    "immediate": {
+      "success": 14,
+      "mean_steps": 344.25,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 1,
+      "early": 6,
+      "early_success": 6,
+      "forced": 0
+    },
+    "initial_guard": {
+      "success": 14,
+      "mean_steps": 344.25,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 1,
+      "early": 6,
+      "early_success": 6,
+      "forced": 0
+    },
+    "plus_five": {
+      "success": 14,
+      "mean_steps": 346.125,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 1,
+      "early": 6,
+      "early_success": 6,
+      "forced": 0
+    },
+    "plus_one": {
+      "success": 14,
+      "mean_steps": 344.625,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 1,
+      "early": 6,
+      "early_success": 6,
+      "forced": 0
+    },
+    "plus_three": {
+      "success": 14,
+      "mean_steps": 345.375,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 1,
+      "early": 6,
+      "early_success": 6,
+      "forced": 0
+    },
+    "timer": {
+      "success": 15,
+      "mean_steps": 350,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 0,
+      "early": 16,
+      "early_success": 15,
+      "forced": 0
+    },
+    "transition_only": {
+      "success": 13,
+      "mean_steps": 186.5,
+      "wins_vs_timer": 0,
+      "losses_vs_timer": 2,
+      "early": 15,
+      "early_success": 12,
+      "forced": 0
+    }
+  }
+}

@@ -1,0 +1,734 @@
+{
+  "CubeHandover": {
+    "fractions": {
+      "1": {
+        "expected_successes": 8.25,
+        "mean_steps": 140.0,
+        "probabilities": [
+          0.25,
+          0.25,
+          0.3125,
+          0.125,
+          0.0625,
+          0.0,
+          0.0
+        ]
+      },
+      "16": {
+        "expected_successes": 7.0,
+        "mean_steps": 240.0,
+        "probabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "2": {
+        "expected_successes": 7.8916666666666675,
+        "mean_steps": 166.0,
+        "probabilities": [
+          0.225,
+          0.125,
+          0.25833333333333336,
+          0.14166666666666666,
+          0.21666666666666667,
+          0.025,
+          0.008333333333333333
+        ]
+      },
+      "4": {
+        "expected_successes": 8.057142857142857,
+        "mean_steps": 184.2637362637363,
+        "probabilities": [
+          0.11098901098901098,
+          0.09835164835164835,
+          0.27912087912087913,
+          0.160989010989011,
+          0.3274725274725275,
+          0.013736263736263736,
+          0.00934065934065934
+        ]
+      },
+      "8": {
+        "expected_successes": 8.065112665112666,
+        "mean_steps": 206.15384615384616,
+        "probabilities": [
+          0.016394716394716395,
+          0.039005439005439006,
+          0.2624708624708625,
+          0.14996114996114995,
+          0.527972027972028,
+          0.0027195027195027195,
+          0.0014763014763014763
+        ]
+      }
+    },
+    "fractions_and_guard": {
+      "1": {
+        "expected_successes": 14.875,
+        "mean_steps": 97.078125,
+        "probabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.125,
+          0.0,
+          0.0,
+          0.0,
+          0.875
+        ]
+      },
+      "16": {
+        "expected_successes": 16.0,
+        "mean_steps": 82.375,
+        "probabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "2": {
+        "expected_successes": 14.891666666666666,
+        "mean_steps": 95.76458333333333,
+        "probabilities": [
+          0.016666666666666666,
+          0.0,
+          0.0,
+          0.09166666666666666,
+          0.0,
+          0.0,
+          0.008333333333333333,
+          0.8833333333333333
+        ]
+      },
+      "4": {
+        "expected_successes": 15.606043956043957,
+        "mean_steps": 87.74574175824175,
+        "probabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.04120879120879121,
+          0.0,
+          0.0,
+          0.0016483516483516484,
+          0.9571428571428572
+        ]
+      },
+      "8": {
+        "expected_successes": 15.993706293706294,
+        "mean_steps": 82.45725524475525,
+        "probabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0006993006993006993,
+          0.0,
+          0.0,
+          0.0,
+          0.9993006993006993
+        ]
+      }
+    },
+    "old_timer_and_guard": {
+      "1": {
+        "expected_successes": 12.9375,
+        "mean_steps": 85.7109375,
+        "probabilities": [
+          0.4375,
+          0.5625
+        ]
+      },
+      "16": {
+        "expected_successes": 16.0,
+        "mean_steps": 82.375,
+        "probabilities": [
+          0.0,
+          1.0
+        ]
+      },
+      "2": {
+        "expected_successes": 14.774999999999999,
+        "mean_steps": 83.709375,
+        "probabilities": [
+          0.175,
+          0.825
+        ]
+      },
+      "4": {
+        "expected_successes": 15.865384615384615,
+        "mean_steps": 82.52163461538461,
+        "probabilities": [
+          0.019230769230769232,
+          0.9807692307692307
+        ]
+      },
+      "8": {
+        "expected_successes": 16.0,
+        "mean_steps": 82.375,
+        "probabilities": [
+          0.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "LiftTray": {
+    "fractions": {
+      "1": {
+        "expected_successes": 11.125,
+        "mean_steps": 72.5,
+        "probabilities": [
+          0.0,
+          0.375,
+          0.625,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "16": {
+        "expected_successes": 13.0,
+        "mean_steps": 80.0,
+        "probabilities": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "2": {
+        "expected_successes": 12.375,
+        "mean_steps": 77.5,
+        "probabilities": [
+          0.0,
+          0.125,
+          0.875,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "4": {
+        "expected_successes": 12.958791208791208,
+        "mean_steps": 79.83516483516483,
+        "probabilities": [
+          0.0,
+          0.008241758241758242,
+          0.9917582417582418,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "8": {
+        "expected_successes": 13.0,
+        "mean_steps": 80.0,
+        "probabilities": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "fractions_and_guard": {
+      "1": {
+        "expected_successes": 11.125,
+        "mean_steps": 72.5,
+        "probabilities": [
+          0.0,
+          0.375,
+          0.625,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "16": {
+        "expected_successes": 13.0,
+        "mean_steps": 80.0,
+        "probabilities": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "2": {
+        "expected_successes": 12.375,
+        "mean_steps": 77.5,
+        "probabilities": [
+          0.0,
+          0.125,
+          0.875,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "4": {
+        "expected_successes": 12.958791208791208,
+        "mean_steps": 79.83516483516483,
+        "probabilities": [
+          0.0,
+          0.008241758241758242,
+          0.9917582417582418,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "8": {
+        "expected_successes": 13.0,
+        "mean_steps": 80.0,
+        "probabilities": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "old_timer_and_guard": {
+      "1": {
+        "expected_successes": 16.0,
+        "mean_steps": 170.0,
+        "probabilities": [
+          1.0,
+          0.0
+        ]
+      },
+      "16": {
+        "expected_successes": 16.0,
+        "mean_steps": 170.0,
+        "probabilities": [
+          1.0,
+          0.0
+        ]
+      },
+      "2": {
+        "expected_successes": 16.0,
+        "mean_steps": 170.0,
+        "probabilities": [
+          1.0,
+          0.0
+        ]
+      },
+      "4": {
+        "expected_successes": 16.0,
+        "mean_steps": 170.0,
+        "probabilities": [
+          1.0,
+          0.0
+        ]
+      },
+      "8": {
+        "expected_successes": 16.0,
+        "mean_steps": 170.0,
+        "probabilities": [
+          1.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "PickSingleBookFromTable": {
+    "fractions": {
+      "1": {
+        "expected_successes": 9.625,
+        "mean_steps": 101.25,
+        "probabilities": [
+          0.3125,
+          0.0,
+          0.6875,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "16": {
+        "expected_successes": 14.0,
+        "mean_steps": 120.0,
+        "probabilities": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "2": {
+        "expected_successes": 11.549999999999999,
+        "mean_steps": 109.5,
+        "probabilities": [
+          0.175,
+          0.0,
+          0.825,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "4": {
+        "expected_successes": 13.453846153846154,
+        "mean_steps": 117.65934065934066,
+        "probabilities": [
+          0.03901098901098901,
+          0.0,
+          0.960989010989011,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "8": {
+        "expected_successes": 14.0,
+        "mean_steps": 120.0,
+        "probabilities": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "fractions_and_guard": {
+      "1": {
+        "expected_successes": 9.625,
+        "mean_steps": 101.25,
+        "probabilities": [
+          0.3125,
+          0.0,
+          0.6875,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "16": {
+        "expected_successes": 14.0,
+        "mean_steps": 120.0,
+        "probabilities": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "2": {
+        "expected_successes": 11.549999999999999,
+        "mean_steps": 109.5,
+        "probabilities": [
+          0.175,
+          0.0,
+          0.825,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "4": {
+        "expected_successes": 13.453846153846154,
+        "mean_steps": 117.65934065934066,
+        "probabilities": [
+          0.03901098901098901,
+          0.0,
+          0.960989010989011,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "8": {
+        "expected_successes": 14.0,
+        "mean_steps": 120.0,
+        "probabilities": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "old_timer_and_guard": {
+      "1": {
+        "expected_successes": 14.0,
+        "mean_steps": 120.0,
+        "probabilities": [
+          1.0,
+          0.0
+        ]
+      },
+      "16": {
+        "expected_successes": 14.0,
+        "mean_steps": 120.0,
+        "probabilities": [
+          1.0,
+          0.0
+        ]
+      },
+      "2": {
+        "expected_successes": 14.0,
+        "mean_steps": 120.0,
+        "probabilities": [
+          1.0,
+          0.0
+        ]
+      },
+      "4": {
+        "expected_successes": 14.0,
+        "mean_steps": 120.0,
+        "probabilities": [
+          1.0,
+          0.0
+        ]
+      },
+      "8": {
+        "expected_successes": 14.0,
+        "mean_steps": 120.0,
+        "probabilities": [
+          1.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "StackTwoBlocks": {
+    "fractions": {
+      "1": {
+        "expected_successes": 6.875,
+        "mean_steps": 102.5,
+        "probabilities": [
+          0.6875,
+          0.1875,
+          0.0625,
+          0.0,
+          0.0625,
+          0.0,
+          0.0
+        ]
+      },
+      "16": {
+        "expected_successes": 7.0,
+        "mean_steps": 80.0,
+        "probabilities": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "2": {
+        "expected_successes": 6.958333333333334,
+        "mean_steps": 104.66666666666666,
+        "probabilities": [
+          0.625,
+          0.25,
+          0.075,
+          0.0,
+          0.041666666666666664,
+          0.008333333333333333,
+          0.0
+        ]
+      },
+      "4": {
+        "expected_successes": 7.100549450549451,
+        "mean_steps": 102.37362637362638,
+        "probabilities": [
+          0.6087912087912087,
+          0.2945054945054945,
+          0.07087912087912088,
+          0.0,
+          0.015934065934065933,
+          0.00989010989010989,
+          0.0
+        ]
+      },
+      "8": {
+        "expected_successes": 7.308935508935509,
+        "mean_steps": 95.9005439005439,
+        "probabilities": [
+          0.6320901320901321,
+          0.33877233877233875,
+          0.028904428904428906,
+          0.0,
+          0.0002331002331002331,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "fractions_and_guard": {
+      "1": {
+        "expected_successes": 9.9375,
+        "mean_steps": 90.5859375,
+        "probabilities": [
+          0.125,
+          0.125,
+          0.0625,
+          0.0,
+          0.0625,
+          0.0,
+          0.0,
+          0.625
+        ]
+      },
+      "16": {
+        "expected_successes": 12.0,
+        "mean_steps": 64.9375,
+        "probabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "2": {
+        "expected_successes": 10.324999999999998,
+        "mean_steps": 88.70729166666666,
+        "probabilities": [
+          0.05,
+          0.15833333333333333,
+          0.06666666666666667,
+          0.0,
+          0.03333333333333333,
+          0.008333333333333333,
+          0.0,
+          0.6833333333333333
+        ]
+      },
+      "4": {
+        "expected_successes": 10.834065934065935,
+        "mean_steps": 82.01298076923078,
+        "probabilities": [
+          0.013186813186813187,
+          0.16373626373626374,
+          0.046153846153846156,
+          0.0,
+          0.012637362637362638,
+          0.004945054945054945,
+          0.0,
+          0.7593406593406593
+        ]
+      },
+      "8": {
+        "expected_successes": 11.506138306138306,
+        "mean_steps": 71.8249465811966,
+        "probabilities": [
+          0.0,
+          0.11274281274281274,
+          0.007148407148407148,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.8801087801087801
+        ]
+      }
+    },
+    "old_timer_and_guard": {
+      "1": {
+        "expected_successes": 9.5625,
+        "mean_steps": 85.30078125,
+        "probabilities": [
+          0.8125,
+          0.1875
+        ]
+      },
+      "16": {
+        "expected_successes": 12.0,
+        "mean_steps": 64.9375,
+        "probabilities": [
+          0.0,
+          1.0
+        ]
+      },
+      "2": {
+        "expected_successes": 10.05,
+        "mean_steps": 81.228125,
+        "probabilities": [
+          0.65,
+          0.35
+        ]
+      },
+      "4": {
+        "expected_successes": 10.82142857142857,
+        "mean_steps": 74.78348214285714,
+        "probabilities": [
+          0.39285714285714285,
+          0.6071428571428571
+        ]
+      },
+      "8": {
+        "expected_successes": 11.700000000000001,
+        "mean_steps": 67.44375,
+        "probabilities": [
+          0.1,
+          0.9
+        ]
+      }
+    }
+  }
+}

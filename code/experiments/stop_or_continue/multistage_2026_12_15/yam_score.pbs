@@ -1,0 +1,29 @@
+#!/bin/bash
+#PBS -N sd860_yam
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:35:00
+#PBS -j oe
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+stage="$PWD/jobs/stop_or_continue"
+study="$stage/multistage_2026_12_15"
+out="$PWD/runs/sd860-yam-$PBS_JOBID"
+mkdir "$out"
+exec > "$out/driver.log" 2>&1
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 PYTHONUNBUFFERED=1 HF_HOME="$out/hf"
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2
+export PYTHONPATH="$stage:$PWD/jobs/reward_panel:$PWD/inputs/upstream/robometer"
+if [[ "$JUDGE" == rbm ]]; then
+    model="$PWD/runs/roboeval-pending-plan-replication-97222.pbs201/native-97265.pbs201"
+    test -s "$model/config.yaml"
+else
+    [[ "$JUDGE" == top ]]
+    read -r _ revision < inputs/reward-manifests/topreward.txt
+    model="$PWD/inputs/reward-models/topreward/$revision"
+    test -f "$model/.complete"
+fi
+data="$PWD/inputs/stop-or-continue/terminal860"
+sha256sum "$study/yam_score.py" "$data/prompts.json"
+inputs/robometer-env/bin/python "$study/yam_score.py" "$JUDGE" "$model" "$data" "$out"

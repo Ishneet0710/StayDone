@@ -17,3 +17,28 @@ __pycache__/
 *.hdf5
 feats/
 logs/
+
+# Local upstream SDK, cloned separately for the YAM console
+/i2rt/
+
+# Machine-local handoffs, screenshots and hardware exports
+/StayDone_*Handoff.md
+/StayDone_Session_Takeover.md
+/image*.png
+/Screenshot*.png
+/yam_console.zip
+
+# Generated study figures and video review pages. Keep manuscript figures.
+/code/experiments/stop_or_continue/**/results/**/*.png
+/code/experiments/stop_or_continue/multistage_2026_12_15/evidence/camera_review.html
+
+# Local feature archive. The study records its SHA-256 alongside the NPZ inputs.
+/code/experiments/stop_or_continue/multistage_2026_12_15/results/inputs.tar.gz
+
+# Local environments and scratch outputs
+.DS_Store
+.venv/
+.pytest_cache/
+.ruff_cache/
+/runs/
+/inputs/

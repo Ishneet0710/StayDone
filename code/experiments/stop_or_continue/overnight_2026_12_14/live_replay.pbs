@@ -1,0 +1,37 @@
+#!/bin/bash
+#PBS -N sd850_script_l
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:12:00
+#PBS -j oe
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+stage="$PWD/jobs/stop_or_continue"
+study="$stage/overnight_2026_12_14"
+repo="$PWD/inputs/roboeval-winner/RoboEvalSolution"
+prev="$PWD/runs/sd850-scripted-$(cat "$study/scripted.id")"
+out="$PWD/runs/sd850-live-$PBS_JOBID"
+mkdir "$out"
+mkdir "$out/results"
+exec > "$out/driver.log" 2>&1
+export PYTHONPATH="$repo/src:$PWD/jobs/roboeval_winner:$stage"
+export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl MUJOCO_EGL_DEVICE_ID=0
+export __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+export LIBGL_ALWAYS_SOFTWARE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 LP_NUM_THREADS=2
+sha256sum "$study"/{live_replay.py,tray_check.py,scripted.py,thresholds.json}
+for source in meta trace pred; do
+    [[ $(ls "$prev/$source"|wc -l) == 64 ]]
+    ln -s "$prev/$source" "$out/$source"
+done
+pids=()
+for task in CubeHandover StackTwoBlocks PickSingleBookFromTable LiftTray; do
+    for shard in 0 1; do
+        "$repo/.venv-sim/bin/python" "$study/live_replay.py" "$task" "$shard" "$out" > "$out/$task-$shard.log" 2>&1 &
+        pids+=("$!")
+    done
+done
+rc=0
+for pid in "${pids[@]}"; do wait "$pid" || rc=1; done
+[[ $(ls "$out"/results/*.json |wc -l) == 64 ]]
+exit "$rc"

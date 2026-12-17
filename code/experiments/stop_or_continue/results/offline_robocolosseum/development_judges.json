@@ -1,0 +1,1071 @@
+{
+  "thresholds": {
+    "robometer": 0.95703125,
+    "topreward": 2.5000000596046448
+  },
+  "scope": "Recorded visual outcomes on development trials. Unexecuted stop outcomes are unavailable.",
+  "scored_prefixes": 565,
+  "trials": [
+    {
+      "id": "cups-pi05-001",
+      "group": "cups-pi05",
+      "human_success": false,
+      "manual_preview": true,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.0247802734375,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -5.75,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-002",
+      "group": "cups-pi05",
+      "human_success": false,
+      "manual_preview": true,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.027587890625,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -1.625,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-003",
+      "group": "cups-pi05",
+      "human_success": true,
+      "manual_preview": true,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.9453125,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -2.374999910593033,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-004",
+      "group": "cups-pi05",
+      "human_success": false,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.353515625,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -5.625,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-005",
+      "group": "cups-pi05",
+      "human_success": true,
+      "manual_preview": true,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.79296875,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -1.2499999403953552,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-006",
+      "group": "cups-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.7734375,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -1.25,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-007",
+      "group": "cups-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.796875,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -2.8749999403953552,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-008",
+      "group": "cups-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.93359375,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -1.3749998807907104,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-009",
+      "group": "cups-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.94140625,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -1.6250001192092896,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-010",
+      "group": "cups-pi05",
+      "human_success": false,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.010986328125,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -5.75,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-011",
+      "group": "cups-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.828125,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -1.8750000596046448,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-012",
+      "group": "cups-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.87109375,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.5000000596046448,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-013",
+      "group": "cups-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.9609375,
+          "first_trigger_video_s": 11.433333333333334,
+          "trigger_status": "unverified",
+          "first_trigger_at_terminal": true
+        },
+        "topreward": {
+          "terminal_score": -2.3750000596046448,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-014",
+      "group": "cups-pi05",
+      "human_success": false,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.00164794921875,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -7.3749998807907104,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-015",
+      "group": "cups-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.921875,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -2.6250001192092896,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-016",
+      "group": "cups-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.90625,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -4.124999970197678,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-017",
+      "group": "cups-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.82421875,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -0.875,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-018",
+      "group": "cups-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.86328125,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.7499998211860657,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-019",
+      "group": "cups-pi05",
+      "human_success": false,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.00433349609375,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -5.750000238418579,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-020",
+      "group": "cups-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.87890625,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -2.8750001192092896,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-021",
+      "group": "cups-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.8359375,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.3749998807907104,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-022",
+      "group": "cups-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.94140625,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -2.1249999403953552,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-023",
+      "group": "cups-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.8671875,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -2.3750000596046448,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-024",
+      "group": "cups-pi05",
+      "human_success": false,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.001983642578125,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -5.499999821186066,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "cups-pi05-025",
+      "group": "cups-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.9375,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.3750001192092896,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-001",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": true,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.1298828125,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -2.5,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-002",
+      "group": "drawer-pi05",
+      "human_success": false,
+      "manual_preview": true,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.53515625,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.124999910593033,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-003",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": true,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.396484375,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -2.6249999701976776,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-004",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": true,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.10986328125,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.7499999701976776,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-005",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.08056640625,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.3749999403953552,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-006",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.07080078125,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.1250001192092896,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-007",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.11767578125,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.3749999403953552,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-008",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.275390625,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -2.500000089406967,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-009",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.0517578125,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -2.8749998807907104,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-010",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.1435546875,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.3750000596046448,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-011",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.15625,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.5,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-012",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.330078125,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.874999761581421,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-013",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.671875,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.5000001192092896,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-014",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.154296875,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.7499998211860657,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-015",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.13671875,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.875,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-016",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.07275390625,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.7499999701976776,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-017",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.69140625,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.7500000596046448,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-018",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.11279296875,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -2.875000089406967,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-019",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.77734375,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.6250000596046448,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-020",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.53515625,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.5000000596046448,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-021",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.125,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.3749999701976776,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-022",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.0654296875,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -2.3749998807907104,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-023",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.169921875,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -2.8749999403953552,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-024",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.11279296875,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -4.125000178813934,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    },
+    {
+      "id": "drawer-pi05-025",
+      "group": "drawer-pi05",
+      "human_success": true,
+      "manual_preview": false,
+      "methods": {
+        "robometer": {
+          "terminal_score": 0.341796875,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        },
+        "topreward": {
+          "terminal_score": -3.8749999701976776,
+          "first_trigger_video_s": null,
+          "trigger_status": "no_trigger",
+          "first_trigger_at_terminal": false
+        }
+      }
+    }
+  ],
+  "groups": {
+    "cups-pi05": {
+      "robometer": {
+        "trials": 25,
+        "successes": 18,
+        "failures_or_partial": 7,
+        "terminal_auroc": 1.0,
+        "preterminal_triggers": 0,
+        "trigger_counts": {
+          "no_trigger": 24,
+          "unverified": 1
+        },
+        "preview_trigger_counts": {
+          "no_trigger": 4
+        }
+      },
+      "topreward": {
+        "trials": 25,
+        "successes": 18,
+        "failures_or_partial": 7,
+        "terminal_auroc": 0.8888888888888888,
+        "preterminal_triggers": 0,
+        "trigger_counts": {
+          "no_trigger": 25
+        },
+        "preview_trigger_counts": {
+          "no_trigger": 4
+        },
+        "terminal_true_false_auroc": 0.8888888888888888
+      }
+    },
+    "drawer-pi05": {
+      "robometer": {
+        "trials": 25,
+        "successes": 24,
+        "failures_or_partial": 1,
+        "terminal_auroc": 0.14583333333333334,
+        "preterminal_triggers": 0,
+        "trigger_counts": {
+          "no_trigger": 25
+        },
+        "preview_trigger_counts": {
+          "no_trigger": 4
+        }
+      },
+      "topreward": {
+        "trials": 25,
+        "successes": 24,
+        "failures_or_partial": 1,
+        "terminal_auroc": 0.2916666666666667,
+        "preterminal_triggers": 0,
+        "trigger_counts": {
+          "no_trigger": 25
+        },
+        "preview_trigger_counts": {
+          "no_trigger": 4
+        },
+        "terminal_true_false_auroc": 0.3958333333333333
+      }
+    }
+  }
+}

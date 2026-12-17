@@ -1,0 +1,38 @@
+#!/bin/bash
+#PBS -N sd860_branch
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:35:00
+#PBS -j oe
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+stage="$PWD/jobs/stop_or_continue"
+study="$stage/multistage_2026_12_15"
+repo="$PWD/inputs/roboeval-winner/RoboEvalSolution"
+out="$PWD/runs/sd860-branch-$PBS_JOBID"
+mkdir "$out"
+exec > "$out/driver.log" 2>&1
+export PYTHONPATH="$repo/src:$PWD/jobs/roboeval_winner:$stage"
+export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl MUJOCO_EGL_DEVICE_ID=0
+export __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+export LIBGL_ALWAYS_SOFTWARE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 LP_NUM_THREADS=2
+sha256sum "$study"/{cases.py,branch.py,frozen_inputs/design.txt,protocol.json}
+pids=()
+launch() {
+    "$repo/.venv-sim/bin/python" "$study/branch.py" "$1" "$GROUP" "$2" "$3" "$out" > "$out/$1-$2.log" 2>&1 &
+    pids+=("$!")
+}
+if [[ "$GROUP" == source ]];then
+    for t in StackSingleBookShelf PackBox PickSingleBookFromTable StackTwoBlocks CubeHandover LiftPot LiftTray RotateValve; do
+        launch "$t" "$SHARD" 2
+    done
+elif [[ "$GROUP" == fresh ]]; then
+    for t in StackSingleBookShelf PackBox PickSingleBookFromTable StackTwoBlocks; do
+        for part in 0 1; do launch "$t" "$part" 2; done
+    done
+else exit 1; fi
+rc=0
+for pid in "${pids[@]}";do wait "$pid" || rc=1; done
+for f in "$out"/*-?.log;do tail -2 "$f";done
+exit "$rc"

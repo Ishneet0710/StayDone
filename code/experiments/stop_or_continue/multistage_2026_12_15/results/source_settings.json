@@ -1,0 +1,138 @@
+{
+  "PackBox": {
+    "known": {
+      "source_cap": "cap_4",
+      "source_constant": "always_wait",
+      "source_rule": "cap_4",
+      "thresholds": {
+        "advantage": 0.18840097268779574,
+        "after_hold": -0.43868121243876024,
+        "always_sign": 0.0,
+        "current": -0.4072378855117538,
+        "motor": 0.14236189975113112,
+        "no_history": 0.11401348162117235,
+        "rbm": -0.6875,
+        "rbm_two": -0.353515625
+      }
+    },
+    "omitted": {
+      "source_cap": "cap_4",
+      "source_constant": "always_wait",
+      "source_rule": "cap_4",
+      "thresholds": {
+        "advantage": 0.2341444484903992,
+        "after_hold": -0.3878557717280523,
+        "always_sign": 0.0,
+        "current": -0.42827883866000804,
+        "motor": 0.11386286234796338,
+        "no_history": 0.21218763580812644,
+        "rbm": -0.6875,
+        "rbm_two": -0.353515625
+      }
+    },
+    "task_constant": "always_wait",
+    "task_rule": "always_wait"
+  },
+  "PickSingleBookFromTable": {
+    "known": {
+      "source_cap": "cap_4",
+      "source_constant": "always_wait",
+      "source_rule": "cap_4",
+      "thresholds": {
+        "advantage": 0.18840097268779574,
+        "after_hold": -0.43868121243876024,
+        "always_sign": 0.0,
+        "current": -0.4072378855117538,
+        "motor": 0.14236189975113112,
+        "no_history": 0.11401348162117235,
+        "rbm": -0.6875,
+        "rbm_two": -0.353515625
+      }
+    },
+    "omitted": {
+      "source_cap": "cap_5",
+      "source_constant": "always_wait",
+      "source_rule": "first_guard_or_half",
+      "thresholds": {
+        "advantage": 0.16598324689366326,
+        "after_hold": -0.4834196432700739,
+        "always_sign": 0.0,
+        "current": -0.4310265565407179,
+        "motor": 0.13553670042028132,
+        "no_history": 0.3558698436706156,
+        "rbm": -0.6875,
+        "rbm_two": -0.353515625
+      }
+    },
+    "task_constant": "first_guard_or_120",
+    "task_rule": "first_guard_or_120"
+  },
+  "StackSingleBookShelf": {
+    "known": {
+      "source_cap": "cap_4",
+      "source_constant": "always_wait",
+      "source_rule": "cap_4",
+      "thresholds": {
+        "advantage": 0.18840097268779574,
+        "after_hold": -0.43868121243876024,
+        "always_sign": 0.0,
+        "current": -0.4072378855117538,
+        "motor": 0.14236189975113112,
+        "no_history": 0.11401348162117235,
+        "rbm": -0.6875,
+        "rbm_two": -0.353515625
+      }
+    },
+    "omitted": {
+      "source_cap": "cap_4",
+      "source_constant": "first_guard_or_120",
+      "source_rule": "cap_4",
+      "thresholds": {
+        "advantage": 0.2145605342148599,
+        "after_hold": -0.3919565883965421,
+        "always_sign": 0.0,
+        "current": -0.28179520464405516,
+        "motor": 0.24832044230228464,
+        "no_history": 0.0756123576119727,
+        "rbm": -0.0028076171875,
+        "rbm_two": -0.0185546875
+      }
+    },
+    "task_constant": "always_wait",
+    "task_rule": "first_guard_or_half"
+  },
+  "StackTwoBlocks": {
+    "known": {
+      "source_cap": "cap_4",
+      "source_constant": "always_wait",
+      "source_rule": "cap_4",
+      "thresholds": {
+        "advantage": 0.18840097268779574,
+        "after_hold": -0.43868121243876024,
+        "always_sign": 0.0,
+        "current": -0.4072378855117538,
+        "motor": 0.14236189975113112,
+        "no_history": 0.11401348162117235,
+        "rbm": -0.6875,
+        "rbm_two": -0.353515625
+      }
+    },
+    "omitted": {
+      "source_cap": "cap_4",
+      "source_constant": "always_wait",
+      "source_rule": "cap_4",
+      "thresholds": {
+        "advantage": 0.21536539423928078,
+        "after_hold": -0.4857146271320469,
+        "always_sign": 0.0,
+        "current": -0.46756131328088846,
+        "motor": 0.13604559245758627,
+        "no_history": 0.19815499236026596,
+        "rbm": -0.6875,
+        "rbm_two": -0.353515625
+      }
+    },
+    "task_constant": "first_guard_or_120",
+    "task_rule": "cap_2"
+  }
+}

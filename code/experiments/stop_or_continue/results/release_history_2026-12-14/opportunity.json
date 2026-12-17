@@ -1,0 +1,601 @@
+{
+  "first": {
+    "CubeHandover": {
+      "all_hold": {
+        "both": 10,
+        "later_only": 2,
+        "neither": 0,
+        "now_only": 4
+      },
+      "at_1s": {
+        "both": 11,
+        "later_only": 1,
+        "neither": 0,
+        "now_only": 4
+      },
+      "common_end": {
+        "both": 13,
+        "later_only": 1,
+        "neither": 0,
+        "now_only": 2
+      },
+      "continuous_1s": {
+        "both": 8,
+        "later_only": 0,
+        "neither": 2,
+        "now_only": 6
+      },
+      "end": {
+        "both": 13,
+        "later_only": 1,
+        "neither": 0,
+        "now_only": 2
+      },
+      "forced": 0,
+      "n": 16,
+      "reached": 16,
+      "valid": 16
+    },
+    "LiftPot": {
+      "all_hold": {
+        "both": 16,
+        "later_only": 0,
+        "neither": 0,
+        "now_only": 0
+      },
+      "at_1s": {
+        "both": 16,
+        "later_only": 0,
+        "neither": 0,
+        "now_only": 0
+      },
+      "common_end": {
+        "both": 16,
+        "later_only": 0,
+        "neither": 0,
+        "now_only": 0
+      },
+      "continuous_1s": {
+        "both": 15,
+        "later_only": 0,
+        "neither": 0,
+        "now_only": 1
+      },
+      "end": {
+        "both": 16,
+        "later_only": 0,
+        "neither": 0,
+        "now_only": 0
+      },
+      "forced": 0,
+      "n": 16,
+      "reached": 16,
+      "valid": 16
+    },
+    "LiftTray": {
+      "all_hold": {
+        "both": 12,
+        "later_only": 4,
+        "neither": 0,
+        "now_only": 0
+      },
+      "at_1s": {
+        "both": 12,
+        "later_only": 4,
+        "neither": 0,
+        "now_only": 0
+      },
+      "common_end": {
+        "both": 13,
+        "later_only": 3,
+        "neither": 0,
+        "now_only": 0
+      },
+      "continuous_1s": {
+        "both": 12,
+        "later_only": 2,
+        "neither": 2,
+        "now_only": 0
+      },
+      "end": {
+        "both": 12,
+        "later_only": 4,
+        "neither": 0,
+        "now_only": 0
+      },
+      "forced": 0,
+      "n": 16,
+      "reached": 16,
+      "valid": 16
+    },
+    "PackBox": {
+      "all_hold": {
+        "both": 16,
+        "later_only": 0,
+        "neither": 0,
+        "now_only": 0
+      },
+      "at_1s": {
+        "both": 16,
+        "later_only": 0,
+        "neither": 0,
+        "now_only": 0
+      },
+      "common_end": {
+        "both": 16,
+        "later_only": 0,
+        "neither": 0,
+        "now_only": 0
+      },
+      "continuous_1s": {
+        "both": 16,
+        "later_only": 0,
+        "neither": 0,
+        "now_only": 0
+      },
+      "end": {
+        "both": 16,
+        "later_only": 0,
+        "neither": 0,
+        "now_only": 0
+      },
+      "forced": 0,
+      "n": 16,
+      "reached": 16,
+      "valid": 16
+    },
+    "PickSingleBookFromTable": {
+      "all_hold": {
+        "both": 12,
+        "later_only": 1,
+        "neither": 0,
+        "now_only": 1
+      },
+      "at_1s": {
+        "both": 13,
+        "later_only": 0,
+        "neither": 0,
+        "now_only": 1
+      },
+      "common_end": {
+        "both": 13,
+        "later_only": 0,
+        "neither": 0,
+        "now_only": 1
+      },
+      "continuous_1s": {
+        "both": 12,
+        "later_only": 0,
+        "neither": 1,
+        "now_only": 1
+      },
+      "end": {
+        "both": 13,
+        "later_only": 0,
+        "neither": 0,
+        "now_only": 1
+      },
+      "forced": 1,
+      "n": 16,
+      "reached": 14,
+      "valid": 14
+    },
+    "RotateValve": {
+      "all_hold": {
+        "both": 15,
+        "later_only": 0,
+        "neither": 0,
+        "now_only": 0
+      },
+      "at_1s": {
+        "both": 15,
+        "later_only": 0,
+        "neither": 0,
+        "now_only": 0
+      },
+      "common_end": {
+        "both": 15,
+        "later_only": 0,
+        "neither": 0,
+        "now_only": 0
+      },
+      "continuous_1s": {
+        "both": 15,
+        "later_only": 0,
+        "neither": 0,
+        "now_only": 0
+      },
+      "end": {
+        "both": 15,
+        "later_only": 0,
+        "neither": 0,
+        "now_only": 0
+      },
+      "forced": 0,
+      "n": 16,
+      "reached": 15,
+      "valid": 15
+    },
+    "StackSingleBookShelf": {
+      "all_hold": {
+        "both": 15,
+        "later_only": 0,
+        "neither": 1,
+        "now_only": 0
+      },
+      "at_1s": {
+        "both": 15,
+        "later_only": 0,
+        "neither": 1,
+        "now_only": 0
+      },
+      "common_end": {
+        "both": 15,
+        "later_only": 0,
+        "neither": 1,
+        "now_only": 0
+      },
+      "continuous_1s": {
+        "both": 12,
+        "later_only": 0,
+        "neither": 1,
+        "now_only": 3
+      },
+      "end": {
+        "both": 15,
+        "later_only": 0,
+        "neither": 1,
+        "now_only": 0
+      },
+      "forced": 0,
+      "n": 16,
+      "reached": 16,
+      "valid": 16
+    },
+    "StackTwoBlocks": {
+      "all_hold": {
+        "both": 7,
+        "later_only": 0,
+        "neither": 7,
+        "now_only": 2
+      },
+      "at_1s": {
+        "both": 7,
+        "later_only": 0,
+        "neither": 5,
+        "now_only": 4
+      },
+      "common_end": {
+        "both": 7,
+        "later_only": 0,
+        "neither": 6,
+        "now_only": 3
+      },
+      "continuous_1s": {
+        "both": 7,
+        "later_only": 0,
+        "neither": 6,
+        "now_only": 3
+      },
+      "end": {
+        "both": 7,
+        "later_only": 0,
+        "neither": 6,
+        "now_only": 3
+      },
+      "forced": 0,
+      "n": 16,
+      "reached": 16,
+      "valid": 16
+    },
+    "pooled": {
+      "all_hold": {
+        "both": 103,
+        "later_only": 7,
+        "neither": 8,
+        "now_only": 7
+      },
+      "at_1s": {
+        "both": 105,
+        "later_only": 5,
+        "neither": 6,
+        "now_only": 9
+      },
+      "common_end": {
+        "both": 108,
+        "later_only": 4,
+        "neither": 7,
+        "now_only": 6
+      },
+      "continuous_1s": {
+        "both": 97,
+        "later_only": 2,
+        "neither": 12,
+        "now_only": 14
+      },
+      "end": {
+        "both": 107,
+        "later_only": 5,
+        "neither": 7,
+        "now_only": 6
+      },
+      "forced": 1,
+      "n": 128,
+      "reached": 125,
+      "valid": 125
+    }
+  },
+  "first_bounds": {
+    "all_hold": {
+      "best_by_task": 114,
+      "best_single": 110,
+      "continue_then_hold": 110,
+      "extra_within_task": 3,
+      "hold_now": 110,
+      "oracle": 117
+    },
+    "at_1s": {
+      "best_by_task": 118,
+      "best_single": 114,
+      "continue_then_hold": 110,
+      "extra_within_task": 1,
+      "hold_now": 114,
+      "oracle": 119
+    },
+    "common_end": {
+      "best_by_task": 117,
+      "best_single": 114,
+      "continue_then_hold": 112,
+      "extra_within_task": 1,
+      "hold_now": 114,
+      "oracle": 118
+    },
+    "continuous_1s": {
+      "best_by_task": 113,
+      "best_single": 111,
+      "continue_then_hold": 99,
+      "extra_within_task": 0,
+      "hold_now": 111,
+      "oracle": 113
+    },
+    "end": {
+      "best_by_task": 117,
+      "best_single": 113,
+      "continue_then_hold": 112,
+      "extra_within_task": 1,
+      "hold_now": 113,
+      "oracle": 118
+    }
+  },
+  "rules": {
+    "guard_delays": {
+      "extra_within_task": 0,
+      "per_task_fixed": 106,
+      "pooled": {
+        "best_fixed": 105,
+        "gap": 1,
+        "oracle": 106
+      },
+      "tasks": {
+        "CubeHandover": {
+          "best_fixed": 14,
+          "gap": 0,
+          "oracle": 14
+        },
+        "LiftPot": {
+          "best_fixed": 15,
+          "gap": 0,
+          "oracle": 15
+        },
+        "LiftTray": {
+          "best_fixed": 16,
+          "gap": 0,
+          "oracle": 16
+        },
+        "PackBox": {
+          "best_fixed": 16,
+          "gap": 0,
+          "oracle": 16
+        },
+        "PickSingleBookFromTable": {
+          "best_fixed": 4,
+          "gap": 0,
+          "oracle": 4
+        },
+        "RotateValve": {
+          "best_fixed": 14,
+          "gap": 0,
+          "oracle": 14
+        },
+        "StackSingleBookShelf": {
+          "best_fixed": 16,
+          "gap": 0,
+          "oracle": 16
+        },
+        "StackTwoBlocks": {
+          "best_fixed": 11,
+          "gap": 0,
+          "oracle": 11
+        }
+      }
+    },
+    "guard_or_timer": {
+      "extra_within_task": 0,
+      "per_task_fixed": 115,
+      "pooled": {
+        "best_fixed": 105,
+        "gap": 10,
+        "oracle": 115
+      },
+      "tasks": {
+        "CubeHandover": {
+          "best_fixed": 14,
+          "gap": 0,
+          "oracle": 14
+        },
+        "LiftPot": {
+          "best_fixed": 16,
+          "gap": 0,
+          "oracle": 16
+        },
+        "LiftTray": {
+          "best_fixed": 16,
+          "gap": 0,
+          "oracle": 16
+        },
+        "PackBox": {
+          "best_fixed": 16,
+          "gap": 0,
+          "oracle": 16
+        },
+        "PickSingleBookFromTable": {
+          "best_fixed": 12,
+          "gap": 0,
+          "oracle": 12
+        },
+        "RotateValve": {
+          "best_fixed": 15,
+          "gap": 0,
+          "oracle": 15
+        },
+        "StackSingleBookShelf": {
+          "best_fixed": 16,
+          "gap": 0,
+          "oracle": 16
+        },
+        "StackTwoBlocks": {
+          "best_fixed": 10,
+          "gap": 0,
+          "oracle": 10
+        }
+      }
+    },
+    "leave_one_scene_out": {
+      "mean_steps": 222.1171875,
+      "success": 115
+    },
+    "methods": {
+      "deadline": {
+        "all_hold": 87,
+        "forced": 4,
+        "mean_steps": 383.984375,
+        "success": 88
+      },
+      "guarded": {
+        "all_hold": 95,
+        "forced": 0,
+        "mean_steps": 204.46875,
+        "success": 105
+      },
+      "immediate": {
+        "all_hold": 68,
+        "forced": 0,
+        "mean_steps": 131.375,
+        "success": 70
+      },
+      "initial_guard": {
+        "all_hold": 102,
+        "forced": 4,
+        "mean_steps": 295.2109375,
+        "success": 105
+      },
+      "plus_five": {
+        "all_hold": 98,
+        "forced": 0,
+        "mean_steps": 207.046875,
+        "success": 102
+      },
+      "plus_one": {
+        "all_hold": 100,
+        "forced": 0,
+        "mean_steps": 204.984375,
+        "success": 105
+      },
+      "plus_three": {
+        "all_hold": 99,
+        "forced": 0,
+        "mean_steps": 206.015625,
+        "success": 104
+      },
+      "timer": {
+        "all_hold": 101,
+        "forced": 1,
+        "mean_steps": 225,
+        "success": 103
+      },
+      "transition_only": {
+        "all_hold": 84,
+        "forced": 0,
+        "mean_steps": 180.078125,
+        "success": 94
+      }
+    },
+    "n": 128,
+    "task_details": {
+      "CubeHandover": {
+        "guard_vs_timer": {
+          "both": 5,
+          "later_only": 0,
+          "neither": 2,
+          "now_only": 9
+        }
+      },
+      "LiftPot": {
+        "guard_vs_timer": {
+          "both": 15,
+          "later_only": 1,
+          "neither": 0,
+          "now_only": 0
+        }
+      },
+      "LiftTray": {
+        "guard_vs_timer": {
+          "both": 16,
+          "later_only": 0,
+          "neither": 0,
+          "now_only": 0
+        }
+      },
+      "PackBox": {
+        "guard_vs_timer": {
+          "both": 16,
+          "later_only": 0,
+          "neither": 0,
+          "now_only": 0
+        }
+      },
+      "PickSingleBookFromTable": {
+        "guard_vs_timer": {
+          "both": 4,
+          "later_only": 8,
+          "neither": 4,
+          "now_only": 0
+        }
+      },
+      "RotateValve": {
+        "guard_vs_timer": {
+          "both": 14,
+          "later_only": 1,
+          "neither": 1,
+          "now_only": 0
+        }
+      },
+      "StackSingleBookShelf": {
+        "guard_vs_timer": {
+          "both": 16,
+          "later_only": 0,
+          "neither": 0,
+          "now_only": 0
+        }
+      },
+      "StackTwoBlocks": {
+        "guard_vs_timer": {
+          "both": 7,
+          "later_only": 0,
+          "neither": 6,
+          "now_only": 3
+        }
+      }
+    }
+  }
+}

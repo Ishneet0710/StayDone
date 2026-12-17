@@ -1,0 +1,67 @@
+{
+  "PackBox": {
+    "cal": [
+      "PackBox_9000000_r0",
+      "PackBox_9000001_r0",
+      "PackBox_9000003_r0",
+      "PackBox_9000005_r0"
+    ],
+    "ref": [
+      "PackBox_8000000_r0",
+      "PackBox_8000001_r0",
+      "PackBox_8000002_r0",
+      "PackBox_8000003_r0",
+      "PackBox_8000004_r0"
+    ]
+  },
+  "PickSingleBookFromTable": {
+    "cal": [
+      "PickSingleBookFromTable_9000000_r0",
+      "PickSingleBookFromTable_9000001_r0",
+      "PickSingleBookFromTable_9000002_r0",
+      "PickSingleBookFromTable_9000003_r0",
+      "PickSingleBookFromTable_9000004_r0",
+      "PickSingleBookFromTable_9000005_r0"
+    ],
+    "ref": [
+      "PickSingleBookFromTable_8000000_r0",
+      "PickSingleBookFromTable_8000001_r0",
+      "PickSingleBookFromTable_8000003_r0",
+      "PickSingleBookFromTable_8000004_r0",
+      "PickSingleBookFromTable_8000005_r0"
+    ]
+  },
+  "StackSingleBookShelf": {
+    "cal": [
+      "StackSingleBookShelf_9000000_r0",
+      "StackSingleBookShelf_9000001_r0",
+      "StackSingleBookShelf_9000002_r0",
+      "StackSingleBookShelf_9000003_r0",
+      "StackSingleBookShelf_9000004_r0",
+      "StackSingleBookShelf_9000005_r0"
+    ],
+    "ref": [
+      "StackSingleBookShelf_8000000_r0",
+      "StackSingleBookShelf_8000001_r0",
+      "StackSingleBookShelf_8000002_r0",
+      "StackSingleBookShelf_8000003_r0",
+      "StackSingleBookShelf_8000004_r0"
+    ]
+  },
+  "StackTwoBlocks": {
+    "cal": [
+      "StackTwoBlocks_9000000_r0",
+      "StackTwoBlocks_9000001_r0",
+      "StackTwoBlocks_9000002_r0",
+      "StackTwoBlocks_9000003_r0",
+      "StackTwoBlocks_9000004_r0"
+    ],
+    "ref": [
+      "StackTwoBlocks_8000001_r0",
+      "StackTwoBlocks_8000003_r0",
+      "StackTwoBlocks_8000004_r0",
+      "StackTwoBlocks_8000007_r0",
+      "StackTwoBlocks_8000008_r0"
+    ]
+  }
+}

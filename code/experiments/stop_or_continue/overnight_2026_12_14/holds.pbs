@@ -1,0 +1,36 @@
+#!/bin/bash
+#PBS -N sd850_hold
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:50:00
+#PBS -j oe
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+stage="$PWD/jobs/stop_or_continue"
+study="$stage/overnight_2026_12_14"
+repo="$PWD/inputs/roboeval-winner/RoboEvalSolution"
+out="$PWD/runs/sd850-holds-$PBS_JOBID"
+mkdir "$out"
+exec > "$out/driver.log" 2>&1
+export PYTHONPATH="$repo/src:$PWD/jobs/roboeval_winner:$stage"
+export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl MUJOCO_EGL_DEVICE_ID=0
+export __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+export LIBGL_ALWAYS_SOFTWARE=1
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 LP_NUM_THREADS=2
+sha256sum "$study"/{holds.py,protocol.json} "$stage"/roboeval_{guard,timing,release,release_check}.py
+pids=()
+tasks=(CubeHandover StackTwoBlocks PickSingleBookFromTable LiftTray)
+case "$PHASE" in
+ source) tasks+=(LiftPot StackSingleBookShelf PackBox RotateValve) ;;
+ fresh) ;;
+ *) exit 1 ;;
+esac
+for task in "${tasks[@]}"; do
+    "$repo/.venv-sim/bin/python" "$study/holds.py" "$task" "$PHASE" "$SHARD" "$out" > "$out/$task.log" 2>&1 &
+    pids+=("$!")
+done
+rc=0
+for pid in "${pids[@]}"; do wait "$pid" || rc=1; done
+for task in "${tasks[@]}"; do tail -2 "$out/$task.log"; done
+exit "$rc"

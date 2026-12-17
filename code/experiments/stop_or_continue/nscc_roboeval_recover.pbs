@@ -1,0 +1,46 @@
+#!/bin/bash
+#PBS -N staydone_recover
+#PBS -q R49211
+#PBS -P 11010001_R1
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=00:30:00
+#PBS -j oe
+
+# Recover the two completed collections without restarting the policy server.
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+root=$PWD
+stage="$root/jobs/stop_or_continue"
+repo="$root/inputs/roboeval-winner/RoboEvalSolution"
+case "${STAYDONE_COLLECTION:?Supply the original collection job ID}" in
+    96230.pbs201) family=CubeHandover ;;
+    96231.pbs201) family=StackTwoBlocks ;;
+    *) echo "Unknown development collection" >&2; exit 2 ;;
+esac
+run="$root/runs/roboeval-pending-plan-development-$STAYDONE_COLLECTION"
+source_config="$root/runs/stop-or-continue-ten-step-20261214/confirmed-trigger/locked_config.json"
+driver="$stage/roboeval_pending_development.py"
+exec > "$run/recovery-$PBS_JOBID.log" 2>&1
+export HF_HUB_OFFLINE=1 PYTHONUNBUFFERED=1
+export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl MUJOCO_EGL_DEVICE_ID=0
+export __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+export LIBGL_ALWAYS_SOFTWARE=1
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 LP_NUM_THREADS=2
+sha256sum "$driver" "$source_config"
+test ! -e "$run/genuine_metrics.json"
+for seed in {8200000..8200007}; do
+    for dir in plans frames trace; do
+        test -s "$run/$dir/${family}_${seed}_r0.npz"
+    done
+done
+if [[ ! -s "$run/decisions.jsonl" ]]; then
+    test "$(sha256sum "$source_config" | cut -d' ' -f1)" = ed1ebf9b2f4d8b112bfb9aaaa66625b91368752260a8eae64d248a334994b7d8
+    cp -n "$run/locked_development.json" "$run/locked_before_$PBS_JOBID.json"
+    PYTHONPATH="$root/inputs/upstream/robometer:$stage" HF_HOME="$run/hf" \
+        "$root/inputs/robometer-env/bin/python" "$driver" score --run "$run" --family "$family" \
+        --checkpoint "$run/native-robometer" --source "$source_config"
+    cmp "$run/locked_before_$PBS_JOBID.json" "$run/locked_development.json"
+fi
+export PYTHONPATH="$repo/src:$root/jobs/roboeval_winner:$stage"
+"$repo/.venv-sim/bin/python" "$driver" replay --run "$run" --family "$family"
+cat "$run/genuine_metrics.json"

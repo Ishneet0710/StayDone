@@ -1,0 +1,23 @@
+{
+  "job": "96230.pbs201",
+  "family": "CubeHandover",
+  "split": "development",
+  "protocol": "development",
+  "collection_horizon_multiplier": 1.0,
+  "policy_max_batch": 1,
+  "scenes": [
+    8200000,
+    8200001,
+    8200002,
+    8200003,
+    8200004,
+    8200005,
+    8200006,
+    8200007
+  ],
+  "repeats": 1,
+  "roboeval_solution_git": "05b530d8c6e9686002136f94241d428d90ef78ca",
+  "roboeval_policy_checkpoint": "2bc39d46f595713c9e2f97007b4267473c01ca14",
+  "recorder_sha256": "59a879c9a7e3e1164a35e7bb2c730dbf86bbcd8be62209daf8720455f261d880",
+  "gpu": "NVIDIA H200, 610.57.04"
+}

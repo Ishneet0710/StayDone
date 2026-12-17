@@ -1,0 +1,67 @@
+{
+  "splits": {
+    "calibration": {
+      "forced_branches": 0,
+      "labels": {
+        "0->0": 110,
+        "0->1": 9,
+        "1->0": 3,
+        "1->1": 230
+      },
+      "scenes": 48,
+      "valid_grid": 352,
+      "verified": 352
+    },
+    "fresh": {
+      "forced_branches": 13,
+      "labels": {
+        "0->0": 237,
+        "0->1": 12,
+        "1->0": 8,
+        "1->1": 212
+      },
+      "scenes": 64,
+      "valid_grid": 469,
+      "verified": 722
+    },
+    "train": {
+      "forced_branches": 12,
+      "labels": {
+        "0->0": 299,
+        "0->1": 23,
+        "1->0": 9,
+        "1->1": 609
+      },
+      "scenes": 128,
+      "valid_grid": 940,
+      "verified": 952
+    }
+  },
+  "tasks": {
+    "CubeHandover": {
+      "distinct_reset_hashes": 16,
+      "gpu": "NVIDIA H200, 610.57.04",
+      "includes_object": true,
+      "scenes": 16
+    },
+    "LiftTray": {
+      "distinct_reset_hashes": 1,
+      "gpu": "NVIDIA H200, 610.57.04",
+      "includes_object": false,
+      "scenes": 16
+    },
+    "PickSingleBookFromTable": {
+      "distinct_reset_hashes": 16,
+      "gpu": "NVIDIA H200, 610.57.04",
+      "includes_object": true,
+      "scenes": 16
+    },
+    "StackTwoBlocks": {
+      "distinct_reset_hashes": 16,
+      "gpu": "NVIDIA H200, 610.57.04",
+      "includes_object": true,
+      "scenes": 16
+    }
+  },
+  "unique_step_10_images": 240
+}
