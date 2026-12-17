@@ -1,0 +1,21 @@
+#!/bin/bash
+#PBS -N sd17_broker
+#PBS -q mpn
+#PBS -l select=1:ncpus=1
+#PBS -l walltime=00:05:00
+#PBS -j oe
+set -euo pipefail
+cd "${PBS_O_WORKDIR:?}"
+[[ "${SD_STAGE:?}" =~ ^handoff-[a-zA-Z0-9_-]+$ ]] || exit 2
+stage="$PWD/jobs/stop_or_continue/$SD_STAGE"
+out="$PWD/runs/toyblocks-broker-${PBS_JOBID:?}"
+mkdir "$out"
+exec > "$out/broker.log" 2>&1
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1
+rev=84838aa6a95dc470d035a3164c3811cd25e861cb
+export TB_ROOT="$PWD/inputs/upstream/ToyBlocks-$rev"
+[[ "$(git -C "$TB_ROOT" rev-parse HEAD)" = "$rev" ]]
+git -C "$TB_ROOT" diff --exit-code HEAD -- src/toyblocks/serving/{base_policy,action_chunk_broker}.py
+sha256sum "$stage"/{broker_check.py,options.py}
+inputs/roboeval-winner/RoboEvalSolution/.venv/bin/python "$stage/broker_check.py"
+touch "$out/PASS"

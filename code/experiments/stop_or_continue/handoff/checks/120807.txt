@@ -1,0 +1,32 @@
+job 120807.pbs201 on asp2b-gpu064
+2026-12-17T15:35:45+08:00
+name, driver_version, memory.total [MiB]
+NVIDIA H200, 610.57.04, 143771 MiB
+3.12.11 2.5.4 2.14.1+cu130 13.0
+visible 1 NVIDIA H200
+isaacsim False
+isaaclab False
+newton False
+warp False
+toyblocks False
+pybullet False
+calvin_env False
+test_causal_mask_goal_symmetry_and_gradients (test_handoff.Learning.test_causal_mask_goal_symmetry_and_gradients) ... ok
+test_no_invalid_transfer_as_successor_negative (test_handoff.Learning.test_no_invalid_transfer_as_successor_negative) ... ok
+test_ties_keep_schedule (test_handoff.Learning.test_ties_keep_schedule) ... ok
+test_crossfit_and_denominator (test_handoff.Panel.test_crossfit_and_denominator) ... ok
+test_incomplete_panels_cannot_pass (test_handoff.Panel.test_incomplete_panels_cannot_pass) ... ok
+test_reversals_must_repeat (test_handoff.Panel.test_reversals_must_repeat) ... ok
+test_committed_and_degenerate (test_handoff.Timing.test_committed_and_degenerate) ... ok
+test_skip_marker_and_hold_at_new_position (test_handoff.Timing.test_skip_marker_and_hold_at_new_position) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.833s
+
+OK
+synthetic full loss 1.0015857219696045 gradient 0.2853517532348633
+synthetic plain loss 0.9949654936790466 gradient 0.2822026014328003
+synthetic blind loss 0.9891611933708191 gradient 0.27313753962516785
+synthetic clock loss 0.980213463306427 gradient 0.24604596197605133
+CUDA forward, backward and optimizer check passed
+2026-12-17T15:36:34+08:00

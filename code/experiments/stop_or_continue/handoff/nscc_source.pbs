@@ -1,0 +1,36 @@
+#!/bin/bash
+#PBS -N sd17_tb_source
+#PBS -q mpn
+#PBS -l select=1:ncpus=1
+#PBS -l walltime=00:08:00
+#PBS -j oe
+# Transfer source and record upstream contracts. Do not run any upstream code.
+set -euo pipefail
+cd "${PBS_O_WORKDIR:?}"
+out="$PWD/runs/toyblocks-source-${PBS_JOBID:?}"
+mkdir "$out"
+exec > "$out/stage.log" 2>&1
+export GIT_TERMINAL_PROMPT=0 GIT_LFS_SKIP_SMUDGE=1
+rev=84838aa6a95dc470d035a3164c3811cd25e861cb
+repo="$PWD/inputs/upstream/ToyBlocks-$rev"
+mkdir -p "$PWD/inputs/upstream"
+if [[ ! -e "$repo" ]]; then
+    git init -q "$out/source"
+    git -C "$out/source" fetch --no-tags --depth=1 https://github.com/allenai/ToyBlocks.git "$rev"
+    git -C "$out/source" checkout -q --detach "$rev"
+    mv -T "$out/source" "$repo"
+fi
+cd "$repo"
+[[ "$(git rev-parse HEAD)" = "$rev" ]]
+git rev-parse HEAD
+git ls-tree HEAD -- IsaacLab curobo maniflow-tb molmo2
+verify_blob() {
+    [[ "$(git hash-object "$1")" = "$2" ]]
+    printf '%s %s\n' "$2" "$1"
+}
+verify_blob src/toyblocks/eval/run_eval.py 1d17d9501e38f3bab686415ce160c2680f1d04d0
+verify_blob src/toyblocks/eval/pd_mode_controller.py 5a9d4fc09cf3788d30bd4d2b6454690b4de750d1
+verify_blob src/toyblocks/serving/action_chunk_broker.py 1e609fae7ebdc2ee2cec39bd6666be1ca17b16d1
+grep -E 'requires-python|torch==|isaaclab-dev' pyproject.toml | head -8
+date -Is
+touch "$out/PASS"

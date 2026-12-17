@@ -1,0 +1,7 @@
+ecca5d2955adbe6e98f88022bdd2856f2c5614e2287d4c5a1a03aa9d863ace04  /scratch/users/nus/shailesh/staydone/jobs/stop_or_continue/handoff-20261217-1535/broker_check.py
+5b8ccc6aeb0364dffd5b1f7393ef85d918606ce0f765433a5a7181b7f2b62cb6  /scratch/users/nus/shailesh/staydone/jobs/stop_or_continue/handoff-20261217-1535/options.py
+sync=False length=50 cases=51 scheduled=25 outside_or_absent=26
+sync=False length=13 cases=14 scheduled=13 outside_or_absent=1
+sync=True length=50 cases=51 scheduled=25 outside_or_absent=26
+sync=True length=13 cases=14 scheduled=13 outside_or_absent=1
+Broker cadence and prefix checks passed

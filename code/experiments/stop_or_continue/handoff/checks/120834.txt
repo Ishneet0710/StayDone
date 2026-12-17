@@ -1,0 +1,16 @@
+From https://github.com/allenai/ToyBlocks
+ * branch            84838aa6a95dc470d035a3164c3811cd25e861cb -> FETCH_HEAD
+84838aa6a95dc470d035a3164c3811cd25e861cb
+160000 commit edd344870eae73f1bee1486135de43c525cb7844	IsaacLab
+160000 commit 78fd485fa82d9b9a063fb4985e371814587e666a	curobo
+160000 commit 70f0886fc5a4acd9e51b770080bc78b822e3fcaf	maniflow-tb
+160000 commit f3cb1085fbb97c4a4d7fdcadd77cf871bf37a88a	molmo2
+1d17d9501e38f3bab686415ce160c2680f1d04d0 src/toyblocks/eval/run_eval.py
+5a9d4fc09cf3788d30bd4d2b6454690b4de750d1 src/toyblocks/eval/pd_mode_controller.py
+1e609fae7ebdc2ee2cec39bd6666be1ca17b16d1 src/toyblocks/serving/action_chunk_broker.py
+requires-python = ">=3.12,<3.13"
+    "isaaclab-dev[isaacsim]",
+    "torch==2.15.0",
+    "torch==2.15.0",
+isaaclab-dev = { editable = true, path = "./IsaacLab/" }
+2026-12-17T15:37:35+08:00
