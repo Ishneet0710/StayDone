@@ -12,6 +12,29 @@ The [RSS 2027 Stage 1 submission](paper/StayDone_anonymous.pdf) studies retained
 
 The follow-up asks whether training on the **outcome of the next skill** improves handoffs beyond predicting stable completion. [Knowing When to Stop](https://arxiv.org/abs/2612.19947) motivates a hold-only predictor, [SparkVLA](https://arxiv.org/abs/2608.16172) motivates comparing action prefixes, and [ViSkill](https://arxiv.org/abs/2307.16503) motivates scoring downstream success. Use these as comparisons. A simple rule that survives transfer is a useful finding.
 
+## How we chose this question
+
+We started by asking whether a camera could tell a robot when to stop. Two exploratory RoboEval results changed what we wanted to learn.
+
+- **Try the simplest alternative early.** On [128 archived training starts](code/experiments/stop_or_continue/results/release_history_2026-12-14/opportunity.json), choosing between a timer and a guarded gripper release using the other 15 starts of each task scored 115/128. Even a perfect per-scene choice between those two rules could only match it. That left no room for a learned selector in that comparison. These starts cannot establish transfer or be compared directly with the submitted test scores.
+- **Check what the data can teach.** In a [separate timing comparison on the same starts](code/experiments/stop_or_continue/multistage_2026_12_15/evidence/decision_coverage.json), we compared the earlier and later of a guarded release and 40% of the task budget. Only four cases favored continuing and 23 favored stopping. The other 101 were ties. Before scaling a model, check that training covers both outcomes. Running the next skill also gives us an outcome a stationary hold cannot reveal.
+
+## How we judge a contribution
+
+**What would a reader do differently after seeing our results?** We chose this standard for StayDone by comparing papers coauthored by Jiafei Duan with closely related work. The lessons below are our interpretation.
+
+| Example | What the comparison taught us |
+|---|---|
+| [VLS](https://arxiv.org/abs/2602.03973) and [DynaGuide](https://arxiv.org/abs/2506.13922) | Both steer policies during inference. VLS asks whether a vision-language model can generate differentiable rewards for unfamiliar spatial and language conditions. A familiar problem can support a specific new mechanism. |
+| [BiCAT](https://arxiv.org/html/2611.23499v1) and [M²Tok](https://arxiv.org/abs/2609.18259) | BiCAT lets each arm's encoding use information from its partner. Its gain over the best baseline per group grew from 1.5 points on single-arm tasks to 21.3 on tightly coupled tasks. Predict where a method should help least as well as most. |
+| [VLALagBench](https://arxiv.org/html/2611.03103v1) and [ReflexBench](https://arxiv.org/html/2608.14379v1) | Frequency and execution mode had already been studied. Separating stale observations from robot pauses helped VLALagBench predict which settings to deploy. For StayDone, separate the effects of moving, waiting and clearing queued actions. |
+
+### When to keep going, change direction or finish
+
+1. **Keep the question stable.** A close paper usually gives us a baseline. Reopen the question if comparable evidence already answers it or our results undermine the mechanism. Stop reading broadly once we can name the closest method, the cheapest alternative and the experiment that distinguishes them.
+2. **Test one prediction.** If the destination matters, changing only the requested destination should sometimes reverse the preferred action on the same grasp. If a rule per destination explains the result, drop the claim that we need scene-specific learning. If clearing the queue wins, test how reliably that fix transfers.
+3. **Match the paper to the evidence.** Aim for one useful decision, a fair comparison, an explanation of where it works and fails, and confirmation on fresh scenes. Add a second policy for a cross-policy claim and hardware for a physical deployment claim. A new architecture, scaling laws and a long benchmark list are optional.
+
 ## 1. CALVIN · test the decision before training
 
 Use [X-VLA ABC→D](https://huggingface.co/2toINF/X-VLA-Calvin-ABC_D) and its [inference wrapper](code/experiments/stop_or_continue/calvin_handoff/xvla_local.py). The [catalog](code/experiments/stop_or_continue/calvin_handoff/development_cases.csv) describes symbolic tasks. The eight development starts use seeds 1701–1708 and stay separate from official evaluation chains.
