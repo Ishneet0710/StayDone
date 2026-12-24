@@ -9,19 +9,24 @@
 set -euo pipefail
 cd "$PBS_O_WORKDIR"
 label_dir=${STAYDONE_YAM_LABELS:?Submit with the completed fixed-stop replay directory}
+read -r -a splits <<< "${STAYDONE_TOPREWARD_SPLITS:-target}"
 output="$PWD/runs/topreward-yam-$PBS_JOBID"
 read -r _ revision < inputs/reward-manifests/topreward.txt
 checkpoint="$PWD/inputs/reward-models/topreward/$revision"
 test -f "$checkpoint/.complete"
-test -f inputs/yam-env/.complete
 mkdir -p "$output/pkg"
 exec > "$output/driver.log" 2>&1
 
-python_exec="$PWD/inputs/yam-env/bin/python"
-"$python_exec" -m pip install --no-deps --no-index --find-links inputs/wheels \
-    --target "$output/pkg" qwen-vl-utils==0.0.14 av==17.0.0
-export PYTHONPATH="$output/pkg${PYTHONPATH:+:$PYTHONPATH}"
+if [[ -n ${STAYDONE_TOPREWARD_PYTHON:-} ]]; then
+    python_exec="$STAYDONE_TOPREWARD_PYTHON"
+else
+    test -f inputs/yam-env/.complete
+    python_exec="$PWD/inputs/yam-env/bin/python"
+    "$python_exec" -m pip install --no-deps --no-index --find-links inputs/wheels \
+        --target "$output/pkg" qwen-vl-utils==0.0.14 av==17.0.0
+    export PYTHONPATH="$output/pkg${PYTHONPATH:+:$PYTHONPATH}"
+fi
 export REWARD_PANEL_DIR="$PWD/jobs/reward_panel"
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 PYTHONUNBUFFERED=1
 "$python_exec" jobs/score_topreward.py --input "$label_dir" --output "$output/scores" \
-    --model "$checkpoint" --splits target
+    --model "$checkpoint" --splits "${splits[@]}"
