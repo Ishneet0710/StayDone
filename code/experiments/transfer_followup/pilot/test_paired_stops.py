@@ -76,8 +76,10 @@ class PairedStops(unittest.TestCase):
             with np.load(target / "clips" / name, allow_pickle=False) as saved:
                 self.assertEqual(saved["clips"].shape, (2, 8, 8, 8, 3))
                 records = json.loads(str(saved["records"]))
-                self.assertEqual(records, [dict(instruction=meta["instruction"], step=t)
-                                           for t in (260, 390)])
+                pairs = json.loads((target / "labels.json").read_text())[Path(name).stem]
+                self.assertEqual(records, [dict(instruction=meta["instruction"], step=t,
+                                                split="train", clip_id=p["clip_id"])
+                                           for t, p in zip((260, 390), pairs)])
 
 
 if __name__ == "__main__":

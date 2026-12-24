@@ -153,6 +153,9 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--trials", type=int, default=20)
+    p.add_argument("--splits", nargs="+", choices=("train", "calibration", "test"),
+                   default=("train", "calibration", "test"),
+                   help="Use --splits train to regenerate only paired training examples.")
     p.add_argument("--horizon", type=int, default=520)
     p.add_argument("--port", type=int, default=8000)
     p.add_argument("--worker", type=int, default=0)
@@ -177,8 +180,14 @@ def main():
     client = WebsocketClientPolicy("127.0.0.1", args.port)
     completed = 0
     tasks.sort(key=lambda item: {"test": 0, "calibration": 1, "train": 2}[item[1]])
+    tasks = [item for item in tasks if item[1] in args.splits]
     if args.preflight:
-        tasks = [item for item in tasks if item[1] == "test" and item[3] in (3, 5, 8)]
+        if "test" in args.splits:
+            tasks = [item for item in tasks if item[1] == "test" and item[3] in (3, 5, 8)]
+        else:
+            tasks = tasks[:3]
+        if any(item[1] == "train" for item in tasks) and not args.train_holds:
+            p.error("training preflight requires --train-holds")
     for i, (suite_name, split, suite, task_id, task) in enumerate(tasks):
         if i % args.workers != args.worker:
             continue

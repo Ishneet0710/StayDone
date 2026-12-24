@@ -6,6 +6,7 @@ labels outside those files, keyed by the common reset and the decision time.
 """
 import argparse
 from collections import Counter, defaultdict
+import hashlib
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -103,11 +104,14 @@ def prepare(roots, output, export_clips=False):
                 pairs = labels(data, meta)
                 clips = camera_clips(data)
                 resets[key] = pairs
-                for pair in pairs:
+                for pair, clip in zip(pairs, clips):
+                    digest = hashlib.sha256(meta["instruction"].encode())
+                    digest.update(clip)
+                    pair["clip_id"] = digest.hexdigest()
                     by_cell[suite, task, pair["step"]].append(pair)
                 if export_clips:
-                    records = [dict(instruction=meta["instruction"], step=t)
-                               for t in STOPS[:-1]]
+                    records = [dict(instruction=meta["instruction"], step=p["step"],
+                                    clip_id=p["clip_id"], split="train") for p in pairs]
                     np.savez_compressed(stage / "clips" / path.name,
                                         records=json.dumps(records), clips=clips)
         cells = {}
