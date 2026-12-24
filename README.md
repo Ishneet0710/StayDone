@@ -4,7 +4,7 @@
 
 Train one model across tasks to predict the consequences of ending a skill. For a standalone instruction, measure whether the goal survives a hold. For a sequence, measure whether the robot finishes the first skill and succeeds at the next one. The manipulation policies stay frozen.
 
-**Next experiment · 24 December 2026.** Start with the existing LIBERO training rollouts on NSCC. Verify that the held outcomes and images exist at common checkpoints, then compare current completion, success after holding and the effect of continuing using the same observations. The first two have historical results. The new comparison is a proposal. CALVIN tests the additional question of whether the next instruction changes the decision.
+**Next experiment · 24 December 2026.** Start with the [LIBERO pair preparation](code/experiments/transfer_followup/pilot/paired_stops.py) on NSCC. The reader and synthetic checks await execution. Verify that the held outcomes and images exist at common checkpoints, then compare current completion, success after holding and the effect of continuing using the same observations. The first two have historical results. The new comparison is a proposal. CALVIN tests the additional question of whether the next instruction changes the decision.
 
 ## What we know
 
@@ -55,6 +55,8 @@ At a decision point, compare two futures from the same history. **End now** appl
 
 **First comparison.** The [collector](code/experiments/transfer_followup/pilot/collect.py) and [training summary](code/experiments/transfer_followup/results/hold_objective_2026-12-05/scaled_disagreements.json) describe 800 training rollouts across 20 LIBERO-Spatial and Object tasks with 100-step holds at steps 260, 390 and 520. Check raw files and prefix alignment on the cluster. Start with 260 versus 390 and 390 versus 520. Count both directions within each task and time, report hindsight headroom, and check how often timing alone explains the choice. Each rollout contributes two correlated pairs. Exclude event-selected frames from this comparison.
 
+The collector saves extra images when the simulator predicate changes. [Earlier clip selection](code/experiments/transfer_followup/pilot/score.py) sampled evenly over saved images, so an extra frame could alter the input. Its effect on earlier results is unknown. For every model in this comparison, sample eight images from the same fixed clock through the decision point. Supply only images and instruction to the visual encoder. Exclude future executed commands, which may depend on later observations.
+
 Use identical checkpoints and features for current-state, hold-only and paired models. Compare with a clock, gripper and motion cues, and calibrated reward scores. Start with the fixed two-stop comparisons. For repeated decisions, continuing at 260 gives another choice at 390. Fit the 390-versus-520 rule on other training resets and freeze it. Use the outcome at the stop it chooses as the continuation target at 260. Choosing the best stop in hindsight would leak future outcomes. Evaluate the complete rule from the start. The coarse grid checks implementation and coverage. Use denser policy boundaries for the main experiment.
 
 **Transfer.** Split by reset before deriving pairs. Use LIBERO-Goal for calibration and treat the previously inspected LIBERO-10 results as development evidence. Reserve fresh starts, whole task families and a second policy for confirmation. Freeze thresholds before transfer. Report success at comparable execution time, paired rescues and harms, false approvals at matched acceptance of true successes, and uncertainty grouped by task and reset. Include the most effective simple rule fitted with the same access to target data.
@@ -76,6 +78,17 @@ The [eight starts and queue rules](code/experiments/stop_or_continue/calvin_hand
 5. Report ordered success per start, rescues, harms, invalid transfers and execution time. A reversal requires at least one winning prefix for each destination and no winning prefix in common. Repeat each apparent reversal with four new draws. Check whether the choice changes even among prefixes that pass the hold. This pilot uses simulator triggers and cannot establish autonomous switching.
 
 **Decision.** Compare immediate clearing, the original queue behavior, a single fixed rule, a rule per destination, and gripper or velocity cues. Check whether waiting for the same duration explains a gain. If one rule works, test it on fresh layouts. Train a selector only if the better choice varies reproducibly and the robot has observable evidence for that choice.
+
+### Confirm on an uninterrupted sequence
+
+Use the [existing three-skill cases](code/experiments/stop_or_continue/calvin_handoff/build_cases.py) after the paired pilot. Run the robot from reset to the end with no resets between skills. Change only the stopping controller. Each controller chooses its own switch times from observable inputs. The simulator scores the result after execution. Give every controller the same total control budget and count missed triggers, timeouts and failed first skills.
+
+| Sequence | Required at handoff | Required after settling at the end |
+|---|---|---|
+| Lift a block, put it in the drawer, close the drawer | Correct block held, then released inside | Same block inside and drawer closed |
+| Lift a block, put it in the drawer, toggle the LED | Same two conditions | Same block inside and requested LED state |
+
+The grasp is temporary. The placement should persist. Check both milestones in order and require the final conditions together. Verify that the simulator can identify the specified block inside a closed drawer before scoring. Report the fraction of **all starts** that complete the sequence as the primary metric. Also report previous placements lost, switches before a valid handoff, elapsed controls and inference delay. A failed successor alone does not establish that the switch caused the failure. Use the matched branches above to test that explanation.
 
 ## 3. ToyBlocks · test a learned boundary
 
@@ -110,7 +123,17 @@ From the repository root on an allocated node, these commands check software and
 python -m unittest discover -s code/experiments/stop_or_continue/calvin_handoff -p 'test_pilot.py'
 python code/experiments/stop_or_continue/calvin_handoff/pilot.py
 python -m unittest discover -s code/experiments/stop_or_continue/handoff -p 'test_handoff.py'
+python -m unittest discover -s code/experiments/transfer_followup/pilot -p 'test_paired_stops.py'
 ```
+
+On a PBS node with NumPy and OpenCV, set `LIBERO_TRAIN` to the verified directory of training rollouts and `PAIR_OUTPUT` to a new run directory. Supply additional training directories after `--input` for disjoint shards.
+
+```sh
+python code/experiments/transfer_followup/pilot/paired_stops.py \
+  --input "$LIBERO_TRAIN" --output "$PAIR_OUTPUT" --export-clips
+```
+
+`coverage.json` reports how many pairwise decisions perfect foresight could improve over the best fixed choice in each task and time. It is an upper bound on this grid. The 1,600 pairs expected from 800 resets are correlated. Keep each reset together. `labels.json` stores the targets and `clips/` supplies only images, instructions and step identifiers for the [frozen scorer](code/experiments/transfer_followup/scripts/score_robometer_clips.py). Archive consistency checks do not establish exact physics replay.
 
 - [ToyBlocks analysis](code/experiments/stop_or_continue/handoff/panel.py) expects one JSON record per reset with four draws, two goals and four decisions in the table's order. [Training](code/experiments/stop_or_continue/handoff/fit.py) requires separate training and development caches. Neither accepts the CALVIN pilot as a substitute.
 - [Submitted manuscript](paper/main.tex) · [Appendix](paper/appendix.tex) · [Figure sources](paper/figures/src/) · [Figure composition](paper/figures/ai_layout/). Build with `cd paper && latexmk -pdf main.tex`. Keep `fig1_v3.png` as the input to [the final figure script](paper/figures/ai_layout/branch1v4.py).
