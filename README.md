@@ -4,7 +4,7 @@
 
 Train one model across tasks to predict the consequences of ending a skill. For a standalone instruction, measure whether the goal survives a hold. For a sequence, measure whether the robot finishes the first skill and succeeds at the next one. The manipulation policies stay frozen.
 
-**Next experiment · 24 December 2026.** Start with the [LIBERO pair preparation](code/experiments/transfer_followup/pilot/paired_stops.py) on NSCC. The reader and synthetic checks await execution. Verify that the held outcomes and images exist at common checkpoints, then compare current completion, success after holding and the effect of continuing using the same observations. The first two have historical results. The new comparison is a proposal. CALVIN tests the additional question of whether the next instruction changes the decision.
+**Next experiment · 25 December 2026.** Follow the [GPU handoff](#gpu-handoff) to compare current completion, success after holding and the effect of continuing on the same LIBERO camera histories. [Eleven synthetic checks passed on Linux](https://github.com/Ishneet0710/StayDone/actions/runs/51632028867). The raw archive, GPU inference and new robot outcomes still need verification. CALVIN tests whether the next instruction changes the decision.
 
 ## What we know
 
@@ -65,6 +65,8 @@ Use identical checkpoints and features for current-state, hold-only and paired m
 
 **What to scale.** If one timing rule captures almost all available wins, change the sampled decisions before training a bigger model. Where both choices win in different scenes, hold the rollout budget fixed and compare more repeats against more task families and policies. Compare the frozen encoder with a fine-tuned adapter on those same pairs. Choose by held-out decision quality. A negative CALVIN result limits the handoff claim and leaves the standalone stopping test intact.
 
+**Next round of supervision.** Keep the expensive search for informative decisions in simulation. On new training resets, run the frozen manipulation policy and record where the current stopping model disagrees with the strongest simple rule. Compare equal budgets of uniformly sampled forks against a mixture of half uniform and half disagreement forks. Match tasks, policy draws and total simulated controls. Include agreement cases so shared mistakes remain observable. Check replay, repeat uncertain outcomes with independent draws, then refit exactly the same model. Evaluate once on fresh, naturally distributed scenes. The test is whether selecting better examples reduces net failures per unit of simulation. Keep this separate from generating corrective robot actions.
+
 ## 2. CALVIN · does the next skill change the choice?
 
 Use [X-VLA ABC→D](https://huggingface.co/2toINF/X-VLA-Calvin-ABC_D) and its [inference wrapper](code/experiments/stop_or_continue/calvin_handoff/xvla_local.py). The [catalog](code/experiments/stop_or_continue/calvin_handoff/development_cases.csv) describes symbolic tasks. The eight development starts use seeds 1701–1708 and stay separate from official evaluation chains.
@@ -111,29 +113,101 @@ The [draft model](code/experiments/stop_or_continue/handoff/model.py) estimates 
 
 Use camera history, robot state, queued commands and the next instruction when available. Keep simulator state and future observations out of the deployed rule. Compare with hold-only supervision and versions without the next instruction or action content. Keep all branches from a reset in one split. Freeze thresholds before testing on unseen layouts and a second policy, [DB-CogACT](https://huggingface.co/Dexmal/calvin-db-cogact). Simulated YAM is an optional retention check. Physical trials are outside the current plan.
 
-## NSCC and reproduction
+## GPU handoff
 
 Keep this README as the single current plan. At each verified milestone, update the evidence and next experiment, then commit the related code, checks and documentation together. Record negative results as well as improvements.
 
-Run experiments through PBS on NSCC. Keep credentials, simulator assets, checkpoints and raw runs outside Git. The [status script](code/experiments/stop_or_continue/nscc_status.sh) checks an existing authenticated SSH session. Verify the current allocation before submitting jobs. No hardware connection is needed.
+Use an allocated Linux GPU machine with Git, Linux graphics libraries for EGL, NVIDIA drivers and `uv`. On NSCC, run computation through PBS, including preprocessing. The [status script](code/experiments/stop_or_continue/nscc_status.sh) only checks an existing authenticated SSH session. On other clusters use their scheduler. No physical robot, specific cluster account or home directory is required.
 
-From the repository root on an allocated node, these commands check software and list the proposed starts. They produce no robot outcomes.
+### 1. Check a fresh checkout
+
+Run from the repository root. The default work area is ignored by Git. Set `STAYDONE_WORK` to a dedicated absolute scratch path if needed. The [manual GitHub check](.github/workflows/paired-checks.yml) uses synthetic examples and needs no simulator or weights.
 
 ```sh
-python -m unittest discover -s code/experiments/stop_or_continue/calvin_handoff -p 'test_pilot.py'
+export STAYDONE_WORK="${STAYDONE_WORK:-$PWD/inputs/paired}"
+export TF_DIR="$PWD/code/experiments/transfer_followup"
+uv venv --python 3.12 "$STAYDONE_WORK/analysis"
+export ANALYSIS="$STAYDONE_WORK/analysis/bin/python"
+uv pip install --python "$ANALYSIS" -r "$TF_DIR/requirements-pairs.txt"
+"$ANALYSIS" -m unittest discover -s "$TF_DIR/pilot"
+"$ANALYSIS" -m unittest discover -s code/experiments/stop_or_continue/calvin_handoff
+```
+
+### 2. Locate training data or regenerate it
+
+**The clone contains no raw LIBERO rollouts or model weights.** If you have the original 800 training files, set `LIBERO_TRAIN` to their directory and skip collection. Use one copy per reset, named like `libero_object_00_000.npz`. The reader checks 40 resets per task across 20 tasks. Use the raw collector or replay files containing JPEGs, timestamps, task metadata, the success trace and all three 100-step holds. Cached features and summary JSONs alone cannot reconstruct these pairs.
+
+Otherwise generate a **new training set**. The [setup script](code/experiments/transfer_followup/pilot/setup_full.sh) installs the pinned [OpenPI](https://github.com/Physical-Intelligence/openpi/tree/215abfb217dbac7d5f1273282331b9b1866c0479/examples/libero) server and its separate LIBERO client. Setup and the first policy launch need access to upstream packages and weights. Use an isolated compute node. Keep the server in a second shell on the same node and stop it before scoring.
+
+```sh
+# Server shell, from the repository root with the same STAYDONE_WORK
+export STAYDONE_WORK="${STAYDONE_WORK:-$PWD/inputs/paired}"
+bash code/experiments/transfer_followup/pilot/setup_full.sh collect
+cd "$STAYDONE_WORK/openpi"
+.venv/bin/python scripts/serve_policy.py --env LIBERO
+```
+
+```sh
+# Original shell, after the policy is listening on port 8000
+export LIBERO_CONFIG_PATH="$STAYDONE_WORK/libero-config"
+export LIBERO_TRAIN="$STAYDONE_WORK/raw-train"
+export MUJOCO_GL=egl
+PYTHONPATH="$STAYDONE_WORK/openpi/examples/libero" "$STAYDONE_WORK/libero-client/bin/python" \
+  "$TF_DIR/pilot/collect.py" --output "$STAYDONE_WORK/smoke" --splits train \
+  --trials 1 --hold --train-holds --preflight
+```
+
+Check for three completed rollouts and no restore errors. Then use a separate training directory. Do not merge the smoke data into training.
+
+```sh
+PYTHONPATH="$STAYDONE_WORK/openpi/examples/libero" "$STAYDONE_WORK/libero-client/bin/python" \
+  "$TF_DIR/pilot/collect.py" --output "$LIBERO_TRAIN" --splits train \
+  --trials 40 --hold --train-holds
+```
+
+### 3. Check decision coverage before GPU scoring
+
+Use a new output directory. Add further non-overlapping input directories after `--input` if the archive is sharded.
+
+```sh
+export PAIR_OUTPUT="$STAYDONE_WORK/pairs-v1"
+"$ANALYSIS" "$TF_DIR/pilot/paired_stops.py" \
+  --input "${LIBERO_TRAIN:?Set the training directory}" --output "$PAIR_OUTPUT" --export-clips
+```
+
+Inspect `coverage.json`. The expected 1,600 comparisons come from 800 resets. `extra_over_task_and_time` counts the additional correct decisions perfect foresight could make over the best fixed choice in each task and time. If it is zero, there is no room to improve that reference on this grid. Check denser boundaries before spending GPU time. `labels.json` holds the outcomes separately from the camera inputs. Archive checks alone cannot verify physics replay.
+
+### 4. Score one reset, then the full set
+
+The [frozen scorer](code/experiments/transfer_followup/scripts/score_robometer_clips.py) uses [Robometer](https://github.com/robometer/robometer/tree/352d160389daa964788de1ec933d1925f3a6de4f) on CUDA. Use a fresh score directory for a changed checkpoint or dataset. A second invocation resumes by filename.
+
+```sh
+bash "$TF_DIR/pilot/setup_full.sh" score
+export RBM="$STAYDONE_WORK/robometer/.venv/bin/python"
+"$RBM" -c 'import torch; print(torch.cuda.get_device_name(0))'
+"$RBM" "$TF_DIR/scripts/score_robometer_clips.py" --input "$PAIR_OUTPUT/clips" \
+  --output "$PAIR_OUTPUT/scores" --checkpoint "$STAYDONE_WORK/robometer-native" --limit 1
+```
+
+Confirm two fixed stops were scored. The remaining commands finish extraction and fit the [first comparison](code/experiments/transfer_followup/pilot/compare_pairs.py).
+
+```sh
+"$RBM" "$TF_DIR/scripts/score_robometer_clips.py" --input "$PAIR_OUTPUT/clips" \
+  --output "$PAIR_OUTPUT/scores" --checkpoint "$STAYDONE_WORK/robometer-native"
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 "$ANALYSIS" "$TF_DIR/pilot/compare_pairs.py" \
+  --paired "$PAIR_OUTPUT" --scores "$PAIR_OUTPUT/scores" --output "$PAIR_OUTPUT/comparison.json"
+```
+
+Read each time pair separately. Every task is scored by a model fitted without that task. The first diagnostic uses fixed 0.5 probability thresholds and zero gain margins. `expected_random_successes` matches a method's observed early-stop frequency within each task and time without selecting scenes by outcome. Report rescues, harms and mean step. This diagnostic uses training tasks and two decisions at a time. Repeated decisions, frozen calibration, cross-policy transfer and no-reset chains require separate experiments.
+
+### Other checks and archives
+
+With PyTorch and NumPy installed, these commands check the handoff code and list the CALVIN starts.
+
+```sh
 python code/experiments/stop_or_continue/calvin_handoff/pilot.py
 python -m unittest discover -s code/experiments/stop_or_continue/handoff -p 'test_handoff.py'
-python -m unittest discover -s code/experiments/transfer_followup/pilot -p 'test_paired_stops.py'
 ```
-
-On a PBS node with NumPy and OpenCV, set `LIBERO_TRAIN` to the verified directory of training rollouts and `PAIR_OUTPUT` to a new run directory. Supply additional training directories after `--input` for disjoint shards.
-
-```sh
-python code/experiments/transfer_followup/pilot/paired_stops.py \
-  --input "$LIBERO_TRAIN" --output "$PAIR_OUTPUT" --export-clips
-```
-
-`coverage.json` reports how many pairwise decisions perfect foresight could improve over the best fixed choice in each task and time. It is an upper bound on this grid. The 1,600 pairs expected from 800 resets are correlated. Keep each reset together. `labels.json` stores the targets and `clips/` supplies only images, instructions and step identifiers for the [frozen scorer](code/experiments/transfer_followup/scripts/score_robometer_clips.py). Archive consistency checks do not establish exact physics replay.
 
 - [ToyBlocks analysis](code/experiments/stop_or_continue/handoff/panel.py) expects one JSON record per reset with four draws, two goals and four decisions in the table's order. [Training](code/experiments/stop_or_continue/handoff/fit.py) requires separate training and development caches. Neither accepts the CALVIN pilot as a substitute.
 - [Submitted manuscript](paper/main.tex) · [Appendix](paper/appendix.tex) · [Figure sources](paper/figures/src/) · [Figure composition](paper/figures/ai_layout/). Build with `cd paper && latexmk -pdf main.tex`. Keep `fig1_v3.png` as the input to [the final figure script](paper/figures/ai_layout/branch1v4.py).
