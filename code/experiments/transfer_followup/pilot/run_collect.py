@@ -11,9 +11,14 @@ import sys
 import mujoco.egl
 from robosuite.renderers.context import egl_context
 
-if __name__ == "__main__":
+
+def use_mujoco_device_selection():
     egl_context.create_initialized_egl_device_display = (
         lambda device_id=0: mujoco.egl.create_initialized_egl_device_display())
+
+
+if __name__ == "__main__":
+    use_mujoco_device_selection()
     script = str(Path(__file__).with_name("collect.py"))
     sys.argv[0] = script
     runpy.run_path(script, run_name="__main__")

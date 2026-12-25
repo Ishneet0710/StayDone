@@ -36,10 +36,10 @@ only and reports the transfer result as a limit.
 
 ### Next steps
 
-1. Finish regenerating 800 LIBERO-Spatial and Object rollouts with holds at steps 260, 390 and 520. Check how often
-   stopping and continuing each win before spending GPU time on scoring.
-2. Collect denser stops where undoing is common: LIBERO-Goal and RoboEval, with more than one policy. Prefer more tasks
+1. Collect denser stops where undoing is common. LIBERO-Goal comes first, with a [hold every 40
+   steps](code/experiments/transfer_followup/pilot/collect_dense.py), then RoboEval and a second policy. Prefer more tasks
    over more repeats.
+2. For each set, compare the best timers with a perfect stop before spending GPU time on scoring or training.
 3. Train the verifier. Leave out whole tasks, then a policy, then a benchmark chosen before training.
 4. Write the [CALVIN](code/experiments/calvin_handoff/README.md) driver and run its eight-start pilot.
 5. Update the paper with whichever claims passed.
@@ -61,9 +61,10 @@ only and reports the transfer result as a limit.
 | On known RoboEval tasks, one attempt succeeds 94.0% of the time against 87.3% for a per-task timer. With retries, 97.3% | [Paper](paper/main.tex) |
 | On known LIBERO-Plus tasks, learning helps the keep-or-retry decision more than the stopping time | [Paper](paper/main.tex) |
 | On held-out LIBERO-Plus tasks, the verifier trails a timer plus zero-shot judge: 49.7% against 52.4% and 70.4% against 78.3%. That timer was fitted on the target tasks | [Paper](paper/main.tex) |
+| On 800 LIBERO-Spatial and Object rollouts, always stopping at step 260 keeps 779 goals. Running to step 520 keeps 723. The best of the three tested stops for each rollout keeps 786, so these tasks leave almost nothing for a learned stop to gain | [Coverage](code/experiments/transfer_followup/results/coverage_2026-12-25/coverage.json) |
 | On 500 LIBERO-10 rollouts, the after-hold model gets 80.2% at 465 steps. A timer at 85% of the limit gets 82.8% at 442 | [Results](code/experiments/transfer_followup/results/hold_objective_2026-12-05/stopping_results.json) |
 
-The last two rows are why part 3 decides the paper. All results use simulator success checks.
+The held-out LIBERO-Plus and LIBERO-10 rows are why part 3 decides the paper. All results use simulator success checks.
 
 **Closest work.** [Knowing When to Stop](https://arxiv.org/abs/2612.19947v2) predicts the outcome of a physical hold.
 [SparkVLA](https://arxiv.org/abs/2608.16172) ranks stopping against action prefixes.
