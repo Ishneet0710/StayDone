@@ -21,9 +21,9 @@ jobs:
       - name: Check training data, task splits and handoff cases
         run: |
           python -m unittest discover -v -s code/experiments/transfer_followup/pilot
-          python -m unittest discover -v -s code/experiments/stop_or_continue/calvin_handoff
+          python -m unittest discover -v -s code/experiments/calvin_handoff
           python code/experiments/transfer_followup/scripts/score_robometer_clips.py --help
           python -m compileall -q code/experiments/transfer_followup/pilot
           bash -n code/experiments/transfer_followup/pilot/setup_full.sh
           bash -n code/experiments/transfer_followup/scripts/nscc_topreward_yam.pbs
-          awk '/^```sh$/ {block=1; next} /^```$/ {block=0} block' README.md | bash -n
+          awk '/^```sh$/ {block=1; next} /^```$/ {block=0} block' SETUP.md | bash -n
