@@ -20,6 +20,7 @@ class Runner:
 
     def __init__(self, world, policy, to_control, first_proprio):
         self.world, self.policy, self.to_control, self.first_proprio = world, policy, to_control, first_proprio
+        self.film = None  # Set to a list to keep every static-camera frame.
 
     def reset(self, start, seed):
         self.obs = self.world.reset(start, seed)
@@ -36,6 +37,8 @@ class Runner:
         self.last = np.asarray(row, dtype=float)
         self.proprio[:10] = self.last[:10]
         self.obs, info = self.world.step(self.to_control(self.last))
+        if self.film is not None:
+            self.film.append(self.obs["rgb_obs"]["rgb_static"].copy())
         return info
 
     def save(self):
@@ -109,7 +112,8 @@ def hold(run, saved, start, count):
     return bool(run.world.block(start["target"], info)["held"])
 
 
-def run_start(run, start, lift_budget=LIFT_BUDGET, transfer_budget=TRANSFER_BUDGET, draws=1):
+def run_start(run, start, lift_budget=LIFT_BUDGET, transfer_budget=TRANSFER_BUDGET, draws=1, on_branch=None):
+    """on_branch(result) runs after each branch, for example to save its frames."""
     run.reset(start, start["reset_seed"])
     result = dict(reset_seed=start["reset_seed"], template=start["template"], target=start["target"])
     result["lifted_at"] = lift(run, start, lift_budget)
@@ -119,8 +123,16 @@ def run_start(run, start, lift_budget=LIFT_BUDGET, transfer_budget=TRANSFER_BUDG
     counts = prefixes(len(saved["queue"]))
     result.update(remaining=len(saved["queue"]), rules={str(k): v for k, v in counts.items()},
                   replay_error=replay_error(run, saved), holds={str(c): hold(run, saved, start, c) for c in counts},
-                  branches=[dict(branch(run, saved, start, d, c, transfer_budget, draw), draw=draw)
-                            for draw in range(draws) for d in start["destinations"] for c in counts])
+                  branches=[])
+    for draw in range(draws):
+        for destination in start["destinations"]:
+            for count in counts:
+                if run.film is not None:
+                    run.film.clear()
+                result["branches"].append(
+                    dict(branch(run, saved, start, destination, count, transfer_budget, draw), draw=draw))
+                if on_branch:
+                    on_branch(result["branches"][-1])
     run.world.drop(saved["world"])
     result["reversal"] = reversal(result["branches"])
     return result
@@ -146,6 +158,7 @@ def main():
     p.add_argument("--lift-budget", type=int, default=LIFT_BUDGET)
     p.add_argument("--transfer-budget", type=int, default=TRANSFER_BUDGET)
     p.add_argument("--draws", type=int, default=1)
+    p.add_argument("--film", type=Path, help="Save a GIF of every branch here")
     args = p.parse_args()
     done = set()
     if args.output.exists():
@@ -155,7 +168,18 @@ def main():
         if start["reset_seed"] in done or (args.starts and start["reset_seed"] not in args.starts):
             continue
         began = time.monotonic()
-        result = run_start(run, start, args.lift_budget, args.transfer_budget, args.draws)
+        save = None
+        if args.film:
+            from PIL import Image
+
+            args.film.mkdir(parents=True, exist_ok=True)
+            run.film = []
+
+            def save(b, seed=start["reset_seed"]):
+                frames = [Image.fromarray(f) for f in run.film]
+                frames[0].save(args.film / f"{seed}-{b['destination']}-{b['prefix']}-{b['draw']}.gif", save_all=True,
+                               append_images=frames[1:], duration=50, loop=0)
+        result = run_start(run, start, args.lift_budget, args.transfer_budget, args.draws, save)
         result.update(seconds=round(time.monotonic() - began, 1), lift_budget=args.lift_budget,
                       transfer_budget=args.transfer_budget)
         with args.output.open("a") as out:
