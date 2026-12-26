@@ -33,7 +33,8 @@ class Policy:
         from models.processing_xvla import XVLAProcessor
         torch.set_num_threads(threads)
         self.device = "cpu" if device == "cpu16" else device
-        self.dtype = torch.float32 if device == "cpu" else torch.float16
+        # X-VLA's own server runs in full precision. Keep half precision for the CPU memory check only.
+        self.dtype = torch.float16 if device == "cpu16" else torch.float32
         weights = str(Path(root).resolve() / "weights")
         self.processor = XVLAProcessor.from_pretrained(weights, local_files_only=True)
         self.model = XVLA.from_pretrained(weights, local_files_only=True,

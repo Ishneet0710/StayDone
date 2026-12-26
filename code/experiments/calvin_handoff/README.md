@@ -1,10 +1,10 @@
 # CALVIN: does the next skill change the choice?
 
-Protocol for part 4 of the [plan](../../../README.md). The simulator driver is not written yet.
+Protocol for part 4 of the [plan](../../../README.md). The [driver](driver.py) is written and passes its offline tests. It has no simulator results yet.
 
 Use [X-VLA ABC→D](https://huggingface.co/2toINF/X-VLA-Calvin-ABC_D) and its [inference wrapper](xvla_local.py). The [catalog](development_cases.csv) describes symbolic tasks. The eight development starts use seeds 1701–1708 and stay separate from official evaluation chains.
 
-The [eight starts and queue rules](pilot.py) are ready. The simulator driver and paired outcomes are pending. Start with reset 1701 and check both destinations from clean grasps.
+The [eight starts and queue rules](pilot.py) are fixed. Start with reset 1701 and check both destinations from clean grasps.
 
 1. Allow 160 controls to lift the selected block. At the first qualifying lift, save the full state, camera history, command-based proprioception and unissued actions. Count missed lifts as failed starts. Verify identical observations and controls on replay.
 2. From that same grasp, request **stack the block** or **put it in the drawer**. For each destination, execute zero, half rounded up, or all of the remaining lift commands before querying the new skill. Reuse identical prefixes and match random draws by successor query. This gives at most 48 initial executions.
