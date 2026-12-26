@@ -62,6 +62,7 @@ setup_scoring() (
 
     checkpoint=$(.venv/bin/python - <<'PY'
 from huggingface_hub import snapshot_download
+snapshot_download('Qwen/Qwen3-VL-4B-Instruct')  # Robometer loads its base model by name.
 print(snapshot_download('robometer/Robometer-4B', revision='beef63bc914c5c189329d49c6d712d96d632aa34'))
 PY
     )

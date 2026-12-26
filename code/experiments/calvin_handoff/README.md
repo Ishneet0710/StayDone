@@ -1,6 +1,13 @@
 # CALVIN: does the next skill change the choice?
 
-Protocol for part 4 of the [plan](../../../README.md). The [driver](driver.py) is written and passes its offline tests. It has no simulator results yet.
+Protocol for part 4 of the [plan](../../../README.md). Run it with the [driver](driver.py).
+
+**Pilot result, 26 December 2026: no reversal in eight starts.** All [120 branches](results/pilot_2026-12-26.jsonl) still
+held the block at transfer, and replays from the saved grasp were exact. The drawer worked in 60 of 60 branches and
+stacking in 48 of 60. All 12 failures were the large pink block in two starts, whatever the handoff rule. This is a weak
+test: seven of the eight lifts ended with at most one command left, so the rules were nearly the same choice. In the
+eighth, with 16 left, every rule worked and finishing the lift only cost time. The pilot does not support a claim that the
+next skill changes when to hand off.
 
 Use [X-VLA ABC→D](https://huggingface.co/2toINF/X-VLA-Calvin-ABC_D) and its [inference wrapper](xvla_local.py). The [catalog](development_cases.csv) describes symbolic tasks. The eight development starts use seeds 1701–1708 and stay separate from official evaluation chains.
 
