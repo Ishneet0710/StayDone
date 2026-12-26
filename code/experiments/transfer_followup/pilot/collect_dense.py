@@ -1,7 +1,8 @@
 """Collect LIBERO rollouts with a 100-step hold every 40 steps, from early motion to well past the time limit.
 
 Reuses the reset, snapshot, restore and hold code of collect.py. Saves both cameras every 10 steps. LIBERO-Goal's four
-registered calibration tasks keep that split. Its other six become training tasks. Rerun the same command to resume.
+registered calibration tasks keep that split. All other tasks are labelled train. LIBERO-10 was inspected in earlier work,
+so it is development data here. Rerun the same command to resume.
 """
 import argparse
 import collections
@@ -72,7 +73,7 @@ def episode(env, initial_state, client, instruction):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--output", type=Path, required=True)
-    p.add_argument("--suite", default="libero_goal", choices=("libero_goal", "libero_spatial", "libero_object"))
+    p.add_argument("--suite", default="libero_goal", choices=("libero_goal", "libero_spatial", "libero_object", "libero_10"))
     p.add_argument("--trials", type=int, default=40)
     p.add_argument("--port", type=int, default=8000)
     p.add_argument("--worker", type=int, default=0)

@@ -1,0 +1,268 @@
+{
+  "timer": {
+    "success": 0.805,
+    "mean_step": 200.0,
+    "gain_over_timer": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gain_over_judge": [
+      -0.0375,
+      -0.2725,
+      0.13249999999999998
+    ],
+    "by_task": {
+      "libero_goal/00": 1.0,
+      "libero_goal/01": 1.0,
+      "libero_goal/02": 1.0,
+      "libero_goal/03": 0.0,
+      "libero_goal/04": 0.975,
+      "libero_goal/05": 0.175,
+      "libero_goal/06": 0.95,
+      "libero_goal/07": 1.0,
+      "libero_goal/08": 1.0,
+      "libero_goal/09": 0.95
+    },
+    "step_by_task": {
+      "libero_goal/00": 200.0,
+      "libero_goal/01": 200.0,
+      "libero_goal/02": 200.0,
+      "libero_goal/03": 160.0,
+      "libero_goal/04": 200.0,
+      "libero_goal/05": 240.0,
+      "libero_goal/06": 200.0,
+      "libero_goal/07": 200.0,
+      "libero_goal/08": 200.0,
+      "libero_goal/09": 200.0
+    }
+  },
+  "judge": {
+    "success": 0.8425,
+    "mean_step": 367.4,
+    "gain_over_timer": [
+      0.0375,
+      -0.13249999999999998,
+      0.2725
+    ],
+    "gain_over_judge": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "by_task": {
+      "libero_goal/00": 0.975,
+      "libero_goal/01": 1.0,
+      "libero_goal/02": 1.0,
+      "libero_goal/03": 0.95,
+      "libero_goal/04": 0.975,
+      "libero_goal/05": 0.075,
+      "libero_goal/06": 0.95,
+      "libero_goal/07": 1.0,
+      "libero_goal/08": 0.975,
+      "libero_goal/09": 0.525
+    },
+    "step_by_task": {
+      "libero_goal/00": 151.0,
+      "libero_goal/01": 487.0,
+      "libero_goal/02": 218.0,
+      "libero_goal/03": 508.0,
+      "libero_goal/04": 178.0,
+      "libero_goal/05": 520.0,
+      "libero_goal/06": 484.0,
+      "libero_goal/07": 520.0,
+      "libero_goal/08": 141.0,
+      "libero_goal/09": 467.0
+    }
+  },
+  "current_state": {
+    "success": 0.86,
+    "mean_step": 246.1,
+    "gain_over_timer": [
+      0.05499999999999999,
+      -0.075,
+      0.26999999999999996
+    ],
+    "gain_over_judge": [
+      0.017499999999999995,
+      -0.017500000000000016,
+      0.06999999999999999
+    ],
+    "by_task": {
+      "libero_goal/00": 1.0,
+      "libero_goal/01": 1.0,
+      "libero_goal/02": 0.95,
+      "libero_goal/03": 0.95,
+      "libero_goal/04": 0.975,
+      "libero_goal/05": 0.075,
+      "libero_goal/06": 0.95,
+      "libero_goal/07": 0.95,
+      "libero_goal/08": 1.0,
+      "libero_goal/09": 0.75
+    },
+    "step_by_task": {
+      "libero_goal/00": 184.0,
+      "libero_goal/01": 181.0,
+      "libero_goal/02": 390.0,
+      "libero_goal/03": 357.0,
+      "libero_goal/04": 139.0,
+      "libero_goal/05": 511.0,
+      "libero_goal/06": 128.0,
+      "libero_goal/07": 112.0,
+      "libero_goal/08": 130.0,
+      "libero_goal/09": 329.0
+    }
+  },
+  "after_hold": {
+    "success": 0.8775,
+    "mean_step": 234.8,
+    "gain_over_timer": [
+      0.0725,
+      -0.04249999999999997,
+      0.275
+    ],
+    "gain_over_judge": [
+      0.034999999999999996,
+      -0.017500000000000016,
+      0.12250000000000001
+    ],
+    "by_task": {
+      "libero_goal/00": 1.0,
+      "libero_goal/01": 1.0,
+      "libero_goal/02": 0.95,
+      "libero_goal/03": 0.95,
+      "libero_goal/04": 0.975,
+      "libero_goal/05": 0.075,
+      "libero_goal/06": 0.95,
+      "libero_goal/07": 0.95,
+      "libero_goal/08": 1.0,
+      "libero_goal/09": 0.925
+    },
+    "step_by_task": {
+      "libero_goal/00": 198.0,
+      "libero_goal/01": 203.0,
+      "libero_goal/02": 382.0,
+      "libero_goal/03": 323.0,
+      "libero_goal/04": 136.0,
+      "libero_goal/05": 520.0,
+      "libero_goal/06": 133.0,
+      "libero_goal/07": 123.0,
+      "libero_goal/08": 143.0,
+      "libero_goal/09": 187.0
+    }
+  },
+  "run_to_the_end": {
+    "success": 0.8325,
+    "mean_step": 520.0,
+    "gain_over_timer": [
+      0.027500000000000004,
+      -0.1525,
+      0.26749999999999996
+    ],
+    "gain_over_judge": [
+      -0.009999999999999998,
+      -0.027500000000000014,
+      0.0050000000000000044
+    ],
+    "by_task": {
+      "libero_goal/00": 0.975,
+      "libero_goal/01": 1.0,
+      "libero_goal/02": 0.925,
+      "libero_goal/03": 0.95,
+      "libero_goal/04": 0.975,
+      "libero_goal/05": 0.075,
+      "libero_goal/06": 0.95,
+      "libero_goal/07": 1.0,
+      "libero_goal/08": 1.0,
+      "libero_goal/09": 0.475
+    },
+    "step_by_task": {
+      "libero_goal/00": 520.0,
+      "libero_goal/01": 520.0,
+      "libero_goal/02": 520.0,
+      "libero_goal/03": 520.0,
+      "libero_goal/04": 520.0,
+      "libero_goal/05": 520.0,
+      "libero_goal/06": 520.0,
+      "libero_goal/07": 520.0,
+      "libero_goal/08": 520.0,
+      "libero_goal/09": 520.0
+    }
+  },
+  "simulator_first_true": {
+    "success": 0.94,
+    "mean_step": 149.8,
+    "gain_over_timer": [
+      0.135,
+      -0.02749999999999999,
+      0.355
+    ],
+    "gain_over_judge": [
+      0.0975,
+      -0.017499999999999995,
+      0.255
+    ],
+    "by_task": {
+      "libero_goal/00": 1.0,
+      "libero_goal/01": 1.0,
+      "libero_goal/02": 1.0,
+      "libero_goal/03": 0.95,
+      "libero_goal/04": 0.975,
+      "libero_goal/05": 0.725,
+      "libero_goal/06": 0.95,
+      "libero_goal/07": 1.0,
+      "libero_goal/08": 0.875,
+      "libero_goal/09": 0.925
+    },
+    "step_by_task": {
+      "libero_goal/00": 150.0,
+      "libero_goal/01": 119.0,
+      "libero_goal/02": 122.0,
+      "libero_goal/03": 225.0,
+      "libero_goal/04": 130.0,
+      "libero_goal/05": 256.0,
+      "libero_goal/06": 140.0,
+      "libero_goal/07": 87.0,
+      "libero_goal/08": 82.0,
+      "libero_goal/09": 187.0
+    }
+  },
+  "perfect_stop": {
+    "success": 0.96,
+    "mean_step": 144.9,
+    "gain_over_timer": [
+      0.155,
+      0.0,
+      0.365
+    ],
+    "gain_over_judge": [
+      0.11750000000000001,
+      0.004937500000000026,
+      0.275
+    ],
+    "by_task": {
+      "libero_goal/00": 1.0,
+      "libero_goal/01": 1.0,
+      "libero_goal/02": 1.0,
+      "libero_goal/03": 0.95,
+      "libero_goal/04": 0.975,
+      "libero_goal/05": 0.725,
+      "libero_goal/06": 0.95,
+      "libero_goal/07": 1.0,
+      "libero_goal/08": 1.0,
+      "libero_goal/09": 1.0
+    },
+    "step_by_task": {
+      "libero_goal/00": 144.0,
+      "libero_goal/01": 117.0,
+      "libero_goal/02": 118.0,
+      "libero_goal/03": 225.0,
+      "libero_goal/04": 122.0,
+      "libero_goal/05": 256.0,
+      "libero_goal/06": 130.0,
+      "libero_goal/07": 83.0,
+      "libero_goal/08": 85.0,
+      "libero_goal/09": 169.0
+    }
+  }
+}

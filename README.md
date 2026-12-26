@@ -27,7 +27,7 @@ whether the condition survives. No human labelling is needed.
 | 1 | Policies undo their own success, and holding still prevents most of it | Done in simulation |
 | 2 | Training on what happens after stopping gives a better verifier | Shown on known tasks |
 | 3 | One verifier works on unseen tasks, an unseen policy and an unseen benchmark | **Open. Decides the paper** |
-| 4 | It helps on uninterrupted CALVIN sequences | Not started |
+| 4 | It notices failed steps in uninterrupted CALVIN sequences | Driver works. Sequence test not started |
 
 **Pass mark for part 3, fixed on 25 December 2026.** On unseen tasks, beat both a generic timer (a fixed fraction of the
 time limit) and the best zero-shot judge in success after a 100-step hold. Use no more steps on average than the timer.
@@ -36,12 +36,14 @@ only and reports the transfer result as a limit.
 
 ### Next steps
 
-1. Collect denser stops where undoing is common. LIBERO-Goal comes first, with a [hold every 40
-   steps](code/experiments/transfer_followup/pilot/collect_dense.py), then RoboEval and a second policy. Prefer more tasks
-   over more repeats.
-2. For each set, compare the best timers with a perfect stop before spending GPU time on scoring or training.
-3. Train the verifier. Leave out whole tasks, then a policy, then a benchmark chosen before training.
-4. Write the [CALVIN](code/experiments/calvin_handoff/README.md) driver and run its eight-start pilot.
+1. Collect the same [dense stops](code/experiments/transfer_followup/pilot/collect_dense.py) on LIBERO-Spatial, Object and
+   LIBERO-10. That gives 40 tasks to leave out in turn. Ten tasks are too few: even a perfect stop has an interval that
+   reaches zero.
+2. Repeat the [unseen-task test](code/experiments/transfer_followup/pilot/unseen_tasks.py). Study the tasks that fail, then
+   add tasks like them. Allow three rounds.
+3. Add RoboEval and a second policy. Keep one policy and one benchmark untouched for the final test.
+4. Use [CALVIN](code/experiments/calvin_handoff/README.md) sequences to test whether the verifier notices a failed step and
+   retries it. The pilot found no sign that the next skill changes when to hand off.
 5. Update the paper with whichever claims passed.
 
 ### Rules for every comparison
@@ -62,6 +64,7 @@ only and reports the transfer result as a limit.
 | On known LIBERO-Plus tasks, learning helps the keep-or-retry decision more than the stopping time | [Paper](paper/main.tex) |
 | On held-out LIBERO-Plus tasks, the verifier trails a timer plus zero-shot judge: 49.7% against 52.4% and 70.4% against 78.3%. That timer was fitted on the target tasks | [Paper](paper/main.tex) |
 | On 800 LIBERO-Spatial and Object rollouts, always stopping at step 260 keeps 779 goals. Running to step 520 keeps 723. The best of the three tested stops for each rollout keeps 786, so these tasks leave almost nothing for a learned stop to gain | [Coverage](code/experiments/transfer_followup/results/coverage_2026-12-25/coverage.json) |
+| On 400 LIBERO-Goal rollouts with each task left out in turn, the after-hold model gets 87.7% at step 235, a zero-shot judge 84.3% at 367, a timer 80.5% at 200 and a perfect stop 96.0%. The gain over the timer is 7.2 points with an interval of −4.2 to +27.5, so the pass mark is not met | [Results](code/experiments/transfer_followup/results/unseen_goal_2026-12-26/result.json) |
 | On 500 LIBERO-10 rollouts, the after-hold model gets 80.2% at 465 steps. A timer at 85% of the limit gets 82.8% at 442 | [Results](code/experiments/transfer_followup/results/hold_objective_2026-12-05/stopping_results.json) |
 
 The held-out LIBERO-Plus and LIBERO-10 rows are why part 3 decides the paper. All results use simulator success checks.
