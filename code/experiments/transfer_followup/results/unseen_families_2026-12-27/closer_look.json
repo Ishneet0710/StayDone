@@ -1,0 +1,162 @@
+{
+  "libero_goal/05": {
+    "timer": 0.575,
+    "perfect": 0.725,
+    "robometer": {
+      "success": 0.55,
+      "mean_check": 3.925,
+      "ranks_held_above": {
+        "not_finished_yet": 0.8278675150921847,
+        "undone": 0.7495341253202888
+      }
+    },
+    "closer_look": {
+      "success": 0.625,
+      "mean_check": 5.65,
+      "ranks_held_above": {
+        "not_finished_yet": 0.921629412084625,
+        "undone": 0.9000116468669928
+      }
+    }
+  },
+  "libero_goal/09": {
+    "timer": 0.95,
+    "perfect": 1.0,
+    "robometer": {
+      "success": 0.875,
+      "mean_check": 3.975,
+      "ranks_held_above": {
+        "not_finished_yet": 0.9692623504308133,
+        "undone": 0.6879522916108282
+      }
+    },
+    "closer_look": {
+      "success": 0.95,
+      "mean_check": 4.275,
+      "ranks_held_above": {
+        "not_finished_yet": 0.9697755449315291,
+        "undone": 0.6741155186277138
+      }
+    }
+  },
+  "libero_10/05": {
+    "timer": 0.525,
+    "perfect": 0.8,
+    "robometer": {
+      "success": 0.35,
+      "mean_check": 7.525,
+      "ranks_held_above": {
+        "not_finished_yet": 0.8764974482943861,
+        "undone": 0.7225164038218026
+      }
+    },
+    "closer_look": {
+      "success": 0.6,
+      "mean_check": 6.525,
+      "ranks_held_above": {
+        "not_finished_yet": 0.912409347300564,
+        "undone": 0.7857718429837689
+      }
+    }
+  },
+  "libero_10/06": {
+    "timer": 0.85,
+    "perfect": 0.95,
+    "robometer": {
+      "success": 0.9,
+      "mean_check": 7.575,
+      "ranks_held_above": {
+        "not_finished_yet": 0.9756492325598313,
+        "undone": 0.8724659355267531
+      }
+    },
+    "closer_look": {
+      "success": 0.875,
+      "mean_check": 6.95,
+      "ranks_held_above": {
+        "not_finished_yet": 0.979631919691569,
+        "undone": 0.980142904619475
+      }
+    }
+  },
+  "libero_10/09": {
+    "timer": 0.95,
+    "perfect": 1.0,
+    "robometer": {
+      "success": 0.975,
+      "mean_check": 8.625,
+      "ranks_held_above": {
+        "not_finished_yet": 0.991860465116279,
+        "undone": 0.5410206718346253
+      }
+    },
+    "closer_look": {
+      "success": 0.95,
+      "mean_check": 8.2,
+      "ranks_held_above": {
+        "not_finished_yet": 0.9968372093023256,
+        "undone": 0.6679586563307492
+      }
+    }
+  },
+  "libero_object/05": {
+    "timer": 1.0,
+    "perfect": 1.0,
+    "robometer": {
+      "success": 1.0,
+      "mean_check": 4.1,
+      "ranks_held_above": {
+        "not_finished_yet": 0.9984597870488181,
+        "undone": null
+      }
+    },
+    "closer_look": {
+      "success": 0.975,
+      "mean_check": 4.175,
+      "ranks_held_above": {
+        "not_finished_yet": 0.9972320810732382,
+        "undone": null
+      }
+    }
+  },
+  "libero_object/09": {
+    "timer": 0.975,
+    "perfect": 1.0,
+    "robometer": {
+      "success": 0.975,
+      "mean_check": 4.075,
+      "ranks_held_above": {
+        "not_finished_yet": 0.9968804074967708,
+        "undone": null
+      }
+    },
+    "closer_look": {
+      "success": 0.975,
+      "mean_check": 3.775,
+      "ranks_held_above": {
+        "not_finished_yet": 0.9990738709756039,
+        "undone": null
+      }
+    }
+  },
+  "libero_spatial/08": {
+    "timer": 1.0,
+    "perfect": 1.0,
+    "robometer": {
+      "success": 0.925,
+      "mean_check": 3.875,
+      "ranks_held_above": {
+        "not_finished_yet": 0.9812929268586577,
+        "undone": 0.7560449050086356
+      }
+    },
+    "closer_look": {
+      "success": 0.95,
+      "mean_check": 4.15,
+      "ranks_held_above": {
+        "not_finished_yet": 0.9812326786359803,
+        "undone": 0.8568652849740933
+      }
+    }
+  }
+}

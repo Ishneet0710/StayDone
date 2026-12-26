@@ -1,0 +1,88 @@
+{
+  "kept": 1463,
+  "failed": 137,
+  "failed_by_task": {
+    "libero_10/00": 2,
+    "libero_10/01": 1,
+    "libero_10/02": 1,
+    "libero_10/03": 0,
+    "libero_10/04": 1,
+    "libero_10/05": 24,
+    "libero_10/06": 12,
+    "libero_10/07": 1,
+    "libero_10/08": 40,
+    "libero_10/09": 2,
+    "libero_goal/00": 0,
+    "libero_goal/01": 0,
+    "libero_goal/02": 0,
+    "libero_goal/03": 5,
+    "libero_goal/04": 1,
+    "libero_goal/05": 33,
+    "libero_goal/06": 2,
+    "libero_goal/07": 0,
+    "libero_goal/08": 0,
+    "libero_goal/09": 2,
+    "libero_object/00": 0,
+    "libero_object/01": 1,
+    "libero_object/02": 0,
+    "libero_object/03": 2,
+    "libero_object/04": 1,
+    "libero_object/05": 0,
+    "libero_object/06": 0,
+    "libero_object/07": 0,
+    "libero_object/08": 0,
+    "libero_object/09": 0,
+    "libero_spatial/00": 1,
+    "libero_spatial/01": 0,
+    "libero_spatial/02": 0,
+    "libero_spatial/03": 1,
+    "libero_spatial/04": 0,
+    "libero_spatial/05": 2,
+    "libero_spatial/06": 0,
+    "libero_spatial/07": 0,
+    "libero_spatial/08": 0,
+    "libero_spatial/09": 2
+  },
+  "judge": {
+    "ranks_kept_above_failed": 0.6429818740613977,
+    "interval_by_task": [
+      0.46230969553488366,
+      0.8681539955327573
+    ],
+    "failures_caught_at_5_percent_false_rejections": 0.2773722627737226,
+    "within_task": {
+      "libero_10/05": 0.3294270833333333,
+      "libero_10/06": 0.20238095238095236,
+      "libero_goal/03": 0.9828571428571429,
+      "libero_goal/05": 0.44155844155844154
+    }
+  },
+  "after_hold": {
+    "ranks_kept_above_failed": 0.8894532282930285,
+    "interval_by_task": [
+      0.8023633647786665,
+      0.9568772361772865
+    ],
+    "failures_caught_at_5_percent_false_rejections": 0.5255474452554745,
+    "within_task": {
+      "libero_10/05": 0.4088541666666667,
+      "libero_10/06": 0.47321428571428575,
+      "libero_goal/03": 1.0,
+      "libero_goal/05": 0.6060606060606061
+    }
+  },
+  "after_hold_switch": {
+    "ranks_kept_above_failed": 0.8609646212412252,
+    "interval_by_task": [
+      0.7178906374578445,
+      0.9484299846125003
+    ],
+    "failures_caught_at_5_percent_false_rejections": 0.5620437956204379,
+    "within_task": {
+      "libero_10/05": 0.5520833333333334,
+      "libero_10/06": 0.5595238095238095,
+      "libero_goal/03": 1.0,
+      "libero_goal/05": 0.58008658008658
+    }
+  }
+}
