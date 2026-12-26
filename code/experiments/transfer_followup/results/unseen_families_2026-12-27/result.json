@@ -1,0 +1,986 @@
+{
+  "timer": {
+    "success": 0.9143749999999999,
+    "mean_step": 275.0,
+    "gain_over_timer": {
+      "mean": 0.0,
+      "by_task": [
+        0.0,
+        0.0
+      ],
+      "by_family": [
+        0.0,
+        0.0
+      ]
+    },
+    "gain_over_judge": {
+      "mean": 0.04437499999999999,
+      "by_task": [
+        -0.0031250000000000054,
+        0.091875
+      ],
+      "by_family": [
+        -0.03333333333333333,
+        0.12277976190476186
+      ]
+    },
+    "gain_over_after_hold": {
+      "mean": 0.019999999999999997,
+      "by_task": [
+        -0.018140625000000014,
+        0.05062499999999999
+      ],
+      "by_family": [
+        -0.0369088669950739,
+        0.05203404365904355
+      ]
+    },
+    "success_by_task": {
+      "libero_10/00": 0.95,
+      "libero_10/01": 0.975,
+      "libero_10/02": 0.975,
+      "libero_10/03": 1.0,
+      "libero_10/04": 0.975,
+      "libero_10/05": 0.4,
+      "libero_10/06": 0.7,
+      "libero_10/07": 0.975,
+      "libero_10/08": 0.0,
+      "libero_10/09": 0.95,
+      "libero_goal/00": 1.0,
+      "libero_goal/01": 1.0,
+      "libero_goal/02": 1.0,
+      "libero_goal/03": 0.875,
+      "libero_goal/04": 0.975,
+      "libero_goal/05": 0.175,
+      "libero_goal/06": 0.95,
+      "libero_goal/07": 1.0,
+      "libero_goal/08": 1.0,
+      "libero_goal/09": 0.95,
+      "libero_object/00": 1.0,
+      "libero_object/01": 0.975,
+      "libero_object/02": 1.0,
+      "libero_object/03": 0.95,
+      "libero_object/04": 0.975,
+      "libero_object/05": 1.0,
+      "libero_object/06": 1.0,
+      "libero_object/07": 1.0,
+      "libero_object/08": 1.0,
+      "libero_object/09": 1.0,
+      "libero_spatial/00": 0.975,
+      "libero_spatial/01": 1.0,
+      "libero_spatial/02": 1.0,
+      "libero_spatial/03": 0.975,
+      "libero_spatial/04": 1.0,
+      "libero_spatial/05": 0.95,
+      "libero_spatial/06": 1.0,
+      "libero_spatial/07": 1.0,
+      "libero_spatial/08": 1.0,
+      "libero_spatial/09": 0.95
+    },
+    "step_by_task": {
+      "libero_10/00": 440.0,
+      "libero_10/01": 440.0,
+      "libero_10/02": 360.0,
+      "libero_10/03": 440.0,
+      "libero_10/04": 440.0,
+      "libero_10/05": 440.0,
+      "libero_10/06": 440.0,
+      "libero_10/07": 440.0,
+      "libero_10/08": 360.0,
+      "libero_10/09": 440.0,
+      "libero_goal/00": 240.0,
+      "libero_goal/01": 240.0,
+      "libero_goal/02": 240.0,
+      "libero_goal/03": 240.0,
+      "libero_goal/04": 240.0,
+      "libero_goal/05": 240.0,
+      "libero_goal/06": 240.0,
+      "libero_goal/07": 200.0,
+      "libero_goal/08": 240.0,
+      "libero_goal/09": 240.0,
+      "libero_object/00": 240.0,
+      "libero_object/01": 240.0,
+      "libero_object/02": 240.0,
+      "libero_object/03": 240.0,
+      "libero_object/04": 240.0,
+      "libero_object/05": 240.0,
+      "libero_object/06": 240.0,
+      "libero_object/07": 240.0,
+      "libero_object/08": 240.0,
+      "libero_object/09": 240.0,
+      "libero_spatial/00": 200.0,
+      "libero_spatial/01": 200.0,
+      "libero_spatial/02": 200.0,
+      "libero_spatial/03": 200.0,
+      "libero_spatial/04": 200.0,
+      "libero_spatial/05": 200.0,
+      "libero_spatial/06": 200.0,
+      "libero_spatial/07": 200.0,
+      "libero_spatial/08": 200.0,
+      "libero_spatial/09": 200.0
+    }
+  },
+  "judge": {
+    "success": 0.8699999999999999,
+    "mean_step": 509.975,
+    "gain_over_timer": {
+      "mean": -0.04437499999999999,
+      "by_task": [
+        -0.091875,
+        0.0031250000000000054
+      ],
+      "by_family": [
+        -0.12277976190476189,
+        0.03333333333333333
+      ]
+    },
+    "gain_over_judge": {
+      "mean": 0.0,
+      "by_task": [
+        0.0,
+        0.0
+      ],
+      "by_family": [
+        0.0,
+        0.0
+      ]
+    },
+    "gain_over_after_hold": {
+      "mean": -0.024374999999999997,
+      "by_task": [
+        -0.06687499999999999,
+        0.013125000000000012
+      ],
+      "by_family": [
+        -0.10647054597701151,
+        0.04294921875
+      ]
+    },
+    "success_by_task": {
+      "libero_10/00": 0.95,
+      "libero_10/01": 1.0,
+      "libero_10/02": 0.975,
+      "libero_10/03": 1.0,
+      "libero_10/04": 0.975,
+      "libero_10/05": 0.325,
+      "libero_10/06": 0.6,
+      "libero_10/07": 0.975,
+      "libero_10/08": 0.6,
+      "libero_10/09": 0.9,
+      "libero_goal/00": 0.975,
+      "libero_goal/01": 1.0,
+      "libero_goal/02": 0.925,
+      "libero_goal/03": 0.95,
+      "libero_goal/04": 0.975,
+      "libero_goal/05": 0.075,
+      "libero_goal/06": 0.95,
+      "libero_goal/07": 1.0,
+      "libero_goal/08": 1.0,
+      "libero_goal/09": 0.475,
+      "libero_object/00": 1.0,
+      "libero_object/01": 1.0,
+      "libero_object/02": 1.0,
+      "libero_object/03": 0.975,
+      "libero_object/04": 0.975,
+      "libero_object/05": 1.0,
+      "libero_object/06": 1.0,
+      "libero_object/07": 1.0,
+      "libero_object/08": 1.0,
+      "libero_object/09": 1.0,
+      "libero_spatial/00": 0.975,
+      "libero_spatial/01": 0.9,
+      "libero_spatial/02": 0.6,
+      "libero_spatial/03": 0.925,
+      "libero_spatial/04": 0.75,
+      "libero_spatial/05": 0.725,
+      "libero_spatial/06": 0.85,
+      "libero_spatial/07": 0.8,
+      "libero_spatial/08": 0.75,
+      "libero_spatial/09": 0.95
+    },
+    "step_by_task": {
+      "libero_10/00": 520.0,
+      "libero_10/01": 520.0,
+      "libero_10/02": 450.0,
+      "libero_10/03": 520.0,
+      "libero_10/04": 520.0,
+      "libero_10/05": 506.0,
+      "libero_10/06": 520.0,
+      "libero_10/07": 520.0,
+      "libero_10/08": 515.0,
+      "libero_10/09": 498.0,
+      "libero_goal/00": 504.0,
+      "libero_goal/01": 520.0,
+      "libero_goal/02": 480.0,
+      "libero_goal/03": 520.0,
+      "libero_goal/04": 501.0,
+      "libero_goal/05": 520.0,
+      "libero_goal/06": 514.0,
+      "libero_goal/07": 520.0,
+      "libero_goal/08": 379.0,
+      "libero_goal/09": 520.0,
+      "libero_object/00": 520.0,
+      "libero_object/01": 520.0,
+      "libero_object/02": 511.0,
+      "libero_object/03": 520.0,
+      "libero_object/04": 476.0,
+      "libero_object/05": 520.0,
+      "libero_object/06": 520.0,
+      "libero_object/07": 520.0,
+      "libero_object/08": 520.0,
+      "libero_object/09": 520.0,
+      "libero_spatial/00": 520.0,
+      "libero_spatial/01": 520.0,
+      "libero_spatial/02": 520.0,
+      "libero_spatial/03": 520.0,
+      "libero_spatial/04": 520.0,
+      "libero_spatial/05": 520.0,
+      "libero_spatial/06": 520.0,
+      "libero_spatial/07": 505.0,
+      "libero_spatial/08": 520.0,
+      "libero_spatial/09": 520.0
+    },
+    "ranks_held_above": {
+      "not_finished_yet": 0.8520396250169893,
+      "undone": 0.6578389504372569
+    }
+  },
+  "current_state": {
+    "success": 0.8856249999999999,
+    "mean_step": 268.0,
+    "gain_over_timer": {
+      "mean": -0.028749999999999998,
+      "by_task": [
+        -0.06375,
+        0.011890624999999787
+      ],
+      "by_family": [
+        -0.06562632415254237,
+        0.04000543478260862
+      ]
+    },
+    "gain_over_judge": {
+      "mean": 0.015625,
+      "by_task": [
+        -0.023765625,
+        0.05625
+      ],
+      "by_family": [
+        -0.0551293103448276,
+        0.09791666666666667
+      ]
+    },
+    "gain_over_after_hold": {
+      "mean": -0.008749999999999999,
+      "by_task": [
+        -0.019375,
+        0.0012499999999999955
+      ],
+      "by_family": [
+        -0.017424957118353335,
+        0.0107181677018633
+      ]
+    },
+    "success_by_task": {
+      "libero_10/00": 0.775,
+      "libero_10/01": 0.975,
+      "libero_10/02": 0.975,
+      "libero_10/03": 0.975,
+      "libero_10/04": 0.975,
+      "libero_10/05": 0.325,
+      "libero_10/06": 0.625,
+      "libero_10/07": 0.95,
+      "libero_10/08": 0.6,
+      "libero_10/09": 0.825,
+      "libero_goal/00": 1.0,
+      "libero_goal/01": 1.0,
+      "libero_goal/02": 0.925,
+      "libero_goal/03": 0.95,
+      "libero_goal/04": 0.975,
+      "libero_goal/05": 0.125,
+      "libero_goal/06": 0.95,
+      "libero_goal/07": 1.0,
+      "libero_goal/08": 1.0,
+      "libero_goal/09": 0.875,
+      "libero_object/00": 0.95,
+      "libero_object/01": 1.0,
+      "libero_object/02": 1.0,
+      "libero_object/03": 0.825,
+      "libero_object/04": 0.95,
+      "libero_object/05": 0.8,
+      "libero_object/06": 1.0,
+      "libero_object/07": 1.0,
+      "libero_object/08": 0.925,
+      "libero_object/09": 0.625,
+      "libero_spatial/00": 1.0,
+      "libero_spatial/01": 0.925,
+      "libero_spatial/02": 0.9,
+      "libero_spatial/03": 0.95,
+      "libero_spatial/04": 0.95,
+      "libero_spatial/05": 0.9,
+      "libero_spatial/06": 1.0,
+      "libero_spatial/07": 1.0,
+      "libero_spatial/08": 0.95,
+      "libero_spatial/09": 0.975
+    },
+    "step_by_task": {
+      "libero_10/00": 291.0,
+      "libero_10/01": 323.0,
+      "libero_10/02": 480.0,
+      "libero_10/03": 392.0,
+      "libero_10/04": 473.0,
+      "libero_10/05": 473.0,
+      "libero_10/06": 519.0,
+      "libero_10/07": 306.0,
+      "libero_10/08": 519.0,
+      "libero_10/09": 410.0,
+      "libero_goal/00": 172.0,
+      "libero_goal/01": 145.0,
+      "libero_goal/02": 405.0,
+      "libero_goal/03": 289.0,
+      "libero_goal/04": 144.0,
+      "libero_goal/05": 376.0,
+      "libero_goal/06": 184.0,
+      "libero_goal/07": 196.0,
+      "libero_goal/08": 130.0,
+      "libero_goal/09": 227.0,
+      "libero_object/00": 172.0,
+      "libero_object/01": 161.0,
+      "libero_object/02": 149.0,
+      "libero_object/03": 159.0,
+      "libero_object/04": 169.0,
+      "libero_object/05": 141.0,
+      "libero_object/06": 191.0,
+      "libero_object/07": 165.0,
+      "libero_object/08": 223.0,
+      "libero_object/09": 121.0,
+      "libero_spatial/00": 243.0,
+      "libero_spatial/01": 469.0,
+      "libero_spatial/02": 276.0,
+      "libero_spatial/03": 247.0,
+      "libero_spatial/04": 225.0,
+      "libero_spatial/05": 273.0,
+      "libero_spatial/06": 194.0,
+      "libero_spatial/07": 212.0,
+      "libero_spatial/08": 239.0,
+      "libero_spatial/09": 237.0
+    },
+    "ranks_held_above": {
+      "not_finished_yet": 0.9709151811486781,
+      "undone": 0.684260089818698
+    }
+  },
+  "after_hold": {
+    "success": 0.8943750000000001,
+    "mean_step": 252.45,
+    "gain_over_timer": {
+      "mean": -0.019999999999999997,
+      "by_task": [
+        -0.05062499999999999,
+        0.018140624999999792
+      ],
+      "by_family": [
+        -0.052034043659043655,
+        0.03690886699507384
+      ]
+    },
+    "gain_over_judge": {
+      "mean": 0.024374999999999997,
+      "by_task": [
+        -0.013125000000000012,
+        0.06687499999999999
+      ],
+      "by_family": [
+        -0.042949218750000004,
+        0.10647054597701144
+      ]
+    },
+    "gain_over_after_hold": {
+      "mean": 0.0,
+      "by_task": [
+        0.0,
+        0.0
+      ],
+      "by_family": [
+        0.0,
+        0.0
+      ]
+    },
+    "success_by_task": {
+      "libero_10/00": 0.875,
+      "libero_10/01": 1.0,
+      "libero_10/02": 0.975,
+      "libero_10/03": 0.95,
+      "libero_10/04": 0.975,
+      "libero_10/05": 0.325,
+      "libero_10/06": 0.6,
+      "libero_10/07": 0.95,
+      "libero_10/08": 0.6,
+      "libero_10/09": 0.8,
+      "libero_goal/00": 0.975,
+      "libero_goal/01": 1.0,
+      "libero_goal/02": 0.95,
+      "libero_goal/03": 0.9,
+      "libero_goal/04": 0.975,
+      "libero_goal/05": 0.125,
+      "libero_goal/06": 0.95,
+      "libero_goal/07": 0.975,
+      "libero_goal/08": 1.0,
+      "libero_goal/09": 0.925,
+      "libero_object/00": 0.95,
+      "libero_object/01": 1.0,
+      "libero_object/02": 1.0,
+      "libero_object/03": 0.825,
+      "libero_object/04": 0.95,
+      "libero_object/05": 0.875,
+      "libero_object/06": 1.0,
+      "libero_object/07": 1.0,
+      "libero_object/08": 0.925,
+      "libero_object/09": 0.725,
+      "libero_spatial/00": 1.0,
+      "libero_spatial/01": 0.925,
+      "libero_spatial/02": 1.0,
+      "libero_spatial/03": 0.95,
+      "libero_spatial/04": 0.975,
+      "libero_spatial/05": 0.95,
+      "libero_spatial/06": 1.0,
+      "libero_spatial/07": 1.0,
+      "libero_spatial/08": 0.925,
+      "libero_spatial/09": 0.975
+    },
+    "step_by_task": {
+      "libero_10/00": 307.0,
+      "libero_10/01": 348.0,
+      "libero_10/02": 419.0,
+      "libero_10/03": 340.0,
+      "libero_10/04": 502.0,
+      "libero_10/05": 471.0,
+      "libero_10/06": 520.0,
+      "libero_10/07": 306.0,
+      "libero_10/08": 519.0,
+      "libero_10/09": 343.0,
+      "libero_goal/00": 169.0,
+      "libero_goal/01": 143.0,
+      "libero_goal/02": 430.0,
+      "libero_goal/03": 260.0,
+      "libero_goal/04": 140.0,
+      "libero_goal/05": 429.0,
+      "libero_goal/06": 147.0,
+      "libero_goal/07": 168.0,
+      "libero_goal/08": 121.0,
+      "libero_goal/09": 204.0,
+      "libero_object/00": 172.0,
+      "libero_object/01": 158.0,
+      "libero_object/02": 149.0,
+      "libero_object/03": 159.0,
+      "libero_object/04": 170.0,
+      "libero_object/05": 146.0,
+      "libero_object/06": 203.0,
+      "libero_object/07": 176.0,
+      "libero_object/08": 228.0,
+      "libero_object/09": 127.0,
+      "libero_spatial/00": 209.0,
+      "libero_spatial/01": 442.0,
+      "libero_spatial/02": 163.0,
+      "libero_spatial/03": 194.0,
+      "libero_spatial/04": 197.0,
+      "libero_spatial/05": 200.0,
+      "libero_spatial/06": 165.0,
+      "libero_spatial/07": 177.0,
+      "libero_spatial/08": 181.0,
+      "libero_spatial/09": 196.0
+    },
+    "ranks_held_above": {
+      "not_finished_yet": 0.9717532852326004,
+      "undone": 0.672240720650769
+    }
+  },
+  "after_hold_switch": {
+    "success": 0.8975000000000002,
+    "mean_step": 276.725,
+    "gain_over_timer": {
+      "mean": -0.016874999999999994,
+      "by_task": [
+        -0.05125,
+        0.02375
+      ],
+      "by_family": [
+        -0.045754716981132065,
+        0.04166666666666665
+      ]
+    },
+    "gain_over_judge": {
+      "mean": 0.027500000000000004,
+      "by_task": [
+        -0.012500000000000006,
+        0.06937499999999999
+      ],
+      "by_family": [
+        -0.03809598214285714,
+        0.10625446428571422
+      ]
+    },
+    "gain_over_after_hold": {
+      "mean": 0.0031250000000000028,
+      "by_task": [
+        -0.008749999999999997,
+        0.014375000000000004
+      ],
+      "by_family": [
+        -0.004017857142857138,
+        0.018749999999999996
+      ]
+    },
+    "success_by_task": {
+      "libero_10/00": 0.925,
+      "libero_10/01": 1.0,
+      "libero_10/02": 0.975,
+      "libero_10/03": 0.975,
+      "libero_10/04": 0.975,
+      "libero_10/05": 0.35,
+      "libero_10/06": 0.675,
+      "libero_10/07": 0.975,
+      "libero_10/08": 0.6,
+      "libero_10/09": 0.875,
+      "libero_goal/00": 0.975,
+      "libero_goal/01": 1.0,
+      "libero_goal/02": 0.975,
+      "libero_goal/03": 0.95,
+      "libero_goal/04": 0.975,
+      "libero_goal/05": 0.075,
+      "libero_goal/06": 0.95,
+      "libero_goal/07": 0.95,
+      "libero_goal/08": 1.0,
+      "libero_goal/09": 0.925,
+      "libero_object/00": 0.95,
+      "libero_object/01": 1.0,
+      "libero_object/02": 1.0,
+      "libero_object/03": 0.875,
+      "libero_object/04": 0.95,
+      "libero_object/05": 0.775,
+      "libero_object/06": 1.0,
+      "libero_object/07": 1.0,
+      "libero_object/08": 1.0,
+      "libero_object/09": 0.625,
+      "libero_spatial/00": 1.0,
+      "libero_spatial/01": 0.925,
+      "libero_spatial/02": 1.0,
+      "libero_spatial/03": 0.975,
+      "libero_spatial/04": 0.9,
+      "libero_spatial/05": 0.95,
+      "libero_spatial/06": 1.0,
+      "libero_spatial/07": 0.975,
+      "libero_spatial/08": 0.925,
+      "libero_spatial/09": 0.975
+    },
+    "step_by_task": {
+      "libero_10/00": 336.0,
+      "libero_10/01": 408.0,
+      "libero_10/02": 395.0,
+      "libero_10/03": 412.0,
+      "libero_10/04": 472.0,
+      "libero_10/05": 311.0,
+      "libero_10/06": 488.0,
+      "libero_10/07": 336.0,
+      "libero_10/08": 516.0,
+      "libero_10/09": 499.0,
+      "libero_goal/00": 170.0,
+      "libero_goal/01": 162.0,
+      "libero_goal/02": 262.0,
+      "libero_goal/03": 303.0,
+      "libero_goal/04": 139.0,
+      "libero_goal/05": 520.0,
+      "libero_goal/06": 124.0,
+      "libero_goal/07": 132.0,
+      "libero_goal/08": 126.0,
+      "libero_goal/09": 226.0,
+      "libero_object/00": 178.0,
+      "libero_object/01": 225.0,
+      "libero_object/02": 150.0,
+      "libero_object/03": 161.0,
+      "libero_object/04": 173.0,
+      "libero_object/05": 140.0,
+      "libero_object/06": 405.0,
+      "libero_object/07": 199.0,
+      "libero_object/08": 367.0,
+      "libero_object/09": 121.0,
+      "libero_spatial/00": 328.0,
+      "libero_spatial/01": 457.0,
+      "libero_spatial/02": 231.0,
+      "libero_spatial/03": 267.0,
+      "libero_spatial/04": 270.0,
+      "libero_spatial/05": 235.0,
+      "libero_spatial/06": 194.0,
+      "libero_spatial/07": 192.0,
+      "libero_spatial/08": 215.0,
+      "libero_spatial/09": 224.0
+    },
+    "ranks_held_above": {
+      "not_finished_yet": 0.9649262767931456,
+      "undone": 0.6919089769473227
+    }
+  },
+  "run_to_the_end": {
+    "success": 0.86875,
+    "mean_step": 520.0,
+    "gain_over_timer": {
+      "mean": -0.04562499999999999,
+      "by_task": [
+        -0.09312499999999999,
+        0.0018750000000000045
+      ],
+      "by_family": [
+        -0.12456473214285713,
+        0.031065340909090845
+      ]
+    },
+    "gain_over_judge": {
+      "mean": -0.0012500000000000011,
+      "by_task": [
+        -0.0031250000000000028,
+        0.0
+      ],
+      "by_family": [
+        -0.0051724137931034525,
+        0.0
+      ]
+    },
+    "gain_over_after_hold": {
+      "mean": -0.025625,
+      "by_task": [
+        -0.067515625,
+        0.011875000000000005
+      ],
+      "by_family": [
+        -0.10785714285714286,
+        0.041666666666666664
+      ]
+    },
+    "success_by_task": {
+      "libero_10/00": 0.95,
+      "libero_10/01": 1.0,
+      "libero_10/02": 0.975,
+      "libero_10/03": 1.0,
+      "libero_10/04": 0.975,
+      "libero_10/05": 0.3,
+      "libero_10/06": 0.6,
+      "libero_10/07": 0.975,
+      "libero_10/08": 0.6,
+      "libero_10/09": 0.875,
+      "libero_goal/00": 0.975,
+      "libero_goal/01": 1.0,
+      "libero_goal/02": 0.925,
+      "libero_goal/03": 0.95,
+      "libero_goal/04": 0.975,
+      "libero_goal/05": 0.075,
+      "libero_goal/06": 0.95,
+      "libero_goal/07": 1.0,
+      "libero_goal/08": 1.0,
+      "libero_goal/09": 0.475,
+      "libero_object/00": 1.0,
+      "libero_object/01": 1.0,
+      "libero_object/02": 1.0,
+      "libero_object/03": 0.975,
+      "libero_object/04": 0.975,
+      "libero_object/05": 1.0,
+      "libero_object/06": 1.0,
+      "libero_object/07": 1.0,
+      "libero_object/08": 1.0,
+      "libero_object/09": 1.0,
+      "libero_spatial/00": 0.975,
+      "libero_spatial/01": 0.9,
+      "libero_spatial/02": 0.6,
+      "libero_spatial/03": 0.925,
+      "libero_spatial/04": 0.75,
+      "libero_spatial/05": 0.725,
+      "libero_spatial/06": 0.85,
+      "libero_spatial/07": 0.8,
+      "libero_spatial/08": 0.75,
+      "libero_spatial/09": 0.95
+    },
+    "step_by_task": {
+      "libero_10/00": 520.0,
+      "libero_10/01": 520.0,
+      "libero_10/02": 520.0,
+      "libero_10/03": 520.0,
+      "libero_10/04": 520.0,
+      "libero_10/05": 520.0,
+      "libero_10/06": 520.0,
+      "libero_10/07": 520.0,
+      "libero_10/08": 520.0,
+      "libero_10/09": 520.0,
+      "libero_goal/00": 520.0,
+      "libero_goal/01": 520.0,
+      "libero_goal/02": 520.0,
+      "libero_goal/03": 520.0,
+      "libero_goal/04": 520.0,
+      "libero_goal/05": 520.0,
+      "libero_goal/06": 520.0,
+      "libero_goal/07": 520.0,
+      "libero_goal/08": 520.0,
+      "libero_goal/09": 520.0,
+      "libero_object/00": 520.0,
+      "libero_object/01": 520.0,
+      "libero_object/02": 520.0,
+      "libero_object/03": 520.0,
+      "libero_object/04": 520.0,
+      "libero_object/05": 520.0,
+      "libero_object/06": 520.0,
+      "libero_object/07": 520.0,
+      "libero_object/08": 520.0,
+      "libero_object/09": 520.0,
+      "libero_spatial/00": 520.0,
+      "libero_spatial/01": 520.0,
+      "libero_spatial/02": 520.0,
+      "libero_spatial/03": 520.0,
+      "libero_spatial/04": 520.0,
+      "libero_spatial/05": 520.0,
+      "libero_spatial/06": 520.0,
+      "libero_spatial/07": 520.0,
+      "libero_spatial/08": 520.0,
+      "libero_spatial/09": 520.0
+    }
+  },
+  "simulator_first_true": {
+    "success": 0.9506249999999999,
+    "mean_step": 184.1,
+    "gain_over_timer": {
+      "mean": 0.036250000000000004,
+      "by_task": [
+        -0.003125,
+        0.08499999999999999
+      ],
+      "by_family": [
+        -0.0044139705882352935,
+        0.14275891341256342
+      ]
+    },
+    "gain_over_judge": {
+      "mean": 0.08062499999999999,
+      "by_task": [
+        0.033749999999999995,
+        0.134375
+      ],
+      "by_family": [
+        0.024536591880341876,
+        0.1796953124999999
+      ]
+    },
+    "gain_over_after_hold": {
+      "mean": 0.05624999999999999,
+      "by_task": [
+        0.018125000000000002,
+        0.09876562499999977
+      ],
+      "by_family": [
+        0.012846554487179479,
+        0.14374999999999996
+      ]
+    },
+    "success_by_task": {
+      "libero_10/00": 0.95,
+      "libero_10/01": 1.0,
+      "libero_10/02": 0.975,
+      "libero_10/03": 0.975,
+      "libero_10/04": 0.95,
+      "libero_10/05": 0.7,
+      "libero_10/06": 0.95,
+      "libero_10/07": 0.975,
+      "libero_10/08": 0.625,
+      "libero_10/09": 0.975,
+      "libero_goal/00": 1.0,
+      "libero_goal/01": 1.0,
+      "libero_goal/02": 1.0,
+      "libero_goal/03": 0.95,
+      "libero_goal/04": 0.975,
+      "libero_goal/05": 0.725,
+      "libero_goal/06": 0.95,
+      "libero_goal/07": 1.0,
+      "libero_goal/08": 0.875,
+      "libero_goal/09": 0.925,
+      "libero_object/00": 1.0,
+      "libero_object/01": 1.0,
+      "libero_object/02": 1.0,
+      "libero_object/03": 0.975,
+      "libero_object/04": 0.975,
+      "libero_object/05": 1.0,
+      "libero_object/06": 1.0,
+      "libero_object/07": 1.0,
+      "libero_object/08": 1.0,
+      "libero_object/09": 0.975,
+      "libero_spatial/00": 1.0,
+      "libero_spatial/01": 1.0,
+      "libero_spatial/02": 1.0,
+      "libero_spatial/03": 0.825,
+      "libero_spatial/04": 1.0,
+      "libero_spatial/05": 0.95,
+      "libero_spatial/06": 1.0,
+      "libero_spatial/07": 0.975,
+      "libero_spatial/08": 1.0,
+      "libero_spatial/09": 0.875
+    },
+    "step_by_task": {
+      "libero_10/00": 309.0,
+      "libero_10/01": 264.0,
+      "libero_10/02": 273.0,
+      "libero_10/03": 249.0,
+      "libero_10/04": 257.0,
+      "libero_10/05": 269.0,
+      "libero_10/06": 277.0,
+      "libero_10/07": 288.0,
+      "libero_10/08": 471.0,
+      "libero_10/09": 289.0,
+      "libero_goal/00": 150.0,
+      "libero_goal/01": 119.0,
+      "libero_goal/02": 122.0,
+      "libero_goal/03": 225.0,
+      "libero_goal/04": 130.0,
+      "libero_goal/05": 256.0,
+      "libero_goal/06": 140.0,
+      "libero_goal/07": 87.0,
+      "libero_goal/08": 82.0,
+      "libero_goal/09": 187.0,
+      "libero_object/00": 176.0,
+      "libero_object/01": 163.0,
+      "libero_object/02": 137.0,
+      "libero_object/03": 174.0,
+      "libero_object/04": 170.0,
+      "libero_object/05": 161.0,
+      "libero_object/06": 165.0,
+      "libero_object/07": 160.0,
+      "libero_object/08": 179.0,
+      "libero_object/09": 141.0,
+      "libero_spatial/00": 102.0,
+      "libero_spatial/01": 122.0,
+      "libero_spatial/02": 122.0,
+      "libero_spatial/03": 115.0,
+      "libero_spatial/04": 151.0,
+      "libero_spatial/05": 143.0,
+      "libero_spatial/06": 123.0,
+      "libero_spatial/07": 143.0,
+      "libero_spatial/08": 128.0,
+      "libero_spatial/09": 145.0
+    }
+  },
+  "perfect_stop": {
+    "success": 0.9681249999999999,
+    "mean_step": 180.25,
+    "gain_over_timer": {
+      "mean": 0.053750000000000006,
+      "by_task": [
+        0.016234375000000006,
+        0.10064062499999978
+      ],
+      "by_family": [
+        0.01698098648963429,
+        0.1597937252964425
+      ]
+    },
+    "gain_over_judge": {
+      "mean": 0.09812499999999999,
+      "by_task": [
+        0.05125,
+        0.151875
+      ],
+      "by_family": [
+        0.029761100386100386,
+        0.20555871212121213
+      ]
+    },
+    "gain_over_after_hold": {
+      "mean": 0.07375000000000001,
+      "by_task": [
+        0.036875000000000005,
+        0.11750000000000001
+      ],
+      "by_family": [
+        0.0380203125,
+        0.16114583333333282
+      ]
+    },
+    "success_by_task": {
+      "libero_10/00": 0.95,
+      "libero_10/01": 1.0,
+      "libero_10/02": 0.975,
+      "libero_10/03": 1.0,
+      "libero_10/04": 0.975,
+      "libero_10/05": 0.8,
+      "libero_10/06": 0.95,
+      "libero_10/07": 0.975,
+      "libero_10/08": 0.625,
+      "libero_10/09": 1.0,
+      "libero_goal/00": 1.0,
+      "libero_goal/01": 1.0,
+      "libero_goal/02": 1.0,
+      "libero_goal/03": 0.95,
+      "libero_goal/04": 0.975,
+      "libero_goal/05": 0.725,
+      "libero_goal/06": 0.95,
+      "libero_goal/07": 1.0,
+      "libero_goal/08": 1.0,
+      "libero_goal/09": 1.0,
+      "libero_object/00": 1.0,
+      "libero_object/01": 1.0,
+      "libero_object/02": 1.0,
+      "libero_object/03": 0.975,
+      "libero_object/04": 0.975,
+      "libero_object/05": 1.0,
+      "libero_object/06": 1.0,
+      "libero_object/07": 1.0,
+      "libero_object/08": 1.0,
+      "libero_object/09": 1.0,
+      "libero_spatial/00": 1.0,
+      "libero_spatial/01": 1.0,
+      "libero_spatial/02": 1.0,
+      "libero_spatial/03": 1.0,
+      "libero_spatial/04": 1.0,
+      "libero_spatial/05": 0.95,
+      "libero_spatial/06": 1.0,
+      "libero_spatial/07": 1.0,
+      "libero_spatial/08": 1.0,
+      "libero_spatial/09": 0.975
+    },
+    "step_by_task": {
+      "libero_10/00": 299.0,
+      "libero_10/01": 257.0,
+      "libero_10/02": 269.0,
+      "libero_10/03": 252.0,
+      "libero_10/04": 256.0,
+      "libero_10/05": 287.0,
+      "libero_10/06": 271.0,
+      "libero_10/07": 280.0,
+      "libero_10/08": 471.0,
+      "libero_10/09": 290.0,
+      "libero_goal/00": 144.0,
+      "libero_goal/01": 117.0,
+      "libero_goal/02": 118.0,
+      "libero_goal/03": 225.0,
+      "libero_goal/04": 122.0,
+      "libero_goal/05": 256.0,
+      "libero_goal/06": 130.0,
+      "libero_goal/07": 83.0,
+      "libero_goal/08": 85.0,
+      "libero_goal/09": 169.0,
+      "libero_object/00": 165.0,
+      "libero_object/01": 144.0,
+      "libero_object/02": 132.0,
+      "libero_object/03": 164.0,
+      "libero_object/04": 169.0,
+      "libero_object/05": 149.0,
+      "libero_object/06": 163.0,
+      "libero_object/07": 155.0,
+      "libero_object/08": 167.0,
+      "libero_object/09": 137.0,
+      "libero_spatial/00": 96.0,
+      "libero_spatial/01": 121.0,
+      "libero_spatial/02": 122.0,
+      "libero_spatial/03": 121.0,
+      "libero_spatial/04": 148.0,
+      "libero_spatial/05": 141.0,
+      "libero_spatial/06": 122.0,
+      "libero_spatial/07": 139.0,
+      "libero_spatial/08": 126.0,
+      "libero_spatial/09": 148.0
+    }
+  }
+}

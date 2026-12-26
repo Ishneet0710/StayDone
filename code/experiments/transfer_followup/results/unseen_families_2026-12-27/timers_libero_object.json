@@ -1,0 +1,122 @@
+{
+  "stops": [
+    40,
+    80,
+    120,
+    160,
+    200,
+    240,
+    280,
+    320,
+    360,
+    400,
+    440,
+    480,
+    520
+  ],
+  "hold_changed_the_outcome": 83,
+  "checks": 5200,
+  "rollouts": 400,
+  "success_by_stop_index": [
+    0.0,
+    0.0,
+    0.29,
+    0.915,
+    0.9825,
+    0.99,
+    0.99,
+    0.9925,
+    0.9925,
+    0.995,
+    0.995,
+    0.995,
+    0.995
+  ],
+  "generic_stop_index": 9,
+  "run_to_the_end": 0.995,
+  "best_generic_timer": 0.995,
+  "best_per_task_timer": 0.995,
+  "perfect_stop": 0.995,
+  "tasks": {
+    "libero_object/00 pick up the alphabet soup and place it in the basket": {
+      "rollouts": 40,
+      "best_stop_index": 4,
+      "best_timer": 1.0,
+      "at_generic_timer": 1.0,
+      "at_the_end": 1.0,
+      "perfect_stop": 1.0
+    },
+    "libero_object/01 pick up the cream cheese and place it in the basket": {
+      "rollouts": 40,
+      "best_stop_index": 9,
+      "best_timer": 1.0,
+      "at_generic_timer": 1.0,
+      "at_the_end": 1.0,
+      "perfect_stop": 1.0
+    },
+    "libero_object/02 pick up the salad dressing and place it in the basket": {
+      "rollouts": 40,
+      "best_stop_index": 5,
+      "best_timer": 1.0,
+      "at_generic_timer": 1.0,
+      "at_the_end": 1.0,
+      "perfect_stop": 1.0
+    },
+    "libero_object/03 pick up the bbq sauce and place it in the basket": {
+      "rollouts": 40,
+      "best_stop_index": 7,
+      "best_timer": 0.975,
+      "at_generic_timer": 0.975,
+      "at_the_end": 0.975,
+      "perfect_stop": 0.975
+    },
+    "libero_object/04 pick up the ketchup and place it in the basket": {
+      "rollouts": 40,
+      "best_stop_index": 4,
+      "best_timer": 0.975,
+      "at_generic_timer": 0.975,
+      "at_the_end": 0.975,
+      "perfect_stop": 0.975
+    },
+    "libero_object/05 pick up the tomato sauce and place it in the basket": {
+      "rollouts": 40,
+      "best_stop_index": 4,
+      "best_timer": 1.0,
+      "at_generic_timer": 1.0,
+      "at_the_end": 1.0,
+      "perfect_stop": 1.0
+    },
+    "libero_object/06 pick up the butter and place it in the basket": {
+      "rollouts": 40,
+      "best_stop_index": 4,
+      "best_timer": 1.0,
+      "at_generic_timer": 1.0,
+      "at_the_end": 1.0,
+      "perfect_stop": 1.0
+    },
+    "libero_object/07 pick up the milk and place it in the basket": {
+      "rollouts": 40,
+      "best_stop_index": 4,
+      "best_timer": 1.0,
+      "at_generic_timer": 1.0,
+      "at_the_end": 1.0,
+      "perfect_stop": 1.0
+    },
+    "libero_object/08 pick up the chocolate pudding and place it in the basket": {
+      "rollouts": 40,
+      "best_stop_index": 5,
+      "best_timer": 1.0,
+      "at_generic_timer": 1.0,
+      "at_the_end": 1.0,
+      "perfect_stop": 1.0
+    },
+    "libero_object/09 pick up the orange juice and place it in the basket": {
+      "rollouts": 40,
+      "best_stop_index": 4,
+      "best_timer": 1.0,
+      "at_generic_timer": 1.0,
+      "at_the_end": 1.0,
+      "perfect_stop": 1.0
+    }
+  }
+}

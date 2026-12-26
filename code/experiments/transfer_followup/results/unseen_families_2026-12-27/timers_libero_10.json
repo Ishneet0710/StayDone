@@ -1,0 +1,122 @@
+{
+  "stops": [
+    40,
+    80,
+    120,
+    160,
+    200,
+    240,
+    280,
+    320,
+    360,
+    400,
+    440,
+    480,
+    520
+  ],
+  "hold_changed_the_outcome": 109,
+  "checks": 5200,
+  "rollouts": 400,
+  "success_by_stop_index": [
+    0.0,
+    0.0,
+    0.0,
+    0.0075,
+    0.05,
+    0.4375,
+    0.7325,
+    0.7825,
+    0.805,
+    0.8175,
+    0.8375,
+    0.835,
+    0.825
+  ],
+  "generic_stop_index": 10,
+  "run_to_the_end": 0.825,
+  "best_generic_timer": 0.8375,
+  "best_per_task_timer": 0.8825,
+  "perfect_stop": 0.925,
+  "tasks": {
+    "libero_10/00 put both the alphabet soup and the tomato sauce in the basket": {
+      "rollouts": 40,
+      "best_stop_index": 8,
+      "best_timer": 0.95,
+      "at_generic_timer": 0.95,
+      "at_the_end": 0.95,
+      "perfect_stop": 0.95
+    },
+    "libero_10/01 put both the cream cheese box and the butter in the basket": {
+      "rollouts": 40,
+      "best_stop_index": 6,
+      "best_timer": 1.0,
+      "at_generic_timer": 0.975,
+      "at_the_end": 1.0,
+      "perfect_stop": 1.0
+    },
+    "libero_10/02 turn on the stove and put the moka pot on it": {
+      "rollouts": 40,
+      "best_stop_index": 8,
+      "best_timer": 0.975,
+      "at_generic_timer": 0.975,
+      "at_the_end": 0.975,
+      "perfect_stop": 0.975
+    },
+    "libero_10/03 put the black bowl in the bottom drawer of the cabinet and close it": {
+      "rollouts": 40,
+      "best_stop_index": 8,
+      "best_timer": 1.0,
+      "at_generic_timer": 1.0,
+      "at_the_end": 1.0,
+      "perfect_stop": 1.0
+    },
+    "libero_10/04 put the white mug on the left plate and put the yellow and white mug on the right plate": {
+      "rollouts": 40,
+      "best_stop_index": 7,
+      "best_timer": 0.975,
+      "at_generic_timer": 0.975,
+      "at_the_end": 0.975,
+      "perfect_stop": 0.975
+    },
+    "libero_10/05 pick up the book and place it in the back compartment of the caddy": {
+      "rollouts": 40,
+      "best_stop_index": 5,
+      "best_timer": 0.525,
+      "at_generic_timer": 0.4,
+      "at_the_end": 0.3,
+      "perfect_stop": 0.8
+    },
+    "libero_10/06 put the white mug on the plate and put the chocolate pudding to the right of the plate": {
+      "rollouts": 40,
+      "best_stop_index": 6,
+      "best_timer": 0.85,
+      "at_generic_timer": 0.7,
+      "at_the_end": 0.6,
+      "perfect_stop": 0.95
+    },
+    "libero_10/07 put both the alphabet soup and the cream cheese box in the basket": {
+      "rollouts": 40,
+      "best_stop_index": 7,
+      "best_timer": 0.975,
+      "at_generic_timer": 0.975,
+      "at_the_end": 0.975,
+      "perfect_stop": 0.975
+    },
+    "libero_10/08 put both moka pots on the stove": {
+      "rollouts": 40,
+      "best_stop_index": 11,
+      "best_timer": 0.6,
+      "at_generic_timer": 0.475,
+      "at_the_end": 0.6,
+      "perfect_stop": 0.625
+    },
+    "libero_10/09 put the yellow and white mug in the microwave and close it": {
+      "rollouts": 40,
+      "best_stop_index": 9,
+      "best_timer": 0.975,
+      "at_generic_timer": 0.95,
+      "at_the_end": 0.875,
+      "perfect_stop": 1.0
+    }
+  }
+}
