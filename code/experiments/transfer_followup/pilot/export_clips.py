@@ -39,6 +39,8 @@ def export(roots, output):
             labels[path.stem] = dict(task=f"{meta['suite']}/{meta['task_id']:02d}", steps=stops,
                                      now=data["trace"][np.array(stops) - 1].astype(bool).tolist(),
                                      held=data["hold_traces"][:, -1].astype(bool).tolist())
+            if "switch_task" in meta:
+                labels[path.stem]["switch_task"] = meta["switch_task"]
             records = [dict(instruction=meta["instruction"], step=s, split=meta["split"]) for s in stops]
             np.savez_compressed(output / "clips" / path.name, records=json.dumps(records), clips=clips_at(data, stops))
     (output / "labels.json").write_text(json.dumps(labels) + "\n")
