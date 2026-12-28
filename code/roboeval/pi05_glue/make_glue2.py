@@ -3,7 +3,8 @@ Env vars read by rollout_v2.py:
   EXT_FRAC (default 1.5)  horizon = EXT_FRAC * normal limit, unless HORIZON_EXTRA>0: horizon = normal + HORIZON_EXTRA
   CLAMP (1) clamp episode_step sent to the server at the normal limit
   TRACE_DIR  per-episode npz: succ, actions, clauses, objpos
-  FRAME_DIR  optional: frames every 10 steps, all 5 cameras
+  FRAME_DIR  optional: frames every 10 steps, all 5 cameras (FRAME_CAMS=a,b keeps only those)
+  FRAME_JPEG (0) 1-100: store frames as JPEG bytes (padded uint8 rows, plus <camera>_len); 0 = raw
   HOLD_AFTER (0=off) once success held this many consecutive steps: stop policy, zero ee delta + last gripper cmd
   HOLD_STEPS (100)
 """
@@ -32,6 +33,24 @@ HOLD_STEPS = int(os.environ.get("HOLD_STEPS", "100"))
 FRAME_DIR = Path(os.environ["FRAME_DIR"]) if os.environ.get("FRAME_DIR") else None
 TRACE_DIR = Path(os.environ["TRACE_DIR"]) if os.environ.get("TRACE_DIR") else None
 SNAP_EVERY = 10
+FRAME_JPEG = int(os.environ.get("FRAME_JPEG", "0"))
+FRAME_CAMS = [c for c in os.environ.get("FRAME_CAMS", "").split(",") if c]
+
+
+def pack_jpeg(frames):
+    """HWC uint8 RGB frames -> (n, longest) uint8 rows of JPEG bytes, and each row's length."""
+    import cv2
+    rows = []
+    for x in frames:
+        x = np.moveaxis(x, 0, -1) if x.shape[0] == 3 else x
+        ok, b = cv2.imencode(".jpg", cv2.cvtColor(np.ascontiguousarray(x), cv2.COLOR_RGB2BGR), [cv2.IMWRITE_JPEG_QUALITY, FRAME_JPEG])
+        assert ok
+        rows.append(b.reshape(-1))
+    n = np.array([len(b) for b in rows])
+    out = np.zeros((len(rows), n.max()), np.uint8)
+    for i, b in enumerate(rows):
+        out[i, :len(b)] = b
+    return out, n
 
 
 def clause_row(env, family):
@@ -117,7 +136,7 @@ rep('''        self.t += 1
             self.frozen[12:14] = action[12:14]
         if self.t % SNAP_EVERY == 0 and FRAME_DIR is not None:
             self.snap_t.append(self.t)
-            for c in a.record_cameras:
+            for c in FRAME_CAMS or a.record_cameras:
                 self.snaps.setdefault(c, []).append(np.asarray(self.obs[f"rgb_{c}"], np.uint8).copy())
         if self.ctl is None:''')
 rep('''        if success:
@@ -148,8 +167,13 @@ rep('''        job = self.job
                                 init_obj=np.asarray(self.init_obj, np.float32))
         if FRAME_DIR is not None:
             FRAME_DIR.mkdir(parents=True, exist_ok=True)
-            np.savez_compressed(FRAME_DIR / f"{tag}.npz", t=np.asarray(self.snap_t), succ=succ,
-                                **{c: np.stack(v) for c, v in self.snaps.items()})
+            if FRAME_JPEG and self.snap_t:
+                packed = {c: pack_jpeg(v) for c, v in self.snaps.items()}
+                np.savez(FRAME_DIR / f"{tag}.npz", t=np.asarray(self.snap_t), succ=succ, **{c: q[0] for c, q in packed.items()},
+                         **{c + "_len": q[1] for c, q in packed.items()})
+            else:
+                np.savez_compressed(FRAME_DIR / f"{tag}.npz", t=np.asarray(self.snap_t), succ=succ,
+                                    **{c: np.stack(v) for c, v in self.snaps.items()})
         ep = {
             "cont": {"norm_steps": self.norm_steps, "max_steps": self.max_steps, "first_success": fs,
                      "succ": "".join(map(str, succ.tolist())), "final_termination": self.termination,
