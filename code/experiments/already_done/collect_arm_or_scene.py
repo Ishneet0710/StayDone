@@ -25,7 +25,7 @@ from libero.libero import benchmark  # noqa: E402
 from openpi_client.websocket_client_policy import WebsocketClientPolicy  # noqa: E402
 
 import collect  # noqa: E402
-from collect_already_done import objects  # noqa: E402
+from collect_already_done import Fresh, objects  # noqa: E402
 from collect_causes import Log, save, scene_parts  # noqa: E402
 from main import _get_libero_env, _quat2axisangle  # noqa: E402
 
@@ -50,7 +50,7 @@ def look(obs):
 def episode(env, client, instruction, init, limit, samples):
     obs = collect.reset_and_warm(env, init)
     names, movable, in_goal, to_move = scene_parts(env)
-    r = Runner(env, client, instruction, obs)
+    r = Runner(env, Fresh(client), instruction, obs)
     pos, quat = r.pose()
     saved = {"undone_home": save(env, r)}
     first = Log(r, env)
@@ -78,7 +78,7 @@ def episode(env, client, instruction, init, limit, samples):
         return meta, arrays
 
     collect.restore(env, saved["undone_home"][0])
-    r = Runner(env, client, instruction, env.env._get_observations(force_update=True))
+    r = Runner(env, Fresh(client), instruction, env.env._get_observations(force_update=True))
     before = objects(env)
     for place in (pos + UP / 2, end + UP, end):
         go(r, place, end_quat)
@@ -91,7 +91,7 @@ def episode(env, client, instruction, init, limit, samples):
     looks = {}
     for name, (data, streak) in saved.items():
         collect.restore(env, data)
-        b = Runner(env, client, instruction, env.env._get_observations(force_update=True))
+        b = Runner(env, Fresh(client), instruction, env.env._get_observations(force_update=True))
         b.streak = streak
         if not name.endswith(("lift", "half")):
             looks[name] = look(b.obs)
@@ -103,7 +103,8 @@ def episode(env, client, instruction, init, limit, samples):
         meta["options"].append(name)
     for a, (images, _) in looks.items():
         for s, (_, state) in looks.items():
-            out = [client.infer({**images, "observation/state": state, "prompt": instruction})["actions"] for _ in range(samples)]
+            seen = {**images, "observation/state": state, "prompt": instruction, "probe": True}
+            out = [client.infer(seen)["actions"] for _ in range(samples)]
             arrays[f"probe/{a}/{s}"] = np.asarray(out, np.float32)[:, :10]
     return meta, arrays
 

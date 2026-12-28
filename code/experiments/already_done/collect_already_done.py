@@ -31,6 +31,17 @@ def objects(env):
     return np.array([env.sim.data.body_xpos[ids[n]] for n in sorted(ids)])
 
 
+class Fresh:
+    """Tells the server that a new rollout starts. Only serve_xvla.py, which keeps unused predictions, looks at it."""
+
+    def __init__(self, client):
+        self.client, self.fresh = client, True
+
+    def infer(self, obs):
+        fresh, self.fresh = self.fresh, False
+        return self.client.infer({**obs, "fresh": fresh})
+
+
 def go_home(r, pos, quat):
     now, q = r.pose()
     for _ in range(5):
@@ -79,7 +90,7 @@ def follow(r, env, steps, act, film=None, name=""):
 
 def episode(env, client, instruction, state, limit, repeats):
     obs = collect.reset_and_warm(env, state)
-    r, film, arrays = Runner(env, client, instruction, obs), Film(), {}
+    r, film, arrays = Runner(env, Fresh(client), instruction, obs), Film(), {}
     pos, quat = r.pose()
     film.add("start", r.obs)
     first_arm, used = [pos], 0
@@ -104,7 +115,7 @@ def episode(env, client, instruction, state, limit, repeats):
         saved, streak = collect.snapshot(env), r.streak
         for name, repeat in [("still", 0)] + [("same", i) for i in range(repeats)]:
             collect.restore(env, saved)
-            b = Runner(env, client, instruction, env.env._get_observations(force_update=True))
+            b = Runner(env, Fresh(client), instruction, env.env._get_observations(force_update=True))
             b.streak = streak
             act = b.policy_step if name == "same" else (lambda: b.hold(1))
             goal, arm, things = follow(b, env, limit, act, film if name == "same" and repeat == 0 else None, name)

@@ -28,7 +28,7 @@ from libero.libero import benchmark  # noqa: E402
 from openpi_client.websocket_client_policy import WebsocketClientPolicy  # noqa: E402
 
 import collect  # noqa: E402
-from collect_already_done import go_home, objects  # noqa: E402
+from collect_already_done import Fresh, go_home, objects  # noqa: E402
 from main import _get_libero_env  # noqa: E402
 
 TOLD = "the task is already done, do not move"
@@ -90,7 +90,7 @@ def save(env, r):
 def episode(env, client, instruction, state, limit):
     obs = collect.reset_and_warm(env, state)
     names, movable, in_goal, to_move = scene_parts(env)
-    r = Runner(env, client, instruction, obs)
+    r = Runner(env, Fresh(client), instruction, obs)
     pos, quat = r.pose()
     saved = {"start": save(env, r)}
     log = Log(r, env)
@@ -117,7 +117,7 @@ def episode(env, client, instruction, state, limit):
         collect.restore(env, data)
         if name in gone:
             take_away(env, gone[name])
-        b = Runner(env, client, instruction if words is None else words, env.env._get_observations(force_update=True))
+        b = Runner(env, Fresh(client), instruction if words is None else words, env.env._get_observations(force_update=True))
         b.streak = streak
         log = Log(b, env)
         for _ in range(limit):
