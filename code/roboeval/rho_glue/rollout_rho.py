@@ -25,6 +25,7 @@ TRACE_DIR = Path(os.environ["TRACE_DIR"]) if os.environ.get("TRACE_DIR") else No
 SPEEDUPS = int(os.environ.get("SPEEDUPS", "1"))
 FRESH = int(os.environ.get("FRESH", "1"))  # fresh env per episode: RoboEval reset() is not idempotent (state after reset depends on the previous episode: qvel/qpos/warmstart differ), so env reuse leaks
 FRAME_DIR = Path(os.environ["FRAME_DIR"]) if os.environ.get("FRAME_DIR") else None  # frames every 10 steps (obs after t=10,20,..), 3 cams, 224x224 uint8 CHW
+FRAME_JPEG = int(os.environ.get("FRAME_JPEG", "0"))  # quality 1-100: store frames as JPEG bytes (padded uint8 rows + lengths); 0 = raw
 SNAP_EVERY = 10
 CAMS = ["head", "left_wrist", "right_wrist"]
 EXEC = 16
@@ -80,6 +81,26 @@ def clause_row(env, task):
         st = [float(v.get_state()) for v in env.valves]
         return [float(s <= 0.10) for s in st], st
     raise ValueError(task)
+
+
+def pack_jpeg(frames):
+    """CHW uint8 RGB frames -> (n, longest) uint8 rows of JPEG bytes, and each row's length. About 15 times smaller than raw."""
+    import cv2
+    rows = []
+    for x in frames:
+        ok, b = cv2.imencode(".jpg", cv2.cvtColor(np.moveaxis(x, 0, -1), cv2.COLOR_RGB2BGR), [cv2.IMWRITE_JPEG_QUALITY, FRAME_JPEG])
+        assert ok
+        rows.append(b.reshape(-1))
+    n = np.array([len(b) for b in rows])
+    out = np.zeros((len(rows), n.max()), np.uint8)
+    for i, b in enumerate(rows): out[i, :len(b)] = b
+    return out, n
+
+
+def unpack_jpeg(rows, lengths):
+    """The inverse of pack_jpeg: (n, C, H, W) uint8 RGB."""
+    import cv2
+    return np.stack([np.moveaxis(cv2.cvtColor(cv2.imdecode(r[:n], cv2.IMREAD_COLOR), cv2.COLOR_BGR2RGB), -1, 0) for r, n in zip(rows, lengths)])
 
 
 def make_wrapper(task):
@@ -152,7 +173,12 @@ def run_episode(w, client, task, seed, repeat):
                             clauses=np.asarray(cl, np.float32), objpos=np.asarray(op, np.float32), init_obj=np.asarray(o0, np.float32))
     if FRAME_DIR is not None:
         FRAME_DIR.mkdir(parents=True, exist_ok=True)
-        np.savez_compressed(FRAME_DIR / f"{tag}.npz", t=np.asarray(snap_t), succ=succ, **{c: np.stack(v) for c, v in snaps.items()})
+        if FRAME_JPEG and snap_t:
+            packed = {c: pack_jpeg(v) for c, v in snaps.items()}
+            np.savez(FRAME_DIR / f"{tag}.npz", t=np.asarray(snap_t), succ=succ, **{c: p[0] for c, p in packed.items()},
+                     **{c + "_len": p[1] for c, p in packed.items()})
+        else:
+            np.savez_compressed(FRAME_DIR / f"{tag}.npz", t=np.asarray(snap_t), succ=succ, **{c: np.stack(v) for c, v in snaps.items()})
     return dict(tag=tag, task=task, seed=seed, repeat=repeat, steps=t, first_success=fs, termination=term, init_hash=init_hash,
                 succ="".join(map(str, succ.tolist())), hold_start=hold_start, norm=NORM, horizon=HORIZON, mode=MODE)
 
