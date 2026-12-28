@@ -82,6 +82,11 @@ class Log:
                 f"{name}_jpeg_offsets": np.cumsum([0] + [len(x) for x in self.images], dtype=np.int32)}
 
 
+def restore(env, data):
+    collect.restore(env, data)
+    env.env._post_process()  # Redraws what depends on the state, such as a stove that glows when it is on.
+
+
 def save(env, r):
     env.env.timestep = 0  # A full time limit is left for every option.
     return collect.snapshot(env), r.streak
@@ -114,7 +119,7 @@ def episode(env, client, instruction, state, limit):
         if name in gone and not gone[name]:
             continue
         data, streak = saved[moment]
-        collect.restore(env, data)
+        restore(env, data)
         if name in gone:
             take_away(env, gone[name])
         b = Runner(env, Fresh(client), instruction if words is None else words, env.env._get_observations(force_update=True))

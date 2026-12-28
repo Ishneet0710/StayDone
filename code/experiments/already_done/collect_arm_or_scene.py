@@ -26,7 +26,7 @@ from openpi_client.websocket_client_policy import WebsocketClientPolicy  # noqa:
 
 import collect  # noqa: E402
 from collect_already_done import Fresh, objects  # noqa: E402
-from collect_causes import Log, save, scene_parts  # noqa: E402
+from collect_causes import Log, restore, save, scene_parts  # noqa: E402
 from main import _get_libero_env, _quat2axisangle  # noqa: E402
 
 UP = np.array([0, 0, 0.12])
@@ -77,7 +77,7 @@ def episode(env, client, instruction, init, limit, samples):
     if not {"done_end", "done_home"} <= saved.keys():
         return meta, arrays
 
-    collect.restore(env, saved["undone_home"][0])
+    restore(env, saved["undone_home"][0])
     r = Runner(env, Fresh(client), instruction, env.env._get_observations(force_update=True))
     before = objects(env)
     for place in (pos + UP / 2, end + UP, end):
@@ -90,7 +90,7 @@ def episode(env, client, instruction, init, limit, samples):
 
     looks = {}
     for name, (data, streak) in saved.items():
-        collect.restore(env, data)
+        restore(env, data)
         b = Runner(env, Fresh(client), instruction, env.env._get_observations(force_update=True))
         b.streak = streak
         if not name.endswith(("lift", "half")):

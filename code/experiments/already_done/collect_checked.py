@@ -23,7 +23,7 @@ from openpi_client.websocket_client_policy import WebsocketClientPolicy  # noqa:
 
 import collect  # noqa: E402
 from collect_already_done import Fresh, go_home  # noqa: E402
-from collect_causes import Log, save, scene_parts  # noqa: E402
+from collect_causes import Log, restore, save, scene_parts  # noqa: E402
 from main import _get_libero_env  # noqa: E402
 
 GROUPS = json.loads((Path(__file__).resolve().parent / "task_groups.json").read_text())
@@ -40,7 +40,7 @@ def jpeg(obs):
 def run(env, client, checker, instruction, group, moment, steps, before=None):
     """Runs the policy from a saved moment, with the check if a picture from before is given."""
     data, streak = moment
-    collect.restore(env, data)
+    restore(env, data)
     r = Runner(env, Fresh(client), instruction, env.env._get_observations(force_update=True))
     r.streak = streak
     log, scores, holding, waiting, finished = Log(r, env), [], [], 0, False
@@ -79,7 +79,7 @@ def episode(env, client, checker, instruction, group, init, limit):
 
     record("start_plain", start, int(1.5 * limit), False)
     record("start_checked", start, int(1.5 * limit), True)
-    collect.restore(env, start[0])
+    restore(env, start[0])
     r = Runner(env, Fresh(client), instruction, env.env._get_observations(force_update=True))
     for _ in range(limit):
         if r.streak >= SETTLED:

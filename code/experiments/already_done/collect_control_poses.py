@@ -25,7 +25,7 @@ from openpi_client.websocket_client_policy import WebsocketClientPolicy  # noqa:
 import collect  # noqa: E402
 from collect_already_done import Fresh, objects  # noqa: E402
 from collect_arm_or_scene import UP, go  # noqa: E402
-from collect_causes import Log, save  # noqa: E402
+from collect_causes import Log, restore, save  # noqa: E402
 from main import _get_libero_env  # noqa: E402
 
 
@@ -41,7 +41,7 @@ def episode(env, client, instruction, init, limit, finish):
     places = dict(end=[end + UP, end], end_lift=[end + UP], mirror=[mirror + UP, mirror], mirror_lift=[mirror + UP],
                   half=[(pos + end + UP) / 2])
     for name, route in places.items():
-        collect.restore(env, start)
+        restore(env, start)
         s = Runner(env, Fresh(client), instruction, env.env._get_observations(force_update=True))
         before = objects(env)
         for place in [pos + UP / 2, *route]:
