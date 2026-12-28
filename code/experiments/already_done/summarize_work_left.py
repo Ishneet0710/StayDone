@@ -11,7 +11,7 @@ import numpy as np
 
 from summarize_causes import interval
 
-PLACES = ("undone_home", "undone_way", "undone_end", "done_end", "done_lift", "done_half", "done_home")
+PLACES = ("undone_home", "undone_way", "undone_end", "done_end", "done_lift", "done_half", "done_home", "other_task")
 
 
 def rank(undone, done):
@@ -35,6 +35,8 @@ def main():
         out[mode] = {}
         for place in PLACES:
             v = [x for (_, q), x in ok.items() if q == place]
+            if not v:
+                continue
             out[mode][place] = interval(np.array([b for _, b in v]), np.array([a for a, _ in v]), np.random.default_rng(0))
         # The four corners count equally: finished or not, arm at its first pose or where it finishes.
         corners = ("undone_home", "undone_end", "done_end", "done_home")
@@ -44,9 +46,10 @@ def main():
         groups = [json.loads(f.read_text()) for f in sorted(args.input.glob(f"{mode}-?-{args.seed}.json"))]
         ranks = {}
         for name, a, b in (("all", PLACES, PLACES), ("arm at first pose", ("undone_home",), ("done_home",)),
-                           ("arm misleads", ("undone_end",), ("done_home",))):
-            ranks[name] = float(np.mean([rank([r["score"] for r in g if not r["done"] and r["place"] in a],
-                                              [r["score"] for r in g if r["done"] and r["place"] in b]) for g in groups]))
+                           ("arm misleads", ("undone_end",), ("done_home",)), ("other task", ("other_task",), ("done_home",))):
+            pairs = [([r["score"] for r in g if not r["done"] and r["place"] in a], [r["score"] for r in g if r["done"] and r["place"] in b])
+                     for g in groups]
+            ranks[name] = float(np.mean([rank(*x) for x in pairs if all(x)]))
         out[mode]["ranks"] = ranks
         print(mode, "ranks", {k: round(v, 3) for k, v in ranks.items()})
         print(mode, len(rows), {k: [round(x, 3) for x in v] for k, v in out[mode].items() if k != "ranks"})

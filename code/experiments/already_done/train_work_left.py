@@ -4,7 +4,9 @@ Pictures come from collect_arm_or_scene.py, six from each run, three finished an
   ordinary  what plain rollouts contain: three moments of the policy's attempt, and three with the arm where it finished
   shuffled  the same scenes with the arm in different places: finished with the arm at the end, halfway and home;
             unfinished with the arm at its first pose, on the way, and where it will finish
-Both have the same number of pictures. Task families (unseen_families.py) are split into four groups. Each group is
+Both have the same number of pictures. LIBERO-Goal tasks share one scene, so its finished scenes are also used with the
+instruction of another task ("other_task"), for which they are not finished. With --before the model also gets the picture
+from before the robot started. Noticing that something changed is then not enough. Task families (unseen_families.py) are split into four groups. Each group is
 tested with a model trained on the other three. --mode none scores the untrained model. One process does one group.
 """
 import argparse
@@ -24,9 +26,10 @@ from summarize_arm_or_scene import usable  # noqa: E402
 
 GROUPS = [["bowl on plate"], ["in the basket"], ["drawer", "stove on, moka pot", "on top of cabinet", "mug on plate"],
           ["bowl on stove", "push plate", "cheese in bowl", "bottle on rack", "book in caddy", "mug in microwave"]]
-PLACES = ("done_end", "done_lift", "done_half", "done_home", "undone_end", "undone_home", "undone_way")
+PLACES = ("done_end", "done_lift", "done_half", "done_home", "undone_end", "undone_home", "undone_way", "other_task")
 QUESTION = ('The robot was given this task: "{}". Look only at the objects, not at where the robot arm is. '
             "Is the task already finished? Answer yes or no.")
+BEFORE = "The first picture was taken before the robot started, the second one now. "
 
 
 def picture(d, option, step):
@@ -48,22 +51,30 @@ def load(folders):
             pictures["undone_way"] = picture(d, "first", 0.5 * n)
             pictures.update({f"ordinary_{i}": picture(d, "first", f * n) for i, f in enumerate((0, 0.35, 0.7))})
             pictures.update({f"ordinary_{3 + i}": picture(d, "done_end", s) for i, s in enumerate((0, 40, 80))})
+            before = picture(d, "undone_home", 0)[0]
             for name, (image, done) in pictures.items():
-                rows.append(dict(run=path.stem, task=m["task"], instruction=m["instruction"], place=name, image=image, done=done))
+                rows.append(dict(run=path.stem, task=m["task"], asked=m["task"], instruction=m["instruction"], place=name, image=image,
+                                 before=before, done=done))
+    words = {r["task"]: r["instruction"] for r in rows}
+    goal = sorted(t for t in words if t.startswith("libero_goal/"))
+    for i, r in enumerate([r for r in rows if r["place"] == "done_home" and r["task"] in goal]):
+        asked = [t for t in goal if t != r["task"]][i % (len(goal) - 1)]
+        rows.append({**r, "asked": asked, "instruction": words[asked], "place": "other_task", "done": False})
     return rows
 
 
 def chosen(rows, mode):
     if mode == "ordinary":
-        return [r for r in rows if r["place"].startswith("ordinary_")]
-    wanted = ("done_end", "done_half", "done_home", "undone_end", "undone_home", "undone_way")
+        return [r for r in rows if r["place"].startswith("ordinary_") or r["place"] == "other_task"]
+    wanted = ("other_task", "done_end", "done_half", "done_home", "undone_end", "undone_home", "undone_way")
     return [r for r in rows if r["place"] in wanted]
 
 
 class Model:
-    def __init__(self, checkpoint, lora):
+    def __init__(self, checkpoint, lora, before):
         from transformers import AutoProcessor, Qwen3VLForConditionalGeneration
 
+        self.before = before
         self.processor = AutoProcessor.from_pretrained(checkpoint)
         self.processor.tokenizer.padding_side = "left"
         self.net = Qwen3VLForConditionalGeneration.from_pretrained(checkpoint, dtype=torch.bfloat16).to("cuda")
@@ -79,9 +90,11 @@ class Model:
         """Log odds that the task is finished."""
         texts, images = [], []
         for r in rows:
-            message = [dict(role="user", content=[dict(type="image"), dict(type="text", text=QUESTION.format(r["instruction"]))])]
+            shown = ["before", "image"] if self.before else ["image"]
+            text = (BEFORE if self.before else "") + QUESTION.format(r["instruction"])
+            message = [dict(role="user", content=[dict(type="image") for _ in shown] + [dict(type="text", text=text)])]
             texts.append(self.processor.apply_chat_template(message, tokenize=False, add_generation_prompt=True))
-            images.append(Image.open(io.BytesIO(r["image"])).convert("RGB").resize((448, 448), Image.BICUBIC))
+            images += [Image.open(io.BytesIO(r[k])).convert("RGB").resize((448, 448), Image.BICUBIC) for k in shown]
         batch = self.processor(text=texts, images=images, padding=True, return_tensors="pt").to("cuda")
         logits = self.net(**batch, logits_to_keep=1).logits[:, -1].float()
         return logits[:, self.yes].logsumexp(1) - logits[:, self.no].logsumexp(1)
@@ -123,18 +136,20 @@ def main():
     p.add_argument("--batch", type=int, default=16)
     p.add_argument("--rate", type=float, default=1e-4)
     p.add_argument("--seed", type=int, default=0)
+    p.add_argument("--before", action="store_true", help="Also show the picture from before the robot started")
+    p.add_argument("--save", action="store_true", help="Keep the trained weights")
     p.add_argument("--limit", type=int, help="Use only this many pictures, for a check")
     args = p.parse_args()
     torch.manual_seed(args.seed)
     rows = load(args.input)
     test = [r for r in rows if FAMILY[r["task"]] in GROUPS[args.group] and r["place"] in PLACES]
-    learn = chosen([r for r in rows if FAMILY[r["task"]] not in GROUPS[args.group]], args.mode)
+    learn = chosen([r for r in rows if not {FAMILY[r["task"]], FAMILY[r["asked"]]} & set(GROUPS[args.group])], args.mode)
     if args.limit:
         rng = random.Random(0)
         test, learn = rng.sample(test, min(len(test), args.limit)), rng.sample(learn, min(len(learn), args.limit))
     print(f"{args.mode} group {args.group}: {len(learn)} training pictures ({np.mean([r['done'] for r in learn]):.2f} finished), "
           f"{len(test)} test pictures", flush=True)
-    model = Model(args.checkpoint, args.mode != "none")
+    model = Model(args.checkpoint, args.mode != "none", args.before)
     if args.mode != "none":
         train(model, learn, args.epochs, args.batch, args.rate, args.seed)
     scores = []
@@ -143,7 +158,7 @@ def main():
             scores += model(test[i:i + 32]).cpu().tolist()
     args.output.mkdir(parents=True, exist_ok=True)
     out = [dict(run=r["run"], task=r["task"], place=r["place"], done=r["done"], score=s) for r, s in zip(test, scores, strict=True)]
-    if args.mode != "none" and not args.limit:
+    if args.save:
         model.net.save_pretrained(args.output / f"{args.mode}-{args.group}-{args.seed}")
     (args.output / f"{args.mode}-{args.group}-{args.seed}.json").write_text(json.dumps(out) + "\n")
     print(f"correct {np.mean([(r['score'] > 0) == r['done'] for r in out]):.3f}")
