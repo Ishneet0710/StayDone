@@ -1,7 +1,8 @@
 """Serves the public SmolVLA LIBERO checkpoint in place of π0.5, for the collectors in this folder.
 
 Speaks the protocol of openpi's websocket policy server, so the collectors run unchanged. Needs lerobot 0.4.2, and
-openpi-client on PYTHONPATH. The public evaluation runs one action per prediction; the collectors run five, as for π0.5.
+openpi-client on PYTHONPATH. The collectors run at most five actions per prediction. --actions 1 makes them predict after
+every step, as in the public evaluation.
 """
 import argparse
 import asyncio
@@ -17,7 +18,8 @@ from lerobot.policies.smolvla.modeling_smolvla import SmolVLAPolicy
 
 
 class Policy:
-    def __init__(self, checkpoint, vlm):
+    def __init__(self, checkpoint, vlm, actions):
+        self.actions = actions
         config = PreTrainedConfig.from_pretrained(checkpoint)
         config.vlm_model_name, config.load_vlm_weights = vlm, False  # The checkpoint holds all weights.
         self.model = SmolVLAPolicy.from_pretrained(checkpoint, config=config, strict=True).to("cuda").eval()
@@ -33,7 +35,7 @@ class Policy:
                              "observation.state": torch.from_numpy(np.array(obs["observation/state"], np.float32)),
                              "task": obs["prompt"]})
         actions = self.after(self.model.predict_action_chunk(batch))
-        return {"actions": actions[0].float().cpu().numpy()}
+        return {"actions": actions[0, :self.actions].float().cpu().numpy()}
 
 
 async def serve(policy, port):
@@ -51,9 +53,10 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--checkpoint", required=True)
     p.add_argument("--vlm", required=True, help="Folder with the SmolVLM2-500M-Instruct configuration and tokenizer")
+    p.add_argument("--actions", type=int, default=50, help="Actions returned for each prediction")
     p.add_argument("--port", type=int, default=8000)
     a = p.parse_args()
     logging.basicConfig(level=logging.INFO)
-    loaded = Policy(a.checkpoint, a.vlm)
+    loaded = Policy(a.checkpoint, a.vlm, a.actions)
     logging.info("Ready")
     asyncio.run(serve(loaded, a.port))

@@ -1,7 +1,7 @@
 """Reads collect_arm_or_scene.py output. Tasks count equally, and intervals resample tasks. Needs no GPU.
 
 Outcomes are those of summarize_causes.py, plus, for unfinished scenes, whether the policy then does the task (reached).
-A scene is used only if the arm got within 3 cm of every pose compared, and the script moved no object by more than 2 cm.
+A scene is used only if the arm got within 3 cm of the end and home poses, and the script moved no object by more than 2 cm.
 Probes: size of the first predicted movement (sum of the first five position commands, in controller units), and how close
 it is to the prediction for the matching image and arm reading, for every mix of the two.
 """
@@ -18,7 +18,7 @@ ENDS = ("done_end", "done_home", "undone_end", "undone_home")
 
 
 def usable(meta):
-    return (set(ENDS) <= set(meta["options"]) and max(meta["pose_error"].values()) < 0.03 and meta["moved_by_script"] < 0.02)
+    return (set(ENDS) <= set(meta["options"]) and all(v < 0.03 for k, v in meta["pose_error"].items() if k in ENDS) and meta["moved_by_script"] < 0.02)
 
 
 def move(chunks):
