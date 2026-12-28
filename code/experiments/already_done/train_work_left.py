@@ -4,7 +4,8 @@ Pictures come from collect_arm_or_scene.py, six from each run, three finished an
   ordinary  what plain rollouts contain: three moments of the policy's attempt, and three with the arm where it finished
   shuffled  the same scenes with the arm in different places: finished with the arm at the end, halfway and home;
             unfinished with the arm at its first pose, on the way, and where it will finish
-Both have the same number of pictures. LIBERO-Goal tasks share one scene, so its finished scenes are also used with the
+  all       every picture of both, to train the check that collect_checked.py uses
+The first two have the same number of pictures. LIBERO-Goal tasks share one scene, so its finished scenes are also used with the
 instruction of another task ("other_task"), for which they are not finished. With --before the model also gets the picture
 from before the robot started. Noticing that something changed is then not enough. Task families (unseen_families.py) are split into four groups. Each group is
 tested with a model trained on the other three. --mode none scores the untrained model. One process does one group.
@@ -64,6 +65,8 @@ def load(folders):
 
 
 def chosen(rows, mode):
+    if mode == "all":
+        return rows
     if mode == "ordinary":
         return [r for r in rows if r["place"].startswith("ordinary_") or r["place"] == "other_task"]
     wanted = ("other_task", "done_end", "done_half", "done_home", "undone_end", "undone_home", "undone_way")
@@ -130,7 +133,7 @@ def main():
     p.add_argument("--input", type=Path, nargs="+", required=True)
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--checkpoint", required=True)
-    p.add_argument("--mode", choices=("none", "ordinary", "shuffled"), required=True)
+    p.add_argument("--mode", choices=("none", "ordinary", "shuffled", "all"), required=True)
     p.add_argument("--group", type=int, choices=range(len(GROUPS)), required=True)
     p.add_argument("--epochs", type=int, default=3)
     p.add_argument("--batch", type=int, default=16)
