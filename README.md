@@ -36,15 +36,12 @@ only and reports the transfer result as a limit.
 
 ### Next steps
 
-1. Collect the same [dense stops](code/experiments/transfer_followup/pilot/collect_dense.py) on LIBERO-Spatial, Object and
-   LIBERO-10. That gives 40 tasks to leave out in turn. Ten tasks are too few: even a perfect stop has an interval that
-   reaches zero.
-2. Repeat the [unseen-task test](code/experiments/transfer_followup/pilot/unseen_tasks.py). Study the tasks that fail, then
-   add tasks like them. Allow three rounds.
-3. Add RoboEval and a second policy. Keep one policy and one benchmark untouched for the final test.
-4. Use [CALVIN](code/experiments/calvin_handoff/README.md) sequences to test whether the verifier notices a failed step and
+1. Run the third and last round of the unseen-task test on RoboEval, under a [fixed protocol](code/experiments/roboeval_unseen/PROTOCOL.md).
+   Both policies undo their work often there, and a timer fitted on other tasks fails.
+2. If it passes, repeat it once on a benchmark that was never used for tuning.
+3. Use [CALVIN](code/experiments/calvin_handoff/README.md) sequences to test whether the verifier notices a failed step and
    retries it. The pilot found no sign that the next skill changes when to hand off.
-5. Update the paper with whichever claims passed.
+4. Update the paper with whichever claims passed.
 
 ### Rules for every comparison
 
@@ -68,6 +65,7 @@ only and reports the transfer result as a limit.
 | Round 2: 1,600 rollouts on 40 LIBERO tasks, with each group of similar tasks left out in turn. The after-hold model keeps 89.4% of goals, or 89.8% with deliberately undone goals in training. A timer scaled to each time limit keeps 91.4% and a perfect stop 96.8%. The pass mark is not met | [Results](code/experiments/transfer_followup/results/unseen_families_2026-12-27/result.json) |
 | On eight known tasks, one model per task: detailed two-camera features of the latest frame keep 86.3%, the Robometer features 81.9% and a per-task timer 85.3% | [Results](code/experiments/transfer_followup/results/unseen_families_2026-12-27/closer_look.json) |
 | Exploratory: after the timer stops, the after-hold model ranks kept goals above failures 89% of the time on left-out groups, against 64% for a zero-shot judge. Inside three of four hard tasks it is near chance | [Results](code/experiments/transfer_followup/results/unseen_families_2026-12-27/check_after_timer.json) |
+| LIBERO-PRO with moved objects: from 600 saved moments on 40 tasks, π0.5 tried carrying on, stopping, backing up and going home to retry. None of them ever worked in 77% of the moments. Always carrying on succeeds 13.8% of the time, the best fixed rule 15.5% and a perfect choice at every moment 17.5% to 19.1%. Learning to choose among these options is dropped | [Results](code/experiments/choose_option/results/libero_pro_swap_2026-12-28.json) |
 | On 500 LIBERO-10 rollouts, the after-hold model gets 80.2% at 465 steps. A timer at 85% of the limit gets 82.8% at 442 | [Results](code/experiments/transfer_followup/results/hold_objective_2026-12-05/stopping_results.json) |
 
 The held-out LIBERO-Plus and LIBERO-10 rows are why part 3 decides the paper. All results use simulator success checks.
@@ -83,6 +81,8 @@ The held-out LIBERO-Plus and LIBERO-10 rows are why part 3 decides the paper. Al
 | [SETUP.md](SETUP.md) | GPU environments, rollout collection, coverage check and scoring |
 | [paper/](paper/) | Submitted manuscript, appendix and figures. Build with `cd paper && latexmk -pdf main.tex` |
 | [transfer_followup/](code/experiments/transfer_followup/) | Current collection, pairing and transfer experiments |
+| [roboeval_unseen/](code/experiments/roboeval_unseen/) | The last unseen-task test: protocol and code |
+| [choose_option/](code/experiments/choose_option/) | Four options tried from the same state on LIBERO-PRO |
 | [calvin_handoff/](code/experiments/calvin_handoff/) | CALVIN protocol and starts |
 | [verifier/](code/verifier/), [rollouts/](code/rollouts/), [roboeval/](code/roboeval/), [reward_panel/](code/reward_panel/), [analysis/](code/analysis/), [breadth/](code/breadth/) | Code and results behind the submitted paper |
 | [archive/](archive/README.md) | Finished or dropped studies, kept for the record |
