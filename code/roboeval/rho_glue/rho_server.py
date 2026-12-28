@@ -39,6 +39,8 @@ def main(cfg: SimEvalConfig):
     init_logging(console_level=cfg.log_level)
     _initialize_default_checkpoint(cfg)
     port = int(os.environ.get("RHO_PORT", "8800"))
+    if os.environ.get("RHO_ATTENTION"):  # e.g. sdpa where flash_attn is not installed; the checkpoint's config overrides the command line
+        cfg.policy.attention_implementation = os.environ["RHO_ATTENTION"]
     with checkpoint_read_lease(cfg.pretrained_checkpoint):
         policy = make_policy(cfg.policy)
         policy.load_from_pretrained(cfg.pretrained_checkpoint)
