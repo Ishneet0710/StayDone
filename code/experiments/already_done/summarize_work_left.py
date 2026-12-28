@@ -1,4 +1,8 @@
-"""Reads train_work_left.py scores. Share of correct answers by arm place. Tasks count equally, intervals resample tasks."""
+"""Reads train_work_left.py scores. Share of correct answers by arm place. Tasks count equally, intervals resample tasks.
+
+"ranks" is the chance that a finished scene scores above an unfinished one, over all places and with no threshold, so it
+is also fair to the untrained model. It is computed inside each test group and averaged.
+"""
 import argparse
 import json
 from pathlib import Path
@@ -8,6 +12,11 @@ import numpy as np
 from summarize_causes import interval
 
 PLACES = ("undone_home", "undone_way", "undone_end", "done_end", "done_lift", "done_half", "done_home")
+
+
+def rank(undone, done):
+    a, b = np.array(undone)[:, None], np.array(done)[None]
+    return ((b > a) + 0.5 * (b == a)).mean()
 
 
 def main():
@@ -32,7 +41,15 @@ def main():
         runs = sorted({q for q, _ in ok if all((q, c) in ok for c in corners)})
         right[mode, "corners"] = np.array([np.mean([ok[q, c][1] for c in corners]) for q in runs]), np.array([ok[q, corners[0]][0] for q in runs])
         out[mode]["four corners"] = interval(*right[mode, "corners"], np.random.default_rng(0))
-        print(mode, len(rows), {k: [round(x, 3) for x in v] for k, v in out[mode].items()})
+        groups = [json.loads(f.read_text()) for f in sorted(args.input.glob(f"{mode}-?-{args.seed}.json"))]
+        ranks = {}
+        for name, a, b in (("all", PLACES, PLACES), ("arm at first pose", ("undone_home",), ("done_home",)),
+                           ("arm misleads", ("undone_end",), ("done_home",))):
+            ranks[name] = float(np.mean([rank([r["score"] for r in g if not r["done"] and r["place"] in a],
+                                              [r["score"] for r in g if r["done"] and r["place"] in b]) for g in groups]))
+        out[mode]["ranks"] = ranks
+        print(mode, "ranks", {k: round(v, 3) for k, v in ranks.items()})
+        print(mode, len(rows), {k: [round(x, 3) for x in v] for k, v in out[mode].items() if k != "ranks"})
     if "ordinary" in out and "shuffled" in out:
         (a, tasks), (b, _) = right["shuffled", "corners"], right["ordinary", "corners"]
         out["shuffled - ordinary, four corners"] = interval(a - b, tasks, np.random.default_rng(0))

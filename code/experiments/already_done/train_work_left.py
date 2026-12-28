@@ -73,7 +73,7 @@ class Model:
             self.net = get_peft_model(self.net, LoraConfig(
                 r=16, lora_alpha=32, lora_dropout=0.05, target_modules=r".*language_model.*\.(q_proj|k_proj|v_proj|o_proj)"))
         token = self.processor.tokenizer.convert_tokens_to_ids
-        self.yes, self.no = token("yes"), token("no")
+        self.yes, self.no = token(["Yes", "yes"]), token(["No", "no"])
 
     def __call__(self, rows):
         """Log odds that the task is finished."""
@@ -84,7 +84,7 @@ class Model:
             images.append(Image.open(io.BytesIO(r["image"])).convert("RGB").resize((448, 448), Image.BICUBIC))
         batch = self.processor(text=texts, images=images, padding=True, return_tensors="pt").to("cuda")
         logits = self.net(**batch, logits_to_keep=1).logits[:, -1].float()
-        return logits[:, self.yes] - logits[:, self.no]
+        return logits[:, self.yes].logsumexp(1) - logits[:, self.no].logsumexp(1)
 
 
 def train(model, rows, epochs, size, rate, seed):
